@@ -72,9 +72,23 @@ traditional services, alongside a whole range of new, digital and community-base
 
 Our deliberations emphasised that the library service is about the benefits for the user and maintaining the statutory nature of provision where service responsibility is defined, whether that be the current local authority structure or something broader. We considered a wide range of evidence from across the UK and around the world, including specific consultation with Welsh library authorities and other interested bodies. The question now is, are Welsh local authorities willing to adopt innovative ideas and new ways of working, to continue to deliver excellent public library services to users across the country?
 
-Claire Creaser Chair
+![Signature of Claire Creaser](assets/signature-claire-creaser.png)
 
-Dr Steve Davies Peter Gomer Prof. Hywel Roberts <!-- PAGE: 6 --> <!-- PAGE: 7 -->
+![Claire Creaser, Chair](assets/photo-claire-creaser.jpg)
+
+**Claire Creaser**, *Chair*
+
+![Dr Steve Davies](assets/photo-steve-davies.jpg)
+
+**Dr Steve Davies**
+
+![Peter Gomer](assets/photo-peter-gomer.jpg)
+
+**Peter Gomer**
+
+![Prof. Hywel Roberts](assets/photo-hywel-roberts.jpg)
+
+**Prof. Hywel Roberts** <!-- PAGE: 6 --> <!-- PAGE: 7 -->
 
 ## 1. Executive Summary Including Recommendations
 
