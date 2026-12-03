@@ -28,13 +28,13 @@ Where we have identified any third-party copyright information you will need to 
 
 Any enquiries regarding this document should be sent to us at:
 
-Culture Policy Branch  
-Level 7  
-Department for Communities (DfC)  
-Causeway Exchange  
-1-7 Bedford Street  
-Belfast  
-BT2 7EG  
+Culture Policy Branch
+Level 7
+Department for Communities (DfC)
+Causeway Exchange
+1-7 Bedford Street
+Belfast
+BT2 7EG
 Email: <HCCpublicconsultation@communities-ni.gov.uk>
 
 <!-- PAGE: 3 -->
@@ -91,7 +91,7 @@ Your views will be vital in helping us to shape the new policy for public librar
 
 ![Gordon Lyons signature](assets/gordon_lyons_signature.png)
 
-**Gordon Lyons MLA**  
+**Gordon Lyons MLA**
 **Minister for Communities**
 
 <!-- PAGE: 6 -->

@@ -28,8 +28,8 @@ review_level: "reviewed"
 
 # Research and Analysis to Explore the Service Effectiveness and Sustainability of Community Managed Libraries in England
 
-**Research Report Prepared for the Department for Culture, Media and Sport and the Libraries Taskforce**  
-*Department for Culture, Media and Sport*  
+**Research Report Prepared for the Department for Culture, Media and Sport and the Libraries Taskforce**
+*Department for Culture, Media and Sport*
 *2017-09-05*
 
 ---
@@ -1138,7 +1138,7 @@ However, these same CLs indicated that their core revenue streams will still be 
 
 As shown by the analysis in section 12.0, the sustainable growth experienced by the CLs should be considered fragile based upon the various financial indicators investigated. Despite all CL models indicating generally positive growth and the ambition to establish the library for the longer term, they indicate a high dependency on volunteer performance and availability, in addition to a level of sensitivity to additional financial burden, for example increases in the cost of goods sold or overhead expenses.
 
-Excluding ILs, both CSLs and CMLs are broadly similar in terms of financial and resource sustainability. However, CMLs tend to provide a greater range of enhanced, or income generating services and demonstrate greater ambition in terms of the services they wish to provide. CMLs are in financial terms, broadly comparable with CSLs in terms of their stage of development and need support to consolidate their financial position in the short to medium term (Years 1 to 3). 
+Excluding ILs, both CSLs and CMLs are broadly similar in terms of financial and resource sustainability. However, CMLs tend to provide a greater range of enhanced, or income generating services and demonstrate greater ambition in terms of the services they wish to provide. CMLs are in financial terms, broadly comparable with CSLs in terms of their stage of development and need support to consolidate their financial position in the short to medium term (Years 1 to 3).
 All CLs reported that they felt they were delivering efficient and effective services for the majority of those that they offer, a view that was confirmed by the user survey. Stakeholders also supported this view, with most indicating they felt that CLs had exceeded expectations on specific outputs such as financial savings; increased opening hours, visitor counts and book issues; and that user satisfaction was in some instances higher than local authority run libraries, due to the dedication of the volunteers and greater engagement with their communities.
 
 ### 13.4 Stakeholder perceptions

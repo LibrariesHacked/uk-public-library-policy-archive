@@ -27,7 +27,7 @@ review_level: "reviewed"
 
 # Libraries Taskforce: Six Month Progress Report (October 2016 to March 2017)
 
-**Fourth Progress Report to Ministers and the Local Government Association**  
+**Fourth Progress Report to Ministers and the Local Government Association**
 *2017-06-28*
 
 ---

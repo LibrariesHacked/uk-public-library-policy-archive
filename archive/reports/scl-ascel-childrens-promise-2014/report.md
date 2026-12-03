@@ -29,7 +29,7 @@ review_level: "converted"
 
 # Children and Young People's Promise in Public Libraries
 
-**ASCEL (The Association of Senior Children's and Education Librarians)**  
+**ASCEL (The Association of Senior Children's and Education Librarians)**
 **The Society of Chief Librarians**
 
 *Revised March 2014*

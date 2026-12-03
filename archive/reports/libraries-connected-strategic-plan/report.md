@@ -178,7 +178,7 @@ During the COVID-19 pandemic, Libraries Connected stepped into an unprecedented 
 - Worked directly with DCMS and Public Health England to author and publish the official **COVID-secure reopening guidance** for public libraries.
 - Supported service recovery through regular national webinars, data collection, economic advocacy, and digital skills toolkits.
 
-> "Thank you so much to you and Libraries Connected for unbelievable support, resources, materials, guidance and contacts. It would not have been possible to get to this position without Libraries Connected."  
+> "Thank you so much to you and Libraries Connected for unbelievable support, resources, materials, guidance and contacts. It would not have been possible to get to this position without Libraries Connected."
 > — *Head of Library Service and Member of Libraries Connected*
 
 <!-- PAGE: 12 -->
@@ -256,14 +256,14 @@ Our Board has 13 members: nine heads of library service appointed from our membe
 
 © Libraries Connected, 2022
 
-Libraries Connected  
-3rd Floor, Islington Central Library  
-2 Fieldway Crescent, Highbury East  
+Libraries Connected
+3rd Floor, Islington Central Library
+2 Fieldway Crescent, Highbury East
 London N5 1PF
 
-Email: info@librariesconnected.org.uk  
-Twitter: @libsconnected  
-Website: [librariesconnected.org.uk](https://www.librariesconnected.org.uk)  
+Email: info@librariesconnected.org.uk
+Twitter: @libsconnected
+Website: [librariesconnected.org.uk](https://www.librariesconnected.org.uk)
 Mailing list: [librariesconnected.org.uk/signup](https://www.librariesconnected.org.uk/signup)
 
 Registered Charity Number: 1176482

@@ -28,11 +28,10 @@ review_level: "reviewed"
 
 ![Welsh Public Library Standards: The Fifth Quality Framework 2014-2017 cover](assets/cover.jpg)
 
-
 # Libraries Making a Difference: The Fifth Quality Framework of Welsh Public Library Standards 2014–2017
 
-**CyMAL: Museums Archives and Libraries Wales**  
-*Welsh Government*  
+**CyMAL: Museums Archives and Libraries Wales**
+*Welsh Government*
 *April 2014*
 
 ---
@@ -145,7 +144,7 @@ Good libraries play an important part in shaping people’s views of their local
 
 The fifth framework of Welsh public library standards comprises 18 core entitlements and 16 quality indicators to monitor how well library services realise these benefits for the people of Wales. The mapping between benefits and indicators is not a simplistic one, as measuring outcomes and impacts at a service-wide level cannot be achieved directly, but must be inferred from broader indicators. The table below shows the indicators in this framework which are most directly related to some of the key benefits of using public libraries. Libraries which perform well on these indicators will be engaging appropriately with their customers to make a difference to their lives.
 
-1  CyMAL (2011) Libraries Inspire: The strategic development framework for Welsh libraries 2012-16, p 7 Available at http://wales.gov.uk/topics/cultureandsport/museumsarchiveslibraries/cymal/libraries/librariesinspire/?lang=en <!-- PAGE: 8 --> Outcomes and impacts Core entitlements
+1  CyMAL (2011) Libraries Inspire: The strategic development framework for Welsh libraries 2012-16, p 7 Available at <http://wales.gov.uk/topics/cultureandsport/museumsarchiveslibraries/cymal/libraries/librariesinspire/?lang=en> <!-- PAGE: 8 --> Outcomes and impacts Core entitlements
 
 Quality indicators I am able to increase my knowledge/skills having used the library
 
@@ -181,9 +180,9 @@ Local authorities also have a statutory duty (under section 7 of the Act) to pro
 
 The aims of this new, fifth, framework of Welsh Public Library Standards are to:
 
-2 See http://www.wales.gov.uk/cymal for details
+2 See <http://www.wales.gov.uk/cymal> for details
 
-3 Available at http://www.legislation.gov.uk/ukpga/1964/75/contents <!-- PAGE: 9 --> * enable the Minister for Culture and Sport to fulfil the statutory requirements of the 1964 Act in respect of superintending the provision of a ‘comprehensive and efficient’ library service by local authorities;
+3 Available at <http://www.legislation.gov.uk/ukpga/1964/75/contents> <!-- PAGE: 9 --> * enable the Minister for Culture and Sport to fulfil the statutory requirements of the 1964 Act in respect of superintending the provision of a ‘comprehensive and efficient’ library service by local authorities;
 
 * provide a robust assessment of the performance of library services;
 
@@ -235,7 +234,7 @@ library authorities to ensure consistency and comparability. Existing data will 
 
 A final section of this document details the reporting requirements, which include an element of self evaluation and descriptive reporting in addition to key service statistics and the performance indicators, and describes the monitoring and assessment process. A holistic view of assessment will be taken. Library performance will be judged on all the aspects of the framework, including compliance with the core entitlements, ranking on the quality indicators, how many performance targets are met, and the narrative providing evidence of the impact of the service on individuals and the community.
 
-4 See http://www.wales.gov.uk/cymal for details <!-- PAGE: 12 --> <!-- PAGE: 13 -->
+4 See <http://www.wales.gov.uk/cymal> for details <!-- PAGE: 12 --> <!-- PAGE: 13 -->
 
 ## 2. Customers and communities
 
@@ -255,23 +254,23 @@ WPLSQI 1 Making a difference This selection of indicators assesses the impact of
 
 Authorities will report, at least once in the three year period:
 
-a)	 the percentage of adults who think that
+a)  the percentage of adults who think that
 
 using the library has helped them develop new skills;
 
-b)	 the percentage of children who think that
+b)  the percentage of children who think that
 
 the library helps them learn and find things out;
 
-c)	 the percentage of adults who have found
+c)  the percentage of adults who have found
 
 helpful information for health and well- being at the library;
 
-d)	 the percentage of adults who experience
+d)  the percentage of adults who experience
 
 the library as an enjoyable, safe and inclusive place;
 
-e)	 the percentage of adults and the
+e)  the percentage of adults and the
 
 percentage of children who think that the library has made a difference to their lives.
 
@@ -281,19 +280,19 @@ WPLSQI 2 Customer satisfaction Customer satisfaction is a key element of library
 
 Authorities will report:
 
-a)	 the percentage of adults who think that the
+a)  the percentage of adults who think that the
 
 choice of books available in the library they use is ‘very good’ or ‘good’;
 
-b)	 the percentage of adults who think that
+b)  the percentage of adults who think that
 
 the standard of customer care in the library they use is ‘very good’ or ‘good’;
 
-c)	 the percentage of adults who think that
+c)  the percentage of adults who think that
 
 the library they use is ‘very good’ or ‘good’ overall;
 
-d)	 the average overall rating out of ten
+d)  the average overall rating out of ten
 
 awarded by users aged 16 or under for the library they use.
 
@@ -303,23 +302,23 @@ Data will be collected from user surveys of adults and of children, which should
 
 WPLSQI 3 Support for individual development Libraries shall ensure that the following services are offered in all static service points open for 10 hours per week or more:
 
-a)	 basic support in the use of the ICT
+a)  basic support in the use of the ICT
 
 infrastructure provided (including Wi-Fi) and in accessing the range of electronic information resources available;
 
-b)	 training to improve literacy, numeracy,
+b)  training to improve literacy, numeracy,
 
 information and digital skills. Training programmes may be developed and delivered with appropriate partners outside the library service;
 
-c)	 information literacy sessions for users (i.e.
+c)  information literacy sessions for users (i.e.
 
 assistance in developing or enhancing capabilities to: identify and access appropriate resources efficiently and effectively; critically evaluate information; and apply information appropriately to further objectives, such as educational, employment, health and well-being);
 
-d)	 support for users to access local and
+d)  support for users to access local and
 
 national e-government resources;
 
-e)	 reader development programmes/activities
+e)  reader development programmes/activities
 
 for both adults and children.
 
@@ -329,15 +328,15 @@ WPLSQI 4 User training This indicator assesses the extent to which sessions offe
 
 Authorities will report:
 
-a)	 the total number of attendances at pre-
+a)  the total number of attendances at pre-
 
 arranged training sessions organised and/ or hosted by the library service at its own service points or at other locations within the authority during the year, divided by the resident population, multiplied by 1,000;
 
-b)	 the percentage of attendees at such
+b)  the percentage of attendees at such
 
 sessions who said that attendance helped them to achieve their goals;
 
-c)	 the number of customers helped by means
+c)  the number of customers helped by means
 
 of informal training during the year, divided by the resident population, multiplied by 1,000.
 
@@ -385,15 +384,15 @@ WPLSQI 6 Library use Three measures of use of the library are required, covering
 
 Authorities will report:
 
-a)	 the total number of visits to library premises
+a)  the total number of visits to library premises
 
 during the year divided by the resident population, multiplied by 1,000;
 
-b)	 the total number of external visits to the
+b)  the total number of external visits to the
 
 library’s website during the year divided by the resident population, multiplied by 1,000;
 
-c)	 the total number of active borrowers
+c)  the total number of active borrowers
 
 divided by the resident population, multiplied by 1,000.
 
@@ -433,41 +432,41 @@ WPLSCE 13 Libraries in Wales will share their catalogues, to enable a single sea
 
 4.2. Quality indicators
 
-WPLSQI 8 Up-to-date reading material a)	 Library authorities should achieve
+WPLSQI 8 Up-to-date reading material a)  Library authorities should achieve
 
 either a minimum of 243 items acquired per 1,000 resident population or a minimum spend of £2,180 per 1,000 resident population annually. Books and e-books, periodicals, audio-visual material and electronic resources are all included.
 
-b)	 Acquisitions during the year of materials for
+b)  Acquisitions during the year of materials for
 
 loan (including electronic materials for loan) should be equivalent to at least 11% of the lending stock at the start of the year.
 
 WPLSQI 9 Appropriate reading material This indicator is designed to ensure an appropriate balance of resources across various sections of the community.
 
-a)	 The percentage of the material budget
+a)  The percentage of the material budget
 
 spent on resources for children should reflect the percentage of children in the resident population, within ±2 percentage points.
 
-b)	 Either a minimum of 4% of the material
+b)  Either a minimum of 4% of the material
 
 budget, or a minimum of £750 per 1,000 Welsh speaking resident population, should be spent on the purchase of Welsh Language materials.
 
-WPLSQI 10 Online access a)	 Every static library and mobile library should
+WPLSQI 10 Online access a)  Every static library and mobile library should
 
 provide a minimum of one device giving public access to the Internet and networked digital content. Authorities should achieve an aggregate total across the authority of no fewer than 9 such devices per 10,000 resident population. Computers, laptops, tablets, and other mobile devices are all included.
 
-b)	 All static service points should provide Wi-Fi
+b)  All static service points should provide Wi-Fi
 
 access for users to bring their own laptops or mobile devices.
 
 WPLSQI 11 Use of ICT – % of available time used by the public Authorities will report:
 
-a)	 the percentage of available time allocated
+a)  the percentage of available time allocated
 
 for use of public access ICT equipment (i.e. library-provided computers and other devices) actually taken up by users.
 
 <!-- PAGE: 20 -->
 
-b)	 the percentage of time during which Wi-Fi
+b)  the percentage of time during which Wi-Fi
 
 services are available that they are used by the public.
 
@@ -477,13 +476,13 @@ WPLSQI 12 Supply of requests This indicator measures the efficiency of the publi
 
 Authorities will report:
 
-a)	 the percentage of requests for material
+a)  the percentage of requests for material
 
 which are notified to the user as being
 
 available within 7 calendar days of the request being made;
 
-b)	 the percentage of requests for material
+b)  the percentage of requests for material
 
 which are notified to the user as being available within 15 calendar days of the request being made.
 
@@ -509,37 +508,37 @@ WPLSCE 18 Libraries in Wales will provide a clear, timely and transparent compla
 
 5.2. Quality indicators
 
-WPLSQI 13 Staffing levels and qualifications a)	 Library authorities shall achieve total
+WPLSQI 13 Staffing levels and qualifications a)  Library authorities shall achieve total
 
 establishment staffing levels for the service of 3.6 (full time equivalent) per 10,000 resident population. Staff who do not work directly in service provision, e.g. cleaners, are excluded.
 
-b)	 The total number of staff (full time
+b)  The total number of staff (full time
 
 equivalent) holding recognised qualifications in librarianship, information science or information management per
 
 10,000 resident population should not fall below 0.65. Staff with qualifications in cognate areas, such as ICT, heritage or leisure management or education and learning may be included in the calculations if they occupy posts on the library staff establishment which require those qualifications, and when the qualifications held are relevant to their current roles and functions within the library service.
 
-c)	 The designated operational manager of the
+c)  The designated operational manager of the
 
 library service shall, either be the holder of recognised qualifications in librarianship, information science or information management or have undertaken relevant library management training within the last 3 years. Authorities will also report:
 
-i.	 where this post sits within the local
+i.  where this post sits within the local
 
 authority management structure;
 
-ii.	the post held by the most senior
+ii. the post held by the most senior
 
 professional librarian (where different); and
 
-iii.	where that post sits within the local
+iii. where that post sits within the local
 
 authority management structure.
 
-d)	 A minimum of 1% of aggregate staff
+d)  A minimum of 1% of aggregate staff
 
 working hours should be spent in training and personal/professional development during the year. All library staff should be encouraged to undertake relevant training and development.
 
-e)	 Library authorities may offer members
+e)  Library authorities may offer members
 
 of the community the opportunity to volunteer to support additional library services. Such opportunities can, for example, enhance the life skills and employability of individuals, contributing to tackling poverty outcomes.
 
@@ -563,13 +562,13 @@ a designated volunteer coordinator from the library service’s permanent profes
 
 Authorities will report:
 
-i.	 the total number of volunteers
+i.  the total number of volunteers
 
-ii.	the total number of volunteer hours
+ii. the total number of volunteer hours
 
 during the year
 
-iii.	whether they have accreditation status
+iii. whether they have accreditation status
 
 relating to the NOS or are working towards this accreditation.
 
@@ -577,19 +576,19 @@ WPLSQI 14 Operational expenditure In the current economic climate it is not thou
 
 Authorities will report:
 
-a)	 the total revenue expenditure per 1,000
+a)  the total revenue expenditure per 1,000
 
 resident population;
 
-b)	 the percentages of this total spent on
+b)  the percentages of this total spent on
 
 staff, materials and information resources, maintenance, repair and replacement of equipment and buildings, and other operational costs;
 
-c)	 total capital expenditure per 1,000 resident
+c)  total capital expenditure per 1,000 resident
 
 population.
 
-5 See http://iiv.investinginvolunteers.org.uk/inyourcountry/iiv-wales for more information <!-- PAGE: 23 --> WPLSQI 15 Cost per visit This indicator is useful for justifying expenditure of public funds, giving a proxy for value for money, but it must be interpreted in conjunction with demographic indicators and quality indicators relating to use. It measures the cost of the library service related to the number of library visits, including virtual visits.
+5 See <http://iiv.investinginvolunteers.org.uk/inyourcountry/iiv-wales> for more information <!-- PAGE: 23 --> WPLSQI 15 Cost per visit This indicator is useful for justifying expenditure of public funds, giving a proxy for value for money, but it must be interpreted in conjunction with demographic indicators and quality indicators relating to use. It measures the cost of the library service related to the number of library visits, including virtual visits.
 
 Authorities will report:
 
@@ -597,21 +596,21 @@ The total revenue expenditure divided by the sum of the number of physical visit
 
 Authorities which complete the CIPFA public library actuals return should use the same data here.
 
-WPLSQI 16 Opening hours a)	 Welsh public libraries should achieve a
+WPLSQI 16 Opening hours a)  Welsh public libraries should achieve a
 
 level of aggregate opening hours across all service points administered by the authority (defined as those that provide access to materials, staff and a range of library services) of no less than 120 hours per
 
 annum per 1,000 resident population.
 
-b)	 This part of the indicator is concerned
+b)  This part of the indicator is concerned
 
 with the adequacy of the library service’s maintenance programme and staffing strategy. Authorities will report:
 
-i.	 the total number of hours of unplanned
+i.  the total number of hours of unplanned
 
 and emergency closure of static service points as a result of building failure or staff unavailability as a percentage of the total planned opening hours of all static service points during the year;
 
-ii.	the number of mobile library stops and/or
+ii. the number of mobile library stops and/or
 
 home delivery services missed as a result of vehicle failure or staff unavailability, as a percentage of the total number of planned mobile library stops and/or home delivery services during the year.
 

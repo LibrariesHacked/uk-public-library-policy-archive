@@ -29,13 +29,13 @@ review_level: "converted"
 
 ![Welsh Public Library Standards Sixth Framework analysis](assets/cover.jpg)
 
-**Social research number: 89/2026**  
-**Publication date: 29/09/2026**  
+**Social research number: 89/2026**
+**Publication date: 29/09/2026**
 
 # Welsh Public Library Standards Sixth Framework analysis
 
-*Mae’r ddogfen yma hefyd ar gael yn Gymraeg.*  
-*This document is also available in Welsh.*  
+*Mae’r ddogfen yma hefyd ar gael yn Gymraeg.*
+*This document is also available in Welsh.*
 
 *© Crown copyright 2026. Digital ISBN 978-1-80853-098-2.*
 
@@ -45,16 +45,16 @@ review_level: "converted"
 
 **Pete Dalton and Sarah McNicol**
 
-**Full Research Report:** Dalton, P and McNicol, S. (2026). *Welsh Public Library Standards Sixth Framework analysis*. Cardiff: Welsh Government, GSR report number 89/2026.  
+**Full Research Report:** Dalton, P and McNicol, S. (2026). *Welsh Public Library Standards Sixth Framework analysis*. Cardiff: Welsh Government, GSR report number 89/2026.
 *Available at: Statistics and research | Released | GOV.WALES*
 
 *Views expressed in this report are those of the researcher and not necessarily those of the Welsh Government.*
 
-**For further information please contact:**  
-Culture Division  
-Welsh Government  
-Cathays Park  
-Cardiff CF10 3NQ  
+**For further information please contact:**
+Culture Division
+Welsh Government
+Cathays Park
+Cardiff CF10 3NQ
 <Culture@gov.wales>
 
 <!-- PAGE: 3 -->
@@ -359,9 +359,9 @@ caused by the pandemic, and what the available evidence suggests about emerging 
 within the sector.
 ## 1.1. Aims of the research
 This aims of the research are to:
-• identify the trends present in the Sixth Framework data supplied by library services in
+- identify the trends present in the Sixth Framework data supplied by library services in
 Wales
-• provide insight into the changes in library services in Wales during the Sixth
+- provide insight into the changes in library services in Wales during the Sixth
 Framework Period
 By drawing together the evidence collected across the framework period, the research
 sought to provide a clearer understanding of developments within the sector and to
@@ -371,34 +371,34 @@ development.
 In consultation with the Welsh Government, a set of research questions was agreed. The
 aim of the research was to interrogate the available data and, as far as possible, provide
 answers to the following questions:
-• To what extent have the results of the WPLS Core Entitlements changed over the
+- To what extent have the results of the WPLS Core Entitlements changed over the
 Sixth Framework period?
-• What barriers and enablers affected Library services’ ability to meet the WPLS Core
+- What barriers and enablers affected Library services’ ability to meet the WPLS Core
 Entitlements?
-• To what extent have the results of the WPLS Quality Indicators changed over the
+- To what extent have the results of the WPLS Quality Indicators changed over the
 Sixth Framework period?
-• How have Welsh Public Libraries contributed to goals of the Welsh Government’s
+- How have Welsh Public Libraries contributed to goals of the Welsh Government’s
 Wellbeing of Future Generations Act?
-• To what extent has the expenditure on stock in library services changed over the
+- To what extent has the expenditure on stock in library services changed over the
 WPLS Sixth Framework period?
-• To what extent has the spend on Welsh Language resources changed over the Sixth
+- To what extent has the spend on Welsh Language resources changed over the Sixth
 Framework period?
-• To what extent have there been changes in the resource allocation being spent on e-
+- To what extent have there been changes in the resource allocation being spent on e-
 resources?
-• To what extent have there been changes in library services issues during the WPLS
+- To what extent have there been changes in library services issues during the WPLS
 Sixth Framework period?
 
 <!-- PAGE: 13 -->
 
-• Have opening hours of library services changed over the WPLS Sixth Framework
+- Have opening hours of library services changed over the WPLS Sixth Framework
 period?
-• What changes in service points have happened over the WPLS Sixth Framework
+- What changes in service points have happened over the WPLS Sixth Framework
 period?
-• To what extent have there been changes in digital engagement over the WPLS Sixth
+- To what extent have there been changes in digital engagement over the WPLS Sixth
 Framework period?
-• Have there been changes in services/activities targeting disadvantaged or minority
+- Have there been changes in services/activities targeting disadvantaged or minority
 groups or individuals?
-• What can the WPLS Sixth Framework data tell us about the impact of the COVID-19
+- What can the WPLS Sixth Framework data tell us about the impact of the COVID-19
 pandemic on Welsh Library services?
 
 <!-- PAGE: 14 -->
@@ -471,11 +471,11 @@ B. Student’s t-test was used to explore difference between pre- and post- COVI
 Details of the results obtained from statistical tests can be found in Annex C.
 ### 2.1.4. Qualitative analysis
 This analysis draws on qualitative evidence submitted by local authorities including:
-• case studies submitted between 2017 to 2018 and 2021 to 2022
-• impact statements submitted from 2022 to 2023 onwards
-• strategic statements describing how library services contribute to national and local
+- case studies submitted between 2017 to 2018 and 2021 to 2022
+- impact statements submitted from 2022 to 2023 onwards
+- strategic statements describing how library services contribute to national and local
 policy priorities submitted from 2017 to 2018 onwards
-• future direction statements outlining planned service developments submitted
+- future direction statements outlining planned service developments submitted
 between 2017 to 2018 and 2019 to 2020 and between 2022 to 2023 and 2024 to
 2025.
 
@@ -494,13 +494,13 @@ comprehensive. The qualitative analysis presented in this report therefore focus
 identifying examples of activities, priorities and reported impacts rather than attempting to
 measure the overall scale or distribution of provision across Wales.
 Several methodological considerations should be noted:
-• the analysis describes self-reported activities, experiences and contributions rather
+- the analysis describes self-reported activities, experiences and contributions rather
 than independently measured outcomes
-• frequency of reference to a theme does not indicate the scale, reach or effectiveness
+- frequency of reference to a theme does not indicate the scale, reach or effectiveness
 of activity
-• absence of reference to a theme, activity or group should not be interpreted as
+- absence of reference to a theme, activity or group should not be interpreted as
 absence of provision
-• differences between years may reflect changes in reporting practices, evolving policy
+- differences between years may reflect changes in reporting practices, evolving policy
 priorities and external context
 ### 2.1.5. Additional data sources
 Where similar data to that reported by Welsh library services are available from library
@@ -535,7 +535,7 @@ the course of the Sixth Framework.
 
 ### Table 3.1: Library services meeting Core Entitlements in full (n=22)
 
-|  | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 | 2024 to 2025 |
+| — | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 | 2024 to 2025 |
 |:---|---:|---:|---:|---:|---:|---:|---:|---:|
 | CE 1: Free &<br>Open to All | 22 | 22 | 22 | 22 | 22 | 22 | 22 | 22 |
 | CE 2:<br>Knowledgeable<br>& Qualified<br>Staff | 22 | 22 | 22 | 22 | 22 | 22 | 21 | 22 |
@@ -559,37 +559,37 @@ The following is a summary of services’ performance against the Core Entitleme
 throughout the Sixth Framework.
 The following Core Entitlements were met in full by all services throughout all years of the
 Sixth Framework:
-• Core Entitlement 1: Free & Open to All
-• Core Entitlement 3: Range of Services & Activities
-• Core Entitlement 8: Welsh Language Provision
-• Core Entitlement 13: Supporting Digital Skills (2023 to 2025 only)
+- Core Entitlement 1: Free & Open to All
+- Core Entitlement 3: Range of Services & Activities
+- Core Entitlement 8: Welsh Language Provision
+- Core Entitlement 13: Supporting Digital Skills (2023 to 2025 only)
 The following Core Entitlements were met in full by at least 20 services throughout all
 years of the Sixth Framework:
-• Core Entitlement 2: Knowledgeable & Qualified Staff
-• Core Entitlement 4: Services for Special Needs
-• Core Entitlement 6: Free Lending & Access to Info
-• Core Entitlement 7: Free Use of Internet & IT
-• Core Entitlement 9: Shared Catalogue & Resources
-• Core Entitlement 10: Partnership to Deliver New Services
+- Core Entitlement 2: Knowledgeable & Qualified Staff
+- Core Entitlement 4: Services for Special Needs
+- Core Entitlement 6: Free Lending & Access to Info
+- Core Entitlement 7: Free Use of Internet & IT
+- Core Entitlement 9: Shared Catalogue & Resources
+- Core Entitlement 10: Partnership to Deliver New Services
 There were some annual fluctuations in the numbers meeting each of these Core
 Entitlements. Where information was provided, these changes were due to local factors
 affecting individual services and there were no obvious patterns in the extent to which
 various Core Entitlements were met.
 The following Core Entitlements were met in full or part by all services throughout all
 years of the Sixth Framework:
-• Core Entitlement 1: Free & Open to All
-• Core Entitlement 2: Knowledgeable & Qualified Staff
-• Core Entitlement 3: Range of Services & Activities
-• Core Entitlement 4: Services for Special Needs
-• Core Entitlement 5: Safe, Accessible Spaces
-• Core Entitlement 6: Free Lending & Access to Info
-• Core Entitlement 8: Welsh Language Provision
-• Core Entitlement 9: Shared Catalogue & Resources.
+- Core Entitlement 1: Free & Open to All
+- Core Entitlement 2: Knowledgeable & Qualified Staff
+- Core Entitlement 3: Range of Services & Activities
+- Core Entitlement 4: Services for Special Needs
+- Core Entitlement 5: Safe, Accessible Spaces
+- Core Entitlement 6: Free Lending & Access to Info
+- Core Entitlement 8: Welsh Language Provision
+- Core Entitlement 9: Shared Catalogue & Resources.
 
 <!-- PAGE: 20 -->
 
-• Core Entitlement 10: Partnership to Deliver New Services.
-• Core Entitlement 13: Supporting Digital Skills (2023 to 2025 only).
+- Core Entitlement 10: Partnership to Deliver New Services.
+- Core Entitlement 13: Supporting Digital Skills (2023 to 2025 only).
 The majority of Core Entitlements were therefore met in full or in part by the majority of
 Welsh library services throughout the Sixth Framework. However, there were three Core
 Entitlements that were more challenging for some services.
@@ -631,12 +631,9 @@ Data related to staffing is provided, primarily, through QI 13. This shows that 
 staff numbers decreased during the Sixth Framework. Nationally, the number of posts fell
 from 897.9 FTE to 781.7 FTE, a reduction of 116.2 posts or 12.9% (Fig 4.1).
 
-
 ![Figure 4.1: Percentage trend analysis of staffing numbers](assets/page_021_img_1.png)
 
 *Figure 4.1: Percentage trend analysis of staffing numbers*
-
-
 
 Description of Figure 4.1: A line graph comprising of two coloured lines which show the
 percentage trend analysis of staffing numbers. Line one displays the total staff percentage
@@ -660,7 +657,7 @@ was also a moderate to strong positive correlation between total issues and tota
 numbers (Pearson’s r ranged between 0.611 to 0.811, p<0.01).
 ### Table 4.1: Per capita staffing
 
-|  | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 | 2024 to 2025 |
+| — | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 | 2024 to 2025 |
 |:---|---:|---:|---:|---:|---:|---:|---:|---:|
 | High | 4.37 | 4.36 | 4.34 | 4.28 | 4.28 | 4.39 | 3.60 | 3.29 |
 | Median | 2.62 | 2.54 | 2.48 | 2.36 | 2.34 | 2.49 | 2.38 | 2.38 |
@@ -692,7 +689,7 @@ country, with the exception of a small number of outlier authorities with notabl
 of qualified staff (Table 4.2).
 ### Table 4.2: Per capita qualified staff
 
-|  | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 | 2024 to 2025 |
+| — | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 | 2024 to 2025 |
 |:---|---:|---:|---:|---:|---:|---:|---:|---:|
 | High | 0.90 | 0.86 | 0.76 | 0.75 | 1.02 | 0.75 | 0.88 | 1.1 |
 | Median | 0.55 | 0.55 | 0.48 | 0.44 | 0.47 | 0.47 | 0.42 | 0.33 |
@@ -713,7 +710,7 @@ period to a median of between 16.3% and 18.0%.
 
 ### Table 4.3: Qualified staff as a percentage of total staff
 
-|  | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 | 2024 to 2025 |
+| — | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 | 2024 to 2025 |
 |:---|---:|---:|---:|---:|---:|---:|---:|---:|
 | High | 40.0% | 36.3% | 33.6% | 33.6% | 44.8% | 37.6% | 36.1% | 41.0% |
 | Median | 20.5% | 20.6% | 19.1% | 20.6% | 19.9% | 20.4% | 18.0% | 16.3% |
@@ -778,8 +775,6 @@ of the Sixth Framework.
 
 *Figure 4.2: Percentage trend analysis of revenue expenditure*
 
-
-
 Description of Figure 4.2: A line graph comprising of three coloured lines which show the
 percentage trend analysis of revenue expenditure. Line one displays the revenue
 expenditure from the reporting period 2017 to 2018 until 2024 to 2025. Line two displays the
@@ -798,7 +793,7 @@ revenue spend and this results in a larger national mean figure.
 
 ### Table 4.4: Per capita total revenue expenditure
 
-|  | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 | 2024 to 2025 |
+| — | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 | 2024 to 2025 |
 |:---|---:|---:|---:|---:|---:|---:|---:|---:|
 | High | £17,771 | £19,449 | £23,333 | £19,526 | £20,184 | £27,330 | £24,685 | £26,209 |
 | Median | £11,915 | £12,146 | £11,470 | £10,064 | £10,323 | £11,476 | £12,023 | £12,646 |
@@ -823,8 +818,6 @@ challenging for Welsh library services to perform against some of the Core Entit
 ![Figure 4.3: Wider context for staffing and expenditure](assets/page_028_img_1.png)
 
 *Figure 4.3: Wider context for staffing and expenditure*
-
-
 
 Description of Figure 4.3: A chart highlighting wider context with three coloured sections.
 Section one explains that Scottish public libraries lost around 612 fulltime equivalent (FTE)
@@ -856,7 +849,7 @@ QI 3 target data were collected in four years: 2017 to 2018, 2018 to 2019, 2019 
 2022 to 2023. In the Addendum to the Sixth Framework, QI 3 was replaced by CE13.
 ### Table 5.1: Number of services meeting QI 3 targets (n=22)
 
-|  | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2022 to 2023 |
+| — | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2022 to 2023 |
 |:---|---:|---:|---:|---:|
 | a) Basic<br>support for use<br>of ICT | 21 | 21 | 21 | 21 |
 | b) Digital<br>literacy / skills<br>training | 20 | 21 | 22 | 19 |
@@ -889,7 +882,7 @@ However, during the Addendum period, there was a minor change to reflect the mov
 Books on Prescription Wales and Better with Books to the Reading Well scheme.
 ### Table 5.2: Number of services meeting QI 4 targets (n=22)
 
-|  | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2022 to 2023 | 2023 to 2024 | 2024 to 2025 |
+| — | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2022 to 2023 | 2023 to 2024 | 2024 to 2025 |
 |:---|---:|---:|---:|---:|---:|---:|
 | ai) Book<br>Prescription<br>Wales | 22 | 22 | 22 | 21 | [x] | [x] |
 | aii) Better<br>with Books | 22 | 22 | 22 | 19 | [x] | [x] |
@@ -1061,17 +1054,13 @@ The number of authorities meeting the QI10 target was highest in the post-COVID-
 period. In years when both percentage and spend measures were collected, more services
 met the target based on percentage of the budget than based on spend per capita.
 
-
-|  | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 |
+| — | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 |
 |:---|---:|---:|---:|---:|---:|---:|---:|
 | Meeting item<br>target | 9 | 5 | 5 | 4 | 6 | 12 | 10 |
 | Meeting £ target | 3 | 1 | 1 | 1 | 2 | 3 | [x] |
 | Overall meeting<br>target | 9 | 5 | 5 | 4 | 6 | 12 | 10 |
 
-
-
-
-|  | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 |
+| — | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 |
 |:---|---:|---:|---:|---:|---:|---:|---:|
 | Meeting budget<br>% target | 14 | 17 | 18 | 16 | 16 | 19 | 19 |
 | Meeting £ target | 6 | 6 | 5 | 2 | 5 | 7 | [x] |
@@ -1141,19 +1130,15 @@ collection resumed post-COVID-19. There had been a small drop in 2019 to 2020, b
 2022 to 2023, only 8 services were meeting this target in full. This may have been impacted
 to some extent by COVID-19-related changes to practice.
 
-
-|  |  |  | 2017 to 2018 |  |  | 2018 to 2019 |  |  | 2019 to 2020 |  |  | 2022 to 2023 |  |  |
+| — | — | — | 2017 to 2018 | — | — | 2018 to 2019 | — | — | 2019 to 2020 | — | — | 2022 to 2023 | — | — |
 |:---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| ai) Devices with public<br>access to internet |  |  | 22 |  |  | 22 |  |  | 21 |  |  | 22 |  |  |
-| aii) WiFi access for<br>users |  |  | 20 |  |  | 21 |  |  | 21 |  |  | 22 |  |  |
-| Meeting target in full |  |  | 20 |  |  | 21 |  |  | 20 |  |  | 22 |  |  |
-| Meeting target in part |  |  | 2 |  |  | 0 |  |  | 2 |  |  | 0 |  |  |
-|  | Missing data |  |  | 0 |  |  | 1 |  |  | 0 |  |  | 0 |  |
+| ai) Devices with public<br>access to internet | — | — | 22 | — | — | 22 | — | — | 21 | — | — | 22 | — | — |
+| aii) WiFi access for<br>users | — | — | 20 | — | — | 21 | — | — | 21 | — | — | 22 | — | — |
+| Meeting target in full | — | — | 20 | — | — | 21 | — | — | 20 | — | — | 22 | — | — |
+| Meeting target in part | — | — | 2 | — | — | 0 | — | — | 2 | — | — | 0 | — | — |
+| — | Missing data | — | — | 0 | — | — | 1 | — | — | 0 | — | — | 0 | — |
 
-
-
-
-|  | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2022 to 2023 |
+| — | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2022 to 2023 |
 |:---|---:|---:|---:|---:|
 | a) Min 64% requests<br>available within 7<br>calendar days | 19 | 21 | 16 | 10 |
 | b) Min 79% requests<br>available within 15<br>calendar days | 17 | 19 | 16 | 14 |
@@ -1169,16 +1154,16 @@ addition, the target for training hours was increased in the Addendum from 1% of
 staff working hours to 2%.
 ### Table 5.9: Number of services meeting QI 13 targets (n=22)
 
-|  |  |  | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 | 2024 to 2025 |
+| — | — | — | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 | 2024 to 2025 |
 |:---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| i) Total<br>staff |  |  | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 0 |
-| ii)<br>Qualified<br>staff |  |  | 7 | 6 | 4 | 4 | 4 | 3 | 2 | 3 |
-| iii) Op<br>manager<br>qualified? |  |  | 21 | 21 | 21 | 21 | 20 | 20 | 20 | 20 |
-| iv)<br>Training<br>hours |  |  | 22 | 22 | [x] | [x] | [x] | 15 | 11 | 20 |
-| Meeting<br>target in<br>full |  |  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Meeting<br>target in<br>part |  |  | 22 | 22 | 21 | 21 | 20 | 21 | 21 | 22 |
-|  | Missing |  | [x] | [x] | [x] | [x] | [x] | [x] | 2 | 2 |
-|  | data |  |  |  |  |  |  |  |  |  |
+| i) Total<br>staff | — | — | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 0 |
+| ii)<br>Qualified<br>staff | — | — | 7 | 6 | 4 | 4 | 4 | 3 | 2 | 3 |
+| iii) Op<br>manager<br>qualified? | — | — | 21 | 21 | 21 | 21 | 20 | 20 | 20 | 20 |
+| iv)<br>Training<br>hours | — | — | 22 | 22 | [x] | [x] | [x] | 15 | 11 | 20 |
+| Meeting<br>target in<br>full | — | — | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Meeting<br>target in<br>part | — | — | 22 | 22 | 21 | 21 | 20 | 21 | 21 | 22 |
+| — | Missing | — | [x] | [x] | [x] | [x] | [x] | [x] | 2 | 2 |
+| — | data | — | — | — | — | — | — | — | — | — |
 
 Source: WPLSQI 13
 This was the most challenging QI for Welsh library services. No service met QI 13 in full
@@ -1200,7 +1185,7 @@ QI 16 target data were collected in all years except 2020 to 2021 and 2021 to 20
 library opening hours were affected by the COVID-19 pandemic.
 ### Table 5.10: Number of services meeting QI 16 target (n=22)
 
-|  | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2022 to 2023 | 2023 to 2024 | 2024 to 2025 |
+| — | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2022 to 2023 | 2023 to 2024 | 2024 to 2025 |
 |:---|---:|---:|---:|---:|---:|---:|
 | Meeting target | 16 | 15 | 15 | 13 | 13 | 11 |
 | Not meeting<br>target | 6 | 7 | 7 | 8 | 9 | 11 |
@@ -1235,24 +1220,24 @@ Wales; A Wales of Cohesive Communities; A Wales of Vibrant Culture and Thriving 
 Language; and A Globally Responsible Wales.
 In exploring how libraries contribute to the Wellbeing of Future Generations (Wales) Act, the
 following sources of evidence are used:
-• Core Entitlement and Quality Indicator data as described below
-• case studies between 2017 to 2018 and 2021 to 2022 and impact statements from
+- Core Entitlement and Quality Indicator data as described below
+- case studies between 2017 to 2018 and 2021 to 2022 and impact statements from
 2022 to 2023 onwards submitted by library authorities as part of annual reporting
-• strategic statements between 2017 to 2018 and 2019 to 2020 and between 2022 to
+- strategic statements between 2017 to 2018 and 2019 to 2020 and between 2022 to
 2023 and 2024 to 2025 fin which library services described how their work aligns with
 national and local policy priorities.
 It is worth noting that, across the eight-year data set, the case studies and impact
 statements most frequently align with:
-• a Healthier Wales
-• a Wales of Cohesive Communities
-• a More Equal Wales
-• a Prosperous Wales
+- a Healthier Wales
+- a Wales of Cohesive Communities
+- a More Equal Wales
+- a Prosperous Wales
 The strategic statements reinforce this pattern. Across multiple years, library services
 explicitly describe their work as contributing particularly to:
-• community wellbeing and mental health
-• literacy, learning and skills development
-• digital inclusion and access to services
-• community cohesion and social connection.
+- community wellbeing and mental health
+- literacy, learning and skills development
+- digital inclusion and access to services
+- community cohesion and social connection.
 
 <!-- PAGE: 37 -->
 
@@ -1427,12 +1412,9 @@ organisations, advice services and community groups. Several services highlight 
 in providing Warm Spaces during the cost-of-living crisis, further reinforcing the function of
 libraries as accessible community infrastructure.
 
-
 ![Figure 6.1: Wider context for event attendance](assets/page_041_img_1.png)
 
 *Figure 6.1: Wider context for event attendance*
-
-
 
 Description of Figure 6.1: A chart highlighting wider context with one coloured section. This
 section explains that according to library activity data for 2023 to 2024, attendance at
@@ -1595,7 +1577,7 @@ pandemic, then rose again to close to pre-COVID-19 levels before reducing furthe
 the end of the Framework period (Table 7.1).
 ### Table 7.1: Stock expenditure per capita
 
-|  | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 | 2024 to 2025 |
+| — | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 | 2024 to 2025 |
 |:---|---:|---:|---:|---:|---:|---:|---:|---:|
 | High | £2,520 | £2,497 | £2,274 | £2,345 | £2,405 | £2,386 | £2,876 | £2,370 |
 | Median | £1,499 | £1,549 | £1,413 | £1,257 | £1,418 | £1,374 | £1,297 | £1,086 |
@@ -1627,8 +1609,6 @@ real terms, and no services saw stock expenditure keep pace with inflation.
 
 *Figure 7.1: Percentage trend analysis of stock expenditure*
 
-
-
 Description of Figure 7.1: A line graph comprising of three coloured lines which show the
 percentage trend analysis of stock expenditure. Line one displays the total spend from the
 reporting period 2017 to 2018 until 2024 to 2025. Line two displays the per capita spend
@@ -1648,8 +1628,6 @@ median in that year) would be expected to be £10.67 in 2023 to 2024 (a differen
 
 *Figure 7.2: Median spend per item*
 
-
-
 Description of Figure 7.2: A line graph comprising of one coloured line which shows the
 median spend per item. Line one displays the spend per item from the reporting period 2017
 to 2018 until 2023 to 2024.
@@ -1662,7 +1640,7 @@ children’s resources, but for most the change was small, and the median percen
 change was -1.5%.
 ### Table 7.2: Percentage of stock expenditure allocated to children’s resources
 
-|  | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 |
+| — | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 |
 |:---|---:|---:|---:|---:|---:|---:|---:|
 | High | 31% | 29% | 26% | 27% | 28% | 28% | 26% |
 | Median | 17.5% | 18% | 17% | 19% | 18% | 19% | 17% |
@@ -1687,12 +1665,9 @@ around £1.43 per child in 2023 to 2024. It is also worth noting that the gap be
 and inflation in 2023 to 2024 was greater for children’s resources than for overall library
 resources.
 
-
 ![Figure 7.3: Percentage trend analysis of spend on children’s resources](assets/page_049_img_1.png)
 
 *Figure 7.3: Percentage trend analysis of spend on children’s resources*
-
-
 
 Description of Figure 7.3: A line graph comprising of two coloured lines which show the
 percentage trend analysis of spend on children’s resources. Line one displays the total
@@ -1716,12 +1691,9 @@ likely trying to make the best use of increasingly limited budgets and making pu
 decisions with this in mind. However, it is beyond the scope of this research to identify
 reasons for this.
 
-
 ![Figure 7.4: Wider context for library resources spend](assets/page_050_img_1.png)
 
 *Figure 7.4: Wider context for library resources spend*
-
-
 
 Description of Figure 7.4: A chart highlighting wider context with one coloured section. This
 section explains that spend per person on library resources in Scotland varied between 50p
@@ -1750,7 +1722,7 @@ Table 8.1 sets out a summary of the data for spend per capita on Welsh language
 resources.
 ### Table 8.1: Spend data per capita Welsh speaker
 
-|  | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024[1] |
+| — | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024[1] |
 |:---|---:|---:|---:|---:|---:|---:|---:|
 | High | £1,402 | £1,630 | £1,086 | £1,930 | £1,442 | £1,440 | £1,412 |
 | Median | £496 | £523 | £497 | £390 | £555 | £550 | £572 |
@@ -1776,12 +1748,9 @@ time.
 Percentage trend analysis of total spend across Welsh library authorities (taking 2017 to
 2018 as the base year) shows a fluctuating pattern of expenditure (Fig 8.1).
 
-
 ![Figure 8.1: Percentage trend analysis of spend on Welsh language materials](assets/page_052_img_1.png)
 
 *Figure 8.1: Percentage trend analysis of spend on Welsh language materials*
-
-
 
 Description of Figure 8.1: A line graph comprising of three coloured lines which show the
 percentage trend analysis of spend on Welsh language materials. Line one displays the
@@ -1837,7 +1806,7 @@ to one of the highest spending authorities in 2023 to 2024 not providing data in
 there was greater consistency in spend across the country.
 ### Table 9.1: E-resources spend
 
-|  | 2023 to 2024 | 2024 to 2025 |
+| — | 2023 to 2024 | 2024 to 2025 |
 |:---|---:|---:|
 | High | 49% | 28% |
 | Median | 15.5% | 17% |
@@ -1869,8 +1838,6 @@ for the missing year.
 
 *Figure 9.1: Wider context for e-resources spend*
 
-
-
 Description of Figure 9.1: A chart highlighting wider context with one coloured section. This
 section explains that in 2019 to 2020, CIPFA noted a 7% increase in expenditure on digital
 materials, including e-books (CIPFA, 2020).
@@ -1887,12 +1854,9 @@ followed by a significant drop at the start of the pandemic. However, issues qui
 recovered and by 2023 to 2024 were 6% higher than figures at the start of the Sixth
 Framework, and trending upwards (Fig 10.1).
 
-
 ![Figure 10.1: Trends in total issues per capita](assets/page_056_img_1.png)
 
 *Figure 10.1: Trends in total issues per capita*
-
-
 
 Description of Figure 10.1: A line graph comprising of one coloured line which shows the
 trends in total issues per capita. Line one displays the total issues from the reporting period
@@ -1913,7 +1877,7 @@ Total issues per person living in Wales ranged between 1.41 and 3.70 annually du
 Sixth Framework, with an average of 3.06.
 ### Table 10.1: Per capita issues
 
-|  | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 |
+| — | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 |
 |:---|---:|---:|---:|---:|---:|---:|---:|
 | High | 5,783 | 6,304 | 5,970 | 3,086 | 5,297 | 8,261 | 7,942 |
 | Median | 3,300 | 3,202 | 3,313 | 1,166 | 1,919 | 2,612 | 2,818 |
@@ -1945,8 +1909,6 @@ the Sixth Framework period (Fig 10.2).
 
 *Figure 10.2: Percentage trend analysis of issue categories*
 
-
-
 Description of Figure 10.2: A line graph comprising of five coloured lines which show the
 percentage trend analysis of issue categories. Line one displays adult issues from the
 reporting period 2017 to 2018 until 2024 to 2025. Line two displays Children’s issues from
@@ -1970,7 +1932,7 @@ Framework, with an average of 1.85.
 
 ### Table 10.2: Per capita adult issues
 
-|  | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 |
+| — | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 |
 |:---|---:|---:|---:|---:|---:|---:|---:|
 | High | 4,590 | 5,094 | 4,560 | 647 | 2,505 | 2,815 | 3,117 |
 | Median | 2,005 | 1,969.5 | 1,806 | 365 | 915.5 | 1,349.5 | 1,270.5 |
@@ -2011,7 +1973,7 @@ Sixth Framework, with an average of 4.5.
 
 ### Table 10.3: Per capita children’s issues
 
-|  | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 |
+| — | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 |
 |:---|---:|---:|---:|---:|---:|---:|---:|
 | High | 1,817 | 1,449 | 1,213 | 277 | 2,073 | 2,964 | 2,005 |
 | Median | 813.5 | 804.5 | 816 | 100.5 | 420.5 | 708 | 794.5 |
@@ -2042,7 +2004,7 @@ older AV formats.
 
 ### Table 10.4: Per capita AV issues
 
-|  | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 |
+| — | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 |
 |:---|---:|---:|---:|---:|---:|---:|---:|
 | High | 244 | 324 | 235 | 95 | 147 | 189 | 155 |
 | Median | 107.5 | 116.5 | 107 | 23 | 41.5 | 46 | 44 |
@@ -2074,7 +2036,7 @@ the Sixth Framework, with an average of 0.73.
 
 ### Table 10.5: Per capita Welsh issues
 
-|  | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 |
+| — | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 |
 |:---|---:|---:|---:|---:|---:|---:|---:|
 | High | 1,462 | 1,424 | 1,468 | 467 | 1,105 | 2,644 | 2,725 |
 | Median | 630 | 601 | 641 | 63 | 340 | 570 | 632 |
@@ -2118,8 +2080,6 @@ between urban and rural authorities.
 
 *Figure 10.3: E-issues percentage trend analysis*
 
-
-
 Description of Figure 10.3: A line graph comprising of two coloured lines which show the
 percentage trend analysis of e-issues. Line one displays the total print and digital issues
 from the reporting period 2017 to 2018 until 2024 to 2025. Line two displays e-issues from
@@ -2127,7 +2087,7 @@ the reporting period 2017 to 2018 until 2024 to 2025.
 Source: WPLSQI 8
 ### Table 10.6: Per capita e-issues
 
-|  | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 | 2024 to 2025 |
+| — | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 | 2024 to 2025 |
 |:---|---:|---:|---:|---:|---:|---:|---:|---:|
 | High | 568 | 609 | 597 | 2,766 | 2,788 | 3,464 | 2,898 | 3,300 |
 | Median | 167.5 | 246 | 390 | 615 | 473 | 569 | 724 | 1,012 |
@@ -2160,12 +2120,9 @@ changing population patterns), there are clearly marked differences that have no
 explanation based on the data available as some authorities have recovered from the
 pandemic period more strongly than others.
 
-
 ![Figure 10.4: Wider context for issues and loans](assets/page_064_img_1.png)
 
 *Figure 10.4: Wider context for issues and loans*
-
-
 
 Description of Figure 10.4: A chart highlighting wider context with three coloured sections.
 Section one explains that according to the library activity data for 2023 to 2024, the number
@@ -2190,12 +2147,9 @@ trending downwards before COVID-19, they had declined more dramatically when rep
 resumed in 2022 to 2023. Opening hours continued to decrease post-COVID-19, albeit at a
 slower rate than they had over the pandemic.
 
-
 ![Figure 11.1: Opening hours per capita across Welsh libraries](assets/page_066_img_1.png)
 
 *Figure 11.1: Opening hours per capita across Welsh libraries*
-
-
 
 Description of Figure 11.1: A line graph comprising of two coloured lines which show the
 opening hours per capita across Welsh libraries. Line one displays the mean per capita from
@@ -2214,7 +2168,7 @@ capita staffed opening hours both reduced towards the end of the Framework perio
 indicating a more consistent level of staffed opening hours per capita across Wales.
 ### Table 11.1: Median staffed opening hours
 
-|  | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2022 to 2023 | 2023 to 2024 | 2024 to 2025 |
+| — | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2022 to 2023 | 2023 to 2024 | 2024 to 2025 |
 |:---|---:|---:|---:|---:|---:|---:|
 | High | 204 | 203 | 200 | 184 | 181 | 178 |
 | Median | 132 | 129.5 | 124 | 127 | 124.5 | 119.5 |
@@ -2270,12 +2224,9 @@ Opening hours dropped noticeably over the COVID-19 pandemic and continued to dec
 over the reminder of the Sixth Framework, albeit more gradually. Unstaffed opening hours
 increased, but still only accounted for a small proportion of total opening hours.
 
-
 ![Figure 11.2: Wider context for opening hours](assets/page_068_img_1.png)
 
 *Figure 11.2: Wider context for opening hours*
-
-
 
 Description of Figure 11.2: A chart highlighting wider context with one coloured section. This
 section explains that according to the public libraries location dataset, opening hours in
@@ -2318,7 +2269,6 @@ Framework, so figures may not be completely comparable.
 ![Figure 12.1: Wider context for statutory provision, library loss and location of service points](assets/page_070_img_1.png)
 
 *Figure 12.1: Wider context for statutory provision, library loss and location of service points*
-
 
 points
 
@@ -2372,7 +2322,7 @@ difference in number of devices providing internet access in urban and rural ser
 
 ### Table 13.1: Devices per 10,000 resident population giving public internet access in
 
-|  | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2022 to 2023 |
+| — | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2022 to 2023 |
 |:---|---:|---:|---:|---:|
 | High | 13.85 | 13.83 | 13.81 | 16.99 |
 | Median | 9.43 | 9.54 | 9.12 | 7.99 |
@@ -2393,8 +2343,6 @@ base year as reported in QI 8.
 ![Figure 13.1: Percentage trend analysis for website visits](assets/page_073_img_1.png)
 
 *Figure 13.1: Percentage trend analysis for website visits*
-
-
 
 Description of Figure 13.1: A line graph comprising of one coloured line which shows the
 percentage trend analysis for website visits. Line one displays the percentage trend total
@@ -2421,7 +2369,7 @@ number of website visits across much of the country (Table 13.2).
 
 ### Table 13.2: Per capita website visits
 
-|  | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 | 2024 to 2025 |
+| — | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 | 2024 to 2025 |
 |:---|---:|---:|---:|---:|---:|---:|---:|---:|
 | High | 2,211 | 2,205 | 2,131 | 5,983 | 6,768 | 7,979 | 7,851 | 6,035 |
 | Median | 866.5 | 885 | 834 | 623.9 | 581 | 537.5 | 743 | 766 |
@@ -2446,12 +2394,9 @@ nationally, although the extent to which customers engaged with library service 
 varied around the country. The increase in e-issues (see Section 10) also indicates
 increasing engagement with digital resources.
 
-
 ![Figure 13.2: Wider context for website visits](assets/page_074_img_1.png)
 
 *Figure 13.2: Wider context for website visits*
-
-
 
 Description of Figure 13.2: A chart highlighting wider context with one coloured section. This
 section explains that CIPFA reported that web visits to libraries in Great Britain rose in 2019
@@ -2469,26 +2414,26 @@ The research sought to answer the question ‘Have there been changes in service
 targeting disadvantaged or minority groups or individuals?’
 Libraries provide support to a wide range of individuals and groups experiencing
 disadvantage. These include:
-• people experiencing poor mental health, anxiety, stress or low confidence
-• people experiencing loneliness, social isolation or bereavement
-• people with disabilities, sensory impairments or additional learning needs, including
+- people experiencing poor mental health, anxiety, stress or low confidence
+- people experiencing loneliness, social isolation or bereavement
+- people with disabilities, sensory impairments or additional learning needs, including
 autistic individuals
-• people living with dementia and their carers
-• refugees, asylum seekers and people new to the UK or local area
-• people experiencing homelessness or housing insecurity
-• people affected by digital exclusion or data poverty
-• families facing poverty or cost of living pressures
-• people seeking employment, skills support or help navigating online public services
-• children and young people at risk of disengagement from education, employment or
+- people living with dementia and their carers
+- refugees, asylum seekers and people new to the UK or local area
+- people experiencing homelessness or housing insecurity
+- people affected by digital exclusion or data poverty
+- families facing poverty or cost of living pressures
+- people seeking employment, skills support or help navigating online public services
+- children and young people at risk of disengagement from education, employment or
 training.
 Information about services targeted towards disadvantaged or minority groups is provided
 via:
-• CE 4: appropriate services, facilities and information resources for individuals and
+- CE 4: appropriate services, facilities and information resources for individuals and
 groups with special requirements
-• QI 4: Support for health and wellbeing
-• QI 6: Events and activities for those who have special requirements
-• case studies/impact statements
-• strategic statements and future direction statements that describe how services
+- QI 4: Support for health and wellbeing
+- QI 6: Events and activities for those who have special requirements
+- case studies/impact statements
+- strategic statements and future direction statements that describe how services
 prioritise support for particular groups within their communities
 Whilst the majority of services provided activities for disadvantaged or minority groups and
 individuals throughout the Sixth Framework, provision across the country became more
@@ -2787,23 +2732,23 @@ services. The closure of library buildings during lockdown periods meant that ma
 traditional services could not operate in their usual form. To deliver a service during the
 pandemic, libraries had to adapt their offer rapidly. In 2020 to 2021, measures introduced
 included:
-• allowing automatic loan renewals across all library services in Wales
-• going fine free, either permanently or temporarily
-• expanding the availability of online resources, supported by an additional £500,000 of
+- allowing automatic loan renewals across all library services in Wales
+- going fine free, either permanently or temporarily
+- expanding the availability of online resources, supported by an additional £500,000 of
 Welsh Government funding to purchase resources
-• offering online sessions including Welsh language; reminiscence sessions for care
+- offering online sessions including Welsh language; reminiscence sessions for care
 home residents; and story time and rhyme time sessions.
-• a total of 7,797 online sessions, attended by 618,349 individuals in 2020 to 2021 and
+- a total of 7,797 online sessions, attended by 618,349 individuals in 2020 to 2021 and
 2021 to 2022
-• staff making befriending phone calls to vulnerable customers who were shielding
-• introducing self-service digital click & collect lockers in some services to enable
+- staff making befriending phone calls to vulnerable customers who were shielding
+- introducing self-service digital click & collect lockers in some services to enable
 customers to reserve items and collect from the locker at a time convenient to them.
 In 2020 to 2021 and 2021 to 2022, Welsh library services provided a total of 251,967
 click and collect issues
-• offering Bookstart Dechrau Da and Baby and Early Years packs to families of babies
+- offering Bookstart Dechrau Da and Baby and Early Years packs to families of babies
 and young children through the library service whilst health visitor face to face
 services were suspended
-• a number of library staff were redeployed and provided support to shielding families
+- a number of library staff were redeployed and provided support to shielding families
 through the delivery of food and prescriptions
 It should be noted that it was, understandably, not possible to collect the entire WPLS
 dataset during the years most affected by the pandemic. This means it is not possible to
@@ -2861,8 +2806,6 @@ reducing feelings of isolation. (Wrexham annual report 2020 to 2021).
 ![Figure 15.1: Wider context for book loans, in-person visits and library visits](assets/page_086_img_1.png)
 
 *Figure 15.1: Wider context for book loans, in-person visits and library visits*
-
-
 
 Description of Figure 15.1: A chart highlighting wider context with three coloured sections.
 Section one explains that during 2020 to 2021 Irish public library services experienced
@@ -2954,12 +2897,9 @@ Despite initial technical challenges, participants quickly adapted. The group he
 social isolation and loneliness while also building confidence in using digital technology.
 (Torfaen annual report 2020 to 2021).
 
-
 ![Figure 15.2: Wider context for activities and events](assets/page_088_img_1.png)
 
 *Figure 15.2: Wider context for activities and events*
-
-
 
 Description of Figure 15.2: A chart highlighting wider context with one coloured section. This
 section explains that activities and events in library services elsewhere also took time to <!-- PAGE: 89 --> recover from the pandemic. In libraries in Northern Ireland, 2022 to 2023 participation
@@ -3049,8 +2989,6 @@ annual report 2020 to 2021).
 ![Figure 15.3: Wider context for volunteer numbers](assets/page_091_img_1.png)
 
 *Figure 15.3: Wider context for volunteer numbers*
-
-
 
 Description of Figure 15.3: A chart highlighting wider context with one coloured section. This
 section explains that in 2022 to 2023, CIPFA reported that, while staff levels in libraries in
@@ -3370,33 +3308,22 @@ r
 p <0.01 <0.01 <0.01 <0.01 <0.01 <0.01 <0.01
 Source: WPLSQI 8, WPLSQI 9 and WPLSQI 14
 
-
-
-|  | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2022 to 2023 | 2023 to 2024 | 2024 to 2025 |
+| — | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2022 to 2023 | 2023 to 2024 | 2024 to 2025 |
 |:---|---:|---:|---:|---:|---:|---:|
 | Pearson’s<br>r | 0.868 | 0.863 | 0.867 | 0.944 | 0.943 | 0.959 |
 | p | <0.01 | <0.01 | <0.01 | <0.01 | <0.01 | <0.01 |
 
-
-
-
-|  | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2022 to 2023 | 2023 to 2024 |
+| — | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2022 to 2023 | 2023 to 2024 |
 |:---|---:|---:|---:|---:|---:|
 | Pearson’s<br>r | 0.827 | 0.825 | 0.799 | 0.856 | 0.847 |
 | p | <0.01 | <0.01 | <0.01 | <0.01 | <0.01 |
 
-
-
-
-|  | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 |
+| — | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 |
 |:---|---:|---:|---:|---:|---:|---:|---:|
 | Pearson’s<br>r | 0.886 | 0.915 | 0.921 | 0.772 | 0.798 | 0.775 | 0.768 |
 | p | <0.01 | <0.01 | <0.01 | <0.01 | <0.01 | <0.01 | <0.01 |
 
-
-
-
-|  | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 |
+| — | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 |
 |:---|---:|---:|---:|---:|---:|---:|---:|
 | Pearson’s<br>r | 0.859 | 0.868 | 0.832 | 0.708 | 0.711 | 0.902 | 0.824 |
 | p | <0.01 | <0.01 | <0.01 | <0.01 | <0.01 | <0.01 | <0.01 |.
@@ -3482,33 +3409,22 @@ r
 p <0.01 <0.01 <0.01 <0.05 <0.01 <0.01 <0.01
 Source: WPLSQI 10 and WPLSQI 14
 
-
-
-|  | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 |
+| — | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 |
 |:---|---:|---:|---:|---:|---:|---:|---:|
 | Pearson’s<br>r | 0.804 | 0.776 | 0.885 | 0.656 | 0.772 | 0.821 | 0.862 |
 | p | <0.01 | <0.01 | <0.01 | <0.01 | <0.01 | <0.01 | <0.01 |
 
-
-
-
-|  | 2023 to 2024 | 2024 to 2025 |
+| — | 2023 to 2024 | 2024 to 2025 |
 |:---|---:|---:|
 | Pearson’s<br>r | 0.542 | 0.751 |
 | p | <0.01 | <0.01 |
 
-
-
-
-|  | 2023 to 2024 | 2024 to 2025 |
+| — | 2023 to 2024 | 2024 to 2025 |
 |:---|---:|---:|
 | Pearson’s<br>r | 0.749 | 0.867 |
 | p | <0.01 | <0.01 |
 
-
-
-
-|  | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 |
+| — | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 |
 |:---|---:|---:|---:|---:|---:|---:|---:|
 | Pearson’s<br>r | 0.340 | 0.768 | 0.737 | 0.449 | 0.634 | 0.638 | 0.621 |
 | p | <0.01 | <0.01 | <0.01 | <0.05 | <0.01 | <0.01 | <0.01 |.
@@ -3625,33 +3541,22 @@ U
 p <0.05 <0.05 <0.05 0.095 0.059 <0.05 <0.05
 Source: WPLSQI 8
 
-
-
-|  | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 20241 |
+| — | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 20241 |
 |:---|---:|---:|---:|---:|---:|---:|---:|
 | Mann-<br>Whitney<br>U | 31.0 | 21.5 | 16.0 | 35.5 | 29.0 | 28.0 | 18.0 |
 | p | 0.095 | <0.05 | <0.01 | 0.172 | 0.07 | 0.59 | <0.05 |
 
-
-
-
-|  | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2022 to 2023 | 2023 to 2024 | 2024 to 2025 |
+| — | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2022 to 2023 | 2023 to 2024 | 2024 to 2025 |
 |:---|---:|---:|---:|---:|---:|---:|
 | Mann-<br>Whitney<br>U | 26.0 | 24.0 | 31.0 | 34.5 | 31.5 | 36.0 |
 | p | <0.05 | <0.05 | 0.095 | 0.218 | 0.101 | 0.127 |
 
-
-
-
-|  | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 |
+| — | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 |
 |:---|---:|---:|---:|---:|---:|---:|---:|
 | Pearson’s<br>r | 0.785 | 0.774 | 0.687 | 0.492 | 0.862 | 0.851 | 0.827 |
 | p | <0.01 | <0.01 | <0.01 | <0.05 | <0.01 | <0.01 | <0.01 |
 
-
-
-
-|  | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 |
+| — | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 |
 |:---|---:|---:|---:|---:|---:|---:|---:|
 | Mann<br>Whitney<br>U | 22.0 | 25.0 | 22.0 | 31.0 | 28.0 | 25.0 | 21.0 |
 | p | <0.05 | <0.05 | <0.05 | 0.095 | 0.059 | <0.05 | <0.05 |.
@@ -3742,35 +3647,22 @@ r
 p <0.01 <0.01 <0.01 <0.01 <0.01
 Source: WPLSQI 13 and WPLSQI 16
 
-
-
-
-
-|  | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 |
+| — | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 |
 |:---|---:|---:|---:|---:|---:|---:|---:|
 | Pearson’s<br>r | 0.575 | 0.431 | 0.594 | 0.177 | 0.163 | 0.027 | 0.125 |
 | p | <0.01 | <0.05 | <0.01 | 0.216 | 0.234 | 0.453 | 0.578 |
 
-
-
-
-|  | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 |
+| — | 2017 to 2018 | 2018 to 2019 | 2019 to 2020 | 2020 to 2021 | 2021 to 2022 | 2022 to 2023 | 2023 to 2024 |
 |:---|---:|---:|---:|---:|---:|---:|---:|
 | Pearson’s<br>r | 0.667 | 0.722 | 0.766 | 0.811 | 0.738 | 0.693 | 0.611 |
 | p | <0.01 | <0.01 | <0.01 | <0.01 | <0.01 | <0.01 | <0.01 |
 
-
-
-
-|  | Change in mobile numbers |
+| — | Change in mobile numbers |
 |:---|---:|
 | Mann<br>Whitney U | 47.0 |
 | p | 0.538 |
 
-
-
-
-|  | 2017 to 2018 | 2018 to 2019 | 2022 to 2023 | 2023 to 2024 | 2024 to 2025 |
+| — | 2017 to 2018 | 2018 to 2019 | 2022 to 2023 | 2023 to 2024 | 2024 to 2025 |
 |:---|---:|---:|---:|---:|---:|
 | Pearson’s<br>r | 0.933 | 0.856 | 0.763 | 0.896 | 0.856 |
 | p | <0.01 | <0.01 | <0.01 | <0.01 | <0.01 |.

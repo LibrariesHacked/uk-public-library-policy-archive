@@ -1287,7 +1287,7 @@ London SW1A 2JX
 Telephone orders/ General enquiries: 020 7219 3890
 Fax orders: 020 7219 3866
 Email: bookshop@parliament.uk
-Internet: http://www.bookshop.parliament.uk
+Internet: <http://www.bookshop.parliament.uk>
 
 **TSO@Blackwell and other Accredited Agents**
 
@@ -1302,73 +1302,73 @@ www.culture.gov.uk
 
 ## Footnotes
 
-[^1]: http://www.ala.org/ala/alonline/resources/slctdarticles/12wayslibraries.cfm
+[^1]: <http://www.ala.org/ala/alonline/resources/slctdarticles/12wayslibraries.cfm>
 [^2]: In 2007/08 there were 280 million visits to England’s libraries – 80 million more than shop each year in London’s West End. 200 million visitors visit London’s west End (the largest concentration of shops in west Europe with four miles of streets across Bond Street, Oxford Street and Regent Street) Source: New West End Company (www.newwestend.com)
-[^3]: http://research.mla.gov.uk/evidence/documents/Peoples_network_evaluation_summary.pdf
+[^3]: <http://research.mla.gov.uk/evidence/documents/Peoples_network_evaluation_summary.pdf>
 [^4]: Reading Groups in Libraries Mapping Survey Findings- England and Wales, The Reading Agency, 2008
 [^5]: Capturing the Impact of Libraries (http://www.culture.gov.uk/reference_library/publications/5914.aspx)
 [^6]: Framework for the Future, DCMS, 2003 (http://www.culture.gov.uk/what_we_do/libraries/3410.aspx)
-[^7]: This was the role set out in the consultation document and was supported by respondents to the consultation. Empower, Inform, Enrich, DCMS, December 2009. http://www.culture.gov.uk/reference_library/consultations/6488.aspx
+[^7]: This was the role set out in the consultation document and was supported by respondents to the consultation. Empower, Inform, Enrich, DCMS, December 2009. <http://www.culture.gov.uk/reference_library/consultations/6488.aspx>
 [^8]: We have re-ordered the challenges in this document to suit the narrative and prevent unnecessary duplication
-[^9]: http://www.goscl.com
+[^9]: <http://www.goscl.com>
 [^10]: Putting the Frontline First: Smarter Government, HMG: December 2009 (http://www.hmg.gov.uk/media/52788/smarter-government-final.pdf)
 [^11]: Putting the Frontline First: Smarter Government, HMG: December 2009 (http://www.hmg.gov.uk/media/52788/smarter-government-final.pdf)
-[^12]: http://www.goscl.com
-[^13]: http://www.opsi.gov.uk/RevisedStatutes/Acts/ukpga/1964/cukpga_19640075_en_1
+[^12]: <http://www.goscl.com>
+[^13]: <http://www.opsi.gov.uk/RevisedStatutes/Acts/ukpga/1964/cukpga_19640075_en_1>
 [^14]: A Local Inquiry into the Public Library Service Provided by Wirral Metropolitan Borough Council (http://www.culture.gov.uk/reference_library/publications/6485.aspx)
 [^15]: Library authorities that are seeking to improve their relationship with the community can also consider the MLA’s advice and the toolkit published in 2006 (http://www.mla.gov.uk/what/publications/2006)
 [^16]: All-Party Parliamentary Group on Libraries, Literacy and Information Management’s ‘Inquiry into the Governance and Leadership of the Public Library Service in England’ report, September 2009.(http://www.cilip.org.uk/get-involved/advocacy/public-libraries/Pages/appg.aspx)
 [^17]: Putting the Frontline First: Smarter Government, HMG: December 2009 (http://www.hmg.gov.uk/media/52788/smarter-government-final.pdf)
 [^18]: MLA’s Light Touch Peer Review – www.mla.gov.uk/news_and_views/press/releases/2009/~/media/Files/ pdf/2009/Light_Touch_Review and A Passion for Excellence: An improvement strategy for culture and sport, March 2008 (http://www.idea.gov.uk/idk/core/page.do?pageId=8722751)
-[^19]: Technical note – PSA21: Indicator 6 http://www.culture.gov.uk/images/research/PSA21_Technical_Note__Final_baseline.doc
+[^19]: Technical note – PSA21: Indicator 6 <http://www.culture.gov.uk/images/research/PSA21_Technical_Note__Final_baseline.doc>
 [^20]: The first DCMS Taking Part Survey in 2005/6 found that children who were taken to libraries as a child had significantly higher recent attendance rates than those who were not taken as a child, p.46 Taking Part: The National Survey of Culture, Leisure and Sport, May 2007
-[^21]: http://www.dcms.gov.uk/reference_library/research_and_statistics/6753.asp
+[^21]: <http://www.dcms.gov.uk/reference_library/research_and_statistics/6753.asp>
 [^22]: This variance from the 37.5% Taking Part figure is most likely down to the different sampling methods utilised in the two studies rather than a recent, sudden rise in library visitor numbers.
 [^23]: ‘Other’ includes attending a group or class, getting help using a computer, reading a magazine or newspaper, and using a photocopier.
 [^24]: p. 9 Putting the Frontline First: Smarter Government, HMG: December 2009 (http://www.hmg.gov.uk/media/52788/smarter-government-final.pdf)
-[^25]: http://www.readingforlife.org.uk/99
-[^26]: Evaluation in 2009 found that found membership among Bookstart pack recipients increased 7% in three months http://booktrustadmin.kentlyons.com/downloads/NationalImpactEvaluation09.pdf
-[^27]: http://www.readingagency.org.uk/media/Christmas%202009.html
-[^28]: Authorities that are seeking to improve their relationship with the community can consider the MLA’s advice and the toolkit published in 2006 http://www.mla.gov.uk/what/publications/2006
+[^25]: <http://www.readingforlife.org.uk/99>
+[^26]: Evaluation in 2009 found that found membership among Bookstart pack recipients increased 7% in three months <http://booktrustadmin.kentlyons.com/downloads/NationalImpactEvaluation09.pdf>
+[^27]: <http://www.readingagency.org.uk/media/Christmas%202009.html>
+[^28]: Authorities that are seeking to improve their relationship with the community can consider the MLA’s advice and the toolkit published in 2006 <http://www.mla.gov.uk/what/publications/2006>
 [^29]: A Report by the Sutton Trust suggests a child taken to the library on a monthly basis from ages 3 to 5 is two and a half months ahead of an equivalent child at age 5 who did not visit the library so frequently (http://www.dcsf.gov.uk/news/images/userfiles/file/Early_years_report%20final.doc). The Centre for Longitudinal Studies at the Institute of Education’s Millennium Cohort Study, which by following nearly 19,000 children born at the start of the 21st century until they are 11 will gauge the long-term impact of poverty, parenting, education, health, religion and ethnicity on their formative years, has found that children whose parents read to them every day at the age of three were more likely to flourish in their first year in primary school, getting more than two months ahead not just in language and literacy but also in maths (www.cls.ioe.ac.uk)
 [^30]: The Tell Us Once service may help library authorities administer these arrangements. Tell Us Once joins up government for citizens so that they only need to inform central and local government just once of changes in their circumstances such as a birth or a death. Tell Us Once is a cross government programme based within DWP and works in partnership with local authorities, Her Majesty’s Revenue & Customs (HMRC), Identity and Passport Service (IPS), and Driver and Vehicle Licensing Agency (DVLA) to deliver services the way customers want them. Each local council will tailor the needs of their residents and one of the services that a citizen can notify about the birth of a child is their local council Library service. Tell Us Once will become a national programme in May and information will be accessed via Directgov from that point.
 [^31]: www.bookstart.co.uk
-[^32]: http://tinyurl.com/y1e2rcu
+[^32]: <http://tinyurl.com/y1e2rcu>
 [^33]: In 2008, CFE Consulting surveyed library users in deprived areas of the North East and found that they largely reflected the target groups for the government careers advice service, nextstep, and the Regional Employability Framework (REF). 61% of the people interviewed were of ‘working age’ (17-64) with below Level 4 qualifications and in socio-economic grades C1, C2, D or E. 34% lived in social housing, 17% were claiming Income Support and the mean annual personal income of participants was £8,600, below regional and national averages. Approximately 1 in 5 (19%) of library users had used a library to find out about, and make choices relating to, learning and work in the last two years (http://tinyurl.com/y8rnf2f)
-[^34]: http://www.dcms.gov.uk/reference_library/publications/6754.aspx
-[^35]: For more information about linking to a Cultural Stakeholder Group or engaging with the Building Schools for the Future Programme see: http://www.partnershipsforschools.org.uk/library/Art_and_Culture.jsp
+[^34]: <http://www.dcms.gov.uk/reference_library/publications/6754.aspx>
+[^35]: For more information about linking to a Cultural Stakeholder Group or engaging with the Building Schools for the Future Programme see: <http://www.partnershipsforschools.org.uk/library/Art_and_Culture.jsp>
 [^36]: Business Models and Financial Instruments for the museums, libraries and archives sector: Review of the Literature and Survey Findings, Freshminds for MLA, 2008 (http://research.mla.gov.uk/evidence/documents/Business%20Models%20and%20Financial%20Instruments.PDF)
-[^37]: For more information about Total Place visit http://www.localleadership.gov.uk/totalplace/
+[^37]: For more information about Total Place visit <http://www.localleadership.gov.uk/totalplace/>
 [^38]: The six founding partners are Essex, Cambridgeshire, Suffolk, Hertfordshire, Thurrock and Southend
 [^39]: The six founding members of SELMS are Wokingham Borough Council (procurement lead), Brighton and Hove City Council, Buckinghamshire County Council, Milton Keynes Council, West Berkshire Council and the Royal Borough of Windsor and Maidenhead (administrative lead). Since the consortium became live six other partners have joined, three of whom are now operating on the joint system. These three are Kent County Council, Medway Borough Council & the London Borough of Hammersmith & Fulham. More recent members, who will go live over the next twelve months, are Slough Borough Council and the London Borough of Camden.
-[^40]: http://www.bic.org.uk/e4libraries/
-[^41]: http://www.dcms.gov.uk/reference_library/research_and_statistics/6753.asp
+[^40]: <http://www.bic.org.uk/e4libraries/>
+[^41]: <http://www.dcms.gov.uk/reference_library/research_and_statistics/6753.asp>
 [^42]: PLUS National Report April 2006 to March 2007
 [^43]: The Clore Leadership Programme is an initiative of the Clore Duffield Foundation which aims to strengthen leadership across a wide range of cultural activities including libraries.
 [^44]: MLA’s Generic Social Outcomes and Generic Learning can support this (http://www.inspiringlearningforall.gov.uk/toolstemplates/)
 [^45]: www.welcometoyourlibrary.org.uk/editorial.asp?page_id=88#anchor1191
 [^46]: CIPFA annual statistics for 2006/07 and 2007/08
-[^47]: http://interconnectionsreport.org/
+[^47]: <http://interconnectionsreport.org/>
 [^48]: The National Plan for Digital Participation, BIS, March 2010 (http://www.bis.gov.uk/uploads/plan-digital-participation.pdf)
 [^49]: Digital Britain Final Report, June 2009 (http://www.culture.gov.uk/what_we_do/broadcasting/6216.aspx)
 [^50]: Putting the Frontline First: Smarter Government, HMG: December 2009 (http://www.hmg.gov.uk/media/52788/smarter-government-final.pdf)
-[^51]: http://www.ukonlinecentres.co.uk/corporate/regions-and-network/funding
-[^52]: myguide http://wwwmmyguide.gov.uk is a free resource to support people to get started online. Further information http://www.myguide.gov.uk/myguide/MyguideHome.do
+[^51]: <http://www.ukonlinecentres.co.uk/corporate/regions-and-network/funding>
+[^52]: myguide <http://wwwmmyguide.gov.uk> is a free resource to support people to get started online. Further information <http://www.myguide.gov.uk/myguide/MyguideHome.do>
 [^53]: Online basics was developed by BIS and UK Online, in response to the Estelle Morris Independent Review of ICT User Skills (http://www.dius.gov.uk/~/media/publications/I/ict_user_skills).
 [^54]: ‘Role of Public Libraries in Supporting and Promoting Digital Participation’, MLA January 2010 (http://research.mla.gov.uk/evidence/view-publication.php?dm=nrm&pubid=992)
-[^55]: http://www.dcms.gov.uk/reference_library/research_and_statistics/6753.asp
-[^56]: http://research.mla.gov.uk/evidence/documents/Peoples_network_evaluation_summary.PDF
-[^57]: http://silversurfers.digitalunite.com
+[^55]: <http://www.dcms.gov.uk/reference_library/research_and_statistics/6753.asp>
+[^56]: <http://research.mla.gov.uk/evidence/documents/Peoples_network_evaluation_summary.PDF>
+[^57]: <http://silversurfers.digitalunite.com>
 [^58]: ‘Role of Public Libraries in Supporting and Promoting Digital Participation’, MLA January 2010 (http://research.mla.gov.uk/evidence/view-publication.php?dm=nrm&pubid=992)
-[^59]: http://www.ukonlinecentres.co.uk/corporate/regions-and-network/funding
+[^59]: <http://www.ukonlinecentres.co.uk/corporate/regions-and-network/funding>
 [^60]: For further information go to www.myguide.gov.uk/myguide/MyguideHome.do
-[^61]: http://www.mla.gov.uk/what/support/online
+[^61]: <http://www.mla.gov.uk/what/support/online>
 [^62]: Putting the Frontline First: Smarter Government HMG, December 2000. (http://www.hmg.gov.uk/media/52788/smarter-government-finalpdf
-[^63]: http://www.mla.gov.uk/what/support/online
-[^64]: http://www.sixbookchallenge.org.uk/support/case-studies/ninety-nine-esol-students-from/
-[^65]: http://www.dius.gov.uk/skills/engaging_learners/informal_adult_learning/~/media/publications/L/learning_revolution
+[^63]: <http://www.mla.gov.uk/what/support/online>
+[^64]: <http://www.sixbookchallenge.org.uk/support/case-studies/ninety-nine-esol-students-from/>
+[^65]: <http://www.dius.gov.uk/skills/engaging_learners/informal_adult_learning/~/media/publications/L/learning_revolution>
 [^66]: Capturing the Impact of Libraries, January 2009 (http://www.culture.gov.uk/reference_library/publications/5914.aspx)
-[^67]: http://www.readingagency.org.uk/children/Final_SRC_Impact_research_report_Dec_09%20v2.doc
+[^67]: <http://www.readingagency.org.uk/children/Final_SRC_Impact_research_report_Dec_09%20v2.doc>
 [^68]: Bookstart Online Audit 2008/09
 [^69]: Wade, B & Moore, M. (2000). A Sure Start with Books. Early Years 20, Spring, pp.39-46
 [^70]: p34 Capturing the Impact of Libraries, (http://www.culture.gov.uk/reference_library/publications/5914.aspx)

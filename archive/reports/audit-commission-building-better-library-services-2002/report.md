@@ -43,8 +43,8 @@ National Report — May 2002.
 
 The Audit Commission promotes the best use of public money by ensuring the proper stewardship of public finances and by helping those responsible for public services to achieve economy, efficiency and effectiveness.
 
-For more information on the work of the Commission, please contact:  
-Sir Andrew Foster, Controller, The Audit Commission, 1 Vincent Square, London SW1P 2PN.  
+For more information on the work of the Commission, please contact:
+Sir Andrew Foster, Controller, The Audit Commission, 1 Vincent Square, London SW1P 2PN.
 Website: `www.audit-commission.gov.uk`.
 
 <!-- PAGE: 3 -->
@@ -595,10 +595,10 @@ Surveys assessing shelf availability of 15 major 2001 titles (including fiction 
 
 ## Audit Commission Information
 
-© Audit Commission 2002.  
+© Audit Commission 2002.
 First published in May 2002 by the Audit Commission for Local Authorities and the National Health Service in England and Wales, 1 Vincent Square, London SW1P 2PN.
 
-Printed in the UK for the Audit Commission by Holbrooks Printers Ltd, Portsmouth.  
+Printed in the UK for the Audit Commission by Holbrooks Printers Ltd, Portsmouth.
 ISBN: `1 86240 351 1`.
 
 Front cover picture: The Norfolk and Norwich Millennium Library, J Wyatt Photography Partnership (with thanks to Norfolk County Council).
@@ -607,9 +607,9 @@ Front cover picture: The Norfolk and Norwich Millennium Library, J Wyatt Photogr
 
 **Audit Commission**
 
-1 Vincent Square  
-London SW1P 2PN  
-Telephone: `020 7828 1212`  
+1 Vincent Square
+London SW1P 2PN
+Telephone: `020 7828 1212`
 Website: `www.audit-commission.gov.uk`
 
 ## Footnotes

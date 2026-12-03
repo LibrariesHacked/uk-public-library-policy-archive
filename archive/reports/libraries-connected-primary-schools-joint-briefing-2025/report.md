@@ -22,12 +22,12 @@ source_url: "https://www.librariesconnected.org.uk/resources"
 
 ![School Library Association, Libraries Rising, Libraries Connected, and CILIP logos](assets/organisation_logos.png)
 
-Mailbox 1201, Maggie O'Neill Business and Training Centre, 433 Liverpool Road, Huyton, Liverpool L36 8HT  
+Mailbox 1201, Maggie O'Neill Business and Training Centre, 433 Liverpool Road, Huyton, Liverpool L36 8HT
 Company Registration Number: 07559747 | Registered Charity Number: 1176482
 
 # Briefing: Libraries in Primary Schools
 
-**December 2025**  
+**December 2025**
 **Joint briefing from the School Library Association (SLA), Libraries Rising, Libraries Connected, and the Chartered Institute of Library and Information Professionals (CILIP)**
 
 ## Overview
@@ -117,8 +117,8 @@ Nottingham SLS works with around 80% of the city’s schools. They curate and de
 
 We would be happy to expand on any of the points we have made here, and to assist in any way that would be helpful:
 
-- **Emma Hoddinott**, Director of Policy, External Affairs and Research, Libraries Connected  
-  Email: <emma.hoddinott@librariesconnected.org.uk>  
+- **Emma Hoddinott**, Director of Policy, External Affairs and Research, Libraries Connected
+  Email: <emma.hoddinott@librariesconnected.org.uk>
   Telephone: 07415 322420.
 
 <!-- PAGE: 6 -->
@@ -127,13 +127,13 @@ We would be happy to expand on any of the points we have made here, and to assis
 
 **Libraries Connected** is the membership body for public library services across England, Wales, Northern Ireland, and the Crown Dependencies. It represents nearly every library service in these regions, encompassing around 176 services and 3,000 branches serving over 61 million people. As an independent charity, its mission is to support, promote, and advocate for public libraries.
 
-**The School Library Association (SLA)** is dedicated to supporting everyone involved in school libraries, from librarians to educators. Its core mission is to ensure that every child has access to a well-resourced and professionally managed school library. SLA provides training, resources, and advocacy to promote the role of school libraries in improving literacy and learning outcomes.  
+**The School Library Association (SLA)** is dedicated to supporting everyone involved in school libraries, from librarians to educators. Its core mission is to ensure that every child has access to a well-resourced and professionally managed school library. SLA provides training, resources, and advocacy to promote the role of school libraries in improving literacy and learning outcomes.
 Contact: Saira Aspinall, Publicity and Partnerships Manager, <info@sla.org.uk>.
 
-**Libraries Rising**, formerly known as the Association of Senior Children’s and Education Librarians (ASCEL), is a collaborative network focused on shaping the future of libraries for children and young people. Its vision is to create inclusive, inspiring spaces where young people feel understood, inspired and empowered. The charity works with public and school library services, as well as cultural partners, to co-design services and programs that amplify youth voices and promote engagement.  
+**Libraries Rising**, formerly known as the Association of Senior Children’s and Education Librarians (ASCEL), is a collaborative network focused on shaping the future of libraries for children and young people. Its vision is to create inclusive, inspiring spaces where young people feel understood, inspired and empowered. The charity works with public and school library services, as well as cultural partners, to co-design services and programs that amplify youth voices and promote engagement.
 Contact: Tabitha Witherick, Chief Executive, <info@librariesrising.org.uk>.
 
-**The Chartered Institute of Library and Information Professionals (CILIP)** is the UK’s leading professional body for librarians, information specialists, and knowledge managers. Guided by its Royal Charter, CILIP works to improve library and information services, develop professional expertise, and advocate for the sector. It offers membership, professional registration, and continuing professional development opportunities to individuals at all career stages. As a registered charity, it acts in the public interest and serves as the independent voice for the UK’s information profession.  
+**The Chartered Institute of Library and Information Professionals (CILIP)** is the UK’s leading professional body for librarians, information specialists, and knowledge managers. Guided by its Royal Charter, CILIP works to improve library and information services, develop professional expertise, and advocate for the sector. It offers membership, professional registration, and continuing professional development opportunities to individuals at all career stages. As a registered charity, it acts in the public interest and serves as the independent voice for the UK’s information profession.
 Contact: Louis Coiffait-Gunn, Chief Executive, <press@cilip.org.uk>.
 
 <!-- PAGE: 7 -->

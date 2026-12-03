@@ -66,7 +66,7 @@ This report captures the remarkable work libraries undertook when their physical
 ## Supporting Literacy and Learning
 
 > "Libraries are innovation hubs on the high street and will play a vital role in supporting our national recovery"
-> 
+>
 > — **Cllr Gerald Vernon-Jackson**, Chair of the Local Government Association’s Culture, Tourism and Sport Board
 
 ### Key Findings
@@ -178,7 +178,7 @@ Staff were redeployed to establish and staff community hubs, manage helpline cal
 ## Lockdown: Challenges and Barriers
 
 > "This new evidence shows that the leaders who were given the freedom to shape and adapt their services were better able to respond to meet the specific needs of their communities."
-> 
+>
 > — **Isobel Hunter**, Chief Executive, Libraries Connected
 
 > "Some of our directors may say we should shift entirely to ebooks, but so many of our residents do still want a physical book. Our success at running an expanded Home Library Service during lockdown is now haunting us. It is clearly being regarded by some as a possible way to replace static libraries."

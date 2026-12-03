@@ -29,8 +29,8 @@ review_level: "converted"
 
 # Reading and Reader Development Strategy
 
-**Date:** March 2024  
-**Review Date:** March 2027  
+**Date:** March 2024
+**Review Date:** March 2027
 
 <!-- PAGE: 2 -->
 

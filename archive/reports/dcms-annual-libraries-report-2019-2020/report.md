@@ -39,7 +39,7 @@ Department for Digital, Culture, Media & Sport
 
 You may re-use this information (excluding logos) free of charge in any format or medium, under the terms of the Open Government Licence.
 
-To view this licence, visit http://www.nationalarchives.gov.uk/doc/open-government-licence/ or e-mail: psi@nationalarchives.gov.uk.
+To view this licence, visit <http://www.nationalarchives.gov.uk/doc/open-government-licence/> or e-mail: psi@nationalarchives.gov.uk.
 
 Where we have identified any third party copyright information you will need to obtain permission from the copyright holders concerned.
 
@@ -61,7 +61,7 @@ I take seriously the department’s role to superintend and promote the improvem
 
 During the period covered by this report, DCMS worked with the Libraries Taskforce to promote and support the work of public libraries. The Taskforce ceased at the end of March 2020, but DCMS is funding Arts Council England for a further transition year, to embed the work and collaborative approach the Taskforce pioneered into sector ‘business as usual’.
 
-**Caroline Dinenage MP**  
+**Caroline Dinenage MP**
 Minister of State for Digital and Culture.
 
 <!-- PAGE: 4 -->
@@ -211,11 +211,11 @@ The National Academy for Social Prescribing was launched in October by the Healt
 
 <!-- PAGE: 14 -->
 
-4th Floor, 100 Parliament Street  
-London SW1A 2BQ  
+4th Floor, 100 Parliament Street
+London SW1A 2BQ
 www.gov.uk/dcms.
 
 ## Footnotes
 
 [^1]: Barnet, Bristol, Buckinghamshire, Cambridgeshire, Devon, Kent, Lancashire, Newcastle, Plymouth, Stockport and Surrey.
-[^2]: https://www.gov.uk/government/publications/budget-2020-documents/budget-2020.
+[^2]: <https://www.gov.uk/government/publications/budget-2020-documents/budget-2020>.

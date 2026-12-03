@@ -29,8 +29,8 @@ review_level: "converted"
 
 ![Cover](assets/cover.jpg)
 
-**Date:** May 2022  
-**Review Date:** May 2025  
+**Date:** May 2022
+**Review Date:** May 2025
 
 <!-- PAGE: 2 -->
 

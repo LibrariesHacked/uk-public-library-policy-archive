@@ -39,7 +39,7 @@ Department for Digital, Culture, Media & Sport
 
 You may re-use this information (excluding logos) free of charge in any format or medium, under the terms of the Open Government Licence.
 
-To view this licence, visit http://www.nationalarchives.gov.uk/doc/open-government-licence/ or e-mail: psi@nationalarchives.gov.uk.
+To view this licence, visit <http://www.nationalarchives.gov.uk/doc/open-government-licence/> or e-mail: psi@nationalarchives.gov.uk.
 
 Where we have identified any third party copyright information you will need to obtain permission from the copyright holders concerned.
 
@@ -61,7 +61,7 @@ I take seriously my department’s role to superintend and promote the improveme
 
 During the period covered by this report, DCMS has continued to work with the Libraries Taskforce and its members to promote and support the work of public libraries. This report provides details of the specific activity undertaken relating to the superintendence, and promotion of the improvement of the public library service provided by local authorities in England. The report also notes the wider activity of the DCMS libraries team which is covered under a separate Annex.
 
-**Rebecca Pow MP**  
+**Rebecca Pow MP**
 Minister for Arts, Heritage and Tourism.
 
 <!-- PAGE: 4 -->
@@ -188,6 +188,6 @@ In March 2018 the Taskforce agreed to shift much of the work to support its acti
 
 <!-- PAGE: 11 -->
 
-4th Floor, 100 Parliament Street  
-London SW1A 2BQ  
+4th Floor, 100 Parliament Street
+London SW1A 2BQ
 www.gov.uk/dcms.

@@ -32,7 +32,7 @@ review_level: "converted"
 
 ## A report by the Society of Chief Librarians (Wales)
 
-Prepared by **Karen Eynon**, Development Officer for SCL (Wales)  
+Prepared by **Karen Eynon**, Development Officer for SCL (Wales)
 Foreword by **Ann Jones**, Chair of SCL (Wales)
 
 **May 2013**
@@ -99,7 +99,7 @@ Thank you to the marketing strand (Libraries Inspire) for use of some of the pho
 
  The Society of Chief Librarians (Wales) is an association made up of the head librarian (or equivalent) of each public library authority in Wales. Our key aim is to influence decisions at national level and provide leadership and future direction in relation to the d evelopment of public libraries in Wales. O ur purpose in this report is to demonstrate to you the role that p ublic libraries have and can have in relation to reducing child poverty in Wales. We believe public libraries are uniquely placed in the heart of the community to provide a range of social, economic, education and health benefits and opportunities. Libraries bring people together. They are also vital in reaching out to more hard to reach and vulnerable people, for example to those who live in low income h ouseholds, to those living in rural areas and to those who are less a ble to afford to pay for services. S ome of the activities that public libraries do to support the child poverty agenda are summarised in this report. This is only a snapshot of the position so far and the Society is aware that new services are coming on stream as changes within the public sector occur. Libraries are rapidly evolving to meet the needs of children and the wider community and this report is just one of many that outline the benefits provided by a strong public library sector. P eople tell us all the time how they value our library services. We h ave included a selection of our user comments which demonstrate t hat libraries do indeed change lives. Ann Jones, Chair of SCL Wales
 
-**Ann Jones**  
+**Ann Jones**
 Chair of SCL Wales
 
 ---
@@ -150,7 +150,6 @@ Significantly, public libraries are FREE to all users. This is particularly impo
 
 ![Family reading in library](assets/p10_Im472.jpg)
 
-
 We want to see a Wales where we break the link between being born poor and spending a lifetime in poverty. This means we need to offer support at the right time and in the right way – at home, at school and at the community level. By doing what we can in the early years of a child's life and through working with parents and families, we can have a transformational impact on their journey into adulthood and later life Building Resilient Communities: Taking forward the Tackling Poverty Action Plan, Welsh Government, 2013. Often the role public libraries have in relation to this important agenda can be overlooked but comments and stories provided by our users show that our public libraries in Wales have a powerful and positive impact on many people's lives. In the Welsh Government's Child Poverty Strategy for Wales (2011 – 2014) there are three strategic objectives for tackling child poverty: 1. reduce the number of families living in workless households; 2. improve the skills of parents and young people living in low income households so they can secure well- paid employment; 3. reduce inequalities that exist in health, education and economic outcomes of children and families by improving the outcomes of the poorest. Public libraries can help the Welsh Government achieve these objectives.
 
 ---
@@ -199,7 +198,6 @@ I've recently had to sign up for the Universal Job- Seeker process. I was really
 
 ![Job club and online skills session](assets/p15_Im541.jpg)
 
-
 * I attended the Work Club in the library to gain
 
 confidence. I have spent most of my adult life caring for my parents. I have had help with basic skills and gone on to do the Six Book Challenge. This is the first certificate I have ever received. Following all the support I received from the Work Club, I am now volunteering at the local residential home. My life has been turned around!– BLAENAU GWENT Norman receiving his certificate for completing the Six Book Challenge at the Ton Pentre Suite, Bridgend. Norman has successfully completed eleven Learndirect courses in Literacy and is working towards his Adult Literacy qualification through Bridgend Public Library Service. He now regularly attends the Ton Pentre Suite with his wife and daughter who are all enrolled on Learndirect courses to achieve qualifications. They are working towards a Certificate in Adult Literacy Level 1. Norman also attends the reading group and the literacy classes at the Ton Pentre Suite to improve his learning.
@@ -220,7 +218,6 @@ and distributing them to families supported by our organisation, we have recomme
 
 ![Library computer training](assets/p17_Im542.jpg)
 
-
 TV Presenter, Gethin Jones, reading stories at Colywn Bay Library Bookstart is the very first step in lifelong learning and introduces babies and their families to the world of books that gives them a head start in life. Research has shown that children who are introduced to books from an early age make better progress when they get to school and that education achievement is strongly influenced by children's attitudes towards learning.
 
 * Bookstart has made my
@@ -236,7 +233,6 @@ been with the parents of our children. Most of these parents have declined from 
 <!-- PAGE: 18 -->
 
 ![Under-fives library session](assets/p18_Im543.jpg)
-
 
 SuperBook Carmarthenshire Library Mascot Public libraries offer a whole host of family learning opportunities. Improving the family's learning has a direct effect on a child's life. By empowering the parents through education, the parent's self- esteem and confidence raises the expectations of children in their own education. Learning opportunities offered through library services not only raises their self-esteem and confidence in general life, but of course their confidence in work related issues and employment prospects, therefore having a direct effect on poverty. The recent Estyn report The Impact of Family Learning [2012] cites a wide variety of publications, surveys and reports which document the importance of family programmes and the positive impact that these can have on improving the standards children achieve in schools. An enquiry by NIACE, Work, Society and Lifelong Literacy (2011) also confirms this. The enquiry finds that schools on their own cannot address the multiple disadvantages faced by many families. In the Ofsted report, Family Learning: An Evaluation of the Benefits of Family Learning for Participants, their Families and the Wider Community (2009) inspectors found that family programmes have a significant impact on the behaviour of children. Children have better communication skills, settle better in class and have an improved relationship with teachers and other children. The Estyn report, Tackling Poverty and Disadvantage in Schools (2011) describes how pupils achieve higher results and are more likely to succeed when parents are involved in their education and provide them with learning support.
 
@@ -259,7 +255,6 @@ friends as I do now and wouldn't have read as many books and wouldn't have done 
 ![Storytime activity](assets/p20_Im545.jpg)
 
 ![Young learners](assets/p20_Im546.jpg)
-
 
 A recent article in the Telegraph states: Reading for pleasure at the age of 15 is a strong factor in determining future social mobility. Indeed, it has been revealed as the most important indicator of the future success of the child Research from the Organisation for Economic Co-operation and Development (Telegraph 04 May 2013) Libraries also work closely with schools, school librarians and LEA staff to ensure children have access to resources, learning support and community involvement. We strongly encourage our pupils to participate in the Summer Reading Challenge. It fosters an enjoyment of reading, elevating the status of reading and books. It becomes very desirable to complete the challenge and to gain recognition from library staff, parents, teachers and the other children. The scheme develops links between our school and the local community, and gets the parent on board too. Our hope is that more and more parents play an active role by hearing their children read ( or by sharing books with the younger age groups) during the Summer Holidays Flintshire Head Teacher
 
@@ -325,7 +320,6 @@ The library has made a difference because I don't have the internet and the libr
 
 ![Family session](assets/p26_Im682.jpg)
 
-
 Some Local Studies Librarians offer family history taster sessions. We all come to the library every Saturday; it is one of the few places that doesn't cost anything. My husband is tracing his Family Tree and I catch up emailing my relatives in Australia, my son goes on the Xbox in the games room and my daughter just loves drawing and browsing Many provide smaller specialised courses working with further education providers, for example, on family and local history research Many public libraries hold community learning classes Most offer ongoing ICT help from frontline staff and/or Libraries ICT support officers Many libraries have developed interesting projects with key target groups. For example, in Wrexham the ICT and Learning for Children and Young People Project targets mainly school children in the transition from primary to secondary school. Also, Caerphilly Library Service has developed the information literacy scheme to include young people (14+) who are completing the Welsh Baccalaureate. Gwynedd Libraries have developed the Her y We web-site to encourage and assist children and young people to use libraries. The site contains information, games and resources and has ideas for school librarians to promote their libraries in support of the curriculum. The site is available at www.herywe.org.uk/
 
 ---
@@ -333,7 +327,6 @@ Some Local Studies Librarians offer family history taster sessions. We all come 
 <!-- PAGE: 27 -->
 
 ![Library family activity](assets/p27_Im683.jpg)
-
 
 ### Objective 3: Reduce inequalities that exist in health, education and economic outcomes of children and families by improving the outcomes of the poorest
 
@@ -344,7 +337,6 @@ A group of people brushing up on their computer skills at Barry Library, Vale of
 <!-- PAGE: 28 -->
 
 ![Children's workshop](assets/p28_Im684.jpg)
-
 
 Objective 3 Reduce inequalities that exist in health, education and economic outcomes of children and families by improving the outcomes of the poorest Economic Benefits In addition to the educational and social benefits previously described, there are also economic benefits to using public libraries. This is an important factor as there are many families in Wales who find it difficult to purchase books and other resources particularly during these difficult economic times. In addition there is a greater reliance on accessing on-line services (see the previous section explaining the impact of Universal Job Match and Universal Credit Offer) and many people still are unable to afford computers and on- line services at home. It is a simple fact that libraries are even more vital in difficult economic times. Libraries are free. Libraries offer value for money. DID YOU KNOW? Public libraries cost just 5p per person/ per day to run, on average The cost is 35 p per week/ per person: less than a bag of crisps or a pint of milk! The public library service core offer is FREE for children and young people, parents and families. This includes borrowing books, use of the computers and internet access as well as many of the activities on offer. This is a significant and important point when one of the key objectives for the Welsh Government is to tackle child poverty in Wales, reduce inequalities and improve social inclusion.
 
@@ -357,7 +349,6 @@ Objective 3 Reduce inequalities that exist in health, education and economic out
 ![Young readers](assets/p29_Im686.jpg)
 
 ![Book activity](assets/p29_Im687.jpg)
-
 
 Public libraries provide a service which is equal and fair to all. Public libraries have a proven track record in helping hard to reach people and those who are at risk of being socially excluded. Public libraries provide a network of community-based services, and mobile libraries to more rural locations and services for people who are housebound. There are many examples to demonstrate what public libraries are doing to help people who maybe socially and digitally excluded due to living in rural or remote areas. The network of public libraries, including mobile libraries, reach many rural areas throughout Wales. In addition there are positive examples of specific projects that have been developed to ensure people living in rural areas are able to access ICT and digital services. Librarians and information professionals work closely with excluded individuals and communities in local communities, in other communities of interest such as prison libraries and through partnerships with other library sectors, for example within schools, further and higher education and health. Libraries bring people together. They are also vital in reaching out to more hard to reach and vulnerable people. Libraries provide
 
@@ -375,7 +366,7 @@ on health and well-being. Good health is a critical factor in accessing employme
 
 <!-- PAGE: 31 -->
 
-A wide range of reader development, literacy and reading group activities which actively feed into the health and wellbeing agenda Creative bibliotherapy: Bookstart, social reading activity, shared reading, reading groups, reading challenges, events and workshops for mainstream and vulnerable groups Health literacy and e-health literacy [health literacy is an individual's ability to read, understand and use healthcare information; e-health literacy is the use of the internet for information-seeking and health information distribution purposes] Free assisted on-line access. Libraries provide access to IT resources and expertise Staff skilled in information management, reader development and engaging with the local community Facilities, resources and equipment suitable for people with disabilities, such as for visually impaired people Strong links with leisure and fitness centres. A strong partnership arrangement with the Health Promotion Library within Public Health Wales. http://librarywales.org/fileadmin/documents/toolkit/Marketing/G et_Libraries/libraries_flyer_en.pdf Thus libraries contribute to community cohesion and the health and well-being of people of all ages, thereby reducing the burden on health and social care services. SCL Wales has previously produced a report detailing the impact public libraries have on health, wellbeing and socially. http://librarywales.org/fileadmin/documents/Documents1/SCLWPub licLibrariesinWalesHealth_Wellbeingand_Social_Benefits2012_1_.pdf In addition the First Incomplete Guide to Wellbeing in Libraries was launched in January 2013. This includes various case studies demonstrating the link between public libraries and health and wellbeing. http://librarywales.org/fileadmin/documents/toolkit/Marketing/GetLi braries/Wellbeing_in_Libraries_ENGLISH_FINAL.pdf Here you will find more information about the contribution of public libraries in relation to health and wellbeing.
+A wide range of reader development, literacy and reading group activities which actively feed into the health and wellbeing agenda Creative bibliotherapy: Bookstart, social reading activity, shared reading, reading groups, reading challenges, events and workshops for mainstream and vulnerable groups Health literacy and e-health literacy [health literacy is an individual's ability to read, understand and use healthcare information; e-health literacy is the use of the internet for information-seeking and health information distribution purposes] Free assisted on-line access. Libraries provide access to IT resources and expertise Staff skilled in information management, reader development and engaging with the local community Facilities, resources and equipment suitable for people with disabilities, such as for visually impaired people Strong links with leisure and fitness centres. A strong partnership arrangement with the Health Promotion Library within Public Health Wales. <http://librarywales.org/fileadmin/documents/toolkit/Marketing/G> et_Libraries/libraries_flyer_en.pdf Thus libraries contribute to community cohesion and the health and well-being of people of all ages, thereby reducing the burden on health and social care services. SCL Wales has previously produced a report detailing the impact public libraries have on health, wellbeing and socially. <http://librarywales.org/fileadmin/documents/Documents1/SCLWPub> licLibrariesinWalesHealth_Wellbeingand_Social_Benefits2012_1_.pdf In addition the First Incomplete Guide to Wellbeing in Libraries was launched in January 2013. This includes various case studies demonstrating the link between public libraries and health and wellbeing. <http://librarywales.org/fileadmin/documents/toolkit/Marketing/GetLi> braries/Wellbeing_in_Libraries_ENGLISH_FINAL.pdf Here you will find more information about the contribution of public libraries in relation to health and wellbeing.
 
 ---
 
@@ -441,7 +432,6 @@ All Wales - Kids take over the library – Summer Reading Challenge Creepy House
 
 ![Summer Reading Challenge](assets/p40_Im1057.jpg)
 
-
 All Wales – Early Learning Bookstart Bookstart is the very first step in lifelong learning and introduces babies and their families to the world of books and libraries to give them a head start in life. Research has proven that children who are introduced to books from an early age make better progress when they get to school and that educational achievement is strongly influenced by children's attitudes towards learning. Every child in Wales receives the gift of a Bookstart bag containing free books, advice for parents and an invitation to join the library at 8 months old and 2 years old as part of the universal Bookstart offer in Wales Hannah has always enjoyed a story, but since receiving her Bookstart Packs, her love of reading has grown and grown. We can only keep up with her demand for books with regular visits to the library. Knowing D\*\*\* so well means Hannah always looks for her and is willing to sit and listen to as many stories as possible. Hannah's reading age is now that of a reception child, and I totally believe this is due to how much she loves her stories and books– IMPACT : On work On skills On equal opportunities in health, economy and education
 
 ---
@@ -449,7 +439,6 @@ All Wales – Early Learning Bookstart Bookstart is the very first step in lifel
 <!-- PAGE: 41 -->
 
 ![Summer Reading Challenge medals](assets/p41_Im1058.jpg)
-
 
 Anglesey - Job Club The Job Club at Holyhead library was set up as part of a wider outcomes project by the Porthyfelin partnership. The Club allows individuals access to a suite of laptops in the gallery area of the library where they can discuss their applications, gain support and advice in developing their CVs and develop effective job searching techniques. The neutral space provided by the library has been seen as crucial to the success of this job club. The Club offers support to those most in need in terms of guiding them towards suitable positions available locally; developing skills; signposting to courses and offering practice interviews. The library service, seeing the benefits of these clubs is establishing job clubs in 2 more of its libraries. IMPACT : On work On skills On equal opportunities in health, economy and education
 
@@ -517,7 +506,6 @@ and D\*\*\* giving me a library card and to watch a film and take a tour of an o
 
 ![Reaching Out session](assets/p47_Im1129.jpg)
 
-
 What the teachers said
 
 * I was amazed to see children who would not normally volunteer
@@ -542,7 +530,6 @@ for the boys some of which had never read a book of their own accord. Иow howev
 
 ![Amber House group](assets/p48_Im1130.jpg)
 
-
 Bridgend : Reading for fun Reading for Fun is a programme organised by Bridgend Libraries for children within the county borough. Schools are invited to select ten children for the programme. Children should not be SEN but should admit to not enjoying reading. The programme has been successfully running for three years and has received grant funding. Four schools are selected to participate and children are invited to participate in a series of workshops over a six week period. Session One: Discuss reasons why children are not interested in reading, what they enjoy to do recreationally. Children are offered books to take away and read with the incentive of writing questions to be asked to other participating groups of children at the Penalty Shoot Out quiz final. Session Two: Book Aerobics quiz. Children are asked questions based on books they have read and other popular titles which also have film tie-ins. They have to do a series of exercises and actions before answering the question. Children are given the opportunity to swap books. Session Three: Rap workshop. A local rapper is invited to help children create spoken word rhymes or raps. They are given the opportunity to perform at the Penalty Shoot Out final. Session Four: Penalty shoot out quiz. Children have a practice of the penalty shoot out quiz in preparation for the Inter school quiz. Children are asked questions based on the books that they have read and general knowledge. For every question they get correct they have a penalty opportunity. Goals are set up and the children are able to try and score goals. Session Five: Comic book creation and illustration. Children are encouraged to develop characters and create a comic book with and invited artist.
 
 ---
@@ -550,7 +537,6 @@ Bridgend : Reading for fun Reading for Fun is a programme organised by Bridgend 
 <!-- PAGE: 49 -->
 
 ![Diary of a Wimpy Kid display](assets/p49_Im1131.jpg)
-
 
 Session Six: Discuss and evaluate what children have discovered during the programme. Penalty Shoot Out Final: All groups are invited to take part in the final at a mutually agreed venue. Children help to write the questions based on the books that they have read. Author Tom Palmer has attended the two previous events, speaking and acting as goalie. A trophy is awarded to the winning team, with all pupils receiving a medal and signed copy of one of Tom's books. IMPACT : On work On skills On equal opportunities in health, economy and education
 
@@ -565,7 +551,6 @@ Bridgend : Families First The family liaison worker works through the Families F
 <!-- PAGE: 51 -->
 
 ![Bridgend Families First](assets/p51_Im1132.jpg)
-
 
 Improving the family's learning has a direct effect on a child's life. By empowering the parents through education, the parent's self- esteem and confidence raises the expectations of children in their own education. The learning plans that the library services offer to these families will not only raise their self-esteem and confidence in general life, but of course their confidence in work related issues and employment prospects, therefore having a direct effect on children's and families poverty. IMPACT : On work On skills On equal opportunities in health, economy and education AC
 
@@ -626,7 +611,6 @@ and mums were happy that their children took part in the singing…The interacti
 ![Conwy Bookshine and Booktouch](assets/p59_Im1193.jpg)
 
 ![Sensory books](assets/p59_Im1194.jpg)
-
 
 Carmarthenshire – Geocache Challenge Carmarthenshire Council is using Geocaching as a way of bringing people in to the town and, in particular, to involve those from low- income areas who might not otherwise access its portfolio of cultural facilities and services. The scheme has been introduced to help promote the newly-regenerated Llanelli town centre, which involves the restoration of the main library and the adjacent Llanelly House heritage centre, the new East Gate cultural centre and Ffwrnes theatre, along with external town centre improvements. Geocaching is a real-world, outdoor treasure hunting game using GPS-enabled devices. Participants navigate to a specific set of GPS co-ordinates and then attempt to find the Geocache (container) hidden at that location. Five Geocaches have been hidden around Llanelli, each containing several questions. Participants must locate them and answer the questions inside. Anyone without access to a smartphone can enter the challenge via Google Maps, which of course can be accessed on the library's public PCs. To promote this challenge, local schools were invited to take part in a day of activities including a treasure hunt at the library, a tour of the town centre and a theatre event. Town centre schools were targeted as their pupils tend to be from lower-income families, and may not be library users. The library treasure hunt acted as a mini-Geocache activity designed as a taster for the main challenge during the summer.
 
@@ -758,7 +742,6 @@ Monmouthshire - Digital Stories to combat bullying One of Monmouthshire's smalle
 
 ![Monmouthshire Macmillan Youth Project](assets/p75_Im1489.jpg)
 
-
 Monmouthshire - Macmillan Youth Project Monmouthshire Libraries have a joint project with Macmillan Cancer Support and have a dedicated Cancer Support and Information Coordinator who is keen to make cancer information available to young people in an age appropriate way. The Coordinator began by consulting young people on their needs (in partnership with Monmouthshire Youth Service). She has since had meetings with the Monmouth Youth group who have helped to design an area with comfortable seating where teenagers can browse health information at their leisure. Shared Reading volunteers have also been trained to read one to one with young people affected by cancer in the children's hospice and elsewhere and also to offer a Shared Reading Group which Young People affected by cancer and young cares could attend. Twelve people attended a Reader Organisation training day and have begun to build their skills. This is a sensitive area but the project is gradually beginning to take root. A South East Wales ՙRead to Lead՚ training group in Shire Hall, Monmouth. The members of library staff here are undergoing a training by The Reader Organisation to equip them to read aloud to groups in the community, for example to older people in homes, or looked after children. IMPACT : On work On skills On equal opportunities in health, economy and education
 
 ---
@@ -771,7 +754,6 @@ Monmouthshire - Macmillan Youth Project Monmouthshire Libraries have a joint pro
 
 ![Macmillan Cancer Support logo](assets/p76_Im1492.jpg)
 
-
 Neath Port Talbot : Toy Library Neath Port Talbot Toy Library operates under the umbrella of NPTCBC's Library Service and is based in Library Headquarters in Port Talbot. The service has one permanent member of staff working 12 hours per week supported by a volunteer who assists with the cleaning and checking of toys. All children have an innate and instinctive need to play and indeed it is their right under the UN Convention on the Right of the Child (Article 31). Our Toy Library is helping disadvantaged children in socially deprived areas to play by providing good quality toys and play equipment that they might not otherwise be able to access. We lend to registered Childcare Providers including Playgroups, After School Clubs and Childminders. We also lend to Partner Agencies, Foster Carers and to teachers of the Foundation Phase in schools, supporting them in their work.
 
 ---
@@ -779,7 +761,6 @@ Neath Port Talbot : Toy Library Neath Port Talbot Toy Library operates under the
 <!-- PAGE: 77 -->
 
 ![Youth project consultation](assets/p77_Im1493.jpg)
-
 
 We have a large collection of good quality toys and play equipment including ethnic items, toys for children with Special Needs. Our Storysacks help to encourage learning through play and the sensory toys help the Visual Impairment Team in their play sessions. The Service is valued by borrowers as reflected in the quotes below: The Toy Library service is extremely useful and efficient and I have found the staff to be friendly and helpful at all times, The choice available is varied and the quality and cleanliness excellent–. Local Playgroup Leader
 
@@ -837,7 +818,6 @@ Pembrokeshire – Summer Learning The Library Service is taking a cross domain a
 
 ![Newport boys literacy initiative](assets/p82_Im1494.jpg)
 
-
 Pembrokeshire : Themed Baby Rhyme Times The project arose from a discussion focussing on ways to encourage new mums, dads and carers that are not library users, to come to our Baby Rhyme Times and join in the sessions with their young children at Pembroke Dock Library. Pembroke Dock library serves a large council estate in an area of socio- economic deprivation. It has one of the highest rates of unemployment and of people aged 16 or over with no formal qualifications in Wales. It is a Flying Start and a Communities First area. Our regular BRT sessions are very well attended by regular library users and we wanted to try and increase the take up from local non-users. A themed Baby Rhyme time is held once a term during the school holidays, the session focuses on a fun, themed event that will appeal to people who may not have used or visited a library before. So far the themes have been: Teddy Bears Picnic, Favourite Nursery Rhyme Characters and Disney Characters.
 
 ---
@@ -853,7 +833,6 @@ The event is advertised in the local community and to local playgroups. The chil
 ![Pembrokeshire summer learning](assets/p84_Im1495.jpg)
 
 ![Baby rhyme time](assets/p84_Im472.jpg)
-
 
 Powys - Bookrunner Service Powys Library service reaches out to every child in primary and special schools across the whole county, through the Bookrunner children's mobile libraries. The Bookrunner service was set up to address the issues of children growing up in rural Powys, with limited access to branch libraries or bookshops. Many of Powys libraries are part time, and some distance away from local families. The LEA was approached to see if the public library could be taken out to include all of the children through the Powys schools set-up – going out to where the children are. This was agreed, and so in 1995, the Bookrunners were launched, designed to promote a love of books and reading to our children through the provision of a quality public library experience. There are 2 bookrunner mobile libraries, which visit every primary and special school in Powys each term, enabling all the children to come onto the vehicle, be read stories and poems, and to choose library books for themselves. We make sure that Welsh speaking staff are with the Bookrunner when it visits a Welsh medium school or a school with a Welsh stream. At the special schools, lift access ensures that everyone is able to come onto the vehicle and enjoy the books and stories. IMPACT : On work On skills On equal opportunities in health, economy and education
 
@@ -874,7 +853,6 @@ make them relevant to the changing needs of society and encourage people to use 
 ![Powys Bookrunner service](assets/p86_Im1496.jpg)
 
 ![Mobile library service](assets/p86_Im1497.jpg)
-
 
 Some comments from youngsters involved with the project:
 
@@ -901,7 +879,6 @@ Swansea - Young Readers It's the best thing that's ever happened to me , said a 
 <!-- PAGE: 88 -->
 
 ![Rhondda Cynon Taf E-Teens library](assets/p88_Im1498.jpg)
-
 
 Swansea's Bookstart Corner - I Sharing the story experience One of Swansea Library's core aims is to Inspire the enjoyment of books and reading . This is just one of the initiatives that Swansea has to ensure that books and stories can be enjoyed by, all whatever their age or social background. The basic idea of Bookstart Corner is to provide a follow up message to those parents who have recently received the Bookstart packs as part of the universal Bookstart entitlements (See all Wales Bookstart section). A number of supported sessions run by library staff take place over a five week period. The aim of the sessions is to learn more about the importance of sharing books and rhymes with children. At the end of the sessions parents would have the knowledge, confidence and some basic resources to interact with their child through story telling in a fun way that also supports child development and helps to strengthen the child / parent bond. At the end of the five sessions the participants attended a library celebration and are presented with a certificate, a goody bag and the Story Sack resource that they create throughout the sessions A brief outline of the sessions is given below: Session 1 The group are made to feel safe, secure and comfortable within the chosen setting, i.e. library, community centre, family first centre etc. Everyone is encouraged to meet and greet each other and then a short DVD is shown outlining the benefits of sharing books from a young age. Following on from this the group are shown the concept around Story Sacks (at it's most basic form a Story Sack contains a single book and some props that can help the story come to life).
 
@@ -1033,8 +1010,6 @@ PEMBROKESHIRE It's a great place for the children to learn and have fun. POWYS T
 ---
 
 <!-- PAGE: 104 -->
-
-
 
 ---
 

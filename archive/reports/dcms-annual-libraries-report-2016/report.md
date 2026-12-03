@@ -37,8 +37,8 @@ We can also provide documents to meet the specific requirements for people with 
 
 Please email enquiries@culture.gov.uk
 
-Department for Culture, Media & Sport  
-Printed in the UK on recycled paper  
+Department for Culture, Media & Sport
+Printed in the UK on recycled paper
 ©Crown copyright 2017
 
 You may re-use this information (excluding logos) free of charge in any format or medium, under the terms of the Open Government Licence.
@@ -437,7 +437,7 @@ The Reading Agency received £140,000 from the Arts Council in March 2016 to fur
 
 <!-- PAGE: 22 -->
 
-4th Floor, 100 Parliament Street  
-London SW1A 2BQ  
+4th Floor, 100 Parliament Street
+London SW1A 2BQ
 [www.gov.uk/dcms](http://www.gov.uk/dcms)
 

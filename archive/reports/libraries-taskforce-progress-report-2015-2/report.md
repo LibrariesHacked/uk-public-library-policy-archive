@@ -27,7 +27,7 @@ review_level: "reviewed"
 
 # Leadership for Libraries Taskforce: Six Month Progress Report (October 2015 to March 2016)
 
-**Second Progress Report to Ministers and the Local Government Association**  
+**Second Progress Report to Ministers and the Local Government Association**
 *2016-04-13*
 
 ---

@@ -228,13 +228,13 @@ and supporting the most vulnerable in our society. It has also demonstrated thei
 
 meet the immediate and long-term changes in what their community needs, for example:
 
-- 
+-
 
 Ongoing engagement with people at risk of isolation: Suffolk Libraries alone made 7,000 phone calls to
 
 library users while the building has been closed.
 
-- 
+-
 
 Growth in digital offering: including rhyming and reading sessions for young children, instruction sessions
 
@@ -242,7 +242,7 @@ to access online services, author led events, school readiness programmes, jobs 
 
 events averaged at around 1,000 views each, with some reaching over 20,0002.
 
-- 
+-
 
 Redeployment of library buildings and staff into community support hubs providing services such as
 
@@ -250,7 +250,7 @@ volunteer support, coordination and delivery of shielding operations, arranging 
 
 contact centres for health and social care.
 
-- 
+-
 
 Demonstrating innovation and creativity: Gateshead Libraries used their 3D printers to create visors and
 
@@ -288,7 +288,7 @@ with reading and learning. We offer incredible value for money given all that we
 
 2 Libraries Connected Evaluation of Libraries from Home activities <!-- PAGE: 6 --> When I became President in June, I pledged to do all that I could to ensure that libraries are seen as part of the
 
-**Carol Stump,**,  
+**Carol Stump,**,
 President, Libraries Connected
 
 ![Carol Stump Signature](assets/carol-stump-signature.jpg)
@@ -301,7 +301,7 @@ President, Libraries Connected
 
 Library membership and usage during lockdown
 
-- 
+-
 
 Despite library buildings being closed for four months, library services managed to
 
@@ -309,13 +309,13 @@ increase membership by up to 32%, while total library membership remained stable
 
 during this period
 
-- 
+-
 
 Membership to access digital resources increased by 27% with some library services
 
 more than doubling the number of those signing up for these services
 
-- 
+-
 
 Data collection about the demographic profile of new members is patchy and
 
@@ -323,7 +323,7 @@ compounded by restrictions on collecting data from third-party platforms which
 
 libraries used to broadcast digital content
 
-- 
+-
 
 Library services are concerned most about the impact of libraries being closed on those
 
@@ -331,25 +331,25 @@ without internet access, people living alone and jobseekers.
 
 #LibrariesfromHome – a dynamic response
 
-- 
+-
 
 Digital lending increased significantly during lockdown. Ebook use increased by 146%.
 
 These increases were largely sustained as libraries re-opened.
 
-- 
+-
 
 Despite the significant increases in digital lending, its scale is still small compared to
 
 lending of physical material.
 
-- 
+-
 
 The increased investment in digital lending by library services may double its costs in
 
 this calendar year, which is unlikely to be sustainable.
 
-- 
+-
 
 Over 75% of library services delivered #librariesfromhome events. More than half 56%
 
@@ -359,19 +359,19 @@ limited experience in delivering events online. Many staff developed new skills 
 
 confidence in delivering online events.
 
-- 
+-
 
 The impact of this digital engagement was beneficial for families and individuals in
 
 lockdown but may have exacerbated existing digital divides.
 
-- 
+-
 
 Some library services were restricted in their digital engagement, particularly in the first
 
 weeks of lockdown by corporate policies, IT systems and lack of equipment.
 
-- 
+-
 
 Even services with the strongest online offer recognise that the usability and
 
@@ -385,7 +385,7 @@ the most popular commercial retail and streaming services.
 
 Remote library services – opportunity knocks
 
-- 
+-
 
 Library staff demonstrated essential skills and capabilities, which were highly valued by
 
@@ -393,31 +393,31 @@ councils in responding to the pandemic, particularly customer service and commun
 
 and for their flexible and collaborative approach to working with colleagues and partners
 
-- 
+-
 
 60% of services managed to continue delivering a Home Library Service, providing vital
 
 comfort and books to very vulnerable users
 
-- 
+-
 
 Almost one in five library services operated an ‘enhanced’ Home Library Service open to
 
 more people, with additional support to help combat loneliness and improving digital skills
 
-- 
+-
 
 The availability of older volunteers was a significant factor for many services in whether they
 
 could deliver a Home Library Service during lockdown
 
-- 
+-
 
 Keep-in-touch (KIT) calls were a major intervention reaching 100,000s of people nationally,
 
 and showcasing library services and staff skills and knowledge to council colleagues
 
-- 
+-
 
 Remote services will continue to be an important vehicle for creating a ‘blended’ or ‘hybrid’
 
@@ -427,11 +427,11 @@ service marrying the digital and physical offer to reach those who need library 
 
 How library staff supported the local pandemic response
 
-- 
+-
 
 Redeployed library staff provided vital capacity to deliver the local pandemic response.
 
-- 
+-
 
 Redeployment often generated a beneficial (two-way) integration of library staff with
 
@@ -439,7 +439,7 @@ other council departments/services for supporting vulnerable people which will
 
 continue to produce value for councils in the future.
 
-- 
+-
 
 Library staff were often singled out for praise by elected members and senior managers.
 
@@ -447,7 +447,7 @@ Large volumes of calls and deliveries were made to residents although data colle
 
 varied.
 
-- 
+-
 
 Opportunities were missed to use library staff skills more in some local authorities.
 
@@ -455,13 +455,13 @@ Opportunities were missed to use library staff skills more in some local authori
 
 Re-opening and recovery – learning from lockdown
 
-- 
+-
 
 Regular users have welcomed re-opening and footfall is comparable to wider high-
 
 street patterns.
 
-- 
+-
 
 Many library services have built up their offer gradually and are now offering
 
@@ -473,7 +473,7 @@ offer, which may be confusing for the public.
 
 <!-- PAGE: 9 -->
 
-- 
+-
 
 > ‘Blended’ or ‘hybrid’ models of provision are emerging to meet the challenges of ongoing distancing conditions which offer exciting opportunities. However, these have resource implications which will entail planning and prioritisation especially if local lockdowns continue for the foreseeable future. • The pandemic has inevitably increased the pressure on local authority funding and this poses a significant risk to library services. ‘My concern coming out of this is that… we are about to enter a brutal round of public finances - I cannot expand due to capacity and organisational reasons, the public expect us to, and I know what's likely to come… I also am personally struggling with the fact that the entire job now is about risk management and safety… it is extremely challenging and draining to be where I am and it isn't sustainable long term. I feel really conflicted that I now actively stop people using the service I have given my entire career to.’
 
@@ -541,9 +541,6 @@ to ensure that the benefits of the strongest library services become the standar
 
 wherever they live.
 
-
-
-
 <!-- PAGE: 11 -->
 
 ### The lockdown timeline for public libraries
@@ -603,15 +600,15 @@ by councils to support the pandemic response, and what skills and experience wer
 
 councils. Our research questions focused on:
 
-- 
+-
 
 The extent of digital engagement and use of digital library services during the lockdown
 
-- 
+-
 
 What lessons can be learned from gaps in provision, particularly among vulnerable groups
 
-- 
+-
 
 How redeployed staff were used to deliver other services during the lockdown.
 
@@ -619,27 +616,27 @@ Structure of the report
 
 Each section of the report follows a consistent structure:
 
-- 
+-
 
 Key findings summarising our interpretation of the data
 
-- 
+-
 
 Detailed analysis of the data from our survey, interviews and other datasets
 
-- 
+-
 
 Short ‘postcards’ from heads of service, illustrating the key findings and the range of
 
 experience across the country and feedback from colleagues and users
 
-- 
+-
 
 Seven case studies across the report telling a fuller picture of the major stories and successes
 
 which emerge from the research
 
-- 
+-
 
 Recommendations for national and local governments, sector bodies, and library services.
 
@@ -655,17 +652,17 @@ In investigating how libraries were able to support their communities during loc
 
 approach through the following research questions:
 
-- 
+-
 
 What particular benefits did libraries deliver and what public health risks did they help to
 
 mitigate?
 
-- 
+-
 
 What lessons can be learned from gaps in provision, particularly among vulnerable groups?
 
-- 
+-
 
 What does their contribution tell us about the potential role of libraries in lockdown and
 
@@ -673,41 +670,41 @@ recovery?
 
 We particularly asked:
 
-- 
+-
 
 How did the lockdown audience compare to the usual audience?
 
-- 
+-
 
 Who missed out or was left behind?
 
-- 
+-
 
 What skills and assets enabled services to continue?
 
-- 
+-
 
 What barriers did services meet in trying to deliver services?
 
-- 
+-
 
 What partnerships were paused?
 
-- 
+-
 
 What skills and capacities were valued in library staff?
 
 We structured our research around three key areas:
 
-- 
+-
 
 The extent of digital engagement and use of digital library services during the lockdown
 
-- 
+-
 
 Libraries’ efforts to continue delivering services to their users
 
-- 
+-
 
 How redeployed staff were used to contribute to the local pandemic response.
 
@@ -735,7 +732,7 @@ lockdown, staff redeployment and advice, and the perceptions of the support on o
 
 service manage library services during the lockdown.
 
-A PDF copy of the survey is available from the Activist website: https://www.activistgroup.co.uk/wp-
+A PDF copy of the survey is available from the Activist website: <https://www.activistgroup.co.uk/wp->
 
 content/uploads/LC.pdf.
 
@@ -789,7 +786,7 @@ ebooks. In this section we focus on how libraries signed up new members for digi
 
 ### Key findings
 
-- 
+-
 
 Despite library buildings being closed for four months, library services managed to
 
@@ -797,13 +794,13 @@ increase membership by up to 32%, while total library membership remained stable
 
 during this period
 
-- 
+-
 
 Membership to access digital resources increased by 27% with some library services
 
 more than doubling the number of those signing up for these services
 
-- 
+-
 
 Data collection about the demographic profile of new members is patchy and
 
@@ -811,7 +808,7 @@ compounded by restrictions on collecting data from third-party platforms which
 
 libraries used to broadcast digital content
 
-- 
+-
 
 Library services are most concerned about the impact of libraries being closed on those
 
@@ -937,25 +934,25 @@ impacts of these trends during the lockdown, and their implication for the futur
 
 ### Key findings
 
-- 
+-
 
 Digital lending increased significantly during lockdown. Ebook use increased by 146%.
 
 These increases were largely sustained as libraries re-opened.
 
-- 
+-
 
 Despite the significant increases in digital lending, its scale is still small compared to
 
 lending of physical material.
 
-- 
+-
 
 The increased investment in digital lending by library services may double its costs in
 
 this calendar year, which is unlikely to be sustainable.
 
-- 
+-
 
 Over 75% of library services delivered #librariesfromhome events. More than half 56%
 
@@ -965,19 +962,19 @@ limited experience in delivering events online. Many staff developed new skills 
 
 confidence in delivering online events.
 
-- 
+-
 
 The impact of this digital engagement was beneficial for families and individuals in
 
 lockdown but may have exacerbated existing digital divides.
 
-- 
+-
 
 Some library services were restricted in their digital engagement, particularly in the first
 
 weeks of lockdown by corporate policies, IT systems and lack of equipment.
 
-- 
+-
 
 Even services with the strongest online offer recognise that the usability and
 
@@ -1004,7 +1001,6 @@ Our survey asked public libraries to provide figures on checkouts of online reso
 these and the range across all library services who provided figures. Important factors influencing the
 
 performance of some library services include when they started offering new online resources.
-
 
 8 In Wales a single consortium operates for ebook licences via Borrowbox.
 
@@ -1039,7 +1035,6 @@ weeks of lockdown until the week beginning 10 April when they reached a peak. Th
 sustained until early May, and have, since libraries started to re-open, seen only a modest decrease to stand
 
 at 10,791 active ebook users and 15,928 active audiobook users in the week commencing 14 August.
-
 
 553,464
 
@@ -1202,29 +1197,29 @@ The survey asked for free text responses about the types of impacts they had see
 
 <!-- PAGE: 24 -->
 
-- 
+-
 
 Online events raised the profile and reputation of the library service with elected members and
 
 senior officers, specifically as an asset or exemplar service during the pandemic
 
-- 
+-
 
 They raised the library service’s profile within the community as a different channel of
 
 communication and support
 
-- 
+-
 
 They brought staff together, helped them develop new skills, and supported their own wellbeing
 
-- 
+-
 
 They highlighted gaps in digital capacity and skills, and low levels of online resources and licences
 
 in some places
 
-- 
+-
 
 The audience for online events was often significantly different to physical events, for example
 
@@ -1232,7 +1227,7 @@ more women participating, or engaging with people who might not usually have com
 
 building
 
-- 
+-
 
 Many services are now re-thinking options for digital provision in the future to build on the
 
@@ -1244,13 +1239,13 @@ lockdown experience and address the reality of the digital divide.
 
 Impacts for the community of #LibrariesfromHome events included the following:
 
-- 
+-
 
 Strong positive feedback from users for online library services, and anecdotal evidence of
 
 profound benefits for individual and family wellbeing
 
-- 
+-
 
 Clear and widespread reporting of concern about the impact of poor digital access, including
 
@@ -1258,7 +1253,7 @@ connectivity, equipment, skills and motivation within the community, making digi
 
 services 'niche' even if use has increased
 
-- 
+-
 
 The potential for the public to become more involved in running library events.
 
@@ -1408,7 +1403,7 @@ access.
 
 ### Key findings
 
-- 
+-
 
 Library staff demonstrated essential skills and capabilities, which were highly valued by
 
@@ -1416,31 +1411,31 @@ councils in responding to the pandemic, particularly customer service and commun
 
 and for their flexible and collaborative approach to working with colleagues and partners
 
-- 
+-
 
 60% of services managed to continue delivering a Home Library Service, providing vital
 
 comfort and books to very vulnerable users
 
-- 
+-
 
 Almost one in five library services operated an ‘enhanced’ Home Library Service open to
 
 more people, with additional support to help combat loneliness and improving digital skills
 
-- 
+-
 
 The availability of older volunteers was a significant factor for many services in whether they
 
 could deliver a Home Library Service during lockdown
 
-- 
+-
 
 Keep-in-touch (KIT) calls were a major intervention reaching 100,000s of people nationally,
 
 and showcasing library services and staff skills and knowledge to council colleagues
 
-- 
+-
 
 Remote services will continue to be an important vehicle for creating a ‘blended’ or ‘hybrid’
 
@@ -1564,7 +1559,7 @@ show we're ready to take things on as a partner who can deliver for health and s
 
 For further information
 
-https://www.barnsley.gov.uk/services/libraries/
+<https://www.barnsley.gov.uk/services/libraries/>
 
 School library services
 
@@ -1741,7 +1736,7 @@ so residents were very happy - HLS is so well received!’.
 
 Key learning points
 
-> ‘Our residents were very appreciative of the support they received throughout lockdown. We received so many positive comments and letters, saying that HLS had meant such a lot and, in some cases, saved people's lives just by seeing a friendly face and having a weekly chat’. For further information To find out more about Bracknell Forest library service's lockdown experiences, and how library staff adopted non-traditional roles, click here to watch a short video: https://www.youtube.com/watch?v=YAxPIxwa3Hk
+> ‘Our residents were very appreciative of the support they received throughout lockdown. We received so many positive comments and letters, saying that HLS had meant such a lot and, in some cases, saved people's lives just by seeing a friendly face and having a weekly chat’. For further information To find out more about Bracknell Forest library service's lockdown experiences, and how library staff adopted non-traditional roles, click here to watch a short video: <https://www.youtube.com/watch?v=YAxPIxwa3Hk>
 
 <!-- PAGE: 34 -->
 
@@ -1763,11 +1758,11 @@ very few were used in this way.
 
 ### Key findings
 
-- 
+-
 
 Redeployed library staff provided vital capacity to deliver the local pandemic response.
 
-- 
+-
 
 Redeployment often generated a beneficial (two-way) integration of library staff with
 
@@ -1775,7 +1770,7 @@ other council departments/services for supporting vulnerable people which will
 
 continue to produce value for councils in the future.
 
-- 
+-
 
 Library staff were often singled out for praise by elected members and senior managers.
 
@@ -1783,7 +1778,7 @@ Large volumes of calls and deliveries were made to residents although data colle
 
 patchy.
 
-- 
+-
 
 Opportunities were missed to use library staff skills more in some local authorities.
 
@@ -1914,7 +1909,7 @@ with people is really being appreciated’.
 
 Key learning points
 
-> ‘As a cultural trust, the loss of income from theatres and our trading arm will have a huge impact on us. We have a strong relationship with the Council and they've been part of our journey during lockdown. We've been very lucky so far but we know we will need to be extremely careful in the future. Working in staff bubbles has allowed us to isolate teams as required, but we do face resourcing challenges - our Council has had to enforce local lockdowns due to the rising number of COVID cases. Our staff have been incredible so far. We have a comprehensive employee support programme that has helped ensure everyone is in a good place mentally’. For further information To find out more about Awen Trust’s library service, visit http://www.awen-libraries.com/
+> ‘As a cultural trust, the loss of income from theatres and our trading arm will have a huge impact on us. We have a strong relationship with the Council and they've been part of our journey during lockdown. We've been very lucky so far but we know we will need to be extremely careful in the future. Working in staff bubbles has allowed us to isolate teams as required, but we do face resourcing challenges - our Council has had to enforce local lockdowns due to the rising number of COVID cases. Our staff have been incredible so far. We have a comprehensive employee support programme that has helped ensure everyone is in a good place mentally’. For further information To find out more about Awen Trust’s library service, visit <http://www.awen-libraries.com/>
 
 <!-- PAGE: 38 -->
 
@@ -1938,13 +1933,13 @@ and protecting staff.
 
 ### Key findings
 
-- 
+-
 
 Regular users have welcomed re-opening and footfall is comparable to wider high-
 
 street patterns.
 
-- 
+-
 
 Many library services have built up their offer gradually and are now offering
 
@@ -1954,7 +1949,7 @@ there is a wide divergence between library service recovery strategies and what
 
 services are on offer, which may be confusing for the public.
 
-- 
+-
 
 > ‘Blended’ or ‘hybrid’ models of provision are emerging to meet the challenges of ongoing distancing conditions which offer exciting opportunities. However, these have resource implications which will entail planning and prioritisation to ensure value for money. • The pandemic has inevitably increased the pressure on local authority funding and this poses a significant risk to library services. Most library services initially prioritised reopening a limited number of sites and operating a click-and-collect style service. PC usage by appointment was the other major priority to address concerns about lack of digital access during the lockdown. By September, many had also added limited browsing, though sadly physical events were still out of scope across the country. Re-opening library buildings to comply with government COVID guidelines inevitably limits capacity and absorbs more staff time than previously. This has a knock-on effect on budgets and the ability to reach those who are still shielding or who are wary of coming back to high streets. Different assessments of risk and interpretation of government guidelines means there is a divergence between library services open in different authorities, often in neighbouring councils. This presents a potentially confusing offer for the public. Many library services would like to continue elements of the additional support they offered to communities through lockdown, often on a 1-2-1 basis to help residents get online, use digital library resources or access other services. However, with the additional costs of restoring physical services, and increased expenditure on ebooks and other resources, it is clear that current capacity cannot support everything. Creating a ‘blended’ or ‘hybrid’ offer will therefore require considerable creativity and planning by library services and sector bodies, as well as some hard choices for councils.
 
@@ -2044,7 +2039,7 @@ To find out more about Buckinghamshire library service's lockdown experiences, a
 
 adopted non-traditional roles, click here to watch a short video:
 
-https://www.youtube.com/watch?v=wf-NhvCDGeo <!-- PAGE: 40 --> ### Case study 6: St Helens - opening a new library during pandemic recovery
+<https://www.youtube.com/watch?v=wf-NhvCDGeo> <!-- PAGE: 40 --> ### Case study 6: St Helens - opening a new library during pandemic recovery
 
 ### Summary
 
@@ -2118,11 +2113,11 @@ giving the general public reassurance that libraries are COVID-safe spaces.’
 
 For further information
 
-https://www.sthelens.gov.uk/libraries/
+<https://www.sthelens.gov.uk/libraries/>
 
 Of 100 responses received, the main challenges Heads of Service said they are now facing were:
 
-- 
+-
 
 Returning to normal (our users want things exactly how they were pre-lockdown), with 82%
 
@@ -2264,7 +2259,7 @@ into sheltered accommodation. Heather was initially unsure if this role would su
 
 For further information
 
-https://www.lbbd.gov.uk/libraries-and-local-history <!-- PAGE: 44 --> ### Figure 7.2: Satisfaction with the support provided by Libraries Connected (%)
+<https://www.lbbd.gov.uk/libraries-and-local-history> <!-- PAGE: 44 --> ### Figure 7.2: Satisfaction with the support provided by Libraries Connected (%)
 
 ![Figure 7.2: Satisfaction with Libraries Connected support](assets/figure-7-2-libraries-connected-support.jpg)
 
@@ -2321,21 +2316,21 @@ The survey also asked what support or advice Heads of Service felt they were una
 
 responses included:
 
-- 
+-
 
 Access to council decision-makers, and getting beyond a ‘silo mentality’
 
-- 
+-
 
 Delays and slowness in official advice at every level
 
-- 
+-
 
 Lack of forward-thinking about library and cultural strategy for renewal rather than just re-
 
 opening
 
-- 
+-
 
 Support to challenge the threat of keeping libraries closed by stealth.
 
@@ -2361,7 +2356,7 @@ the other sector governing bodies.
 
 **1.** Valuing quality and value for money in staff and physical services
 
-- 
+-
 
 Councils should recognise the evidence that digital and remote services provide mitigation for
 
@@ -2369,7 +2364,7 @@ isolation and lack of social contact, but that communities also need and want so
 
 the values and reach of public libraries
 
-- 
+-
 
 Library services should continue to embrace models of collaboration with other council services
 
@@ -2377,7 +2372,7 @@ and partners which offer a personalised and holistic service, to prevent future 
 
 welfare, education, health and social care
 
-- 
+-
 
 Library services should absorb the potential implications of changes in footfall, working patterns
 
@@ -2385,7 +2380,7 @@ and space requirements when thinking how library spaces could be best used and l
 
 future
 
-- 
+-
 
 Councils and library services should build on the way staff have demonstrated and developed
 
@@ -2395,25 +2390,25 @@ advocate for their services.
 
 **2.** Digital must work for everyone, everywhere
 
-- 
+-
 
 Councils should use the skills and expertise of library staff to ensure all residents have access to
 
 digital services, particularly young people and those facing isolation as social distancing continues
 
-- 
+-
 
 Councils need to remove barriers which prevent libraries from delivering a high-quality digital
 
 offer including corporate limitations on web platforms and use of social media
 
-- 
+-
 
 Library services should prioritise investment in digital capacity to offer an improved user
 
 experience online that meets consumer expectations of a modern digital service
 
-- 
+-
 
 Library sector bodies and government should accelerate negotiations with publishers to improve
 
@@ -2423,7 +2418,7 @@ for public libraries.
 
 **3.** Recognising and facing the funding threat
 
-- 
+-
 
 The sector governing bodies need to meet head-on any suggestion that digital and remote
 
@@ -2431,7 +2426,7 @@ services could replace physical spaces as a comprehensive and efficient service,
 
 relatively limited reach of the current digital offer, and the risk of excluding those most in need.
 
-- 
+-
 
 Councils should value and leverage their libraries’ reach, assets and trusted brand to enhance
 
@@ -2439,13 +2434,13 @@ their preventative strategies. They should consider libraries first when commiss
 
 than viewing libraries as a source of short-term savings.
 
-- 
+-
 
 Libraries should take the opportunity to develop their funding and income generation strategies <!-- PAGE: 47 --> to align them with the emerging needs of community resilience and regeneration and support
 
 their communities to respond to changing employment and working patterns.
 
-- 
+-
 
 The library sector needs to improve their evidence gathering to create a standardised and
 
@@ -2793,10 +2788,9 @@ Among the 20 services which provided data, total comics checkouts increased by 4
 
 18 The percentage changes measure the change in issues from the period Apr-Jun 2019 to Apr-Jun 2020 <!-- PAGE: 57 --> Libraries Connected is the sector support organisation for public libraries in England, Wales and Northern Ireland.
 
-**Libraries Connected**  
-Website: <https://www.librariesconnected.org.uk>  
+**Libraries Connected**
+Website: <https://www.librariesconnected.org.uk>
 Registered Charity: 1176482
-
 
 [^1]: Libraries Connected analysis of Digital Content Aggregator Data.
 [^2]: Libraries Connected Evaluation of Libraries from Home activities.

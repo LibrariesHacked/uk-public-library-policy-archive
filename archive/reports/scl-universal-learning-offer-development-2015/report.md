@@ -99,4 +99,4 @@ We recommend that:
 
 ## Footnotes
 
-[^1]: New Challenges, New Chances; Further Education and Skills System Reform Plan: Building a World Class Skills System, 2011: https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/145452/11-1380-further-education-skills-system-reform-plan.pdf
+[^1]: New Challenges, New Chances; Further Education and Skills System Reform Plan: Building a World Class Skills System, 2011: <https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/145452/11-1380-further-education-skills-system-reform-plan.pdf>

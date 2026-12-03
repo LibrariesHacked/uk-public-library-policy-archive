@@ -34,16 +34,13 @@ review_level: "converted"
 
 ![Graphic illustration](assets/page-1-img-1.png)
 
-
 <!-- PAGE: 2 -->
 
 ![Graphic illustration: decorative divider](assets/page-2-img-1.png)
 
-
 <!-- PAGE: 3 -->
 
 > Insights from Innovating in Trusted Spaces to help public library leaders and teams strengthen staff confidence, capability and collaboration through Test and Learn.
-
 
 <!-- PAGE: 4 -->
 
@@ -69,7 +66,6 @@ review_level: "converted"
   - How Test and Learn worked in Innovating in Trusted Spaces
   - Staff story: Richard (p. 17).
 
-
 <!-- PAGE: 5 -->
 
 ![Graphic illustration](assets/page-5-img-1.png)
@@ -89,7 +85,6 @@ review_level: "converted"
 - **About our organisations** (p. 36)
   - Our partner library services
 - **References and resources** (p. 38).
-
 
 <!-- PAGE: 6 -->
 
@@ -121,10 +116,9 @@ Test and Learn supports workforce development by:
 
 - Providing leaders with a scalable model, enabling services to innovate and improve without significant upfront investment.
 
-
 <!-- PAGE: 7 -->
 
-> “Confidence is key here, so empowering our staff and seeing that change along the way… has been great!”  
+> “Confidence is key here, so empowering our staff and seeing that change along the way… has been great!”
 > — Middle Manager.
 
 ## What we learned from Innovating in Trusted Spaces
@@ -141,7 +135,6 @@ Four English public library services and 24 staff used Test and Learn to support
 
 This guide shows how any library service can apply these lessons, offering a step-by-step process, practical tools, and inspiration from the project to help teams test, learn, and grow together.
 
-
 <!-- PAGE: 8 -->
 
 # Introduction
@@ -155,7 +148,6 @@ Test and Learn offers an effective alternative. By framing development around sm
 This guide shares insights from Innovating in Trusted Spaces, a collaborative project funded by the Department for Science, Innovation and Technology (DSIT) and delivered by Libraries Connected in partnership with Good Things Foundation and WSA Community. Over six months, four public library services—Newcastle Libraries, Northumberland Libraries, Nottingham City Libraries, and Inspire: Culture, Learning and Libraries—used Test and Learn to explore how library staff can support users with artificial intelligence (AI) and digital media literacy.
 
 The guide outlines the workforce development benefits of Test and Learn, provides a step-by-step approach to implementing it within your service, and includes practical templates and case studies to support your team.
-
 
 <!-- PAGE: 9 -->
 
@@ -174,7 +166,6 @@ While informal and on-the-job learning is common in libraries, structured opport
 - E-learning, while flexible, is often undertaken in isolation, without opportunities to discuss, reflect on, or apply what has been learned.
 
 This can leave staff feeling unsupported in developing new capabilities, particularly in fast-evolving areas such as emerging technologies.
-
 
 <!-- PAGE: 10 -->
 
@@ -198,7 +189,6 @@ The rapid evolution of digital services has widened the gap between what library
 
 - There is often no safe space for staff to experiment with new technologies before being expected to support the public with them.
 
-
 <!-- PAGE: 11 -->
 
 ![Graphic](assets/page-11-img-1.png)
@@ -213,7 +203,6 @@ All three challenge areas are intensified by the accelerating pace of digital ch
 
 - The evolving role of public libraries as trusted civic spaces that help users navigate these developments safely and critically.
 
-
 <!-- PAGE: 12 -->
 
 ## Staff story: Abbey
@@ -226,7 +215,6 @@ Abbey joined the project feeling confident about teaching digital skills as her 
 
 Through hands-on testing, Abbey developed greater confidence in explaining generative tools, addressing user concerns around data privacy, and designing creative activities that blend digital and traditional library resources.
 
-
 <!-- PAGE: 13 -->
 
 ![Graphic](assets/page-13-img-1.png)
@@ -238,7 +226,6 @@ The Universal Library Offers (ULO) provide a framework for high-quality, consist
 > “Ensure communities can access quality information and digital services, learn new digital skills and be safe online, supported by trained staff and volunteers, by removing barriers and enabling independent life choices.”
 
 Test and Learn directly supports this aim by building staff capability and confidence to deliver the Digital and Information offer in practice.
-
 
 <!-- PAGE: 14 -->
 
@@ -258,7 +245,6 @@ Test and Learn is:
 
 - **Permission-giving:** encouraging calculated risk-taking and learning from outcomes that don’t go as expected.
 
-
 <!-- PAGE: 15 -->
 
 # Why Test and Learn works within public libraries
@@ -275,7 +261,6 @@ Staff readiness for this approach was evident at the outset of our project:
 
 Test and Learn harnesses this appetite for practical learning by providing a structured, low-risk framework for trying new things in service delivery.
 
-
 <!-- PAGE: 16 -->
 
 # What our baseline survey told us
@@ -289,7 +274,6 @@ At the start of the project, we surveyed the 25 library staff involved to unders
 - Gaps in understanding of AI were notable, with many expressing concern about misinformation, deepfakes, and user safety.
 
 - Staff valued peer collaboration highly, seeing it as more beneficial than isolated training.
-
 
 <!-- PAGE: 17 -->
 
@@ -305,24 +289,22 @@ The project delivered two structured testing cycles (“Sprints”) across the f
 
 This framework provided the balance of structure, support, and autonomy that staff needed to experiment with confidence.
 
-
 <!-- PAGE: 18 -->
 
-> “My mindset of being a “trusted voice” has been embedded. I do feel it is my place to be a guide for people who have questions.”  
+> “My mindset of being a “trusted voice” has been embedded. I do feel it is my place to be a guide for people who have questions.”
 > — Middle Manager.
 
 They understood that they were not required to be an expert but that their existing skills in active listening and guiding to useful resources is relevant here:
 
-> “I feel able to say that I am not an expert, but that I am happy to learn together. I feel this puts the learner at ease, knowing I won’t be using jargon or speaking down to them.”  
+> “I feel able to say that I am not an expert, but that I am happy to learn together. I feel this puts the learner at ease, knowing I won’t be using jargon or speaking down to them.”
 > — Frontline staff.
 
 Middle Manager There was an evident increase in how library staff can use AI more broadly in their work:
 
-> “I’ve used AI more at work (it’s particularly useful for social media - helps with creativity). I’ve just generally felt more confident with my own digital literacy; able to critique information and it’s just generally sparked an interest!”  
+> “I’ve used AI more at work (it’s particularly useful for social media - helps with creativity). I’ve just generally felt more confident with my own digital literacy; able to critique information and it’s just generally sparked an interest!”
 > — Frontline staff.
 
 Staff survey evidence also shows clear growth in staff confidence when supporting digital enquiries, including helping users stay safe online and evaluate information (see Figure 1). Staff who initially felt uncertain about AI grew more confident after engaging with Good Things Foundation resources and expertise, using AI tools alongside peers and reflecting on their relevance in library settings. The results highlight the value of hands-on experimentation, peer-to-peer learning and structured support when introducing new and unfamiliar concepts.
-
 
 <!-- PAGE: 19 -->
 
@@ -335,7 +317,6 @@ Richard felt apprehensive but approached the first co-creation workshop with opt
 > “The AI Gateway was very helpful for me and the public, I [also] learned how to use chatbots and prompts. During the sessions, we explored how users can interact with AI to see what it could do, and asked questions to reflect on what it produced. It made me realise that AI isn’t replacing our skills, it’s a tool we can learn to use critically together.”
 
 Through these sessions, Richard discovered that users were eager to explore AI when provided with a supportive, non-judgmental environment led by friendly library staff.
-
 
 <!-- PAGE: 20 -->
 
@@ -355,10 +336,9 @@ A Test and Learn approach supports workforce development closely tailored to fro
 
 - **Strengthened professional agency:** staff felt empowered as active problem solvers rather than passive recipients of top-down directives.
 
-
 <!-- PAGE: 21 -->
 
-> “I feel braver and more confident about trying something, without the fear of failure. Reframing ‘failure’ as a learning opportunity has made a huge shift in how I cope with trying things out.”  
+> “I feel braver and more confident about trying something, without the fear of failure. Reframing ‘failure’ as a learning opportunity has made a huge shift in how I cope with trying things out.”
 > — Middle Manager.
 
 Through this project, staff were able to:
@@ -370,7 +350,6 @@ Through this project, staff were able to:
 - Connect with peers across roles and authorities, establishing collaborative relationships that extended beyond the project.
 
 - Experience a sense of accomplishment and pride in seeing their ideas deliver positive community impact.
-
 
 <!-- PAGE: 22 -->
 
@@ -386,15 +365,13 @@ Through this project, staff were able to:
 
 | **Data and learning** | Gathered during practice; used to inform decisions; shared across peers to support improvement. | More responsive, effective services + more engaged workforce. |
 
-
 Staff comfort with innovation and experimentation grew significantly across all measures between the baseline and end-of-project surveys.
-
 
 <!-- PAGE: 23 -->
 
 # Benefits for library leaders and organisations
 
-> “It is a very different way of learning… it’s flexible and creative and great to work with other people and change your views throughout the process.”  
+> “It is a very different way of learning… it’s flexible and creative and great to work with other people and change your views throughout the process.”
 > — Frontline staff.
 
 For library leaders, Test and Learn provides a practical approach to workforce development that supports organisational resilience and improvement. It enables services to:
@@ -408,7 +385,6 @@ For library leaders, Test and Learn provides a practical approach to workforce d
 - Align workforce development with strategic priorities, ensuring that training directly addresses local needs and national frameworks.
 
 - Build evidence-based decision-making habits into frontline teams.
-
 
 <!-- PAGE: 24 -->
 
@@ -426,7 +402,6 @@ Test and Learn followed a clear cycle that was applied consistently across both 
 
 5. **Refine & Repeat:** Adjustments were made before running a second test cycle or embedding the activity into core provision.
 
-
 <!-- PAGE: 25 -->
 
 ![Graphic](assets/page-25-img-1.png)
@@ -436,7 +411,6 @@ Test and Learn followed a clear cycle that was applied consistently across both 
 In the first sprint, the team approached existing groups to introduce AI tools. Building on what they learned, the second sprint focused on creating AI Discovery Kits – portable boxes containing a Chromebook, a printed introduction to AI, and a mouse for fine motor control. After receiving feedback from a participant with a hearing aid, the team also purchased a portable induction loop to increase accessibility.
 
 The team promoted the offer on Eventbrite and were delighted when sessions booked up rapidly. Feedback was overwhelmingly positive, with users praising the welcoming atmosphere and clear explanations provided by library staff.
-
 
 <!-- PAGE: 26 -->
 
@@ -449,7 +423,6 @@ Charlotte joined the project feeling concerned about collecting data within a sh
 > “I undertook training using Learn My Way and the AI Gateway. [This] helped my understanding of AI and honed my digital media literacy skills. [In] the second sprint, I collaborated with Inspire Learning staff on lesson planning, such as learning how to adapt my teaching style to engage users. Resources shared by project partners provided me with a strong foundation to develop my skills sessions.”
 
 > “Due to the valuable training I received during this project, I can now deliver digital skills sessions confidently and hope to continue this practise.”
-
 
 <!-- PAGE: 27 -->
 
@@ -464,7 +437,6 @@ The project provided valuable insights into what supports staff learning:
 - **Peer support was crucial:** having colleagues to bounce ideas off and commiserate with reduced anxiety and sustained momentum.
 
 - **Permission to make mistakes was liberating:** when leadership explicitly stated that failure was acceptable, staff willingness to innovate surged.
-
 
 <!-- PAGE: 28 -->
 
@@ -482,7 +454,6 @@ Several aspects of how we applied Test and Learn worked well:
 
 - **Working at pace:** short, focused sprint cycles maintained momentum despite competing operational demands.
 
-
 <!-- PAGE: 29 -->
 
 ## Challenges
@@ -497,9 +468,8 @@ The project also highlighted several challenges:
 
 - **Hardware and software hurdles:** IT security restrictions, network firewalls, and equipment availability occasionally delayed testing.
 
-> “The timescale has been a limiting factor (though also motivating in some ways)… It has also been a limiting factor because we needed more lead-in time to promote sessions to the public.”  
+> “The timescale has been a limiting factor (though also motivating in some ways)… It has also been a limiting factor because we needed more lead-in time to promote sessions to the public.”
 > — Frontline staff.
-
 
 <!-- PAGE: 30 -->
 
@@ -517,7 +487,6 @@ Key principles for implementation:
 
 4. **Connect across levels:** pair frontline assistants with development officers or managers to blend frontline experience with strategic perspective.
 
-
 <!-- PAGE: 31 -->
 
 5. **Use available expertise and evidence:** where possible, draw on existing research, guidance and subject-matter expertise to inform your ideas. This might include toolkits from previous projects, published research, a Libraries Connected webinar, local authority knowledge, or insights from partners who work with your target user group.
@@ -527,7 +496,6 @@ Key principles for implementation:
 7. **Collect lightweight data:** focus on qualitative observations and simple feedback questions that are easy for staff to collect and analyse.
 
 8. **Share learning widely:** celebrate insights and share failures openly so the whole organisation learns from each test.
-
 
 <!-- PAGE: 32 -->
 
@@ -543,7 +511,6 @@ Staff identified several areas where Test and Learn could add value across the l
 
 - **Refining operational workflows:** testing minor adjustments to enquiries, stock displays, or layout to improve user experience.
 
-
 <!-- PAGE: 33 -->
 
 ## Staff story: Louise
@@ -555,7 +522,6 @@ At the beginning the project, Louise felt quite nervous about AI and unsure how 
 > “I completed learning on the AI Gateway and Learn My Way, I also practised with [other] AI tools. I completed the ‘Living with AI’ course from Scottish AI alliance and participated in the partner workshops. Gaining this knowledge gave me confidence in having conversations with users about what AI is, how it works, and how to use it safely.”
 
 Louise’s experience demonstrated that engaging with workforce learning directly empowers staff to overcome personal hesitation and guide users with empathy and insight.
-
 
 <!-- PAGE: 34 -->
 
@@ -578,7 +544,6 @@ Louise’s experience demonstrated that engaging with workforce learning directl
 *What does the team want to understand or investigate?*
 
 *(Record baseline observations and exploratory questions here.)*
-
 
 <!-- PAGE: 35 -->
 
@@ -605,7 +570,6 @@ A clear, manageable question to guide your first cycle:
 *What insights will you gather, how will you gather them and how often?*
 
 *(Record metrics, feedback mechanisms, and observation prompts here.)*
-
 
 <!-- PAGE: 36 -->
 
@@ -639,7 +603,6 @@ A clear, manageable question to guide your first cycle:
 
 *(Record post-test reflections and findings here.)*
 
-
 <!-- PAGE: 37 -->
 
 ### Refinements
@@ -660,7 +623,6 @@ A clear, manageable question to guide your first cycle:
 
 *(Record final decisions on adoption, adaptation, or retirement here.)*
 
-
 <!-- PAGE: 38 -->
 
 ![Good Things Foundation logo](assets/page-38-img-1.png)
@@ -676,7 +638,6 @@ A clear, manageable question to guide your first cycle:
 **Good Things Foundation** is the UK’s leading digital inclusion charity. It helps fix the digital divide through its National Digital Inclusion Network, made up of over 8,000 community partners. Good Things provides high quality digital inclusion resources, alongside research and evidence to understand digital exclusion and inform its strategy, policy and advocacy work.
 
 **WSA Community** is a community development organisation that delivers research, learning and evaluation projects. It is committed to equity, diversity and inclusion and works alongside communities to build capacity, co-create learning, evaluate projects and deliver training.
-
 
 <!-- PAGE: 39 -->
 
@@ -697,7 +658,6 @@ Our partner library services serve a combined population of 1.2 million people, 
 - **Inspire: Culture, Learning & Libraries:** Contracted by Nottinghamshire County Council to operate 57 public library buildings and three mobile libraries. Inspire is a National Portfolio Organisation for Arts Council England, delivering cultural activities through public libraries. It also offers alternative education provision for 16–19 year olds through Inspire College and Adult Learning in the form of accredited and leisure courses.
 
 - **Nottingham City Libraries:** Runs 14 libraries within Nottingham City, serving a population that is both ethnically and socio-economically diverse. These include a mix of stand-alone libraries, libraries co-located within Joint Service Centres (which also house NHS and council services), and a library within HMP Nottingham.
-
 
 <!-- PAGE: 40 -->
 
@@ -737,11 +697,9 @@ Scott, R. (2026). *Test and Learn: A practical approach to workforce development
 
 - Zenou, T., & Ivanov, H. (2025). *Breaking the echo chamber: Enhancing disinformation resilience in the UK*. Henry Jackson Society. [henryjacksonsociety.org](https://www.henryjacksonsociety.org).
 
-
 <!-- PAGE: 41 -->
 
 ![Graphic illustration: decorative divider](assets/page-41-img-1.png)
-
 
 <!-- PAGE: 42 -->
 
@@ -755,10 +713,10 @@ While senior library leaders sit on our board and committees, we work with libra
 
 ---
 
-Libraries Connected, Maggie O’Neill Business and Training Centre, 433 Liverpool Road, Huyton, Liverpool, L36 8HT.  
+Libraries Connected, Maggie O’Neill Business and Training Centre, 433 Liverpool Road, Huyton, Liverpool, L36 8HT.
 
-Email: [info@librariesconnected.org.uk](mailto:info@librariesconnected.org.uk).  
+Email: [info@librariesconnected.org.uk](mailto:info@librariesconnected.org.uk).
 
-Website: [www.librariesconnected.org.uk](https://www.librariesconnected.org.uk).  
+Website: [www.librariesconnected.org.uk](https://www.librariesconnected.org.uk).
 
 Company Registration Number: 07559747 | Registered Charity Number: 1176482.

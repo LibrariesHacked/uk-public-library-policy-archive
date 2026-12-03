@@ -120,7 +120,7 @@ This raises an important question for library services. Do they prioritise a deg
 
 We hope this report and toolkit helps library services see the case for staying closer to tested blueprints, just as manufacturers do when producing everyday painkillers.
 
-> **Can't wait, just want to play with the toolkit?**  
+> **Can't wait, just want to play with the toolkit?**
 > If you already know about this project and just want to try calculating your own values, then all you need to do is join Libraries Connected’s Social Value Impact Programme community of practice – which is where the toolkit is hosted. The community of practice is open to anyone working in public libraries. Just get in touch with `chad.bentley@librariesconnected.org.uk` who will sign you up.
 
 <!-- PAGE: 6 -->
@@ -160,7 +160,7 @@ The method looks at impacts of attendance on an individual’s quality of life u
 
 #### Definition: QALY
 
-> **Quality Adjusted Life Year (QALY):** A measure of the state of health of a person or group in which the benefits, in terms of length of life, are adjusted to reflect the quality of life. One quality-adjusted life year (QALY) is equal to 1 year of life in perfect health.  
+> **Quality Adjusted Life Year (QALY):** A measure of the state of health of a person or group in which the benefits, in terms of length of life, are adjusted to reflect the quality of life. One quality-adjusted life year (QALY) is equal to 1 year of life in perfect health.
 > QALYs are calculated by estimating the years of life remaining for a patient following a particular treatment or intervention and weighting each year with a quality-of-life score (on a 0 to 1 scale). It is often measured in terms of the person’s ability to carry out the activities of daily life, and freedom from pain and mental disturbance.
 
 #### The data collection method
@@ -514,8 +514,8 @@ What difference might that make to the sector’s ability to demonstrate its val
 
 The monetary values relied upon for this research were all calculated at specific points in time between 2020 and 2024 (some based on values developed in earlier research). To keep this research usable, credible, and future-proofed, the values will need to be updated with new figures to ensure they reflect present-day values and continue to be robust. This may be an area where economic specialists in DCMS and Arts Council England can work with Libraries Connected in a practical way to ensure the validity of this approach and the tools we have produced.
 
-> **So now – get hold of the toolkit and try this for yourself**  
-> We hope your next step is to try calculating your own values. You might find it easiest to start with volunteering, or maybe arts and crafts. The simple first step is to join Libraries Connected’s Social Value community of practice – which is where the toolkit and all the instructions are hosted.  
+> **So now – get hold of the toolkit and try this for yourself**
+> We hope your next step is to try calculating your own values. You might find it easiest to start with volunteering, or maybe arts and crafts. The simple first step is to join Libraries Connected’s Social Value community of practice – which is where the toolkit and all the instructions are hosted.
 > The community of practice is open to anyone working in public libraries. Just get in touch with `chad.bentley@librariesconnected.org.uk` who will sign you up.
 
 <!-- PAGE: 28 -->

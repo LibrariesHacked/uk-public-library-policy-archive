@@ -240,7 +240,6 @@ Certainly, when I put the idea to frontline staff throughout the course of this 
 
 ACE has done some initial work on the possibility of a new advertising campaign.  Meanwhile, the British Library has already invested a lot of time in the <!-- PAGE: 14 --> branding of the national digital platform, LibraryOn.  Under the 1964 Act, government has a duty to promote the improvement of the library service.  It should now look at ways of bringing this work together to see how we might pursue a national branding campaign, something that would not only raise awareness of our libraries but also demonstrate how much we value them.
 
-
 ## 3. The closer involvement of the British Library
 
 ### Background
@@ -440,7 +439,6 @@ There are around 1,600 volunteers in CMLs but as Chris Neath, Manager of the Com
 > The Community Managed Libraries (CMLs) I visited were clearly well-used and much-loved cornerstones of the community.  In the Deepings, Lincolnshire, they had thought the library would be most popular with children or those of retirement age.  In fact, it is working people in their forties who use it the most.  In Castle Cary, Somerset, which has an older demographic, The Reading Agency’s Reading Well scheme is linked to the local carers’ group.  Just as with other libraries, CMLs are constantly innovating and adapting to meet the needs of their users.  Meanwhile, the Community Managed Libraries Network is an excellent source of information, guidance and support.  However, as they become more established in terms of their infrastructure, I agree with others who worry that CMLs could be used as a back door to closure with initial funding from councils to support them tapering off over time.
 
 When suggesting ways to strengthen the volunteer network more generally, it’s important to remember that recruiting and managing volunteers still requires expertise and resources.  As part of its broader interests in volunteering, DCMS may <!-- PAGE: 25 --> want to consider encouraging the sector to establish a volunteer management and development plan to share best practice.  I am grateful to Dr Biddy Casselden, Assistant Professor at Northumbria University, for sending in her research in this area which contains many valuable insights.
-
 
 ## 6. The creation of a Libraries Minister and a more joined-up approach within government
 
@@ -668,7 +666,6 @@ Of those who had removed fines, 40% had seen an increase in adults using the lib
 
 Others said it was difficult to measure impact due to the service restrictions brought about by Covid-19.  The sector may wish to consider doing further research.  Libraries are rightly considered to be safe, non-judgmental, spaces but <!-- PAGE: 38 --> barriers do still exist and fines seem to be one of the major disincentives to engaging with the library.
 
-
 ### Workforce The real value of libraries lies in the people who work in them.  A lot of people thought their skills and their knowledge of their communities had been better understood during the pandemic.  Staff were able to help other frontline services while within libraries, they were quick to adapt, nimbly moving Rhyme Times and other services online.  Many felt empowered by the chance to try out new ideas and there was a concern that with the return of red tape, valuable lessons might be lost.  People were keen to retain some of the flexibility that Covid allowed and to keep looking at how libraries might do things differently. A very real worry was voiced on a number of occasions about the Heads of Service role.  Many said that the position was disappearing and being replaced with people either too high up, or too low down, the council structure.  As a result, people were anxious that libraries were not being given enough of a voice across their local authority and, where the role has moved higher, there was concern about the very large gap that has opened up between heads of service and frontline staff.
 
 We heard about other services which have stripped back their development teams leading to a genuine anxiety about what would happen to the service in the future without that strategic leadership and thinking. <!-- PAGE: 39 --> asked as to whether libraries need to get better at engaging with their local politicians.
@@ -676,7 +673,6 @@ We heard about other services which have stripped back their development teams l
 > “I completely acknowledge the difficult financial environment in which local authorities have to operate, and that all council services are experiencing workforce shortages. I understand that choices have to be made.  However, I think it is worth pointing out that where local authorities have taken a wider view and found a way to invest in the library service, it has reaped significant rewards.
 
 > “The importance of strong political leadership was cited as one of the driving factors as to whether a local authority decides to invest in its library service.  Questions were We had 11,000 calls over the first lockdown. We knew where people were, who needed help.” Bruce Leeke, Suffolk Libraries I joined 40 years ago at 19 on maternity leave and never left. I do love people and even in a small way we do make a difference. We might be the only people they talk to all day and there is a lot of self-isolation. It’s not just in older people but younger people too.” Librarian, York Library
-
 
 ### Book Supply
 
@@ -990,30 +986,30 @@ Staff at Norfolk library service, Camden library service, Hampshire library serv
 
 ## Footnotes
 
-[^1]: https://historicengland.org.uk/images-books/publications/iha-english-public-library-1850-1939/heag135-the-english-public-library-1850-1939-iha/
-[^2]: https://www.gov.uk/government/publications/independent-library-report-for-england
-[^3]: https://www.gov.uk/government/publications/libraries-deliver-ambition-for-public-libraries-in-england-2016-to-2021/libraries-deliver-ambition-for-public-libraries-in-england-2016-to-2021
-[^4]: https://dera.ioe.ac.uk/id/eprint/4709/21/Framework_for_the_Future1_Redacted.pdf
-[^5]: https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/388989/Independent_Library_Report-_18_December.pdf
-[^6]: https://www.legislation.gov.uk/ukpga/1964/75
-[^7]: https://www.librariesconnected.org.uk/sites/default/files/Scoping%20Study%20Towards%20A%20Blueprint.pdf
+[^1]: <https://historicengland.org.uk/images-books/publications/iha-english-public-library-1850-1939/heag135-the-english-public-library-1850-1939-iha/>
+[^2]: <https://www.gov.uk/government/publications/independent-library-report-for-england>
+[^3]: <https://www.gov.uk/government/publications/libraries-deliver-ambition-for-public-libraries-in-england-2016-to-2021/libraries-deliver-ambition-for-public-libraries-in-england-2016-to-2021>
+[^4]: <https://dera.ioe.ac.uk/id/eprint/4709/21/Framework_for_the_Future1_Redacted.pdf>
+[^5]: <https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/388989/Independent_Library_Report-_18_December.pdf>
+[^6]: <https://www.legislation.gov.uk/ukpga/1964/75>
+[^7]: <https://www.librariesconnected.org.uk/sites/default/files/Scoping%20Study%20Towards%20A%20Blueprint.pdf>
 [^8]: Ray Oldenburg, The Great Good Place, 1989
-[^9]: https://www.gov.uk/government/organisations/evaluation-task-force
+[^9]: <https://www.gov.uk/government/organisations/evaluation-task-force>
 [^10]: Supporting libraries | Arts Council England
-[^11]: https://www.gov.uk/government/statistics/taking-part-201920-libraries/libraries-taking-part-survey-201920
-[^12]: https://www.gov.uk/guidance/participation-survey
+[^11]: <https://www.gov.uk/government/statistics/taking-part-201920-libraries/libraries-taking-part-survey-201920>
+[^12]: <https://www.gov.uk/guidance/participation-survey>
 [^13]: Supporting libraries | Arts Council England
-[^14]: https://www.artscouncil.org.uk/lets-create/strategy-2020-2030
-[^15]: https://www.bl.uk/business-and-ip-centre/national-network
+[^14]: <https://www.artscouncil.org.uk/lets-create/strategy-2020-2030>
+[^15]: <https://www.bl.uk/business-and-ip-centre/national-network>
 [^16]: Supporting libraries | Arts Council England
 [^17]: The terms digital inclusion and digital exclusion are often used interchangeably. For clarity, digital inclusion is about ensuring the benefits of the internet and digital technologies are available to all. Digital exclusion refers to the lack of access, skills and therefore confidence which precludes many from accessing the internet or digital devices.
-[^18]: https://www.lloydsbank.com/banking-with-us/whats-happening/consumer-digital-index.html
-[^19]: https://www.gov.uk/government/publications/uks-digital-strategy/uk-digital-strategy
-[^20]: https://committees.parliament.uk/publications/40662/documents/198365/default/
-[^21]: https://www.goodthingsfoundation.org/insights/digital-inclusion-in-libraries-in-england/
-[^22]: https://committees.parliament.uk/writtenevidence/119033/html/
-[^23]: https://www.gov.uk/government/statistics/taking-part-201920-libraries/libraries-taking-part-survey-201920
-[^24]: https://www.gov.uk/guidance/participation-survey
-[^25]: https://alt.org.uk/our-beneficiaries/
-[^26]: https://www.librariesconnected.org.uk/news/library-fine-survey-results-and-summary-report-revealed
+[^18]: <https://www.lloydsbank.com/banking-with-us/whats-happening/consumer-digital-index.html>
+[^19]: <https://www.gov.uk/government/publications/uks-digital-strategy/uk-digital-strategy>
+[^20]: <https://committees.parliament.uk/publications/40662/documents/198365/default/>
+[^21]: <https://www.goodthingsfoundation.org/insights/digital-inclusion-in-libraries-in-england/>
+[^22]: <https://committees.parliament.uk/writtenevidence/119033/html/>
+[^23]: <https://www.gov.uk/government/statistics/taking-part-201920-libraries/libraries-taking-part-survey-201920>
+[^24]: <https://www.gov.uk/guidance/participation-survey>
+[^25]: <https://alt.org.uk/our-beneficiaries/>
+[^26]: <https://www.librariesconnected.org.uk/news/library-fine-survey-results-and-summary-report-revealed>
 

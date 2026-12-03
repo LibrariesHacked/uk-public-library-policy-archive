@@ -29,8 +29,8 @@ review_level: "reviewed"
 
 # Evaluation of the Libraries: Opportunities for Everyone Innovation Fund
 
-**Final Evaluation Report on the £4 Million Fund Supporting Public Library Projects Across England**  
-*Department for Culture, Media and Sport*  
+**Final Evaluation Report on the £4 Million Fund Supporting Public Library Projects Across England**
+*Department for Culture, Media and Sport*
 *2018-11-08*
 
 ---
@@ -747,7 +747,7 @@ Project leads in Hampshire reported early evidence and stories from participants
 
 Some projects such as East Sussex, Manchester, Telford & Wrekin and Lincolnshire targeted jobseekers. While evidence of people getting jobs at this stage is very limited, libraries attempted to capture outcomes within this space by asking participants to report on the perceived impact on their skills and prospects.
 
-In Manchester, for instance, several participants reported a desire to pursue their own business ideas. In Lincolnshire libraries, over the course of the project the number of participants who thought that improving their employment possibilities was an important reason for taking part in the project increased from 30% to 50%. 
+In Manchester, for instance, several participants reported a desire to pursue their own business ideas. In Lincolnshire libraries, over the course of the project the number of participants who thought that improving their employment possibilities was an important reason for taking part in the project increased from 30% to 50%.
 Lincolnshire Libraries provided a couple of anecdotal examples of early impact. Project leads reported anecdotal evidence of one participant finding a work experience placement with one of the library tutors and another participant finding work as a result of the portfolio that she built during the project.
 
 “Even if we don’t manage to get the unemployed parents into work, I hope that the cycle can be broken because the young people now have the knowledge.” Project Lead
@@ -1150,7 +1150,7 @@ SW Region of Readers and Plymouth targeted families experiencing disadvantage. T
 
 Bradford Libraries, SW Region of Readers, Cultural Community Solutions and Norfolk reported that participation had increased participants’ social confidence and social inclusion. Projects provided quantitative and qualitative evidence which indicated that participation in activities had helped increase people’s confidence in meeting new people, and also helped them meet new people and make new friends.
 
-“I have a reason to leave the house.” 
+“I have a reason to leave the house.”
 “It has been the best thing I have done for my mental health and confidence”
 Project participants, SW Region of Readers
 
@@ -1226,7 +1226,7 @@ Cultural Community Solutions also made 134 Books Beyond Words sets available to 
 
 “One young man from the college now takes that book into college every day. I was also stopped when I went to the Strategic Disability Partnership by a young woman who was attending with her group, and she thanked me for the book, because her mother was reading it to her.” Project Lead
 
-“I have started to read again.” 
+“I have started to read again.”
 “I enjoy sharing views with other people….it encourages me to widen my scope of reading”
 Project participants, Bournemouth
 
@@ -2267,41 +2267,41 @@ Table 4: list of funded projects
 
 | Applicant name | Award | Cultural and creative enrichment | Increased reading and literacy | Improved digital access and literacy | Helping everyone achieve their potential | Healthier and happier lives | Greater prosperity | Stronger more resilient communities |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| North |  |  |  |  |  |  |  |  |
-| Barnsley | £52,910 |  |  | x |  |  | x |  |
-| Bradford | £74,692 |  | x |  |  |  |  |  |
-| Hull | £243,783 |  |  | x |  |  |  |  |
-| Liverpool City | £75,500 |  |  | x | x |  |  |  |
-| Manchester City | £249,985 |  |  |  |  |  | x |  |
-| Middlesbrough | £91,410 |  |  |  |  |  |  | x |
-| Sefton | £99,000 |  |  |  |  |  |  | x |
-| Stockton | £97,100 |  |  | x |  |  |  |  |
-| Tameside | £60,660 | x | x |  |  |  |  |  |
-| London |  |  |  |  |  |  |  |  |
-| Cultural Community Solutions Ltd | £92,206 | x | x |  |  |  |  |  |
-| Greenwich | £125,121 |  | x |  |  |  |  |  |
-| Lewisham | £60,000 | x | x | x |  |  |  | x |
-| Merton | £142,611 | x | x |  |  |  |  |  |
-| Redbridge | £208,989 |  |  | x |  |  |  |  |
-| Midlands |  |  |  |  |  |  |  |  |
-| Lincolnshire | £231,080 |  |  | x |  |  |  |  |
-| Nottingham City | £226,235 |  |  | x | x |  |  |  |
-| Sandwell | £85,840 |  |  | x |  |  |  |  |
-| Staffordshire | £52,300 |  |  |  |  | x |  |  |
-| Telford and Wrekin | £50,000 |  | x |  | x |  |  |  |
-| Warwickshire | £79,500 |  |  | x |  |  |  |  |
-| South East |  |  |  |  |  |  |  |  |
-| East Sussex | £128,053 |  |  |  |  | x |  |  |
-| Essex | £145,586 |  |  |  |  | x |  |  |
-| Kent | £104,119 |  |  | x |  |  |  |  |
-| Luton | £151,855 |  |  |  |  |  |  | x |
-| Norfolk | £98,020 |  | x |  |  |  |  |  |
-| West Sussex | £178,830 |  |  | x |  |  |  |  |
-| South West |  |  |  |  |  |  |  |  |
-| Bournemouth / Poole, Wiltshire, Dorset, South Gloucestershire, Bristol | £136,846 | x | x | x |  |  |  |  |
-| Devon | £245,330 |  |  | x |  |  |  |  |
-| Hampshire | £238,324 |  |  | x |  |  |  |  |
-| Plymouth | £56,026 |  | x |  |  | x |  |  |
+| North | — | — | — | — | — | — | — | — |
+| Barnsley | £52,910 | — | — | x | — | — | x | — |
+| Bradford | £74,692 | — | x | — | — | — | — | — |
+| Hull | £243,783 | — | — | x | — | — | — | — |
+| Liverpool City | £75,500 | — | — | x | x | — | — | — |
+| Manchester City | £249,985 | — | — | — | — | — | x | — |
+| Middlesbrough | £91,410 | — | — | — | — | — | — | x |
+| Sefton | £99,000 | — | — | — | — | — | — | x |
+| Stockton | £97,100 | — | — | x | — | — | — | — |
+| Tameside | £60,660 | x | x | — | — | — | — | — |
+| London | — | — | — | — | — | — | — | — |
+| Cultural Community Solutions Ltd | £92,206 | x | x | — | — | — | — | — |
+| Greenwich | £125,121 | — | x | — | — | — | — | — |
+| Lewisham | £60,000 | x | x | x | — | — | — | x |
+| Merton | £142,611 | x | x | — | — | — | — | — |
+| Redbridge | £208,989 | — | — | x | — | — | — | — |
+| Midlands | — | — | — | — | — | — | — | — |
+| Lincolnshire | £231,080 | — | — | x | — | — | — | — |
+| Nottingham City | £226,235 | — | — | x | x | — | — | — |
+| Sandwell | £85,840 | — | — | x | — | — | — | — |
+| Staffordshire | £52,300 | — | — | — | — | x | — | — |
+| Telford and Wrekin | £50,000 | — | x | — | x | — | — | — |
+| Warwickshire | £79,500 | — | — | x | — | — | — | — |
+| South East | — | — | — | — | — | — | — | — |
+| East Sussex | £128,053 | — | — | — | — | x | — | — |
+| Essex | £145,586 | — | — | — | — | x | — | — |
+| Kent | £104,119 | — | — | x | — | — | — | — |
+| Luton | £151,855 | — | — | — | — | — | — | x |
+| Norfolk | £98,020 | — | x | — | — | — | — | — |
+| West Sussex | £178,830 | — | — | x | — | — | — | — |
+| South West | — | — | — | — | — | — | — | — |
+| Bournemouth / Poole, Wiltshire, Dorset, South Gloucestershire, Bristol | £136,846 | x | x | x | — | — | — | — |
+| Devon | £245,330 | — | — | x | — | — | — | — |
+| Hampshire | £238,324 | — | — | x | — | — | — | — |
+| Plymouth | £56,026 | — | x | — | — | x | — | — |
 
 ## 10. Annex B: Methodology
 

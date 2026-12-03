@@ -348,7 +348,7 @@ Library authorities should recognise the need to work on a variety of geographic
 
 > **GATESHEAD CENTRAL LIBRARY: DELIVERING LIBRARY SERVICES ON A REGIONAL BASIS: THENORTHEAST.COM**
 >
-> Twelve local authorities are in partnership to provide the North of England’s official web site. Administered by Gateshead Central Library, this is a gateway to over 280 public library service points in the region; and has over 1,500 links to local web sites, from the arts to business, sport to travel and tourism. This project is supported by LIBERATOR, the European Commission’s DGXIII Telematics for Libraries Programme. The web site can be accessed at http://thenortheast.com.
+> Twelve local authorities are in partnership to provide the North of England’s official web site. Administered by Gateshead Central Library, this is a gateway to over 280 public library service points in the region; and has over 1,500 links to local web sites, from the arts to business, sport to travel and tourism. This project is supported by LIBERATOR, the European Commission’s DGXIII Telematics for Libraries Programme. The web site can be accessed at <http://thenortheast.com>.
 
 <!-- PAGE: 20 -->
 
@@ -470,7 +470,7 @@ Email: mark.mason@culture.gov.uk.
 
 *Modernising Government*, The Cabinet Office, 1999. Cm 4310
 
-*Our information age: The Government’s vision*, DTI, 1999. See http://www.number-10.gov.uk
+*Our information age: The Government’s vision*, DTI, 1999. See <http://www.number-10.gov.uk>
 
 ### Libraries
 

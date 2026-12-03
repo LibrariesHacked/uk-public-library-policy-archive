@@ -29,8 +29,8 @@ review_level: "converted"
 
 ![Cover](assets/cover.jpg)
 
-**Date:** September 2024  
-**Review Date:** September 2027  
+**Date:** September 2024
+**Review Date:** September 2027
 
 <!-- PAGE: 2 -->
 

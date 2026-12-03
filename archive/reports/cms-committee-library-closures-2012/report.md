@@ -126,13 +126,13 @@ Libraries need to evolve to meet the challenges and opportunities of the 21st ce
 
 **5.** After receiving numerous letters and emails from campaigners, we decided to launch an inquiry into library closures and, on 23 November 2011, asked for written evidence on the following terms of reference:
 
-• what constitutes a comprehensive and efficient library service for the 21st century
+- what constitutes a comprehensive and efficient library service for the 21st century
 
-• the extent to which planned library closures are compatible with the requirements of the Public Libraries and Museums Act 1964 and the Charteris Report[^5]
+- the extent to which planned library closures are compatible with the requirements of the Public Libraries and Museums Act 1964 and the Charteris Report[^5]
 
-• the impact library closures have on local communities
+- the impact library closures have on local communities
 
-• the effectiveness of the Secretary of State’s powers of intervention under the Public Libraries and Museums Act 1964.
+- the effectiveness of the Secretary of State’s powers of intervention under the Public Libraries and Museums Act 1964.
 
 **6.** We took oral evidence from three organisations representing those campaigning for maintenance of the library service (The Reading Agency, Voices for the Library and The Library Campaign); the Chartered Institute of Library and Information Professionals; three representatives of local authorities, one of whom also represented the Local Government Association; the Arts Council; Sue Charteris, who in 2009 carried out the most recent inquiry into a local authority’s library service; and Ed Vaizey MP, Parliamentary Under- Secretary of State for Culture, Communications and the Creative Industries at the Department for Culture, Media and Sport. As well as being familiar with library provision in our own constituencies, we visited two libraries in London, in Pimlico and at Canary Wharf, to see two different approaches to providing new and imaginative library services in a time of financial stringency. We also received 136 written submissions to this inquiry. We would like to record our thanks to all who submitted evidence to us and who welcomed us during our visits.
 
@@ -201,13 +201,13 @@ Libraries need to evolve to meet the challenges and opportunities of the 21st ce
 
 **26.** The most widely reported proposed library closures recently are as follows:
 
-• Brent Council made a decision in April 2011 to close six libraries, half of the libraries in the borough. This sparked a series of campaigns under the umbrella group Brent SOS Libraries, which sought a judicial review of the council’s decision. The High Court ruled on 13 October 2011 that Brent Council’s decision had been lawful. On the same afternoon as the court ruling, all six libraries were closed and boarded up. The campaigners appealed the decision, but the appeal was rejected in December 2011.
+- Brent Council made a decision in April 2011 to close six libraries, half of the libraries in the borough. This sparked a series of campaigns under the umbrella group Brent SOS Libraries, which sought a judicial review of the council’s decision. The High Court ruled on 13 October 2011 that Brent Council’s decision had been lawful. On the same afternoon as the court ruling, all six libraries were closed and boarded up. The campaigners appealed the decision, but the appeal was rejected in December 2011.
 
-• Gloucestershire and Somerset County Councils initially planned to close (in Gloucestershire) 10 out of 38 and (in Somerset) 11 out of 34 libraries in 2010. Friends of Gloucestershire Libraries campaign group took joint legal action with Somerset campaigners against their respective councils’ decisions in November 2011. The High Court found that neither council had carried out a sufficiently comprehensive and detailed analysis of local needs—especially those of disadvantaged groups—for library services and it overturned both councils’ decisions to close the libraries. Both councils are now exploring alternative approaches.[^36]
+- Gloucestershire and Somerset County Councils initially planned to close (in Gloucestershire) 10 out of 38 and (in Somerset) 11 out of 34 libraries in 2010. Friends of Gloucestershire Libraries campaign group took joint legal action with Somerset campaigners against their respective councils’ decisions in November 2011. The High Court found that neither council had carried out a sufficiently comprehensive and detailed analysis of local needs—especially those of disadvantaged groups—for library services and it overturned both councils’ decisions to close the libraries. Both councils are now exploring alternative approaches.[^36]
 
-• Initial media reports in 2010 suggested that Isle of Wight Council proposed to close nine out of its 11 libraries. However, the council conducted a public consultation and evidence-gathering exercise and eventually proposed the closure of five libraries. Campaigners sought a judicial review, but the request was rejected. The council has now closed the five libraries and is establishing community libraries in place of the five closed sites.
+- Initial media reports in 2010 suggested that Isle of Wight Council proposed to close nine out of its 11 libraries. However, the council conducted a public consultation and evidence-gathering exercise and eventually proposed the closure of five libraries. Campaigners sought a judicial review, but the request was rejected. The council has now closed the five libraries and is establishing community libraries in place of the five closed sites.
 
-• In January 2011 Dorset County Council proposed the closure of 20 of its 34 libraries. In June 2011, after protests and petitions from campaigners, it revised its proposal in favour of a compromise of nine closures.
+- In January 2011 Dorset County Council proposed the closure of 20 of its 34 libraries. In June 2011, after protests and petitions from campaigners, it revised its proposal in favour of a compromise of nine closures.
 
 #### Opening hours
 
@@ -266,45 +266,45 @@ x. time taken to replenish the lending stock. Standards which were omitted in 20
 
 **40.** She concluded that there was a strong case for reviewing the decision to close 11 libraries and for retaining at least some physical presence at some sites earmarked for closure. The criteria for selecting sites where some physical presence should be maintained were that the library was located in an area of significant deprivation; and/or had inter- dependent links with schools or children’s centres; and where the Council had:
 
-• changed its decision on which libraries to close; and/or
+- changed its decision on which libraries to close; and/or
 
-• identified an area of need but “subsequently chose to ignore this information”; and/or
+- identified an area of need but “subsequently chose to ignore this information”; and/or
 
-• failed to meet its own standards in terms of a reasonable distance to travel.[^61]
+- failed to meet its own standards in terms of a reasonable distance to travel.[^61]
 
 **41.** The Charteris report set out proposals for the sort of analysis local authorities should be doing to assess local need. We reproduce the relevant passages in the textbox below. In her written evidence to us, she highlighted several key principles, drawn from her practical experience of working with local authorities:
 
-• Comprehensiveness did not mean “a library on every corner” or “blanket coverage”—it depended on a needs assessment matched against the resources available for the service;
+- Comprehensiveness did not mean “a library on every corner” or “blanket coverage”—it depended on a needs assessment matched against the resources available for the service;
 
-• The needs assessment would enable the council to show it had acted reasonably in drawing up new plans for its services. This did not mean that it would not still have to make difficult and/or unpopular decisions;
+- The needs assessment would enable the council to show it had acted reasonably in drawing up new plans for its services. This did not mean that it would not still have to make difficult and/or unpopular decisions;
 
-• The analysis should be made in accordance with the Equality Act 2010, particularly the requirement for a thorough equalities impact analysis of any proposed changes to that model of delivery and evidence that the authority had sought to mitigate any adverse impact identified on protected groups;
+- The analysis should be made in accordance with the Equality Act 2010, particularly the requirement for a thorough equalities impact analysis of any proposed changes to that model of delivery and evidence that the authority had sought to mitigate any adverse impact identified on protected groups;
 
-• The assessment of local need should cover the existing service configuration and any proposed changes. It was highly unlikely that the existing pattern of delivery fully met local needs and the analysis was therefore helpful in drawing up potentially different <!-- PAGE: 22 --> Charteris Report paras 6.26 – 6.28 While the analysis of local needs may involve a shifting set of circumstances and a developing methodology over time, I would currently reasonably expect an analysis of needs to be based on:
+- The assessment of local need should cover the existing service configuration and any proposed changes. It was highly unlikely that the existing pattern of delivery fully met local needs and the analysis was therefore helpful in drawing up potentially different <!-- PAGE: 22 --> Charteris Report paras 6.26 – 6.28 While the analysis of local needs may involve a shifting set of circumstances and a developing methodology over time, I would currently reasonably expect an analysis of needs to be based on:
 
-• consideration of the wide range of those needs caught by the definition of all those who live, work and study in the area, and the specific needs of adults and children and young people of all ages;
+- consideration of the wide range of those needs caught by the definition of all those who live, work and study in the area, and the specific needs of adults and children and young people of all ages;
 
-• an assessment of accessibility—drawing on travel data including car usage data, public transport routes and the cost of services;
+- an assessment of accessibility—drawing on travel data including car usage data, public transport routes and the cost of services;
 
-• consideration of the views of existing users, and an attempt to analyse the reasons and motivations of non users and how their use could be encouraged;
+- consideration of the views of existing users, and an attempt to analyse the reasons and motivations of non users and how their use could be encouraged;
 
-• an assessment as to whether there is any differential impact (via an equalities impact assessment) on whether any specific communities or groups would suffer any adverse impacts as a result of the changes to the service; and
+- an assessment as to whether there is any differential impact (via an equalities impact assessment) on whether any specific communities or groups would suffer any adverse impacts as a result of the changes to the service; and
 
-• consideration of information from partner organisations and other departments, including reference to learning strategies for children and adults, links with social and adult care, and employment initiatives. I would also expect there to be a consideration of new and or amended ways of operating the service that might be more efficient . Currently, this might reasonably include an assessment of:
+- consideration of information from partner organisations and other departments, including reference to learning strategies for children and adults, links with social and adult care, and employment initiatives. I would also expect there to be a consideration of new and or amended ways of operating the service that might be more efficient . Currently, this might reasonably include an assessment of:
 
-• whether the library buildings are fit for purpose, and/or in the right place to serve the needs of the community;
+- whether the library buildings are fit for purpose, and/or in the right place to serve the needs of the community;
 
-• whether there is scope for more effective use of resources, through for example flexible staffing arrangements, self-issuing, or the Community Asset Transfer model or partial model;
+- whether there is scope for more effective use of resources, through for example flexible staffing arrangements, self-issuing, or the Community Asset Transfer model or partial model;
 
-• whether there is scope to provide the service more efficiently via delivery partnerships within and outside of the authority, for example through Service Level Agreements (SLAs) with other council functions;
+- whether there is scope to provide the service more efficiently via delivery partnerships within and outside of the authority, for example through Service Level Agreements (SLAs) with other council functions;
 
-• whether there is demand for the services in the way that they are currently offered;
+- whether there is demand for the services in the way that they are currently offered;
 
-• whether the buildings are beyond their useful life and what the scope of shared facilities might be;
+- whether the buildings are beyond their useful life and what the scope of shared facilities might be;
 
-• whether a physical presence is necessary, taking into account the particular needs <!-- PAGE: 23 --> of that community, and if it could be replaced by other means such as a mobile service; and
+- whether a physical presence is necessary, taking into account the particular needs <!-- PAGE: 23 --> of that community, and if it could be replaced by other means such as a mobile service; and
 
-• whether steps are needed to encourage use of library provision. While this is not an exhaustive or definitive set of criteria, I would expect a ‘reasonable’ authority to use such evidence, together with an assessment of resources available , to devise a comprehensive vision and development plan for the service, which addresses these considerations within the development plan. It may, having done this, still draw different conclusions than those others might draw, and it might make decisions that are unpopular, but importantly, these decisions would be based on evidence which could be used to demonstrate the comprehensiveness and efficiency of the service provided by reference to demonstrable need and resources.
+- whether steps are needed to encourage use of library provision. While this is not an exhaustive or definitive set of criteria, I would expect a ‘reasonable’ authority to use such evidence, together with an assessment of resources available , to devise a comprehensive vision and development plan for the service, which addresses these considerations within the development plan. It may, having done this, still draw different conclusions than those others might draw, and it might make decisions that are unpopular, but importantly, these decisions would be based on evidence which could be used to demonstrate the comprehensiveness and efficiency of the service provided by reference to demonstrable need and resources.
 
 **42.** We were told that further guidance on how to undertake a needs analysis had been produced recently by the Arts Council which had updated the recommendations from the Future Libraries Programme initiated by its predecessor.[^63] These recommendations include the preparation of Equality Impact Assessments to ensure the rights of protected groups, as required under the Equalities Act 2010.
 
@@ -6689,38 +6689,38 @@ necessary evaluative skills to discern good information from bad. See, for insta
 Generation” research at: www.ucl.ac.uk/infostudies/research/ciber/cuttings/bl.pdf [accessed on 11.1.12].
 2 CILIP’s annual Libraries Change Lives Award provides numerous examples of effective partnership working,
 meeting the needs of disadvantaged groups e.g. Making the Difference: Opportunities for Adults With Learning
-Disabilities, Kent Libraries and Archives, http://tinyurl.com/6lvn3yf [accessed 10.1.12]; Macmillan
+Disabilities, Kent Libraries and Archives, <http://tinyurl.com/6lvn3yf> [accessed 10.1.12]; Macmillan
 Information & Support Service, Manchester Information and Library Service, information and support to people
-affected by cancer http://tinyurl.com/6sppa24 [accessed on 10.1.12]; Across the Board: Autism support for
-families, Leeds Library and Information Service http://tinyurl.com/6t6ly7u [accessed on 10.1.12].
+affected by cancer <http://tinyurl.com/6sppa24> [accessed on 10.1.12]; Across the Board: Autism support for
+families, Leeds Library and Information Service <http://tinyurl.com/6t6ly7u> [accessed on 10.1.12].
 3 See London Borough of Hammersmith & Fulham, the Royal Borough of Kensington & Chelsea and
-Westminster City Council’s triborough libraries agreement http://tinyurl.com/7ejfsgy [accessed on 10.1.12].
-4 See, for example, Enquire http://tinyurl.com/5n2qwr [accessed on 10.1.12] and Summer Reading Challenge
+Westminster City Council’s triborough libraries agreement <http://tinyurl.com/7ejfsgy> [accessed on 10.1.12].
+4 See, for example, Enquire <http://tinyurl.com/5n2qwr> [accessed on 10.1.12] and Summer Reading Challenge
 www.readingagency.org.uk/children/summer-reading-challenge/ [accessed on 10.1.12].
 5 Local Government Association Budget Survey 2011 www.lga.gov.uk/lga/core/page.do?pageId=17710284,
-news release: http://tinyurl.com/86tsr4u [accessed on 10.1.12].
+news release: <http://tinyurl.com/86tsr4u> [accessed on 10.1.12].
 6 R (on the application of Bailey and others) v London Borough of Brent Council [2011] EWCA Civ 1586
-http://tinyurl.com/6lwtaoa [accessed on 10.1.12]; R (on the application of Bailey and others) v London Borough
-of Brent Council [2011] EWHC 2572 (Admin) http://tinyurl.com/7sx5egu [accessed on 10.1.12]; R (on the
+<http://tinyurl.com/6lwtaoa> [accessed on 10.1.12]; R (on the application of Bailey and others) v London Borough
+of Brent Council [2011] EWHC 2572 (Admin) <http://tinyurl.com/7sx5egu> [accessed on 10.1.12]; R (on the
 application of Green and others) v Gloucestershire County Council and others [2011] EWHC 2687 (Admin)
-http://tinyurl.com/cs7js4u [accessed on 10.1.12].
+<http://tinyurl.com/cs7js4u> [accessed on 10.1.12].
 7 Charteris, S., 2009. A Local Inquiry into the Public Library Service Provided by Wirral Metropolitan Borough
-Council, DCMS http://tinyurl.com/7af5uej [accessed on 10.1.12].
-8 See Welsh Public Library Standards 2011–2014 http://tinyurl.com/6e735gs [accessed 10.1.12], Public library
+Council, DCMS <http://tinyurl.com/7af5uej> [accessed on 10.1.12].
+8 See Welsh Public Library Standards 2011–2014 <http://tinyurl.com/6e735gs> [accessed 10.1.12], Public library
 Quality Improvement Matrix (Scotland) 2006 www.slainte.org.uk/slic/plqim/plqimindex.htm [accessed 10.1.12]
 and Delivering Tomorrow’s Libraries (Northern Ireland) 2006 www.dcalni.gov.uk/index/museums-r08–2/
 libraries/libraries_in_the_future.htm [accessed 10.1.12].
 9 CILIP Survey of Public Library Authorities November 2011, full results to be published in February 2012.
 10 Proctor, R, Usherwood, B & Sobczyk, G (1996). What do people do when their public library closes down?
 An investigation into the impact of the Sheffield Libraries strike. British Library Research and Development
-Department. (British Library R&D Report 6224) http://tinyurl.com/7pbfyfq [accessed on 10.1.12]; Proctor, R,
+Department. (British Library R&D Report 6224) <http://tinyurl.com/7pbfyfq> [accessed on 10.1.12]; Proctor, R,
 Lee, H, Reilly, R (1998). Access to public libraries: the impact of opening hours reductions and closures
 1986–1997 www.shef.ac.uk/polopoly_fs/1.128096!/file/CPLIS—Access-to-Public-Libraries.pdf [accessed on
 10.1.12].
 11 Public Libraries & Museums Act 1964 www.legislation.gov.uk/ukpga/1964/75 [accessed on 10.1.12].
 12 R (on the application of Green and others) v Gloucestershire County Council and others [2011] EWHC 2687
-(Admin) http://tinyurl.com/cs7js4u [accessed on 10.1.12].
-13 CILIP response to Cabinet Office’s Open Public Services White Paper, October 2011 http://tinyurl.com/
+(Admin) <http://tinyurl.com/cs7js4u> [accessed on 10.1.12].
+13 CILIP response to Cabinet Office’s Open Public Services White Paper, October 2011 <http://tinyurl.com/>
 7dy2c5s [accessed on 10.1.12].
 January 2012
 Written evidence submitted by the Councillor David Pugh, Leader of the Isle of Wight Council
@@ -7882,7 +7882,7 @@ service delivery whilst continuing to look for opportunities to modernise the se
 **2.** In 2011, Leicestershire County Council”s Cabinet approved the recommendations of an independent
 review of its Library Heritage and Arts services which was undertaken by BOP/Shared intelligence and led by
 Sue Charteris. A link to the document is attached to this note below:
-http://website/index/leisure_tourism/museums/museums_about/heritage_policies/RenderForm/
+<http://website/index/leisure_tourism/museums/museums_about/heritage_policies/RenderForm/>
 library_heritage_arts_review.htm?F.Name=qubrdobswab
 
 **3.** The review was underpinned by extensive consultation with users, stakeholders and representative groups.
@@ -8727,7 +8727,7 @@ Printed in the United Kingdom by The Stationery Office Limited
 
 [^8]: Public Libraries and Museums Act 1964 s10
 
-[^9]: http://www.culture.gov.uk/what_we_do/libraries/3416.aspx
+[^9]: <http://www.culture.gov.uk/what_we_do/libraries/3416.aspx>
 
 [^10]: “Custodian of public libraries?”, Update (the trade journal for the Chartered Institute of Library and Information Professionals), January 2011, pp12-14
 
@@ -8745,7 +8745,7 @@ Printed in the United Kingdom by The Stationery Office Limited
 
 [^17]: Defined as those aged 16 and over.
 
-[^18]: Taking Part: The National Survey of Culture, Leisure and Sport Adult and Child Report 2010/11: http://www.culture.gov.uk/images/research/Y7_Taking_Part_2011-12-Annual_Report_REVISED0812.pdf
+[^18]: Taking Part: The National Survey of Culture, Leisure and Sport Adult and Child Report 2010/11: <http://www.culture.gov.uk/images/research/Y7_Taking_Part_2011-12-Annual_Report_REVISED0812.pdf>
 
 [^19]: Q 1 (Miranda McKearney of The Reading agency)
 
@@ -8765,7 +8765,7 @@ Printed in the United Kingdom by The Stationery Office Limited
 
 [^27]: Ev w6 See also Ev 47 (The Reading Agency)
 
-[^28]: Speech to The Future of Library services conference, 28 June 2012: http://www.culture.gov.uk/news/ministers_speeches/9167
+[^28]: Speech to The Future of Library services conference, 28 June 2012: <http://www.culture.gov.uk/news/ministers_speeches/9167>
 
 [^29]: See, for example, Q 1 (Abigail Barker of Voices for the Library)
 
@@ -8777,9 +8777,9 @@ Printed in the United Kingdom by The Stationery Office Limited
 
 [^33]: Ibid.
 
-[^34]: “Library usage falls as branches close”, the Guardian website, 3 November 2011 http://www.guardian.co.uk/books/2011/nov/03/library-usage-falls-branches-close
+[^34]: “Library usage falls as branches close”, the Guardian website, 3 November 2011 <http://www.guardian.co.uk/books/2011/nov/03/library-usage-falls-branches-close>
 
-[^35]: Speech to The Future of Library Services Conference on 28 June 2012: http://www.culture.gov.uk/news/ministers_speeches/9167
+[^35]: Speech to The Future of Library Services Conference on 28 June 2012: <http://www.culture.gov.uk/news/ministers_speeches/9167>
 
 [^36]: For a full account of these cases, see Ev w288 (Public Interest Lawyers)
 
@@ -8815,7 +8815,7 @@ Printed in the United Kingdom by The Stationery Office Limited
 
 [^52]: Q 111
 
-[^53]: Qq 78 and 88-92 See also the Arts Council’s webpage: http://www.artscouncil.org.uk/what-we-do/supporting- libraries/libraries-consultation
+[^53]: Qq 78 and 88-92 See also the Arts Council’s webpage: <http://www.artscouncil.org.uk/what-we-do/supporting-> libraries/libraries-consultation
 
 [^54]: Q 94
 
@@ -9053,13 +9053,13 @@ Printed in the United Kingdom by The Stationery Office Limited
 
 [^171]: Qq 64 and 102
 
-[^172]: http://www.arts.council.org.uk/funding/apply-for-funding/libraries-development-initiative
+[^172]: <http://www.arts.council.org.uk/funding/apply-for-funding/libraries-development-initiative>
 
 [^173]: Qq 64, 102 and 106 and Ev 74 (Arts Council)
 
 [^174]: Q 64; see also Q 190 (Minister)
 
-[^175]: Speech to The Future of Library Services conference: http://www.culture.gov.uk/news/ministers_speeches/9167
+[^175]: Speech to The Future of Library Services conference: <http://www.culture.gov.uk/news/ministers_speeches/9167>
 
 [^176]: Q 190 On concerns about the dowry from the MLA, see, for example, Q 84
 

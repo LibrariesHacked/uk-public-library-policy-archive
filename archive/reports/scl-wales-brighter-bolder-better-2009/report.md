@@ -34,7 +34,7 @@ review_level: "converted"
 
 ### Impact of the Welsh Assembly Government's Community Learning Libraries Capital Development Investment
 
-**A perspective by the Society of Chief Librarians (Wales)**  
+**A perspective by the Society of Chief Librarians (Wales)**
 Prepared by **Karen Mills**, Development Officer for SCL (Wales)
 
 ---
@@ -80,7 +80,7 @@ As such, we would wish to state that it is imperative that the Community Learnin
 
 ![Steve Hardman](assets/fig-page-3-steve-hardman.jpg)
 
-**Steve Hardman**  
+**Steve Hardman**
 Chair of SCL (Wales/Cymru)
 
 ---
@@ -176,7 +176,7 @@ emphasize the significant impact that the capital investment provided by the Wel
 ### Blaenau Gwent: Tredegar Library
 
 **Capital Development Grant Funding**
-*Written by Sue White, Principal Librarian, Blaenau Gwent* 
+*Written by Sue White, Principal Librarian, Blaenau Gwent*
 
 Background The town of Tredegar is an area with a proud history as the birthplace of the NHS and it has made a significant contribution to the political landscape of Britain. The restoration of community pride had already begun with the launch of the Local Studies Resource Centre at the Library in 2005. With one of the highest levels of adults with no formal qualifications (47.1%, Census 2001) and one of the highest levels of economic inactivity in Wales (46%, Census 2001) the demand for provision for customers with low levels of literacy, basic skills problems and IT literacy is substantial and the library is in a prime position to `make a difference'.
 
@@ -212,7 +212,6 @@ Take up of all types of provision for under-5's has been low in the Tredegar are
 
 ![Tredegar Library refurbishment photo gallery](assets/fig-page-14-tredegar-library-gallery.jpg)
 
-
 Other Stakeholders The improvements have led to increased community use of the building. The local Councillor and Executive Member for Leisure supported the project from the beginning and frequently uses the library as a venue for meetings. The local historic Bedwellty House and Park is undergoing a major restoration and a number of groups are now using the library as an alternative venue. These include the Bedwellty Park Management Board and Tredegar Town Twinning Association as well as the local Community Town Council. The local Town Council officers will also be based at the library for 18 months to 2 years whilst the House is being restored. Community Groups from other areas of the borough are also using the facilities at Tredegar; a group from Six Bells at the other end of the Borough recently attended sessions to trace their family trees. The building is also regarded as a venue for displays and information sessions. The local newspaper, the Gwent Gazette, has been holding sessions for readers to talk to journalists at the library in the absence of a local news office. Recent displays include Communities First, local artists and Cordell Country which provides travel and tourist information about the areas featuring in Alexander Cordell's books. Since re-opening 57,428 visits  11,608 People's Network sessions  540 taster sessions recorded  14 family history events (demonstrating ancestry.com and other resources)  over 600 new customers
 
 Tredegar Library is the second refurbishment project carried out at a cost of 120,000. The first was Brynmawr Library (100,000) and in 2009 the Borough has been successful in obtaining funding for two more libraries Blaina Library (60,000) and Abertillery Library (300,000).
@@ -237,11 +236,10 @@ Here are just some comments from our customers and staff > “Much more space, a
 
 ![Nelson Library Interior](assets/fig-page-17-nelson-library-int.jpg)
 
-
 ### Caerphilly: Nelson Library and Learning Centre
 
 **Capital Development Grant Funding**
-*Written by Gareth Evans, Business Development Manager, Caerphilly Library Services* 
+*Written by Gareth Evans, Business Development Manager, Caerphilly Library Services*
 
 Background and Context Nelson Library recently underwent a major refurbishment costing some £191,000, including £110,374 from CyMAL under the 2008-09 Community Learning Libraries Programme The Library originally opened to the public in 1981 and the 2008-09 refurbishment and extension was the first major reconfiguration of provision at the site since it was built. The building was dated and in need of structural improvement. Nelson is a community of some 4,500 residents that is relatively isolated from other parts of Caerphilly County Borough. Nelson as a community does face a number of challenges including pockets of relative deprivation and high instances of limiting long-term illness. There are a limited number of alternative venues within Nelson for community based learning to take place. Nelson Library, prior to its refurbishment, was one of the Council's more effective service points with over 6 visits per resident per annum regularly achieved. Both the Community Council and local Village Partnership supported the Nelson Library improvement project from its outset and were instrumental in enabling the Council to attract CyMAL grant funding at the application phase. The support of both these bodies has continued post the Library re-opening with the Village Partnership holding regular meetings in the refurbished building. What was achieved? Construction of new front facing extension  housing the children's library  Enhanced and increased entrance with new DDA accessible ramped entry  Public DDA accessible toilet facility
 
@@ -261,11 +259,10 @@ New internal lighting scheme  New carpet and interior decoration to all public a
 
 ![Abertridwr Library Counter](assets/fig-page-19-abertridwr-counter.jpg)
 
-
 ### Caerphilly: Abertridwr Library
 
 **Capital Development Grant Funding**
-*Written by Gareth Evans, Business Development Manager, Caerphilly Library Services* 
+*Written by Gareth Evans, Business Development Manager, Caerphilly Library Services*
 
 Background and Context Abertridwr Library underwent a major refurbishment in 2007-08 as part of the initial phase of the CyMAL supported Community Learning Libraries Capital Development Scheme. The total project cost 263,500 included a CyMAL grant for 100,645. Abetridwr Library originally opened to the public in 1978 and serves a population of some 6,789. The communities of Abertridwr, Senghenydd, and Penyheol fall within the library's catchment area. All three communities face a mixture of social and demographic challenges including: A relatively young population  only 12.3% of residents are 65 or older  High numbers of households in receipt of family credit, or with children entitled to free school meals  well in excess of the County Borough average  Teenage pregnancy rates at twice the Welsh average  A higher percentage of lone parents in the Aber Valley area compared to the County Borough average  Low levels of educational achievement: below average results at key stages 1 & 2 with in excess of 42% of the resident work age population holding no formal qualifications The condition of Abertridwr Library priory to CyMAL grant support was at best poor with the original shelving, counter, carpeting, and loose furniture very much in evidence. The internal design of the old library lacked imagination, did not maximise the use of space, and offered limited opportunities to engage with children and young people. The Aber Valley Communities First Partnership played a prominent role in the commissioning and development of the refurbished Library.
 
@@ -320,7 +317,6 @@ Changes in staff perception and service In taking away monolith library counters
 
 ![Colwyn Bay and Abergele Libraries Happy Days Launch](assets/fig-page-27-colwyn-bay-launch.jpg)
 
-
 We as a service can now hold high profile events such as the North Wales Happy Days launch with Gethin Jones of Blue Peter and Strictly Come Dancing fame, author events like Phil Rickman talking about his books to over 40 people, or work with Save the Children and the Children and Young People's Partnership to do storytelling activities with small children while their young parents participate in present and future library services. We can use the whole library to hold our events because of the new open layout.
 
 Changing to meet all needs equally Restrictions on the accessibility of services, to meet everyone's physical and learning needs, have been greatly overcome. Having all shelving of a height within easy reach, not having to struggle through a heavy door with a wheelchair or double buggy because the door opens automatically, and having wheelchair friendly toilets - all this psychologically makes it easy to bring yourself to come in to a strange building. We have broken down barriers and helped many more than the original customer group. Being able to serve yourself with loans has proved popular with older people who want to be independent and may not want others to see and comment on their choice of reading or information needs, as it has with the use of Books on Prescription by people with mental health needs and their families. New simple bilingual and colourful shelf headers can be helpful to people of all levels of ability and the bookshop style layout and categorisation has made it simple to find interesting books serendipitously. Change rolling out of the buildings There have been noticeable changes in other libraries - not only in the two libraries where the funding was used. How staff regard books, know about them, think about what customers would be interested in and how that can be
@@ -342,7 +338,6 @@ seeing the possibilities has triggered new ideas, especially in response to the 
 <!-- PAGE: 30 -->
 
 ![Mold Library @nswers Information Service](assets/fig-page-30-mold-answers-service.jpg)
-
 
 ### Flintshire: Mold Library Modernising Information Provision (@nswers)
 
@@ -370,7 +365,6 @@ What difference has it made? Since @nswers opened in March 2008, visitor numbers
 
 ![Treorchy Youth Area](assets/fig-page-33-treorchy-youth-area.jpg)
 
-
 to develop a programme of activities  to be responsible for policing the teenage library themselves (although CCTV was also installed for health and safety reasons)
 
 CyMAL: Inspiring Learning Grant funding also allowed for a temporary post to undertake background research including talking to young people in schools and the local community to find out what they want. The feedback received from setting up this dedicated teenage library has helped library staff generally to consider how they engage with teenagers in all their libraries. As well as working closely with the local school, the Youth Service and the Detached Youth Workers Team (part of Continuing Education), partnerships have also been developed with the following groups/officers to develop the new teenage library: The RCT E3+ (Extend, Enrich, Excite) initiative which offers young people after school hours activities in community venues CWMNI, the Communities First strategy group  South Wales Valleys Literature Development Officer  Community Arts team  Coleg Morgannwg  Want to Work team A programme of activities has been developed including  A Collective Nouns poetry and arts project  Photoshop and short film making training  Want to Work surgeries for under 25s  Detached youth work surgeries and outreach work  Language and play sessions targeting young mothers We have also been asked to provide a film club and "Open Mike> “ evening. We are currently working with partners to provide this activity. The South Wales Valleys Literature coordinator is interested in helping out with an ”Open Mike event" and we have installed a projector and suitable software for creating images for making short films. Our Digitisation officer and local Youth
@@ -382,7 +376,6 @@ CyMAL: Inspiring Learning Grant funding also allowed for a temporary post to und
 ![Treorchy Library Activity](assets/fig-page-34-treorchy-activity.jpg)
 
 ![Treorchy Teen Library Space](assets/fig-page-34-treorchy-teen-library.jpg)
-
 
 Worker are hoping to provide suitable activities to accomplish this. This is a new project which is still being developed. However initial feedback has been extremely positive and encouraging. Partnership working, both with longstanding partners as well as new ones, is an integral part of its success.
 
@@ -404,10 +397,9 @@ Some photos taken on the day of the launch (July 2009)
 
 ![Gorseinon Shelving and Layout](assets/fig-page-35-gorseinon-shelving.jpg)
 
-
 ### Swansea: Gorseinon Library
 
-**Capital Development Grant Funding**  
+**Capital Development Grant Funding**
 *Written by Steve Hardman, Library Services Manager, City and County of Swansea*
 
 #### Introduction

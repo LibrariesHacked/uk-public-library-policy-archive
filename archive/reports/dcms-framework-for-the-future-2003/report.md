@@ -16,7 +16,7 @@ review_level: reviewed
 
 ![Framework for the Future: computer keyboard topped with a stack of library books](assets/figure-001-cover.jpg)
 
-**Department for Culture, Media and Sport**  
+**Department for Culture, Media and Sport**
 *February 2003*
 
 <!-- PAGE: 2 -->
@@ -1127,9 +1127,9 @@ The Department for Culture, Media and Sport would also like to thank the followi
 
 <!-- PAGE: 60 -->
 
-PP496  
-**Department for Culture, Media and Sport**  
-2-4 Cockspur Street  
-London SW1Y 5DH  
-www.culture.gov.uk  
+PP496
+**Department for Culture, Media and Sport**
+2-4 Cockspur Street
+London SW1Y 5DH
+www.culture.gov.uk
 *February 2003*

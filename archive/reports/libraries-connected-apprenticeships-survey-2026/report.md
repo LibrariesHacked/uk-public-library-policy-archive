@@ -19,7 +19,7 @@ review_level: converted
 
 # Insights from the Apprenticeships in Public Libraries Survey
 
-**Becky Scott**  
+**Becky Scott**
 **November 2026**
 
 <!-- PAGE: 2 -->
@@ -127,7 +127,7 @@ The wider policy environment has also increased the focus on apprenticeships as 
 
 The survey was open to Libraries Connected member services and received 55 valid responses, of which 32 (58%) had recruited apprentices during the previous five years. This report presents the findings from the survey, examining the extent to which apprenticeships are used across public library services, the apprenticeship standards that have been adopted, and the experiences of library services. Together, the findings provide a snapshot of apprenticeship provision in public libraries over the last five years and identify opportunities and challenges for future development.
 
-![Shape Youth Festival, Gateshead Libraries](assets/gateshead_libraries_youth_festival.jpg)  
+![Shape Youth Festival, Gateshead Libraries](assets/gateshead_libraries_youth_festival.jpg)
 *Shape Youth Festival, Gateshead Libraries, image by Mark Savage*
 
 ### Limitations
@@ -246,7 +246,7 @@ Of the 32 services that had recruited apprentices, 24 (75%) reported using a sin
 
 <!-- PAGE: 12 -->
 
-![This Is Engineering](assets/engineering_study.jpg)  
+![This Is Engineering](assets/engineering_study.jpg)
 *This Is Engineering, Pexels*
 
 These findings suggest that public library services primarily make use of the sector-specific LIAS apprenticeship standard. However, some are also drawing on broader apprenticeship standards, which may reflect the diverse skills and knowledge needed within the modern public library workforce. For example, three respondents reported using the Team Leader apprenticeship. Funding for this apprenticeship was withdrawn in England in September 2026 (Department for Education, 2026b). As a result, opportunities for library services to use apprenticeship funding to support the development of management and supervisory staff may become more limited.
@@ -291,7 +291,7 @@ These responses suggest that the benefits of apprenticeships extend beyond the d
 
 <!-- PAGE: 14 -->
 
-![Nicola Tree for Libraries Connected](assets/nicola_tree_libraries_connected_1.jpg)  
+![Nicola Tree for Libraries Connected](assets/nicola_tree_libraries_connected_1.jpg)
 *Nicola Tree for Libraries Connected*
 
 Respondents also identified benefits relating to recruitment and career development. Stronger progression pathways were selected as a benefit by eight services, while seven reported that apprenticeships had improved recruitment into entry-level roles. Benefits relating to workforce diversity and inclusion were also identified. Five respondents indicated that apprenticeships had improved the accessibility of library careers for under-represented groups, while three reported increased recruitment of local residents.
@@ -466,12 +466,12 @@ In response to the final open-ended survey question, another library service hig
 
 Overall, the findings suggest that library services are seeking practical guidance, clearer information about funding arrangements and opportunities to learn from the experiences of others. They also indicate that wider adoption of apprenticeships may depend on support beyond library teams themselves, including engagement with HR colleagues and others involved in workforce development. These themes are explored further in the key findings and implications section.
 
-![Mizuno Kozuki](assets/mizuno_kozuki_study.jpg)  
+![Mizuno Kozuki](assets/mizuno_kozuki_study.jpg)
 *Mizuno Kozuki, Pexels*
 
 <!-- PAGE: 22 -->
 
-![David Lindsay for LibraryOn](assets/david_lindsay_libraryon_1.jpg)  
+![David Lindsay for LibraryOn](assets/david_lindsay_libraryon_1.jpg)
 *David Lindsay for LibraryOn © British Library*
 
 ## Key findings and implications
@@ -486,7 +486,7 @@ The findings demonstrate that apprenticeships are serving more than one purpose 
 
 <!-- PAGE: 23 -->
 
-![David Lindsay for LibraryOn](assets/david_lindsay_libraryon_2.jpg)  
+![David Lindsay for LibraryOn](assets/david_lindsay_libraryon_2.jpg)
 *David Lindsay for LibraryOn © British Library*
 
 ### Capacity and funding constraints limit growth
@@ -519,7 +519,7 @@ Funding constraints were the most frequently reported barrier to apprenticeship 
 
 <!-- PAGE: 25 -->
 
-![Edmond Dantès](assets/edmond_dantes_pexels.jpg)  
+![Edmond Dantès](assets/edmond_dantes_pexels.jpg)
 *Edmond Dantès, Pexels*
 
 ### 5. Explore opportunities for sector-led apprenticeship delivery
@@ -532,7 +532,7 @@ The findings indicate that funding pressures, workforce capacity and organisatio
 
 <!-- PAGE: 26 -->
 
-![This Is Engineering](assets/this_is_engineering_pexels.jpg)  
+![This Is Engineering](assets/this_is_engineering_pexels.jpg)
 *This Is Engineering, Pexels*
 
 <!-- PAGE: 27 -->

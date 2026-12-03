@@ -97,13 +97,13 @@ See indicative timeline below for more detail.
 - **DCMS guidance: libraries as a statutory service**
 - **Strategic planning: longer-term, evidence-based sustainable planning toolkit produced by the Libraries Taskforce**
 - **Creating a Comprehensive Library Service - Getting the Equality Duty Right (slide presentation by Sue Charteris)**
-- **Inquiry into the public library service provided by Wirral Metropolitan Borough Council (the Charteris review), 2009**  
+- **Inquiry into the public library service provided by Wirral Metropolitan Borough Council (the Charteris review), 2009**
   Sue Charteris’s examination of Wirral Council’s plans to close 11 of its 24 libraries concluded that the authority was in breach of the PLMA, primarily because it had failed to make an assessment of local need. DCMS encourages library authorities to consider the review’s findings when developing their library strategy and particularly when considering significant changes to library provision.
-- **Gloucestershire and Somerset judicial review judgment, 2011**  
+- **Gloucestershire and Somerset judicial review judgment, 2011**
   This case focused on both counties’ plans to cut funding for several libraries, claiming that the authorities failed to comply with the public sector equality duty. The court found in favour of the claimants and quashed the decisions.
-- **Brent judicial review judgment, 2011**  
+- **Brent judicial review judgment, 2011**
   The case challenged Brent Council’s decision to close six libraries, arguing the local authority failed to meet its legal duty to provide a comprehensive library service. The High Court ruled in favour of the authority, concluding that Brent met its statutory obligations.
-- **Lincolnshire judicial review judgment, 2014**  
+- **Lincolnshire judicial review judgment, 2014**
   The High Court ruled against Lincolnshire County Council’s library cuts, stating that the consultation process was flawed, and the local authority did not properly consider alternative options.
 
 <!-- PAGE: 5 -->

@@ -39,7 +39,7 @@ The case studies in this briefing showcase some of the most innovative work that
 
 As under-fives continue to feel the effects of lockdowns (those starting school this September were toddlers during the pandemic) some campaigners warn of a “school readiness gap”. Children starting Reception without core learning behaviours could slip even further behind their peers, with an impact that will be felt across a lifetime. The role of libraries – and librarians – has never been more important.
 
-**Isobel Hunter MBE**  
+**Isobel Hunter MBE**
 *Chief Executive, Libraries Connected*
 
 ### Research Evidence
@@ -228,17 +228,17 @@ Libraries Connected is a membership organisation representing heads of library s
 
 ### Media enquiries
 
-James Gray  
-Communications and Advocacy Manager  
-`james.gray@librariesconnected.org.uk`  
+James Gray
+Communications and Advocacy Manager
+`james.gray@librariesconnected.org.uk`
 07849085762
 
-**Libraries Connected**  
-3rd Floor, Islington Central Library  
-2 Fieldway Crescent, Highbury East  
-London N5 1PF  
-`info@librariesconnected.org.uk`  
+**Libraries Connected**
+3rd Floor, Islington Central Library
+2 Fieldway Crescent, Highbury East
+London N5 1PF
+`info@librariesconnected.org.uk`
 `www.librariesconnected.org.uk`
 
-Company Registration Number: 07559747  
+Company Registration Number: 07559747
 Registered Charity Number: 1176482

@@ -19,7 +19,7 @@ cover_image: "assets/cover.jpg"
 
 ## Guidance Note
 
-**Revised November 2025**  
+**Revised November 2025**
 *Originally published November 2023*
 
 **Libraries Connected**
@@ -36,7 +36,7 @@ Many services in England, Wales and Northern Ireland offer a mixed model of serv
 
 Libraries Connected recognise that Self Access isn’t a substitute for a staffed library, but it can be a good way to expand provision, extend opening hours and make libraries accessible and offer convenient opening hours, when they are not staffed.
 
-**Ed Jewell**  
+**Ed Jewell**
 *President Elect, Libraries Connected*
 
 <!-- PAGE: 3 -->
@@ -210,14 +210,14 @@ The Out of Hours Service is enabled by technology which works with our existing 
 
 Adults register as an Out of Hours member and following a short induction/safety briefing they can access the library when in Out of Hours mode using their PIN and library card. To get into the library they use an access point at the front door. CCTV cameras record who is coming in and out and staff view this video the following day to ensure customers are working within agreed terms and conditions.
 
-A short video explaining more about the service can be found online:  
+A short video explaining more about the service can be found online:
 `https://www.librariesni.org.uk/libraries/out-of-hours-service/`
 
 Promotion of the service is done at a local and corporate level, with marketing collateral available for customers and stakeholders alike.
 
 Libraries NI is currently reviewing the service and investigating other options to provide Self Access in a sustainable and cost effective way moving forward.
 
-**Kim Aiken**  
+**Kim Aiken**
 *Deputy Head of Service, Libraries NI*
 
 <!-- PAGE: 12 -->
@@ -243,7 +243,7 @@ During the first year of operation approximately 89,000 visits were made during 
 
 <!-- PAGE: 13 -->
 
-**Kate Lister**  
+**Kate Lister**
 *Library Resources Manager, Leicestershire Libraries*
 
 #### Additional resources from Leicestershire
@@ -299,7 +299,7 @@ As a result of the success of the pilot, the decision was made to continue runni
 - Test emergency protocols;
 - Check CCTV requirements.
 
-**Steve Tudgey**  
+**Steve Tudgey**
 *Area Customer Service Manager, Cultural Services, London Borough of Sutton*
 
 <!-- PAGE: 16 -->
@@ -335,13 +335,13 @@ Our unique approach is to bring these services together to share experience, exp
 
 While senior library leaders sit on our board and committees, we work with library staff at all levels. As well as providing practical support, training and advice to libraries, we represent them to government and raise their profile in the media. We also develop and lead national library projects with cultural, academic and corporate partners.
 
-**Libraries Connected**  
-Maggie O'Neill Business and Training Centre  
-Mailbox 1201  
-433 Liverpool Road  
-Huyton  
-Liverpool L36 8HT  
+**Libraries Connected**
+Maggie O'Neill Business and Training Centre
+Mailbox 1201
+433 Liverpool Road
+Huyton
+Liverpool L36 8HT
 `www.librariesconnected.org.uk`
 
-Company Registration Number: 07559747  
+Company Registration Number: 07559747
 Registered Charity Number: 1176482

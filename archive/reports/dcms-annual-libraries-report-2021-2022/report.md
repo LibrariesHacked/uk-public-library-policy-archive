@@ -43,7 +43,7 @@ Department for Digital, Culture, Media & Sport
 
 © Crown copyright 2022
 
-This publication is licensed under the terms of the Open Government Licence v3.0 except where otherwise stated. To view this licence, visit https://nationalarchives.gov.uk/doc/open-government-licence/version/3/
+This publication is licensed under the terms of the Open Government Licence v3.0 except where otherwise stated. To view this licence, visit <https://nationalarchives.gov.uk/doc/open-government-licence/version/3/>
 
 Where we have identified any third party copyright information you will need to obtain permission from the copyright holders concerned.
 
@@ -51,7 +51,7 @@ This publication is available at www.gov.uk/official-documents.
 
 Any enquiries regarding this publication should be sent to us at enquiries@dcms.gov.uk
 
-ISBN 978-978-1-5286-3572-1  
+ISBN 978-978-1-5286-3572-1
 E02767613 07/22.
 
 <!-- PAGE: 4 -->
@@ -70,7 +70,7 @@ Libraries have been recognised by the High Streets Task Force as important playe
 
 As always, library services have to meet the needs of the people they serve within available resources. During this period we have spoken to a number of local authorities to assist and provide guidance on issues like public consultations, new library openings, local authority restructuring, or new local service offerings. These conversations are invaluable for the department to continue to provide the support needed, and I would encourage library services to keep us informed of their work. This report describes what we have done this year.
 
-**Lord Parkinson of Whitley Bay**  
+**Lord Parkinson of Whitley Bay**
 Minister for Arts.
 
 <!-- PAGE: 5 -->
@@ -311,11 +311,11 @@ Libraries Connected major development programmes included:
 
 <!-- PAGE: 19 -->
 
-4th Floor, 100 Parliament Street  
-London SW1A 2BQ  
+4th Floor, 100 Parliament Street
+London SW1A 2BQ
 www.gov.uk/dcms
 
-E02767613.  
+E02767613.
 ISBN 978-1-5286-3572-1.
 
 <!-- PAGE: 20 -->

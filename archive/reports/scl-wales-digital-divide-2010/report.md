@@ -69,8 +69,8 @@ Public libraries have already made a significant contribution to digital inclusi
 
 We look forward to working in partnership with the Welsh Assembly Government, local authorities, and national agencies to ensure that no citizen in Wales is left behind in the digital age.
 
-**Gareth Evans**  
-*Chair of SCL (Wales)*  
+**Gareth Evans**
+*Chair of SCL (Wales)*
 *Chief Librarian, Merthyr Tydfil County Borough Council*
 
 ---
@@ -157,10 +157,10 @@ Our network of public libraries throughout Wales are open to all individuals and
 
 People who don’t have the internet at home are able to call into their local library and use the facility for free!
 
-> “The library has made a difference because I don’t have the internet and the library is within walking distance from my house.”  
+> “The library has made a difference because I don’t have the internet and the library is within walking distance from my house.”
 > — *(Customer, Flintshire Library Service)*
 
-> “I don’t have access to the internet at home. Thanks to the library I get fast access to the internet. This allows me to stay in contact with one of my friends who lives abroad and allows me to stay in touch with friends in the UK.”  
+> “I don’t have access to the internet at home. Thanks to the library I get fast access to the internet. This allows me to stay in contact with one of my friends who lives abroad and allows me to stay in touch with friends in the UK.”
 > — *(Customer, Swansea Library Service)*
 
 In addition, some people who do have the internet at home prefer to use their local library until they become proficient. They may initially need to be supported through an intermediary such as a library and require some level of support from library staff when they first use the internet and other forms of ICT. A library and the library staff help people to gain skills and confidence to engage with technology.
@@ -184,7 +184,7 @@ Public libraries offer:
 * One-to-one assistance from trained library staff and digital volunteers;
 * Taster sessions, workshops, and structured courses in partnership with adult education providers.
 
-> “I can now use the computer to look up bus timetables, check my bank account, and email my family. The staff were so patient and kind.”  
+> “I can now use the computer to look up bus timetables, check my bank account, and email my family. The staff were so patient and kind.”
 > — *(Customer, Carmarthenshire Libraries)*
 
 ---
@@ -208,10 +208,10 @@ Libraries across Wales run regular "bite-sized" taster sessions covering:
 
 <!-- PAGE: 12 -->
 
-> “The Library helps me to do serious scholarly research in a rural environment, by giving me access to world class libraries through the inter-library loans system. The service is unique and irreplaceable.”  
+> “The Library helps me to do serious scholarly research in a rural environment, by giving me access to world class libraries through the inter-library loans system. The service is unique and irreplaceable.”
 > — *(Customer, Powys Library Service)*
 
-> “As an elderly person living alone, coming to the library computer club has given me a new lease of life. I feel part of the modern world again.”  
+> “As an elderly person living alone, coming to the library computer club has given me a new lease of life. I feel part of the modern world again.”
 > — *(Customer, Conwy Library Service)*
 
 Libraries ensure that digital inclusion is not merely about physical access to a terminal, but about meaningful participation, intellectual growth, and social connection.
@@ -331,7 +331,7 @@ The urgent need for broadband infrastructure investment was highlighted in the W
 
 <!-- PAGE: 22 -->
 
-> “The eradication of broadband ‘notspots’ in Wales must continue to receive priority attention. We welcome the Government’s proposals to introduce a universal service commitment for broadband and to ensure that public access points, such as libraries, receive adequate bandwidth.”  
+> “The eradication of broadband ‘notspots’ in Wales must continue to receive priority attention. We welcome the Government’s proposals to introduce a universal service commitment for broadband and to ensure that public access points, such as libraries, receive adequate bandwidth.”
 > — *(Welsh Affairs Committee, 2009)*
 
 Public libraries are the first and often only point of digital contact for thousands of Welsh citizens living in broadband "notspots." If libraries themselves suffer from slow or unreliable connectivity, the digital divide is compounded rather than resolved.

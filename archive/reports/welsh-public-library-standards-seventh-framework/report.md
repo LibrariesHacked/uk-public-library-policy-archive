@@ -36,12 +36,12 @@ identifiers:
 
 <!-- PAGE: 2 -->
 
-© Crown copyright 2025 Welsh Government  
-WG50695  
-Print ISBN 978-1-83715-287-2  
-Digital ISBN 978-1-83715-289-6  
+© Crown copyright 2025 Welsh Government
+WG50695
+Print ISBN 978-1-83715-287-2
+Digital ISBN 978-1-83715-289-6
 
-*Mae’r ddogfen hon ar gael yn Gymraeg hefyd / This document is also available in Welsh.*  
+*Mae’r ddogfen hon ar gael yn Gymraeg hefyd / This document is also available in Welsh.*
 *Rydym yn croesawu gohebiaeth a galwadau ffôn yn Gymraeg / We welcome correspondence and telephone calls in Welsh.*
 
 <!-- PAGE: 3 -->
@@ -73,7 +73,7 @@ Digital ISBN 978-1-83715-289-6
 >
 > Public libraries are at the heart of our local communities in Wales. They are a precious resource providing everyone with free access to books and information in physical and increasingly in digital format, but they are also much more than this. They provide a safe and welcoming warm space for people of all ages to meet and participate in social activities, to access technology and, where needed, to receive support in navigating an increasingly digital world.
 >
-> **Jack Sargeant**  
+> **Jack Sargeant**
 > *Minister for Culture, Skills and Social Partnership*
 
 Public libraries are an integral part of our social infrastructure and make a valuable contribution to the lives of individuals and communities. Becoming a library member can help to ease social isolation and loneliness, library services support health and well-being by guiding people to reliable, authentic sources of information and through partnerships with health service providers. They are often the first cultural activity that children experience and as children develop, libraries support their literacy skills, reading, and learning, and open the world up for them.
@@ -88,7 +88,7 @@ I encourage each local authority to use the framework to develop its services an
 
 I welcome this new framework of the Standards and the opportunities it provides to continue the positive partnership between Welsh Government and local authorities to deliver outstanding public library services for Wales.
 
-**Jack Sargeant**  
+**Jack Sargeant**
 *Minister for Culture, Skills and Social Partnership*
 
 <!-- PAGE: 6 -->

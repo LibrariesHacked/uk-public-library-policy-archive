@@ -19,7 +19,7 @@ cover_image: "assets/cover.jpg"
 
 ## Guidance Note
 
-**Revised November 2025**  
+**Revised November 2025**
 *Originally published October 2023*
 
 **Libraries Connected**
@@ -40,7 +40,7 @@ We want libraries to be safe, supportive environments for everyone. To underpin 
 
 What is driving the recent increase in disruptive behaviour is uncertain, but the impact on staff is clearly profound. The first duty of a manager is to provide a safe working environment for their teams. It is our sincere hope that these guidelines will offer valuable support in achieving this.
 
-**Ed Jewell**  
+**Ed Jewell**
 *President Elect, Libraries Connected*
 
 <!-- PAGE: 3 -->
@@ -408,13 +408,13 @@ Our unique approach is to bring these services together to share experience, exp
 
 While senior library leaders sit on our board and committees, we work with library staff at all levels. As well as providing practical support, training and advice to libraries, we represent them to government and raise their profile in the media. We also develop and lead national library projects with cultural, academic and corporate partners.
 
-**Libraries Connected**  
-Maggie O'Neill Business and Training Centre  
-Mailbox 1201  
-433 Liverpool Road  
-Huyton  
-Liverpool L36 8HT  
+**Libraries Connected**
+Maggie O'Neill Business and Training Centre
+Mailbox 1201
+433 Liverpool Road
+Huyton
+Liverpool L36 8HT
 `www.librariesconnected.org.uk`
 
-Company Registration Number: 07559747  
+Company Registration Number: 07559747
 Registered Charity Number: 1176482

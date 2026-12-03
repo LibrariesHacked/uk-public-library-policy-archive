@@ -70,13 +70,13 @@ Currently many library services already offer:
 
 ### Voices of Young Learners
 
-> “I learnt how a 3D printer worked in the library and then when I went back to school I could understand what it was doing and how it worked.”  
+> “I learnt how a 3D printer worked in the library and then when I went back to school I could understand what it was doing and how it worked.”
 > *(Secondary school student)*
 
-> “When you think of a library you just think of books and people telling you to be quiet, but this isn’t that kind of library, it’s very different.”  
+> “When you think of a library you just think of books and people telling you to be quiet, but this isn’t that kind of library, it’s very different.”
 > *(Primary school student)*
 
-> “It’s a good place for my baby to come because he learns how to mix with other babies and it is good for me because I get to meet other mums too.”  
+> “It’s a good place for my baby to come because he learns how to mix with other babies and it is good for me because I get to meet other mums too.”
 > *(Mother of baby attending rhyme time sessions)*
 
 <!-- PAGE: 4 -->
@@ -93,13 +93,13 @@ Libraries offer the physical space, learning resources and in some cases staff a
 
 ### Voices from Self-Organised Learning Groups
 
-> “I have always believed that learning isn't just about passing tests, but about a lifetime experience, learning from and with each other. This is the only place in our community where that can happen.”  
+> “I have always believed that learning isn't just about passing tests, but about a lifetime experience, learning from and with each other. This is the only place in our community where that can happen.”
 > *(Member of a local history group)*
 
-> “It gave me back my identity, it gave me back my belief in myself. I had not realised how lonely and lost I was.”  
+> “It gave me back my identity, it gave me back my belief in myself. I had not realised how lonely and lost I was.”
 > *(Student attending English for Speakers of Other Languages group)*
 
-> “Our meetings in the library really helped develop my initial ideas and test them out on people who gave me honest and constructive feedback. Having access to market research data, company information and industry journals, as well as free WiFi, has made all the difference to my business.”  
+> “Our meetings in the library really helped develop my initial ideas and test them out on people who gave me honest and constructive feedback. Having access to market research data, company information and industry journals, as well as free WiFi, has made all the difference to my business.”
 > *(User of library-based business club)*
 
 <!-- PAGE: 5 -->
@@ -127,7 +127,7 @@ As well as critical success factors for sustaining these activities in libraries
 - Building community
 - Evolving your offer
 
-> “This is a brilliant resource for librarians and beyond, and Nesta will certainly be sharing it widely. The field of digital making activities can appear hard to navigate, and our research has shown a lack of awareness of the opportunities out there. This guide manages to simply, effectively and comprehensively walk through the diverse ways to get creative with digital technologies.”  
+> “This is a brilliant resource for librarians and beyond, and Nesta will certainly be sharing it widely. The field of digital making activities can appear hard to navigate, and our research has shown a lack of awareness of the opportunities out there. This guide manages to simply, effectively and comprehensively walk through the diverse ways to get creative with digital technologies.”
 > *(Sylvia Lowe, Programme Director – Innovation Lab, Nesta)*
 
 Code Green is available as an interactive online guide at: `www.goscl.com/codegreen`
@@ -191,9 +191,9 @@ Telford and Wrekin are exploring ways of attracting existing MOOC users to the l
 
 If you would like to find out more about the Universal Learning Offer or partner with SCL to deliver this offer in public libraries, please contact:
 
-**Elizabeth Elford**  
-Email: `elizelford@gmail.com`  
-Telephone: +44 7891 056 114  
+**Elizabeth Elford**
+Email: `elizelford@gmail.com`
+Telephone: +44 7891 056 114
 
 - `www.goscl.com/codegreen`
 - `www.goscl.com`

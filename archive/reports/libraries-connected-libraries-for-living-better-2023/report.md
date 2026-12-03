@@ -37,14 +37,14 @@ review_level: "converted"
 
 ## The Value and Impact of Public Libraries in the East of England
 
-Report for Libraries Connected East  
-June 2023  
+Report for Libraries Connected East
+June 2023
 
-**University of East Anglia**  
-CreativeUEA and Health Economics Consulting  
+**University of East Anglia**
+CreativeUEA and Health Economics Consulting
 
-**Authors:**  
-John Gordon, Anna Blackett, Richard Fordham, Maria Garraffa, Stephanie Howard Wilsher, Eleanor Prince  
+**Authors:**
+John Gordon, Anna Blackett, Richard Fordham, Maria Garraffa, Stephanie Howard Wilsher, Eleanor Prince
 
 ![Libraries for Living, and for Living Better cover](assets/cover.jpg)
 
@@ -74,7 +74,7 @@ and Georgios Xydopoulos
 for
 living
 better
- <!-- PAGE: 4 --> 
+ <!-- PAGE: 4 -->
 
 <!-- PAGE: 5 -->
 
@@ -2189,7 +2189,7 @@ Inflated Value £831.45
 Total Value £8,314.47
 SOURCE
 PHE, 2018. A Return on Investment Tool for the Assessment of Falls Prevention
-Programmes for Older People Living in the Community. Available at: https://assets.
+Programmes for Older People Living in the Community. Available at: <https://assets>.
 publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/
 file/679856/
 A_return_on_investment_tool_for_falls_prevention_programmes.pdf <!-- PAGE: 72 --> SERVICE B
@@ -2262,7 +2262,7 @@ Comments Assumption based on typical Tai Chi cohort as describe by Public
 Health England (PHE)
 Source PHE, 2018. A Return on Investment Tool for the Assessment of Falls
 Prevention Programmes for Older People Living in the Community.
-Available at: https://assets.publishing.service.gov.uk/government/
+Available at: <https://assets.publishing.service.gov.uk/government/>
 uploads/system/uploads/attachment_data/file/679856/
 Comment Tai Chi has a Social Return on Investment (SRDI) of £1.97 per £1.00
 invested. The cost per participant is £374.99 in 2018 values (£422.05
@@ -2272,7 +2272,7 @@ Source A Return on Investment Tool Assessment of Falls Prevention
 Programmes for Older People Living in the Community.
 Reference PHE, 2018. A Return on Investment Tool for the Assessment of Falls
 Prevention Programmes for Older People Living in the Community.
-Available at: https://assets.publishing.service.gov.uk/government/
+Available at: <https://assets.publishing.service.gov.uk/government/>
 uploads/system/uploads/attachment_data/file/679856/
 GO TO CALCULATIONS GO TO CALCULATIONS <!-- PAGE: 75 --> CBT Mental Health Case Study (CS5)
 Participants per year 80
@@ -2429,7 +2429,7 @@ programmes: An economic perspective
 Reference 2004. The National Evaluation of Sure Start Local Programmes in
 England. Child and Adolescent Mental Health 9, 2-8. doi:10.1046/
 j.1475-357x.2003.00069.x
-GGOO T TOO C CAALLCCUULLAATTIOIONNSS <!-- PAGE: 83 --> 
+GGOO T TOO C CAALLCCUULLAATTIOIONNSS <!-- PAGE: 83 -->
 
 <!-- PAGE: 84 -->
 
@@ -2652,14 +2652,14 @@ on to library service users
 been served by schools or libraries in their lives
  Remove time limits on computers and allow use until the next booking
  Expansion of programmes for maternity services – support groups for pregnant and
-new mums and increase health literacy among this group <!-- PAGE: 93 --> 
+new mums and increase health literacy among this group <!-- PAGE: 93 -->
 
 <!-- PAGE: 94 -->
 
 Brinkhoff, T. (2021). United Kingdom: East of
-England. https://www.citypopulation.de/en/uk/
+England. <https://www.citypopulation.de/en/uk/>
 eastofengland/ (Accessed 29/3/23)
-Age UK (2020). Avoiding a fall. https://www.ageuk. Brooks, H., Devereux-Fitzgerald, A., Richmond, L.,
+Age UK (2020). Avoiding a fall. <https://www.ageuk>. Brooks, H., Devereux-Fitzgerald, A., Richmond, L.,
 org.uk/information-advice/health-wellbeing/ Bee, P., Lovell, K., Caton, N., Cherry, M.G., Edwards,
 exercise/falls-prevention/. B.M., Downs, J., Bush, L., Vassilev, I., Young, B. &
 Rogers, A. (2022). Assessing the effectiveness
@@ -2667,77 +2667,77 @@ Archer, L., Dawson, E., DeWitt, J., Seakins, A. & of social network intervention
 Wong, B. (2015). “Science capital”: A conceptual, diagnosis of mental health problems: a systematic
 methodological, and empirical argument for review and narrative synthesis of impact. Social
 extending Bourdieusian notions of capital beyond Psychiatry and Psychiatric Epidemiology, 57(5), 907–
-the arts. Journal of Research in Science Teaching, 925. https://doi.org/10.1007/s00127-022-02242-w
-52 (7), 922-948. https://doi.org/10.1002/tea.21227
+the arts. Journal of Research in Science Teaching, 925. <https://doi.org/10.1007/s00127-022-02242-w>
+52 (7), 922-948. <https://doi.org/10.1002/tea.21227>
 Chowdhury, D. (2018). The detrimental impact of
 Arts Council England (2023). Basic dataset for social isolation on the patient presenting to the
-libraries 2022. https://www.artscouncil.org. Emergency Department. Journal of Emergency and
-uk/supporting-arts-museums-and-libraries/ Critical Care Medicine, 2 (67), 1-3. http://dx.doi.
+libraries 2022. <https://www.artscouncil.org>. Emergency Department. Journal of Emergency and
+uk/supporting-arts-museums-and-libraries/ Critical Care Medicine, 2 (67), 1-3. <http://dx.doi>.
 supporting-libraries org/10.21037/jeccm.201
 Barton, J., Hine, R. and Pretty, J. (2009). The Connaway, L., Faniel, I., Brannon,B., Cantrell, J., Cyr,
 health benefits of walking in greenspaces of high C., Doyle,B., Gallagher, P., Lang, K., Lavoie, B., Mason,
 natural and heritage value. Journal of Integrative J. & van der Werf, T. (2021). New model library:
-Environmental Sciences, 6 (4),261–278. https://doi. Pandemic effects and library directions. OCLC
-org/10.1080/19438150903378425 Research. https://doi.org/10.25333/2d1r-f907 <!-- PAGE: 95 --> Delrieu, V. & Gibson, L. (2017). Libraries and the
+Environmental Sciences, 6 (4),261–278. <https://doi>. Pandemic effects and library directions. OCLC
+org/10.1080/19438150903378425 Research. <https://doi.org/10.25333/2d1r-f907> <!-- PAGE: 95 --> Delrieu, V. & Gibson, L. (2017). Libraries and the
 geography of use: How does geography and asset
 “attractiveness” influence the local dimensions of
 cultural participation? Cultural Trends, 26 (1), 18-33,
-https://doi.org/10.1080/09548963.2017.1268331
+<https://doi.org/10.1080/09548963.2017.1268331>
 Department for Digital, Culture, Media & Sport (2020). Libraries – Taking Part Survey 2019-2020. Hanson, S. & Jones, A. (2015). Is there evidence that
-https://www.gov.uk/government/statistics/ walking groups have health benefits? A systematic
+<https://www.gov.uk/government/statistics/> walking groups have health benefits? A systematic
 taking-part-201920-libraries/libraries-taking-part- review and meta-analysis. British Journal of Sports
-survey-201920 Medicine, 49 (11), 710–715. https://doi.org/10.1136/
+survey-201920 Medicine, 49 (11), 710–715. <https://doi.org/10.1136/>
 bjsports-2014-094157
 Dourish, P. & Button, G. (1998). On
 “Technomethodology”: Foundational relationships Heck, E. (2017). Engaging the community as content
 between ethnomethodology and system design. creators: Case study research in grassroots media
 Human Computer Interaction, 13 (4), 395–432. production in the library sector. In S.Gair, S & A.van
-https://doi.org/10.1207/s15327051hci1304_2 Luyn (Eds.), Sharing qualitative research: Showing
+<https://doi.org/10.1207/s15327051hci1304_2> Luyn (Eds.), Sharing qualitative research: Showing
 lived experience and community narratives (pp. 219-
 Care Industry News (2017). Falls cost the NHS and 234). Routledge.
 social care £6m per day – Falls Prevention Week.
-https://www.careindustrynews.co.uk/2017/09/ Heron, L., O’Neill, C., McAneney, H., Kee, F. & Tully,
+<https://www.careindustrynews.co.uk/2017/09/> Heron, L., O’Neill, C., McAneney, H., Kee, F. & Tully,
 falls-cost-the-nhs-and-social-care-6m-per-day- M.A. (2019). Direct healthcare costs of sedentary
 falls-prevention-week/ behaviour in the UK. Journal of Epidemiology and
-Community Health, 73 (7), 625–629. https://doi.
+Community Health, 73 (7), 625–629. <https://doi>.
 Fancourt, D. & Finn, S. (2019). What is the evidence org/10.1136/jech-2018-211758
 on the role of the arts in improving health and well-
 being? A scoping review. World Health Organization. Ipsos (2021). Ipsos MORI Veracity Index 2021: Trust
-Regional Office for Europe. https://apps.who.int/ in professions survey. https://www.ipsos.com/
+Regional Office for Europe. <https://apps.who.int/> in professions survey. <https://www.ipsos.com/>
 iris/handle/10665/329834 sites/default/files/ct/news/documents/2021-12/
 Veracity%20index%202021_v2_PUBLIC.pdf
 Garfinkel, H. (2002). Ethnomethodology's Program.
 Rowman and Littlefield. Kelly, P., Williamson, C., Niven, A.G., Hunter, R.,
 Mutrie, N. and Richards, J. (2018). Walking on
-Gov.UK (2019). Use of libraries. https://www. sunshine: scoping review of the evidence for
+Gov.UK (2019). Use of libraries. <https://www>. sunshine: scoping review of the evidence for
 ethnicity-facts-figures.service.gov.uk/culture-and- walking and mental health. British Journal of Sports
-community/culture-and-heritage/adults-using- Medicine, 52 (12), 800–806. https://doi.org/10.1136/
+community/culture-and-heritage/adults-using- Medicine, 52 (12), 800–806. <https://doi.org/10.1136/>
 public-libraries/latest#by-ethnicity bjsports-2017-098827 <!-- PAGE: 96 --> Mental Health Foundation (2022). All the lonely
-people. https://www.mentalhealth.org.uk/sites/
+people. <https://www.mentalhealth.org.uk/sites/>
 default/files/2022-06/MHAW22-Loneliness-UK-
 Report.pdf
 Loach, K., Rowley, J. & Griffiths, J. (2017). Cultural
 sustainability as a strategy for the survival of Ministry of Housing, Communities & Local
 museums and libraries. International Journal of Government (2019). English indices of deprivation
-Cultural Policy, 23 (2) 186-198. https://doi.org/10.108 2019. https://www.gov.uk/government/statistics/
+Cultural Policy, 23 (2) 186-198. <https://doi.org/10.108> 2019. <https://www.gov.uk/government/statistics/>
 0/10286632.2016.1184657 english-indices-of-deprivation-2019
 Luben, R., Hayat, S., Wareham, N., Pharoah, P. & Ministry of Housing, Communities and Local
 Kay-Tee K. (2020). Usual physical activity and Government (2019). The English indices of
-subsequent hospital usage over 20 years in a deprivation 2019: Statistical release. https://assets.
+subsequent hospital usage over 20 years in a deprivation 2019: Statistical release. <https://assets>.
 general population: the EPIC-Norfolk cohort. BMC publishing.service.gov.uk/government/uploads/
-Geriatrics 20, 165. https://doi.org/10.1186/s12877- system/uploads/attachment_data/file/835115/
+Geriatrics 20, 165. <https://doi.org/10.1186/s12877-> system/uploads/attachment_data/file/835115/
 020-01573-0 IoD2019_Statistical_Release.pdf
 Mahmoudi, E., Basu, T., Langa, K., McKee, M.M., Moore, M. (2004). Public library trends. Cultural
-Zazove, P., Alexander, N. & Kamdar, N. (2019). Can Trends, 13 (1), 27-57. https://doi.org/10.1080/095489
+Zazove, P., Alexander, N. & Kamdar, N. (2019). Can Trends, 13 (1), 27-57. <https://doi.org/10.1080/095489>
 hearing aids delay time to diagnosis of dementia, 6042000216437
 depression, or falls in older adults? Journal of the
 American Geriatrics Society, 67 (11), 2362–2369. Munro, J., Brazier, J., Davey, R. & Nicholl, J. (1997).
-https://doi.org/10.1111/jgs.16109 Physical activity for the over-65s: Could it be a cost-
+<https://doi.org/10.1111/jgs.16109> Physical activity for the over-65s: Could it be a cost-
 effective exercise for the NHS? Journal of Public
-Marmot, M., Allen, J., Boyce, T., Goldblatt, P. & Health, 19 (4), 397–402. https://doi.org/10.1093/
+Marmot, M., Allen, J., Boyce, T., Goldblatt, P. & Health, 19 (4), 397–402. <https://doi.org/10.1093/>
 Morrison, J. (2020). Health equity in England: The oxfordjournals.pubmed.a024667
 Marmot review 10 years on. Institute of Health
-Equity. https://www.instituteofhealthequity.org/ NHS (2019). Benefits of exercise. https://www.nhs.
+Equity. <https://www.instituteofhealthequity.org/> NHS (2019). Benefits of exercise. <https://www.nhs>.
 resources-reports/marmot-review-10-years-on/ uk/live-well/exercise/exercise-health-benefits
 the-marmot-review-10-years-on-full-report.pdf
 Norfolk County Council (2020). Health and social
@@ -2748,46 +2748,46 @@ Equality impact assessment report 2023-24.
 Menant, J., Steele, J., Menz, H., Munro, B. & Lord, Document.ashx (cmis.uk.com)
 S. (2008). Optimizing footwear for older people
 at risk of falls. Journal of Rehabilitation Research Norfolk Insight (2023). Overview report, Norfolk:
-& Development, 45 (8), 1167–1182. https://doi. Population report. https://www.norfolkinsight.org.
-org/10.1682/JRRD.2007.10.0168 uk/population/#/ <!-- PAGE: 97 --> Office for Health Improvement and Disparities (2023). Public health profiles. https://fingertips.
+& Development, 45 (8), 1167–1182. <https://doi>. Population report. <https://www.norfolkinsight.org>.
+org/10.1682/JRRD.2007.10.0168 uk/population/#/ <!-- PAGE: 97 --> Office for Health Improvement and Disparities (2023). Public health profiles. <https://fingertips>.
 phe.org.uk/search/falls#page/1/gid/1/pat/15/par/
 E92000001/ati/6/are/E12000006/iid/22401/%20%20
 %20%20%20age/27/sex/4/cat/-1/ctp/-1/yrr/1/cid/4/
 tbm/1/page-options/car-do-0 Shared Intelligence (2017). Stand by me: The
 contribution of public libraries to the well-being of
 O’Hara, D. (2021). ‘Frontline Mediators’: an older people. Shared Intelligence for Arts Council
-ethnographic study of online welfare applications at England. https://www.artscouncil.org.uk/sites/
+ethnographic study of online welfare applications at England. <https://www.artscouncil.org.uk/sites/>
 the public library. 2021 IEEE 45th Annual Computers, default/files/download-file/Combined%20older%20
 Software, and Applications Conference (COMPSAC), people%20report%2017%20July.pdf
-Madrid, Spain. 1573-1578. https://doi.org/10.1109/
+Madrid, Spain. 1573-1578. <https://doi.org/10.1109/>
 COMPSAC51774.2021.00234 Sherrington, C., Fairhall, N., Wallbank, G., Tiedemann,
 A., Michaleff, Z.A., Howard, K., Clemson, L., Hopewell,
 Office for National Statistics (2022). Census 2021. S. & Lamb, S. (2019). Exercise for preventing falls in
-https://www.ons.gov.uk/census older people living in the community: An abridged
+<https://www.ons.gov.uk/census> older people living in the community: An abridged
 Cochrane systematic review. British Journal of
-Office of National Statistics (2023). Measures Sports Medicine, 54 (15), 885-891. https://doi.
+Office of National Statistics (2023). Measures Sports Medicine, 54 (15), 885-891. <https://doi>.
 of national well-being dashboard: Quality org/10.1136/bjsports-2019-101512
-of life in the UK. https://www.ons.gov.uk/
+of life in the UK. <https://www.ons.gov.uk/>
 peoplepopulationandcommunity/wellbeing/articles/ Social Care Institute for Excellence (2018).
 Tackling loneliness and social isolation: the role
-Petersen, N., König, H-H. & Hajek, A. (2020). The of commissioners. https://www.scie.org.uk/
+Petersen, N., König, H-H. & Hajek, A. (2020). The of commissioners. <https://www.scie.org.uk/>
 link between falls, social isolation and loneliness: prevention/connecting/loneliness-social-isolation
 A systematic review. Archives of Gerontology and
-Geriatrics, 88, 104020. https://doi.org/10.1016/j. Statistica (2023). Share of respondents that visited
+Geriatrics, 88, 104020. <https://doi.org/10.1016/j>. Statistica (2023). Share of respondents that visited
 archger.2020.104020 a public library in England from 2011 to 2019, by
-age. https://www.statista.com/statistics/295285/
+age. <https://www.statista.com/statistics/295285/>
 Peytrignet, S., Garforth-Bles, S. & Keohane, K. public-library-usage-uk-england-by-age/ (2020). Loneliness monetisation report. Department
-for Digital, Culture, Media and Sport. https://assets. United Nations (2020). UN report – Youth
+for Digital, Culture, Media and Sport. <https://assets>. United Nations (2020). UN report – Youth
 publishing.service.gov.uk/government/uploads/ volunteering: Supporting young people’s
 system/uploads/attachment_data/file/963077/ engagement in Covid-19 response and recovery.
-Loneliness_monetisation_report_V2.pdf https://www.unv.org/sites/default/files/UNV-
+Loneliness_monetisation_report_V2.pdf <https://www.unv.org/sites/default/files/UNV->
 UNDP%20Youth%20Volunteerism%20in%20the%20
 Plumpot (2023). Area insights: East of England. COVID-19%20Context.pdf
-https://www.plumplot.co.uk/
+<https://www.plumplot.co.uk/>
 Wyatt, D., Mcquire, S. & Butt, D. (2018). Libraries
 Public Health England (2022). Falls: Applying All as redistributive technology: From capacity to
-Our Health. https://www.gov.uk/government/ culture in Queensland’s public library network. New
-publications/falls-applying-all-our-health/falls- Media & Society, 20 (8), 2934–2953. https://doi.
+Our Health. <https://www.gov.uk/government/> culture in Queensland’s public library network. New
+publications/falls-applying-all-our-health/falls- Media & Society, 20 (8), 2934–2953. <https://doi>.
 applying-all-our-health org/10.1177/1461444817738235 <!-- PAGE: 98 --> ## Appendix
 THE ECONOMIC VALUE OF LIBRARY SERVICES (EVOLS): METHODS
 AND ASSUMPTIONS
@@ -3323,8 +3323,8 @@ Mental health ‘Books, borrowing and MH Number of clients/users
 and well-being activities taking part
 sponsored by libraries <!-- PAGE: 113 --> Arts Council England (2014). Evidence review Public Health England (2018). A return on
 of the economic contribution of libraries, June. investment tool for the assessment of falls
-https://www.artscouncil.org.uk/sites/default/ prevention programmes for older people living
-files/download-file/Evidence_review_economic_ in the community. https://assets.publishing.
+<https://www.artscouncil.org.uk/sites/default/> prevention programmes for older people living
+files/download-file/Evidence_review_economic_ in the community. <https://assets.publishing>.
 contribution_libraries_2014.pdf service.gov.uk/government/uploads/system/
 uploads/attachment_data/file/679856/A_return_
 Department for Digital, Culture, Media & Sport on_investment_tool_for_falls_prevention_ (2020). Loneliness Monetisation Report. https:// programmes.pdf
@@ -3332,26 +3332,26 @@ www.gov.uk/government/publications/loneliness-
 monetisation-report The NESS Research Team (2004). The National
 Evaluation of the Sure Start Local Programmes in
 Eichler, K., Wiese, S. & Brügger, U. (2009). The costs England. Child and Adolescent Mental Health, 9, 2–8.
-of limited health literacy: A systematic review. https://doi.org/10.1046/j.1475-357X.2003.00069.x
+of limited health literacy: A systematic review. <https://doi.org/10.1046/j.1475-357X.2003.00069.x>
 International Journal of Public Health, 54, 313–324.
-https://doi.org/10.1007/s00038-009-0058-2 The Reading Agency (2022). Reading Sparks - Final
-Report https://tra-resources.s3.amazonaws.com/
+<https://doi.org/10.1007/s00038-009-0058-2> The Reading Agency (2022). Reading Sparks - Final
+Report <https://tra-resources.s3.amazonaws.com/>
 Good Things Foundation (2022). The economic tmp/uploads/entries/
-impact of digital inclusion in the UK. https://www.
+impact of digital inclusion in the UK. <https://www>.
 goodthingsfoundation.org/insights/economic- Verbooy, K., Hoefman, R., van Exel, J., & Brouwer,
 impact-digital-inclusion/ W. (2018). Time is money: Investigating the
 value of leisure time and unpaid work. Value in
-Knapp, M., McDaid, D. & Parsonage, M. (Eds.) Health, 21, 1428-1436. https://doi.org/10.1016/j. (2011). Mental health promotion and mental illness jval.2018.04.1828
+Knapp, M., McDaid, D. & Parsonage, M. (Eds.) Health, 21, 1428-1436. <https://doi.org/10.1016/j>. (2011). Mental health promotion and mental illness jval.2018.04.1828
 prevention: The economic case. Department of
-Health. https://eprints.lse.ac.uk/32311/1/Knapp_
+Health. <https://eprints.lse.ac.uk/32311/1/Knapp_>
 et_al__MHPP_The_Economic_Case.pdf
 Knapp, M. & Wong, G. (2020). Economics and mental
 health: The current scenario. World Psychiatry, 19,
-3–14. https://doi.org/10.1002/wps.20692
+3–14. <https://doi.org/10.1002/wps.20692>
 Public Health England (2017). Commissioning
 cost-effective services for promotion of mental
 health and wellbeing and prevention of mental ill-
-health. https://assets.publishing.service.gov.uk/
+health. <https://assets.publishing.service.gov.uk/>
 government/uploads/system/uploads/attachment_
 data/file/640714/Commissioning_effective_
 mental_health_prevention_report.pdf <!-- PAGE: 114 --> ## Contributors – University of East Anglia
@@ -3449,7 +3449,7 @@ better Richard Fordham, Maria Garraffa,
 Stephanie Howard Wilsher,
 Eleanor Leist, Aisling Ponzo,
 Dan Smith, Allie Welsh
- and Georgios Xydopoulos <!-- PAGE: 117 --> 
+ and Georgios Xydopoulos <!-- PAGE: 117 -->
 
 <!-- PAGE: 118 -->
 
@@ -3460,4 +3460,4 @@ PROJECT PUBLISHING UEA Wilsher, S., Leist, E., Ponzo, A., Smith, D., Welsh, A. a
 Xydopolous, G. (2023). Libraries for living, and for living
 better: The value and impact of public libraries in the East
 of England. UEA Publishing Project: Norwich.
-ePub: https://www.ueapublishingproject.com/
+ePub: <https://www.ueapublishingproject.com/>

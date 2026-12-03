@@ -32,8 +32,8 @@ identifiers:
 
 # Use and Hire of Library Premises Policy
 
-**Date:** October 2025  
-**Review Date:** October 2028  
+**Date:** October 2025
+**Review Date:** October 2028
 
 <!-- PAGE: 2 -->
 

@@ -378,9 +378,9 @@ The next table compares the strategic aims, recommendations and outcomes of *Amb
 | Strategic Aim Ambition & Opportunity | Recommendations Ambition & Opportunity | Aims SRS (from vision) | Outcomes Ambition & Opportunity | Outcomes and elements SRS | Government National Outcomes |
 |:---|:---|:---|:---|:---|:---|
 | **Strategic Aim 1: Libraries promoting reading, literacy and learning** | To ensure access to library services for all citizens using new technology | To inspire reading across all ages and interests | We have tackled the significant inequalities in Scottish society | To inspire reading across all interests, age-groups and abilities | • Our children have the best start in life and are ready to succeed<br>• We have tackled the significant inequalities in Scottish society<br>• We have improved the life chances for children, young people and families at risk |
-| | To develop and promote the core offer from public libraries in Scotland | To encourage people to read widely trying new genres and exploring new ways of sharing their reading experiences | | | • Our young people are successful learners, confident individuals, effective contributors and responsible citizens |
-| | To improve literacy levels | | We are better educated, more skilled and more successful, renowned for our research and innovation | Support literacy development and increase the number of confident and capable readers | • We are better educated, more skilled and more successful, renowned for our research and innovation<br>• We have tackled the significant inequalities in Scottish society<br>• We live our lives safe from crime, disorder and danger |
-| | To bring reading alive | | | | • Our young people are successful learners, confident individuals, effective contributors and responsible citizens |
+| — | To develop and promote the core offer from public libraries in Scotland | To encourage people to read widely trying new genres and exploring new ways of sharing their reading experiences | — | — | • Our young people are successful learners, confident individuals, effective contributors and responsible citizens |
+| — | To improve literacy levels | — | We are better educated, more skilled and more successful, renowned for our research and innovation | Support literacy development and increase the number of confident and capable readers | • We are better educated, more skilled and more successful, renowned for our research and innovation<br>• We have tackled the significant inequalities in Scottish society<br>• We live our lives safe from crime, disorder and danger |
+| — | To bring reading alive | — | — | — | • Our young people are successful learners, confident individuals, effective contributors and responsible citizens |
 
 <!-- PAGE: 18 -->
 
@@ -390,9 +390,9 @@ The next table compares the strategic aims, recommendations and outcomes of *Amb
 
 | Strategic Aim Ambition & Opportunity | Recommendations Ambition & Opportunity | Aims SRS (from vision) | Outcomes Ambition & Opportunity | Outcomes and elements SRS | Government National Outcomes |
 |:---|:---|:---|:---|:---|:---|
-| **Strategic Aim 2: Digital inclusion** | Develop Scotland-wide digital access resources | To encourage people to read exploring new ways of sharing their reading experiences | | | • We have tackled the significant inequalities in Scottish society<br>• We have improved the life chances for children, young people and families at risk |
-| | Ensure Wi-Fi is available and accessible in all public libraries | | | | |
-| **Strategic Aim 3: Economic wellbeing** | Develop partnerships with advice services, job centres and enterprise organisations | To make closer communities | We realise our full economic potential with more and better employment opportunities for our people | | • We realise our full economic potential with more and better employment opportunities for our people<br>• We live our lives safe from crime, disorder and danger<br>• Our people are able to maintain their independence as they get older and are able to access appropriate support |
+| **Strategic Aim 2: Digital inclusion** | Develop Scotland-wide digital access resources | To encourage people to read exploring new ways of sharing their reading experiences | — | — | • We have tackled the significant inequalities in Scottish society<br>• We have improved the life chances for children, young people and families at risk |
+| — | Ensure Wi-Fi is available and accessible in all public libraries | — | — | — | — |
+| **Strategic Aim 3: Economic wellbeing** | Develop partnerships with advice services, job centres and enterprise organisations | To make closer communities | We realise our full economic potential with more and better employment opportunities for our people | — | • We realise our full economic potential with more and better employment opportunities for our people<br>• We live our lives safe from crime, disorder and danger<br>• Our people are able to maintain their independence as they get older and are able to access appropriate support |
 
 <!-- PAGE: 19 -->
 
@@ -401,7 +401,7 @@ The next table compares the strategic aims, recommendations and outcomes of *Amb
 | Strategic Aim Ambition & Opportunity | Recommendations Ambition & Opportunity | Aims SRS (from vision) | Outcomes Ambition & Opportunity | Outcomes and elements SRS | Government National Outcomes |
 |:---|:---|:---|:---|:---|:---|
 | **Strategic Aim 4: Social wellbeing** | Develop national initiatives for health and wellbeing | Contribute to health and wellbeing | Our people are able to maintain their independence as they get older and are able to access appropriate support | Contribute to the overall health and wellbeing of the individual | • We live longer, healthier lives<br>• Our people are able to maintain their independence as they get older and are able to access appropriate support |
-| | Promote the contribution of libraries to combatting social isolation and loneliness | Draw communities together | Our public services are high quality, continually improving, efficient and responsive to local people’s needs | Recognise and support language and diversity | • We have strong, resilient and supportive communities where people take responsibility for their own actions and how they affect others |
+| — | Promote the contribution of libraries to combatting social isolation and loneliness | Draw communities together | Our public services are high quality, continually improving, efficient and responsive to local people’s needs | Recognise and support language and diversity | • We have strong, resilient and supportive communities where people take responsibility for their own actions and how they affect others |
 
 <!-- PAGE: 20 -->
 
@@ -411,8 +411,8 @@ The next table compares the strategic aims, recommendations and outcomes of *Amb
 
 | Strategic Aim Ambition & Opportunity | Recommendations Ambition & Opportunity | Aims SRS (from vision) | Outcomes Ambition & Opportunity | Outcomes and elements SRS | Government National Outcomes |
 |:---|:---|:---|:---|:---|:---|
-| **Strategic Aim 5: Culture and creativity** | Promote local cultural identity and heritage | Creative activity of reading | We take pride in a strong, fair and inclusive national identity | | • We take pride in a strong, fair and inclusive national identity<br>• Our young people are successful learners, confident individuals, effective contributors and responsible citizens |
-| | Support creative writing and reading initiatives | Bring reading alive | | | • We have improved the life chances for children, young people and families at risk |
+| **Strategic Aim 5: Culture and creativity** | Promote local cultural identity and heritage | Creative activity of reading | We take pride in a strong, fair and inclusive national identity | — | • We take pride in a strong, fair and inclusive national identity<br>• Our young people are successful learners, confident individuals, effective contributors and responsible citizens |
+| — | Support creative writing and reading initiatives | Bring reading alive | — | — | • We have improved the life chances for children, young people and families at risk |
 
 <!-- PAGE: 21 -->
 
@@ -420,8 +420,8 @@ The next table compares the strategic aims, recommendations and outcomes of *Amb
 
 | Strategic Aim Ambition & Opportunity | Recommendations Ambition & Opportunity | Aims SRS (from vision) | Outcomes Ambition & Opportunity | Outcomes and elements SRS | Government National Outcomes |
 |:---|:---|:---|:---|:---|:---|
-| **Strategic Aim 6: Excellent public services** | Develop and implement a learning and development programme for all library staff | | Our public services are high quality, continually improving, efficient and responsive to local people’s needs | | • Our public services are high quality, continually improving, efficient and responsive to local people’s needs |
-| | Embed *How Good is Our Public Library Service?* quality framework across all authorities | | | Shared evidence bank and advocacy statements | • Our public services are high quality, continually improving, efficient and responsive to local people’s needs |
+| **Strategic Aim 6: Excellent public services** | Develop and implement a learning and development programme for all library staff | — | Our public services are high quality, continually improving, efficient and responsive to local people’s needs | — | • Our public services are high quality, continually improving, efficient and responsive to local people’s needs |
+| — | Embed *How Good is Our Public Library Service?* quality framework across all authorities | — | — | Shared evidence bank and advocacy statements | • Our public services are high quality, continually improving, efficient and responsive to local people’s needs |
 
 <!-- PAGE: 22 -->
 
@@ -535,22 +535,22 @@ To give all individuals and communities in Scotland the power to enhance their l
 
 **Scottish Library and Information Council**
 
-Suite 5.5, Turnberry House  
-175 West George Street, Glasgow, G2 2LB  
-info@scottishlibraries.org  
-0141 202 2999  
-Registered company number: 129889  
+Suite 5.5, Turnberry House
+175 West George Street, Glasgow, G2 2LB
+info@scottishlibraries.org
+0141 202 2999
+Registered company number: 129889
 
 02/19
 
 ## Footnotes
 
-[^1]: https://bibliotekutvikling.no/content/uploads/2016/09/LibraryStrategy-EnglishVersion.pdf
-[^2]: http://www.librariesireland.ie/wp-content/uploads/2016/04/Norwegian-perspective-on-public-libraries_Leikny-Haha-Indergaard.pdf
-[^3]: http://gov.wales/docs/drah/publications/170331-connected-and-ambitious-libraries-en.pdf
-[^4]: https://www.ifla.org/past-wlic/2011/114-lee-en.pdf
-[^5]: https://www.slv.vic.gov.au/about-us/collaborations-affiliations/public-libraries/reading-literacy-strategic-framework
-[^6]: https://readingagency.org.uk/resources/2440/
-[^7]: https://readingagency.org.uk/news/OutcomesFrameworkToolkit_FINAL.pdf
-[^8]: https://www.slv.vic.gov.au/sites/default/files/Reading-and-literacy-for-all-strategic-framework.pdf
-[^9]: http://www.lboro.ac.uk/microsites/infosci/lisu/downloads/swrls_review_final_report.pdf
+[^1]: <https://bibliotekutvikling.no/content/uploads/2016/09/LibraryStrategy-EnglishVersion.pdf>
+[^2]: <http://www.librariesireland.ie/wp-content/uploads/2016/04/Norwegian-perspective-on-public-libraries_Leikny-Haha-Indergaard.pdf>
+[^3]: <http://gov.wales/docs/drah/publications/170331-connected-and-ambitious-libraries-en.pdf>
+[^4]: <https://www.ifla.org/past-wlic/2011/114-lee-en.pdf>
+[^5]: <https://www.slv.vic.gov.au/about-us/collaborations-affiliations/public-libraries/reading-literacy-strategic-framework>
+[^6]: <https://readingagency.org.uk/resources/2440/>
+[^7]: <https://readingagency.org.uk/news/OutcomesFrameworkToolkit_FINAL.pdf>
+[^8]: <https://www.slv.vic.gov.au/sites/default/files/Reading-and-literacy-for-all-strategic-framework.pdf>
+[^9]: <http://www.lboro.ac.uk/microsites/infosci/lisu/downloads/swrls_review_final_report.pdf>

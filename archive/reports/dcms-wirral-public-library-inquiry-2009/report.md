@@ -234,7 +234,7 @@ Sue is an Member of the England Committee of the Big Lottery Fund and holds an M
 
 <!-- PAGE: 13 -->
 
-**2.7** The Rules also specify the procedures for the ‘notification’, ‘timetable’ and ‘order’ of the Inquiry meeting. For specific details of the Rules, please see: http://www.opsi.gov.uk/si/si1992/Uksi_19921627_en_1.htm.
+**2.7** The Rules also specify the procedures for the ‘notification’, ‘timetable’ and ‘order’ of the Inquiry meeting. For specific details of the Rules, please see: <http://www.opsi.gov.uk/si/si1992/Uksi_19921627_en_1.htm>.
 
 ### Statutory requirements
 
@@ -341,7 +341,7 @@ Sue is an Member of the England Committee of the Big Lottery Fund and holds an M
 
 **3.12** There are high levels of worklessness in the borough, with a strong correlation to low levels of economic inactivity, poor education and skills attainment, and other deprivation indicators. The people with the lowest qualifications are least likely to find employment. Wirral has a rate of 35.5% of working age people with no qualifications.
 
-**3.13** Wirral’s overall attainment figures are above the national average for 2007 with 60.6% of children achieving five or more A*-C at GCSE (national average: 59.3%); in the five A*-G grades category the borough achieved 92.1% (national average: 91.2%). However, there are disparities in attainment between different areas of the borough, with children in Birkenhead achieving 49.9% five or more A*­ C grades at GCSE compared to 75.4% for West Wirral (all figures are provisional).
+**3.13** Wirral’s overall attainment figures are above the national average for 2007 with 60.6% of children achieving five or more A*-C at GCSE (national average: 59.3%); in the five A*-G grades category the borough achieved 92.1% (national average: 91.2%). However, there are disparities in attainment between different areas of the borough, with children in Birkenhead achieving 49.9% five or more A* C grades at GCSE compared to 75.4% for West Wirral (all figures are provisional).
 
 ### Wirral Library Service
 
@@ -1435,7 +1435,7 @@ Department for Culture, Media and Sport © Crown Copyright February 2009/PP1169.
 
 [^3]: This section of the report is based on ‘Wirral’s local story of place’ produced by Wirral MBC for the Government Office North West.
 
-[^4]: For more information, see here: http://www.wirral-libraries.net/index.php?title=home.
+[^4]: For more information, see here: <http://www.wirral-libraries.net/index.php?title=home>.
 
 [^5]: The Schools Library Service is not covered by the Public Libraries and Museums Act 1964, but is clearly relevant to the local Library Service as a whole.
 

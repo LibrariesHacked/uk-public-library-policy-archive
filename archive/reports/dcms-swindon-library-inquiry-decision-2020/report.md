@@ -27,23 +27,23 @@ review_level: "reviewed"
 
 ![Caroline Dinenage MP Signature](assets/signature-caroline-dinenage.jpg)
 
-Caroline Dinenage MP  
-Minister for Digital and Culture  
-4th Floor  
-100 Parliament Street  
-London SW1A 2BQ  
-www.gov.uk/dcms  
-enquiries@culture.gov.uk  
+Caroline Dinenage MP
+Minister for Digital and Culture
+4th Floor
+100 Parliament Street
+London SW1A 2BQ
+www.gov.uk/dcms
+enquiries@culture.gov.uk
 
-INT2020/08480/DC  
-4 June 2020  
+INT2020/08480/DC
+4 June 2020
 
-Councillor David Renard  
-Leader  
-Swindon Borough Council  
-Civic Offices  
-Euclid Street  
-Swindon SN1 2JN  
+Councillor David Renard
+Leader
+Swindon Borough Council
+Civic Offices
+Euclid Street
+Swindon SN1 2JN
 
 Dear Councillor Renard,
 
@@ -104,9 +104,9 @@ Dear Councillor Renard,
 
 **16.** The Secretary of State does not believe there to be any other good reason why an inquiry should be ordered. However, he recognises that the duties under the Act are ongoing, and will continue to monitor the Council’s compliance with its duty to provide a comprehensive and efficient library service in the same way as with any other library authority.
 
-With best wishes,  
+With best wishes,
 
 ![Caroline Dinenage MP Signature](assets/signature-caroline-dinenage.jpg)
 
-Caroline Dinenage MP  
-Minister of State for Digital and Culture  
+Caroline Dinenage MP
+Minister of State for Digital and Culture

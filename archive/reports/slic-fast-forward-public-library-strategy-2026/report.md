@@ -23,7 +23,6 @@ source_url: "https://scottishlibraries.org/wp-content/uploads/2025/10/221025-SLI
 
 *Published October 2025*
 
-
 <!-- PAGE: 2 -->
 
 ## Contents
@@ -56,7 +55,6 @@ source_url: "https://scottishlibraries.org/wp-content/uploads/2025/10/221025-SLI
 - **Acknowledgements** (Page 35)
 - **Bibliography** (Page 36)
 
-
 <!-- PAGE: 3 -->
 
 ## Foreword
@@ -71,12 +69,11 @@ However, libraries also face significant headwinds. Local authority funding cons
 
 We would like to thank library staff, local authorities, and national partners across Scotland for their continued dedication and passion. Together, we can ensure our public libraries continue to inspire, connect, and empower generations to come.
 
-**Alison Hunter**  
+**Alison Hunter**
 *Chair, Scottish Library and Information Council*
 
-**Pamela Tulloch**  
+**Pamela Tulloch**
 *Chief Executive, Scottish Library and Information Council*
-
 
 <!-- PAGE: 4 -->
 
@@ -93,7 +90,6 @@ At the heart of the refreshed strategy are six refined strategic aims across the
 - **Place:** Establishing libraries as sustainable, vibrant community hubs that foster inclusion and civic pride.
 - **Partnership:** Harnessing data, evidence, and collaborative networks to drive service excellence and demonstrate public value.
 
-
 <!-- PAGE: 5 -->
 
 ## Executive Summary
@@ -107,7 +103,6 @@ Public libraries in Scotland deliver extraordinary social impact:
 - Free Wi-Fi and digital terminal access saving Scottish households millions in connectivity costs.
 
 The strategy refresh establishes a roadmap for action, calling for sustained investment, enhanced partnership working with health and education sectors, and an ongoing commitment to evidence-based service design.
-
 
 <!-- PAGE: 6 -->
 
@@ -131,7 +126,6 @@ The values and delivery methods in *Forward* remain relevant as the journey cont
 - **Empowering:** Enabling citizens to realize their full potential.
 - **Collaborative:** Rooted in partnership and community co-design.
 
-
 <!-- PAGE: 7 -->
 
 ## Key Highlights
@@ -143,15 +137,14 @@ The values and delivery methods in *Forward* remain relevant as the journey cont
 | Area | Metric | Total |
 | :--- | :--- | :---: |
 | **General Usage** | Total physical and digital service interactions | **38,000,000+** |
-| | Annual in-person visits to public libraries | **12,000,000+** |
-| | Annual active library events and community activities | **132,000+** |
+| — | Annual in-person visits to public libraries | **12,000,000+** |
+| — | Annual active library events and community activities | **132,000+** |
 | **Digital Inclusion** | Free public Wi-Fi sessions delivered | **4,200,000+** |
-| | Public internet access terminal sessions logged | **1,800,000+** |
-| | Digital device and literacy support engagements | **250,000+** |
+| — | Public internet access terminal sessions logged | **1,800,000+** |
+| — | Digital device and literacy support engagements | **250,000+** |
 | **Reading & Wellbeing** | Physical books borrowed | **14,500,000+** |
-| | eBooks, eAudiobooks and digital magazine downloads | **6,800,000+** |
-| | Children registered through Every Child a Library Member | **100,000+** |
-
+| — | eBooks, eAudiobooks and digital magazine downloads | **6,800,000+** |
+| — | Children registered through Every Child a Library Member | **100,000+** |
 
 <!-- PAGE: 8 -->
 
@@ -163,7 +156,6 @@ Scotland’s public libraries continue to make a significant contribution to mul
 - **The Promise:** Supporting care-experienced children and young people through barrier-free access, safe spaces, and targeted literacy interventions.
 - **Digital Inclusion & AI Literacy:** Providing vital access to digital government services, universal credit applications, telehealth, and AI literacy tools.
 - **Climate Action & Sustainability:** Acting as circular economy hubs through "Library of Things" initiatives, seed banks, digital repair cafes, and energy-efficient building refurbishments.
-
 
 <!-- PAGE: 9 -->
 
@@ -177,7 +169,6 @@ The introduction of *A Collective Force for Health and Wellbeing Action Plan 202
 - **Dementia Friendly Communities:** Providing cognitive stimulation therapy kits, memory boxes, and welcoming spaces for people living with dementia and their carers.
 - **Public Health Campaigns:** Hosting mobile health checks, blood pressure monitoring, and health information points in partnership with NHS Scotland boards.
 
-
 <!-- PAGE: 10 -->
 
 ## People: The Story So Far
@@ -185,7 +176,6 @@ The introduction of *A Collective Force for Health and Wellbeing Action Plan 202
 *Forward* articulated its vision that people are key to the transformation of libraries. Since 2021, the strategy has focused on strengthening workforce capacity, fostering digital skills, and breaking down barriers to participation.
 
 Scotland’s public library workforce has demonstrated immense agility, expanding outreach into rural and disadvantaged communities, embracing trauma-informed practice, and developing creative programming that engages non-traditional library users.
-
 
 <!-- PAGE: 11 -->
 
@@ -203,7 +193,6 @@ ECALM continues to ensure that every infant and primary school pupil in Scotland
 | **Aim 1: Promote Reading and Literacy** | • Deliver targeted reading interventions for disadvantaged children<br>• Expand adult literacy and English for Speakers of Other Languages (ESOL) programmes<br>• Promote diverse Scottish writers and publishers | • Reduced attainment gap in literacy<br>• Increased reading for pleasure across all age groups |
 | **Aim 2: Digital Empowerment** | • Provide digital device loan schemes and free data connectivity<br>• Deliver community digital and AI skills training workshops<br>• Expand access to creative technology (makerspaces, 3D printing) | • Reduced digital divide<br>• Increased citizen confidence and safety online |
 
-
 <!-- PAGE: 12 -->
 
 ## People: Health Information Plus Case Study
@@ -213,7 +202,6 @@ ECALM continues to ensure that every infant and primary school pupil in Scotland
 ### Putting Wellbeing at the Heart of Libraries
 Health Information Plus brings together local NHS boards, public libraries, and third sector health organisations to create dedicated health literacy hubs within libraries. Staff receive specialist training to assist users in navigating NHS Inform, accessing verified health advice, and connecting with local support groups.
 
-
 <!-- PAGE: 13 -->
 
 ## Place: The Story So Far
@@ -221,7 +209,6 @@ Health Information Plus brings together local NHS boards, public libraries, and 
 Scotland’s public libraries continue to provide safe, free spaces which bring communities together. *Forward* encouraged library services to reimagine their physical and digital estates, establishing libraries as vibrant civic anchors.
 
 Across urban, suburban, and rural Scotland, libraries have invested in flexible spaces, quiet study zones, creative makerspaces, and outdoor library areas that meet diverse community needs.
-
 
 <!-- PAGE: 14 -->
 
@@ -239,7 +226,6 @@ Services have deployed innovative pop-up libraries and mobile library vehicles e
 | **Aim 3: Enhance Public Spaces** | • Modernise library interiors for multi-use community flexible working<br>• Co-locate services with community, cultural, and public services<br>• Improve physical and sensory accessibility | • Welcoming, accessible civic spaces<br>• Increased community footfall and dwell time |
 | **Aim 4: Environmental Sustainability** | • Upgrade library facilities to achieve net-zero carbon standards<br>• Establish sustainability hubs, seed libraries, and tool libraries<br>• Reduce energy consumption through smart building technology | • Sustainable public estate contribution<br>• Enhanced community climate resilience |
 
-
 <!-- PAGE: 15 -->
 
 ## Place: Future Libraries Strategy 2025–2030
@@ -249,7 +235,6 @@ Services have deployed innovative pop-up libraries and mobile library vehicles e
 ### Strategic Space Transformation
 Local authorities have co-designed multi-year library estate strategies, integrating public libraries into broader town centre regeneration and community wealth building initiatives. Libraries act as footfall drivers, supporting local high streets and providing inclusive community infrastructure.
 
-
 <!-- PAGE: 16 -->
 
 ## Partnership: The Story So Far
@@ -257,7 +242,6 @@ Local authorities have co-designed multi-year library estate strategies, integra
 *Forward* has had a transformational impact on the importance of evidence-based service planning and delivery. Robust data has become the cornerstone of library advocacy and strategic alignment.
 
 Scottish library services have established powerful cross-sectoral partnerships with health boards, enterprise agencies, cultural trusts, universities, and third sector bodies, amplifying the reach and impact of public library programmes.
-
 
 <!-- PAGE: 17 -->
 
@@ -275,7 +259,6 @@ Developing community-curated collections and hyper-local programming in partners
 | **Aim 5: Strengthen Data & Evidence** | • Standardise national performance metrics across all 32 Scottish local authorities<br>• Capture qualitative social impact stories and wellbeing evaluations<br>• Publish transparent sector data dashboards | • Clear articulation of public value to funders<br>• Data-driven resource allocation and service design |
 | **Aim 6: Deepen Cross-Sector Partnerships** | • Formalise partnerships with health, education, and economic development agencies<br>• Collaborate on national funding bids and innovation pilots<br>• Expand co-delivery with third-sector and community organisations | • Scaled service delivery models<br>• Maximised leverage of public investment |
 
-
 <!-- PAGE: 18 -->
 
 ## Partnership: Clear Skies Ahead Case Study
@@ -285,7 +268,6 @@ Developing community-curated collections and hyper-local programming in partners
 ### Bringing Air Quality into Focus
 In partnership with environmental research agencies, Scottish public libraries installed citizen science air quality monitors and hosted interactive workshops. Community members borrowed mobile sensors to map local air pollution, empowering citizens with data to advocate for environmental improvements.
 
-
 <!-- PAGE: 19 -->
 
 ## Spotlight on Investment
@@ -293,7 +275,6 @@ In partnership with environmental research agencies, Scottish public libraries i
 ![Spotlight on Investment](assets/figure-p19-investment.jpg)
 
 Over the lifecycle of *Forward*, Scotland has seen substantial capital investment in its public library buildings, reaffirming the sector’s role as a cornerstone of community infrastructure. Major capital refurbishments and new builds across Aberdeen, Dunfermline, Glasgow, and East Lothian have demonstrated the transformative power of modern library design.
-
 
 <!-- PAGE: 20 -->
 
@@ -307,7 +288,6 @@ There has also been a move to invest in ambitious co-location projects that comb
 - Community cafés and social enterprises
 - Early learning and childcare centres
 - Leisure, sports, and cultural performance facilities
-
 
 <!-- PAGE: 21 -->
 
@@ -327,7 +307,6 @@ The implementation of *Fast Forward* will be overseen by SLIC, and each strategi
 ### Acknowledgements
 SLIC wishes to thank all library leaders, frontline library staff, and partner organisations who contributed their insight, case studies, and evidence during the development of this strategic refresh.
 
-
 <!-- PAGE: 22 -->
 
 ## Bibliography
@@ -343,19 +322,18 @@ SLIC wishes to thank all library leaders, frontline library staff, and partner o
 - **Scottish Library and Information Council (2024)** *Mobile Libraries in Scotland.* Glasgow: SLIC.
 - **The Promise Scotland (2021)** *Plan 21–24.* Edinburgh: The Promise Scotland.
 
-
 <!-- PAGE: 23 -->
 
 ![SLIC Logo](assets/page-23-logo.png)
 
-**Scottish Library and Information Council (SLIC)**  
-Suite 4.3, Turnberry House  
-175 West George Street  
-Glasgow  
+**Scottish Library and Information Council (SLIC)**
+Suite 4.3, Turnberry House
+175 West George Street
+Glasgow
 G2 2LB
 
-Tel: 0141 229 5520  
-Email: info@scottishlibraries.org  
+Tel: 0141 229 5520
+Email: info@scottishlibraries.org
 Website: [scottishlibraries.org](https://scottishlibraries.org)
 
 *The Scottish Library and Information Council is a company limited by guarantee (SC131370) and a registered Scottish charity (SC023863).*

@@ -25,27 +25,27 @@ review_level: "reviewed"
 
 <!-- PAGE: 1 -->
 
-Councillor Dave Hodgson  
-Mayor of Bedford  
-Bedford Borough Council  
-Borough Hall  
-Cauldwell Street  
-Bedford MK42 9AP  
+Councillor Dave Hodgson
+Mayor of Bedford
+Bedford Borough Council
+Borough Hall
+Cauldwell Street
+Bedford MK42 9AP
 
 ![Caroline Dinenage MP Signature](assets/signature-caroline-dinenage.jpg)
 
-Caroline Dinenage MP  
-Minister for Digital and Culture  
-4th Floor  
-100 Parliament Street  
-London SW1A 2BQ  
-www.gov.uk/dcms  
-enquiries@dcms.gov.uk  
+Caroline Dinenage MP
+Minister for Digital and Culture
+4th Floor
+100 Parliament Street
+London SW1A 2BQ
+www.gov.uk/dcms
+enquiries@dcms.gov.uk
 
-INT2021/01473/DC  
-21 January 2021  
+INT2021/01473/DC
+21 January 2021
 
-Dear Councillor Hodgson  
+Dear Councillor Hodgson
 
 # Local inquiry into library provision in Bedford
 
@@ -114,9 +114,9 @@ The Secretary of State is satisfied that Bedford Council’s library provision o
 
 The Secretary of State does not believe there to be any other good reason why an inquiry should be ordered. However, he recognises that the duties under the Act are ongoing, and will continue to monitor the Council’s compliance with its duty to provide a comprehensive and efficient library service in the same way as with any other library authority.
 
-With best wishes,  
+With best wishes,
 
 ![Caroline Dinenage MP Signature](assets/signature-caroline-dinenage.jpg)
 
-Caroline Dinenage MP  
-Minister of State for Digital and Culture  
+Caroline Dinenage MP
+Minister of State for Digital and Culture

@@ -84,10 +84,10 @@ SCL (W) asserts that our public libraries in Wales will:
 
 On behalf of SCL (Wales) we hope you enjoy ‘The Importance of Reading’ and recognise the role public libraries have in relation to reading.
 
-**Gareth Evans**  
+**Gareth Evans**
 Chair of SCL (Wales)
 
-**Ann Jones**  
+**Ann Jones**
 Vice-Chair of SCL (Wales)
 
 ---
@@ -132,7 +132,6 @@ The importance of reading for pleasure and enjoyment can not be underestimated. 
 
 ![Reading group session](assets/fig-page-8-reading-group.jpg)
 
-
 A book group at Gwersyllt Library near Wrexham Family Reading at Llandudno and Gowerton Libraries
 
 A delighted young customer at Llandudno Library
@@ -148,7 +147,6 @@ In addition, people who enjoy reading will have improved literacy skills which i
 ![Rhymetime and storytime session](assets/fig-page-9-rhymetime-storytime.jpg)
 
 ![Young readers in library](assets/fig-page-9-young-readers.jpg)
-
 
 ### 3(ii) Children and Young People Reading for enjoyment also improves literacy skills and other educational subject areas. Children who enjoy reading are five times more likely to be above average readers. Children thrive when reading outside the classroom environment as shown by figures provided via the National Literacy Trust. Children who only read in class:  45% are below average readers  45% are average readers  9% are above average readers Children who enjoy reading are five times more likely to be above average readers.
 
@@ -176,7 +174,6 @@ Bookstart is the very first step in lifelong learning and introduces babies and 
 
 ![Under-fives library event](assets/fig-page-12-under-fives.jpg)
 
-
 ago. This article quotes from the Children's Public Library Users Survey, which is based on data from 1,203 libraries across 63 local authorities in the UK. More than one third of children visited a library for an under-fives' event between April 2010 and March 2011, an increase from 28 per cent in 2007/08. The Welsh Government's National Literacy Programme also describes the importance of targeting children of foundation and primary ages. TV Presenter Gethin Jones reading stories at Colwyn Bay Library
 
 Regular storytimes in libraries also increases parents' confidence in sharing books and rhymes with their children, and make a positive impact on children's early language and social development. An Organisation for Economic Co-operation and Development (OECD, 2011) analysis examines the long-term impact of parental support on literacy. Discounting social differences, the study found children with early support remained ahead in reading What children say
@@ -188,7 +185,6 @@ Regular storytimes in libraries also increases parents' confidence in sharing bo
 <!-- PAGE: 13 -->
 
 ![Public Library Users Survey impact sample](assets/fig-page-13-plus-survey-impact.jpg)
-
 
 Here is a sample of the most recent survey which demonstrates the impact the public library service has. Using the library has helped me to:
 
@@ -216,7 +212,6 @@ Evidence shows that literate individuals contribute to and are successful in a r
 
 ![Adult learners and reading groups](assets/fig-page-15-adult-learners.jpg)
 
-
 As well as providing a wealth of reading material in various formats, many public libraries also offer further literacy and learning opportunities including learndirect courses, adult learning events, reading discussion groups, informal and formal learning. Older people particularly enjoy the type of community learning offered through public library services. Norman receiving his certificate for completing the Six Book Challenge at the Ton Pentre Suite, Bridgend. Norman has successfully completed eleven Learndirect courses in Literacy and is working towards his Adult Literacy qualification through Bridgend Public Library Service. He now regularly attends the Ton Pentre Suite with his wife and daughter who are all enrolled on Learndirect courses to achieve qualifications. They are working towards a Certificate in Adult Literacy Level 1. Norman also attends the reading group and the literacy classes at the Ton Pentre Suite to improve his learning. Significantly, using the library is FREE for people of all ages!
 
 ---
@@ -228,7 +223,6 @@ As well as providing a wealth of reading material in various formats, many publi
 ![Reference and local studies inquiry](assets/fig-page-16-reference-inquiry.jpg)
 
 ![Online library cataloguing](assets/fig-page-16-online-cataloguing.jpg)
-
 
 ### 3(iv) Information Literacy Public libraries have a central role in information literacy delivery and development.
 
@@ -253,7 +247,6 @@ Blaenau Gwent`s Sorted project As part of the `Sorted' project, young people at 
 ![E-reading](assets/fig-page-17-ereading.jpg)
 
 ![Assistive technology in libraries](assets/fig-page-17-assistive-tech.jpg)
-
 
 ### 3(v) Reading and Digital Literacy There is evidence to show that people with low literacy skills are also reluctant to use ICT as they may not have the confidence to read what appears on the screen. Low levels of literacy will therefore impact on digital literacy and digital inclusion. Addressing the educational requirements of people with low literacy levels is essential for achieving greater levels of digital participation. Libraries have a key role to play here as libraries not only promote reading and literacy but also provide opportunities for digital inclusion. Using our public libraries to learn about computers E-books Public libraries in Wales also embrace new developments and opportunities. 14 of our library authorities in Wales have launched an Electronic Books Scheme (E-books). This is currently a pilot scheme in Wales but one we wish to develop and build upon with the right level of funding. Screen shots of the website www.libraryebooks.co.uk / www.cymru.libraryebooks.co.uk
 
@@ -282,7 +275,6 @@ Library services also make every effort to ensure that there are no barriers to 
 <!-- PAGE: 20 -->
 
 ![A South East Wales 'Read to Lead' training group in Shire Hall, Monmouth](assets/fig-page-20-shire-hall-monmouth-read-to-lead.jpg)
-
 
 A South East Wales `Read to Lead' training group in Shire Hall, Monmouth. The members of library staff here are undergoing a training by The Reader Organisation to equip them to read aloud to groups in the community, for example to older people in homes, or looked after children. Public libraries in Wales also work with a number of health and social care partners for example the Health Boards, Mental Health Groups, support groups, carers groups, Age Well Centres, NHS Alternative Therapies, General Practioners' surgeries, health visitors, children's centres, adult social care and third sector organisations including MacMillan, MIND, Rethink, Alzheimer's Society and Age UK. > “I was recently contacted by Social Services about a lady whose eyesight had deteriorated. When I visited her at home she was obviously very depressed. She had been a great reader but having given them a try she decided that she didn't really want talking books. It was obvious that she liked politics and current affairs so I arranged for her to receive newspapers on CD which are sent to her home weekly and she is delighted with them.” Home Delivery Library Assistant, BLAENAU GWENT The health and social benefits provided by public library services are often overlooked by decision makers. However, we know the public value this aspect of the service. Public libraries are community hubs and meeting places. Libraries bring people together. They are also vital in reaching out to more hard to reach and vulnerable people. > “I have been visiting this library for 25 years. It serves not only me but my housebound husband. The support to myself and the community is paramount. Without the library I feel there would be a loss of social support especially for the more vulnerable in society, the young, the elderly, and the unemployed.” Library User [CIPFA PLUS SURVEY]
 
@@ -331,11 +323,10 @@ To conclude, public libraries and reading contribute to:
 * Democracy
 * The Collaboration agenda
 
-> “The library, and especially the public library, is one of the greatest of mankind's creations, and surely a cornerstone of democratic society.....The record of our civilization rests in books, and free access to books is a vital part of the civilizing process.”  
+> “The library, and especially the public library, is one of the greatest of mankind's creations, and surely a cornerstone of democratic society.....The record of our civilization rests in books, and free access to books is a vital part of the civilizing process.”
 > **John Banville**, Booker prize-winning novelist and journalist
 
 ---
-
 
 <!-- PAGE: 24 -->
 
@@ -347,8 +338,6 @@ To conclude, public libraries and reading contribute to:
 
   > “The library is an excellent source of every book I ask for  –  I couldn’t afford to buy the books I read, so the library saves me money and gives me enjoyment, relaxation and education all at once.”
 
-  
-
 ### Anglesey
 
   > “We just wanted to express how fantastic all the staff are at the library, particularly with reference to my daughter and their encouragement of her enthusiasm for reading. She has been using the library almost weekly ever since she was 6 years old and has now just won scholarship as she has moved to secondary school. She has always been an avid reader, but their support and kindness have helped her to remain interested.”
@@ -359,19 +348,13 @@ To conclude, public libraries and reading contribute to:
 
  > “If I didn’t go to the library I wouldn’t have as many friends as I do now and wouldn’t have read as many books and wouldn’t have done so well at lessons in school.”
 
-  
-
 ### Bridgend
 
  > “Since the time I was a small child, the library has been a magical place for me. So many books, each with a secret to share - a new fantasy, a new journey. As I grew, my knowledge and vocabulary increased, less through formal learning than the simple internalisation of language through absorbing the written world. Now I teach others how to write and this would not have been possible if the library had not taught me first.”
 
-  
-
 ### Bridgend
 
  > “The library has given my children the ability to choose and read MANY books.  It has helped with homework too. I have been able to use books to pass my childcare qualification and husband his degree. It is a fab, bright and cheerful place to be. Also the extra activities, such as storytime, summer reading challenge etc are an excellent idea.”
-
-   
 
 ### Caerphilly
 
@@ -379,34 +362,25 @@ To conclude, public libraries and reading contribute to:
 
 ---
 
-
 <!-- PAGE: 25 -->
 
-there and I enjoy going as much as my kids. Libraries offer so much to me personally and I am much less stressed knowing a suggestion of a visit will go down a treat with my children.”  
+there and I enjoy going as much as my kids. Libraries offer so much to me personally and I am much less stressed knowing a suggestion of a visit will go down a treat with my children.”
 
 ### Caerphilly
 
  > “When I visit the library the staff are always helpful and friendly. I have found very informative books on Bipola Disorder, with which I have recently been diagnosed, which have helped me to come to terms with my illness. I have also had books out on art and painting, which have helped me develop my talents. Today when I came in there were children happily drawing, and I stopped to admire their work and chat to them, which also gave me confidence about going into places. It is spacious, modern, light and airy, always room for privacy in a corner, and always a pleasure to visit.”
 
-  
-
 ### Cardiff
 
  > “My children love visiting the library. My 6 year old son finds a book he likes the look of, and takes it to the comfy sofa to read. My 1 year old loves to draw and make pictures with the felt, crayons and sticky things. My 8 year old likes the competitions and Harry Potter books and tapes. I like to see all my children happy at the same time in one place.”
-
-  
 
 ### Cardiff
 
  > “Before I started using the library again I was spending so much money (that I don’t really have due to being on benefits) on books. I love reading, as it takes me out of my own little life that I find boring as I don’t work at the moment. I love the escape of entering into another world fictional or real. To read makes me so much happier and relaxed. I feel a need to read all the time, and the library makes that possible.”
 
-  
-
 ### Carmarthenshire
 
  > “I am a senior citizen, living alone. I have always been an avid reader preferring it to watching T.V. I could not possibly afford to buy regularly but by using the library I have a source of a great variety at no cost.  I can also try to widen my choice of authors aware that if I find a book unreadable  –  very seldom  –  I can return it and select another. Going to the library is an incentive to get out.”
-
-  
 
 ### Ceredigion
 
@@ -414,38 +388,31 @@ there and I enjoy going as much as my kids. Libraries offer so much to me person
 
 ---
 
-
 <!-- PAGE: 26 -->
 
-Sticky and use the library at the same time.  Long live Mr Sticky and our excellent local library!"   
+Sticky and use the library at the same time.  Long live Mr Sticky and our excellent local library!"
 
 ### Conwy
 
  > “Reading is my favourite pastime.  Having a library in the village where I can call in any time, and browse for books that appeal to me (or request one in particular) is a wonderful facility.  Encouraging my children to read and to love books is very, very important to me.  The library helps me with this enormously, and the non-fiction section has been a life saver with homework many times over the years.  The staff could not be more friendly and helpful  –  the library has a wonderful atmosphere and community spirit.”
 
-  
-
 ### Denbighshire
 
  > “It is such a fab service it should be shouted from the rooftops and be advertised on every billboard to let others know.”
 
- (about Bookstart rhymetimes)”  
+ (about Bookstart rhymetimes)”
 
 ### Denbighshire
 
  > “Brings a smile to their faces and has helped them develop speech and songs and reading.”
 
-  
-
 ### Flintshire
 
- > “I use the library regularly  –  it’s a sort of ‘home from home’; being visually handicapped it’s wonderful to still be able to read with the help of large print and audio books.  Reading has always been an important part of my life and it’s so good to be able to continue and to find such a variety of choices. “   
+ > “I use the library regularly  –  it’s a sort of ‘home from home’; being visually handicapped it’s wonderful to still be able to read with the help of large print and audio books.  Reading has always been an important part of my life and it’s so good to be able to continue and to find such a variety of choices. “
 
 ### Flintshire
 
  “My children and I love books, the library means that I have been able to get books for me to read to the children, so the children have books for their reading levels.  The library has also been there for me to help me with my college course.  Also medical knowledge.  The world would not be the same without libraries.  They are for children and adults now and the future.”
-
-  
 
 ### Gwynedd
 
@@ -455,34 +422,25 @@ Sticky and use the library at the same time.  Long live Mr Sticky and our excell
 
 ---
 
-
 <!-- PAGE: 27 -->
 
-deal with my condition, and the librarian is really good to talk to.  I would definitely recommend people to use their library. It caters for most needs. To me and my family Library Days are Happy Days.”  
+deal with my condition, and the librarian is really good to talk to.  I would definitely recommend people to use their library. It caters for most needs. To me and my family Library Days are Happy Days.”
 
 ### Merthyr Tydfil
 
  > “I couldn’t afford to buy my own books when I was younger and the selection at my high school was very drab.  The library provided my sisters and I with an activity we could look forward to on weekends  –  riding our bikes to Merthyr then filling our bags with books that we could get stuck into on a Saturday night.  We were always spoilt for choice and found some great reads.”
 
-  
-
 ### Monmouthshire
 
  > “£hepstow library is a wonderful place and an excellent source of knowledge, information and pleasure.  I visit several times a week. I value the provision of newspapers and magazines.   I value the fact that I can request books having read the reviews”
-
-   
 
 ### Neath Port Talbot
 
  > “The library has always been a part of my life.  As a young girl, a place of wonder surrounded by so many books.  As a teenager, a place to learn and read about romance.  As a mother, a place to introduce my son to the pleasure of reading.  As a grandmother, a place to relive the pleasures of motherhood.  And now, in retirement, a place to join a readers group where I can enjoy discussion, chatting with friends and the chance to meet authors.”
 
-  
-
 ### Newport
 
  > “Having travelled abroad I found that one of the things I missed the most was having a warm corner in which to read a book and while away the hours.”
-
-  
 
 ### Pembrokeshire
 
@@ -490,38 +448,29 @@ deal with my condition, and the librarian is really good to talk to.  I would de
 
 ---
 
-
 <!-- PAGE: 28 -->
 
-the same time it delivers interest, excitement, thought and discussion free of charge  –  a rare thing these days.”  
+the same time it delivers interest, excitement, thought and discussion free of charge  –  a rare thing these days.”
 
 ### Powys
 
- > “The library gives me great joy in the reading of books.  It helps people of my age to ‘get away from ourselves’ for a few hours.“   
+ > “The library gives me great joy in the reading of books.  It helps people of my age to ‘get away from ourselves’ for a few hours.“
 
 ### Powys
 
  “This library has been fantastic to us.  We (as a family) have borrowed hundreds if not thousands of Welsh books over the last seven years, particularly books for children.  The service has been excellent and very useful to us because we cannot pay for a whole load of books.  Thanks!”
 
-    
-
 ### Rhondda Cynon Taf
 
  > “I have two young children and have always encouraged the use of books.  Having full use of the library enables us to have a new story every night at bed time which also saves a lot of money. My children love the library due to the welcoming and friendly staff so it makes my job of encouraging early reading much easier!”
-
-  
 
 ### Swansea
 
  > “When I was a child I went along with my nanny but stopped going when I was about 11 because I couldn’t read very well and was ‘statemented’ in school as being dyslexic. Now I have a two year old son I am back going to the library as they hold lots of events for children and it’s somewhere free to take him indoors. This I feel will also make me look good and clever in his eyes as he gets older and we keep going to the library because he loves books! and this will also save me money borrowing books instead of buying them for him!”
 
-  
-
 ### Swansea
 
  > “I have been able to ‘sample’ a range of authors without the need of buying a book. The greatest benefit has been to my youngest son’s attitude to reading.  At around 8 years old he was diagnosed with dyslexic tendencies and hated books with a vengeance but I continued to borrow stories on £D and tape.  He now has a wonderful imagination and is progressing well in English in secondary school. Thank you.”
-
-  
 
 ### Torfaen
 
@@ -529,20 +478,15 @@ the same time it delivers interest, excitement, thought and discussion free of c
 
 ---
 
-
 <!-- PAGE: 29 -->
 
 ### Wrexham
 
  > “It has opened my eyes to all the fantastic books that are available.  It has given me knowledge and fostered a great love of reading.  It has enabled me to fulfil many ambitions and encouraged my creativity.  It has been a very important part of my life for twenty two years.”
 
-  
-
 ### Vale Of Glamorgan
 
  > “I think the library is a fantastic place to read and have some peace. I have a great time here in the library reading a book it’s almost like you’re there on the spot.”
-
-  
 
 ### Vale Of Glamorgan
 

@@ -27,8 +27,8 @@ review_level: "reviewed"
 
 # Libraries as a Statutory Service
 
-**Guidance for Local Authorities on Providing a Comprehensive and Efficient Public Library Service**  
-*Department for Culture, Media and Sport*  
+**Guidance for Local Authorities on Providing a Comprehensive and Efficient Public Library Service**
+*Department for Culture, Media and Sport*
 *October 2016*
 
 ---

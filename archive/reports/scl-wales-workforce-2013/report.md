@@ -46,7 +46,7 @@ Prepared by Karen Eynon on behalf of the Society of Chief Librarians (Wales)
 | :--- | :--- |
 | **Foreword** by Ann Jones, Chair of SCL Wales | 2 |
 | **Executive Summary** | 3 – 6 |
-| **FULL REPORT** | |
+| **FULL REPORT** | — |
 | 1. Introduction | 7 |
 | 2. A Vision for the Workforce | 7 |
 | 3. Barriers and Issues Facing Library Services | 8 – 9 |
@@ -79,7 +79,7 @@ It is our intention, therefore, to demonstrate to partners, groups and organizat
 
 Recognising the leadership role to play in relation to sustaining and improving workforce issues and staff development, SCL (Wales) has an action plan prepared to take this forward. Partnership working with, for example, Welsh Government/CyMAL, Welsh Local Government Association, CILIP Cymru and colleagues in other library sectors will be fundamental to ensuring that the service is fit for the future.
 
-**Ann Jones**  
+**Ann Jones**
 *Chair of SCL Wales*
 
 ---
@@ -94,7 +94,7 @@ The Society of Chief Librarians (Wales) is an organisation consisting of the chi
 
 The aim of the Society is:
 
-> “to influence the statutory, financial and other decisions which relate to the effectiveness of public library services, and take a leading role in the national development of public library services”  
+> “to influence the statutory, financial and other decisions which relate to the effectiveness of public library services, and take a leading role in the national development of public library services”
 > — *[SCL constitution]*
 
 SCL Wales believes that a skilled and customer-focused staff is the library service’s most important resource.
@@ -192,7 +192,7 @@ The Society of Chief Librarians (Wales) is an organisation consisting of the chi
 
 The aim of the Society is:
 
-> “to influence the statutory, financial and other decisions which relate to the effectiveness of public library services, and take a leading role in the national development of public library services”  
+> “to influence the statutory, financial and other decisions which relate to the effectiveness of public library services, and take a leading role in the national development of public library services”
 > — *[SCL constitution]*
 
 SCL Wales believes that a skilled and customer-focused staff is the library service’s most important resource.
@@ -400,7 +400,7 @@ Library staff play an essential role in fostering a love of reading across all a
 
 ![Library customer browsing collection](assets/fig-page-20-Im500.jpg)
 
-> “The staff at my local branch always take time to suggest books they know I will enjoy. They introduced me to new authors I never would have picked up on my own.”  
+> “The staff at my local branch always take time to suggest books they know I will enjoy. They introduced me to new authors I never would have picked up on my own.”
 > — *(Library User, Wrexham)*
 
 Staff use their reader development training to spark conversations, organise reading groups, and support reluctant readers, contributing directly to national literacy goals.
@@ -415,7 +415,7 @@ Expertise in managing and exploiting collections ensures citizens get the exact 
 
 ![Library information desk](assets/fig-page-21-Im501.jpg)
 
-> “Ms P\*\* has unobtrusively picked up on my off-the-cuff remarks about authors and books that I have enjoyed, to the extent that when I next visit she has titles to my liking to hand. She has the magic touch!”  
+> “Ms P\*\* has unobtrusively picked up on my off-the-cuff remarks about authors and books that I have enjoyed, to the extent that when I next visit she has titles to my liking to hand. She has the magic touch!”
 > — *(Customer, Merthyr Tydfil Libraries)*
 
 Staff enquiry skills save citizens hours of frustration by guiding them to authoritative reference sources, legal databases, and community directories.
@@ -432,7 +432,7 @@ In an increasingly digital world, library staff provide the patient, one-to-one 
 * Helping older citizens register for online bus passes, council services, and NHS services;
 * Guiding students to evaluate online sources critically and avoid plagiarism.
 
-> “Without the help of the library staff, I would never have been able to apply for Universal Credit. They were so patient with me when I didn't even know how to use the mouse.”  
+> “Without the help of the library staff, I would never have been able to apply for Universal Credit. They were so patient with me when I didn't even know how to use the mouse.”
 > — *(Customer, Caerphilly)*
 
 ---
@@ -461,7 +461,7 @@ Public libraries provide a vital social lifeline for isolated and housebound cit
 
 Mobile library drivers and home delivery staff do far more than deliver books—they provide crucial welfare checks, human connection, and combat loneliness:
 
-> “I enjoy seeing the photographs of my family and talking to the mobile library driver. As I am unable to leave my house, this visit is the highlight of my fortnight.”  
+> “I enjoy seeing the photographs of my family and talking to the mobile library driver. As I am unable to leave my house, this visit is the highlight of my fortnight.”
 > — *(Housebound Customer, Blaenau Gwent)*
 
 ---
@@ -476,7 +476,7 @@ Through Book Prescription Wales, dementia support collections, and shared readin
 * Creating welcoming "dementia-friendly" library spaces and reminiscence boxes;
 * Offering free, warm, safe community spaces that reduce social isolation.
 
-> “In short, libraries change lives.”  
+> “In short, libraries change lives.”
 > — *(Library Service Feedback, Torfaen)*
 
 ---
@@ -533,7 +533,7 @@ School library services and public library children's teams collaborate closely 
 * Hosting class visits to teach library navigation and research skills;
 * Running reading hack events and author visits that inspire reluctant readers.
 
-> “The support we receive from our local library service is invaluable. Our pupils have developed a genuine passion for books thanks to the librarians' visits.”  
+> “The support we receive from our local library service is invaluable. Our pupils have developed a genuine passion for books thanks to the librarians' visits.”
 > — *(Headteacher, Flintshire)*
 
 ---
@@ -677,10 +677,10 @@ The following comments were collected from library users and staff across Welsh 
 
 ### Reading Groups and Reader Support
 
-> “The warmth of the sessions and good hearted humour and debate ensures that we all look forward to the next book. The staff recommend books and new reading materials and also supply us with background notes. It has enriched my life enormously.”  
+> “The warmth of the sessions and good hearted humour and debate ensures that we all look forward to the next book. The staff recommend books and new reading materials and also supply us with background notes. It has enriched my life enormously.”
 > — *(Reading Group Member, Bridgend)*
 
-> “As an author of local history books, the library provides me with most of the material I need for research purposes. The staff are most helpful and I could not function without their help.”  
+> “As an author of local history books, the library provides me with most of the material I need for research purposes. The staff are most helpful and I could not function without their help.”
 > — *(Local Historian, Cardiff)*
 
 ---
@@ -689,10 +689,10 @@ The following comments were collected from library users and staff across Welsh 
 
 ### Social Connection and Lifelong Learning
 
-> “I do enjoy coming here every month, taking part in the organised quiz that A\*\* runs, just getting together with like minded people who read for pleasure which before this group I had totally forgotten how to do.”  
+> “I do enjoy coming here every month, taking part in the organised quiz that A\*\* runs, just getting together with like minded people who read for pleasure which before this group I had totally forgotten how to do.”
 > — *(Customer, Merthyr Tydfil)*
 
-> “Next year I will be 80 and the computer club run by the library has kept my mind active. The patience shown by the young librarian who teaches us is beyond words.”  
+> “Next year I will be 80 and the computer club run by the library has kept my mind active. The patience shown by the young librarian who teaches us is beyond words.”
 > — *(Silver Surfer, Monmouthshire)*
 
 ---
@@ -701,10 +701,10 @@ The following comments were collected from library users and staff across Welsh 
 
 ### Literacy and Adult Basic Education
 
-> “I am one of the students who go to the learning suite; I am learning English and spelling. Doing this has given me a great deal of confidence. Tuesday I filled in a form for the first time in my life. L\*\* has helped me so much.”  
+> “I am one of the students who go to the learning suite; I am learning English and spelling. Doing this has given me a great deal of confidence. Tuesday I filled in a form for the first time in my life. L\*\* has helped me so much.”
 > — *(Adult Learner, Rhondda Cynon Taf)*
 
-> “The library staff helped me write my CV and apply for a warehouse job online. I got the job! I cannot thank them enough for their encouragement.”  
+> “The library staff helped me write my CV and apply for a warehouse job online. I got the job! I cannot thank them enough for their encouragement.”
 > — *(Jobseeker, Newport)*
 
 ---
@@ -713,10 +713,10 @@ The following comments were collected from library users and staff across Welsh 
 
 ### Community Inclusion and Partnerships
 
-> “Just wanted to say a massive thank you to you and all the staff and volunteers at Gwersyllt Community Resource Centre. We have had the most wonderful 8 weeks using your facilities for our Welsh National Opera Blooming Voices Project.”  
+> “Just wanted to say a massive thank you to you and all the staff and volunteers at Gwersyllt Community Resource Centre. We have had the most wonderful 8 weeks using your facilities for our Welsh National Opera Blooming Voices Project.”
 > — *(Community Partner, Wrexham)*
 
-> “Coming into the library is the only conversation I have all day. The staff always greet me with a smile and ask how I am. It keeps me going.”  
+> “Coming into the library is the only conversation I have all day. The staff always greet me with a smile and ask how I am. It keeps me going.”
 > — *(Elderly Resident, Pembrokeshire)*
 
 ---
@@ -725,10 +725,10 @@ The following comments were collected from library users and staff across Welsh 
 
 ### Shared Reading and Mental Health
 
-> “I hate to miss this hour with C\*\*. It makes me think about things, and I have started reading stuff I wouldn’t have otherwise. It calms my anxiety and makes me feel connected.”  
+> “I hate to miss this hour with C\*\*. It makes me think about things, and I have started reading stuff I wouldn’t have otherwise. It calms my anxiety and makes me feel connected.”
 > — *(Shared Reading Group Member at Torfaen Mind, Torfaen)*
 
-> “I’ve been very impressed by how the staff handle customers who are distressed or confused. Their empathy and calmness make this library a truly safe haven.”  
+> “I’ve been very impressed by how the staff handle customers who are distressed or confused. Their empathy and calmness make this library a truly safe haven.”
 > — *(Library Visitor, Conwy)*
 
 ---
@@ -737,10 +737,10 @@ The following comments were collected from library users and staff across Welsh 
 
 ### Mobile and Housebound Services
 
-> “Thank you for the splendid service you provide; in particular the friendliness and supportive dealings of your driver who brings the Mobile Library to our village. As I am confined to my bed or electric wheelchair, I would be completely cut off without this service.”  
+> “Thank you for the splendid service you provide; in particular the friendliness and supportive dealings of your driver who brings the Mobile Library to our village. As I am confined to my bed or electric wheelchair, I would be completely cut off without this service.”
 > — *(Housebound Reader, Powys)*
 
-> “The mobile library is the beating heart of our rural community. It brings books, information, and a friendly face to people who cannot travel into town.”  
+> “The mobile library is the beating heart of our rural community. It brings books, information, and a friendly face to people who cannot travel into town.”
 > — *(Parish Councillor, Ceredigion)*
 
 ---
@@ -749,10 +749,10 @@ The following comments were collected from library users and staff across Welsh 
 
 ### Children and Early Years
 
-> “Thank you for a wonderful service you have provided this last year. When I needed help you helped me and when I asked for more Baby Rhymetime you arranged it. There are not a lot of places like Chepstow Library! The best library ever!”  
+> “Thank you for a wonderful service you have provided this last year. When I needed help you helped me and when I asked for more Baby Rhymetime you arranged it. There are not a lot of places like Chepstow Library! The best library ever!”
 > — *(Mother of toddler, Monmouthshire)*
 
-> “The summer reading challenge gets my children excited about books every single year. The staff treat them like champions when they collect their stickers and medals.”  
+> “The summer reading challenge gets my children excited about books every single year. The staff treat them like champions when they collect their stickers and medals.”
 > — *(Parent, Vale of Glamorgan)*
 
 ---
@@ -761,10 +761,10 @@ The following comments were collected from library users and staff across Welsh 
 
 ### Schools and Teachers
 
-> “The library staff came to our school and captivated the children with their storytelling and book talks. The children were buzzing with enthusiasm all week. Please pass on our heartfelt thanks to all concerned.”  
+> “The library staff came to our school and captivated the children with their storytelling and book talks. The children were buzzing with enthusiasm all week. Please pass on our heartfelt thanks to all concerned.”
 > — *(Primary School Teacher, Carmarthenshire)*
 
-> “Library staff are our unsung heroes. In every community across Wales, they provide knowledge, empathy, and hope. We must invest in their future so they can continue to transform lives.”  
+> “Library staff are our unsung heroes. In every community across Wales, they provide knowledge, empathy, and hope. We must invest in their future so they can continue to transform lives.”
 > — *(SCL Wales Conclusion)*
 
 ---

@@ -61,15 +61,15 @@ Most of all, we want authorities to be able to use the Standards for a variety o
 
 | Authority Type | % Household within 1 mile | % Household within 2 miles | Sparse authorities: 2 miles |
 | :--- | ---: | ---: | ---: |
-| Inner London | 100 | | |
-| Outer London | 99 | | |
-| Metropolitan | 95 | 100 | |
+| Inner London | 100 | — | — |
+| Outer London | 99 | — | — |
+| Metropolitan | 95 | 100 | — |
 | Unitary | 88 | 100 | 72 |
-| County | | 85 | 72 |
+| County | — | 85 | 72 |
 
 **Sparse authorities defined as the 10% of authorities with highest sparsity of population indices. Source: Ward Sparsity 2001 census indicator.**
 
-(see http://www.libplans.ws/resources/links/default.asp)
+(see <http://www.libplans.ws/resources/links/default.asp>)
 
 ### *Use of mobiles and other service outlets*
 

@@ -89,10 +89,10 @@ The Universal Reading Offer, developed and delivered in partnership with The Rea
 
 ### Feedback from Participants
 
-> "My child is much more likely to read independently and at bedtime after completing the challenge. It allowed us to experiment a bit with which type of book he enjoyed most"  
+> "My child is much more likely to read independently and at bedtime after completing the challenge. It allowed us to experiment a bit with which type of book he enjoyed most"
 > — *Parent of 6-year-old boy*
 
-> "I think the reading challenge was the best one in my life"  
+> "I think the reading challenge was the best one in my life"
 > — *8-year-old boy*
 
 <!-- PAGE: 4 -->
@@ -110,10 +110,10 @@ Reading Well Books on Prescription includes:
 
 Libraries provide a range of health and well being activity promoting resilience, learning and engagement.
 
-> "The books have helped me so much in understanding things like what can bring on a panic attack… Now if I’m having a bad day, I drop in the library and borrow a book."  
+> "The books have helped me so much in understanding things like what can bring on a panic attack… Now if I’m having a bad day, I drop in the library and borrow a book."
 > — *Gill Taft*
 
-> "I found it really useful to take the book home and work on it in my own time… The library staff were wonderful whilst I was there, I mentioned that I was in the dark ages with my computer skills. The librarian signed me up to lessons."  
+> "I found it really useful to take the book home and work on it in my own time… The library staff were wonderful whilst I was there, I mentioned that I was in the dark ages with my computer skills. The librarian signed me up to lessons."
 > — *Carol Speakman*
 
 ---
@@ -132,10 +132,10 @@ Currently many library services already offer:
 * Opportunities for young people to organise their own learning activities in libraries
 * Intergenerational learning opportunities, particularly in digital technology.
 
-> "I learnt how a 3D printer worked in the library and then when I went back to school I could understand what it was doing and how it worked."  
+> "I learnt how a 3D printer worked in the library and then when I went back to school I could understand what it was doing and how it worked."
 > — *Secondary school student*
 
-> "When you think of a library you just think of books and people telling you to be quiet, but this isn't that kind of library, it's very different."  
+> "When you think of a library you just think of books and people telling you to be quiet, but this isn't that kind of library, it's very different."
 > — *Primary school student*
 
 <!-- PAGE: 5 -->
@@ -153,10 +153,10 @@ The Digital Offer recognises that the development of digital services, skills an
 
 ### Digital Leadership Programme Feedback
 
-> "It has inspired me to deliver a new agenda within my service. It has given a whole new breadth of knowledge and networks. It has inspired and energised me."  
+> "It has inspired me to deliver a new agenda within my service. It has given a whole new breadth of knowledge and networks. It has inspired and energised me."
 > — *Library staff member and participant in Digital Leader Programme*
 
-> "It has renewed my enthusiasm to lead rather than manage as well as giving me insights into new technologies and ideas."  
+> "It has renewed my enthusiasm to lead rather than manage as well as giving me insights into new technologies and ideas."
 > — *Digital Leadership programme participant*
 
 ---
@@ -172,10 +172,10 @@ The Information Offer supports people to access information and services online 
 
 ### Information Offer Feedback
 
-> "I have been pursuing a new job for sometime and after building a CV with the help of the staff at Whickham library I achieved my goal."  
+> "I have been pursuing a new job for sometime and after building a CV with the help of the staff at Whickham library I achieved my goal."
 > — *Whickham Library customer*
 
-> "The case studies were really useful. They made me think about the different people who might need our help. The case studies made the training more real and more relevant for me."  
+> "The case studies were really useful. They made me think about the different people who might need our help. The case studies made the training more real and more relevant for me."
 > — *Library staff member*
 
 <!-- PAGE: 6 -->
@@ -198,16 +198,16 @@ The Promise sets out the **Library Journey**: the way libraries should engage wi
 
 #### Rhyme Time and Reading Feedback
 
-> "Songs are fantastic and enjoyable. Great enthusiasm from staff - a very happy place to be - we never miss a session!"  
+> "Songs are fantastic and enjoyable. Great enthusiasm from staff - a very happy place to be - we never miss a session!"
 > — *Parent at Rhyme Time*
 
-> "Very good. English not first language, so enjoy these very much, and it is great for my little girl to hear traditional English rhymes and songs."  
+> "Very good. English not first language, so enjoy these very much, and it is great for my little girl to hear traditional English rhymes and songs."
 > — *Parent at Rhyme Time*
 
-> "After a long struggle the Librarian recommended some books for my son. He enjoyed them so much he couldn't stop reading them. Fantastic for a mum to see. Thank you"  
+> "After a long struggle the Librarian recommended some books for my son. He enjoyed them so much he couldn't stop reading them. Fantastic for a mum to see. Thank you"
 > — *Parent*
 
-> "I would like to have 10 books in the challenge - and I enjoyed it because we came to the library more, and I read six books in two weeks because I enjoyed them so much - thanks"  
+> "I would like to have 10 books in the challenge - and I enjoyed it because we came to the library more, and I read six books in two weeks because I enjoyed them so much - thanks"
 > — *8-year-old reader*
 
 ---
@@ -218,13 +218,13 @@ There are almost two million blind and partially sighted people in the UK who, l
 
 To help us to maintain a clear minimum standard for our services, **Share the Vision**, the **Society of Chief Librarians** and the **Scottish Library and Information Council** call on all public library services to take the following Six Steps:
 
-> "It helps when I am very sad or angry or frustrated. It also keeps things in perspective."  
+> "It helps when I am very sad or angry or frustrated. It also keeps things in perspective."
 > — *Female reader, 65–79, Scotland*
 
-> "I can go out into a book even if I am physically or financially incapable to leave home. It occupies me even if my body feels capable of nothing. I would be insane without reading."  
+> "I can go out into a book even if I am physically or financially incapable to leave home. It occupies me even if my body feels capable of nothing. I would be insane without reading."
 > — *Female reader, 50–64, England*
 
-> "It is a lifeline. It’s so important because otherwise you’re completely cut off, aren’t you? … It’s a very lonely thing if you’re not in touch with other people… It’s just feeling normal, part of things."  
+> "It is a lifeline. It’s so important because otherwise you’re completely cut off, aren’t you? … It’s a very lonely thing if you’re not in touch with other people… It’s just feeling normal, part of things."
 > — *Female reader, 80+, England*
 
 <!-- PAGE: 7 -->

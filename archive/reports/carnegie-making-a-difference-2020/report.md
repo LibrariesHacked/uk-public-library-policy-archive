@@ -37,7 +37,6 @@ review_level: "converted"
 
 *Carnegie UK Trust — October 2020*
 
-
 <!-- PAGE: 2 -->
 
 2 ===
@@ -62,11 +61,10 @@ The text of this work is licensed under
 the Creative Commons Attribution-
 ShareAlike 3.0 Unported License.
 To view a copy of this license visit,
-http://creativecommons.org/licenses
+<http://creativecommons.org/licenses>
 by-sa/3.0/ or send a letter to Creative
 Commons, 444 Castro Street, Suite 900,
 Mountain View, California, 94041, USA.
-
 
 <!-- PAGE: 3 -->
 
@@ -85,7 +83,6 @@ individuals and communities as they navigate the short, medium and
 long-term impacts of the Covid-19 pandemic  37
 Action Areas: What the sector needs to fulfil its potential
 and deliver for the UK public 44 <!-- PAGE: 4 --> 4 ===
-
 
 The Covid-19 pandemic saw the vast majority of library buildings close their doors to the UK public during
 lockdown.1 Yet whilst the building is a core part of the library service offer, it is not the whole of it. This research
@@ -156,7 +153,6 @@ first resort in the way they did before lockdown: a safety net for communities, 
 ‘borderline’ or ’hidden’ vulnerable people. In some cases, it also meant that staff were unable to draw on
 their valuable skill set to support communities and local authorities in the most effective way.
 
-
 <!-- PAGE: 6 -->
 
 6 ===
@@ -205,7 +201,6 @@ Resolve the longstanding, complex issues around e-books.
 Balance coherent and consistent national offers with the power of the regional and the appeal and
 benefits of the hyperlocal.
 Advocate effectively and powerfully.
-
 
 <!-- PAGE: 7 -->
 
@@ -270,7 +265,6 @@ of this conversation.
 
 Sarah Davidson
 CEO, Carnegie UK Trust <!-- PAGE: 8 --> 8 ===
-
 
 The Carnegie UK Trust has long recognised the
 significant and enduring contribution public library
@@ -676,7 +670,6 @@ service. Powys library service also registered with
 the DevicesDotNow scheme for devices and
 developed a system for gifting this technology.
 
-
 <!-- PAGE: 18 -->
 
 18 ===
@@ -764,7 +757,6 @@ Base: All redeployed (153)
 3%2%
 10% <!-- PAGE: 20 --> 20 ===
 
-
 CUSTOMER SERVICE AND
 LEARNING AND SUPPORT SKILLS
 “You work in libraries because you’re
@@ -841,7 +833,6 @@ In this way, the findings show the transferability
 and importance of knowledge and information
 management skills and the importance of core library
 skills in organising responses to crises.
-
 
 <!-- PAGE: 21 -->
 
@@ -922,7 +913,6 @@ Don’t know
 2% 61% 12% 12% 12%
 3% 4 8% 2 0% 2 1% 7% <!-- PAGE: 22 --> 22 ===
 
-
 Setting up the County Council Shielding
 Call Centre – Denbigshire
 “My manager knew [we] had the
@@ -978,7 +968,6 @@ requests for support. They received hundreds
 of calls a day, often from people with complex
 needs. The Hub delivered 1,900 food parcels
 and collected over 500 prescriptions.
-
 
 <!-- PAGE: 23 -->
 
@@ -1056,7 +1045,6 @@ Don’t know
 27% 64% 3% 1% 4%
 12% 83% 4% 1% <!-- PAGE: 24 --> 24 ===
 
-
 Producing PPE: Gateshead Library
 Service
 Early on in lockdown, the Head of Gateshead
@@ -1107,7 +1095,6 @@ Don’t know
 3 1 %  6 5 %  2% 1% 1%
 22% 50% 11% 10% 7%
 4% 63% 24% 6% 2% <!-- PAGE: 25 --> 25 ===
-
 
 Despite the positive impact that public library services
 had on those who engaged with them and the
@@ -1187,7 +1174,6 @@ Key Message 3: Public library services
 and their staff could have delivered
 much more – but faced barriers in
 doing so <!-- PAGE: 26 --> 26 ===
-
 
 library offer. They described the various facets to
 exclusion including: those who could not access tech;
@@ -1275,7 +1261,6 @@ increase of 1,540% in online joiners over the same
 time period in the previous year. However due to
 the reduction in traditional library joiners, this still
 represents a 71% reduction in total new memberships.
-
 
 <!-- PAGE: 27 -->
 
@@ -1458,7 +1443,6 @@ this type of space, the public library service is an
 important equaliser, providing access to computers,
 printers, books and other resources to all, irrespective <!-- PAGE: 29 --> 29 ===
 
-
 of someone’s background. The two library services that
 were able to keep their public PC access running during
 lockdown were very much the exception. Heads of
@@ -1549,7 +1533,6 @@ public library services engage with around digital
 literacy and data privacy, one senior manager in
 England reflected, “I wonder what we’re asking people
 to do by inviting them into that space.”
-
 
 <!-- PAGE: 30 -->
 
@@ -1644,7 +1627,6 @@ related to reopening buildings that have been closed
 for a substantial period of time (eg. electrical and
 water checks) and additional costs of reconfiguring
 spaces to ensure they are Covid-19-secure.
-
 
 <!-- PAGE: 31 -->
 
@@ -1741,7 +1723,6 @@ customers visited (from a safe distance)
 face-to-face.”
 FRONTLINE STAFF, SCOTLAND.
 
-
 <!-- PAGE: 32 -->
 
 32 ===
@@ -1828,7 +1809,6 @@ knowledge of what libraries do and can
 do. In a lot of authorities that’s not the
 case.”
 SENIOR MANAGER, SCOTLAND.
-
 
 <!-- PAGE: 33 -->
 
@@ -1919,7 +1899,6 @@ respondent from Scotland put it, “feedback has been
 great but uptake disappointing in some areas.” Others
 noted that there had initially been a huge appetite for
 digital but that this had begun to wane.
-
 
 <!-- PAGE: 34 -->
 
@@ -2039,7 +2018,6 @@ I didn’t need to use this skill during lockdown but I used it before lockdown
 I didn’t need to use this skill during lockdown or before
 Don’t know <!-- PAGE: 36 --> 36 ===
 
-
 Interestingly, at least a quarter of staff reported not
 using skills relating to strategic planning and thinking,
 advocacy and demonstrating value, partnership
@@ -2131,7 +2109,6 @@ public led to some concern about how far the digital
 service was able to respond to the needs of the broad
 range of the public who use libraries.
 
-
 <!-- PAGE: 37 -->
 
 37 ===
@@ -2205,7 +2182,6 @@ Don’t know
 31% 28% 10% 29% 2%  12% 19% 27% 38% 5%
 4 %  9 3 %  1%1% 1% 8 6 %  1 1% 1% 1% <!-- PAGE: 38 --> 38 ===
 
-
 and support systems such as food banks were already
 up and running. As a result, they felt the service was
 actually better placed to respond to Covid-19 as they
@@ -2240,7 +2216,6 @@ extreme events including the climate crisis, horizon
 scanning and being prepared to adapt services and
 be more resilient will be key for the service moving
 forward.
-
 
 <!-- PAGE: 39 -->
 
@@ -2292,7 +2267,6 @@ have huge potential to support
 individuals and communities as they
 navigate the short, medium and long-
 term impacts of the Covid-19 pandemic <!-- PAGE: 40 --> 40 ===
-
 
 Strengthening communities
 The challenge How public library services can contribute
@@ -2633,7 +2607,6 @@ Action Areas: What the sector needs
 to fulfil its potential and deliver for
 the UK public <!-- PAGE: 47 --> 47 ===
 
-
 “What worries me now is we’ll be
 back in austerity and we’ll be fighting
 to keep what little we’ve got rather
@@ -2758,7 +2731,6 @@ and the comms support that public library services
 have from core council teams.
 ### Action Area 2: Strengthen status and voice in local authority structures
 
-
 <!-- PAGE: 49 -->
 
 49 ===
@@ -2797,13 +2769,13 @@ in building on or growing certain skills is required in
 order to ensure future-fit services that are vibrant
 and relevant to their communities.
 Areas for focus include:
-• adaptability, flexibility and resilience;
-• digital skills, including online facilitation skills;
-• strategic thinking, planning and evaluation;
-• service innovation, development and design;
-• partnership development;
-• community engagement; and
-• advocacy and demonstrating value.
+- adaptability, flexibility and resilience;
+- digital skills, including online facilitation skills;
+- strategic thinking, planning and evaluation;
+- service innovation, development and design;
+- partnership development;
+- community engagement; and
+- advocacy and demonstrating value.
 There is a real opportunity to capitalise on the
 appetite for skills development among staff63 and
 the learning from redeployed staff in relation to the
@@ -2847,11 +2819,11 @@ was particularly important for supporting
 stronger relationships and creating an enabling
 organisational culture, ultimately contributing to a
 higher quality of service for citizens:
-• leadership;
-• strategic thinking, planning and evaluation;
-• innovative thinking;
-• advocacy and demonstrating value; and
-• partnership development.
+- leadership;
+- strategic thinking, planning and evaluation;
+- innovative thinking;
+- advocacy and demonstrating value; and
+- partnership development.
 The challenge for Heads of Service is to review and
 assess the working culture in their organisation and
 develop plans to continually nurture and improve
@@ -2864,7 +2836,6 @@ public library services across the skills areas listed
 above.
 ### Action Area 4: Build positive organisational culture that supports
 leadership at all levels <!-- PAGE: 51 --> 51 ===
-
 
 Lockdown stimulated innovation and skills
 development and heightened awareness within
@@ -2946,7 +2917,6 @@ will work most effectively for library users in the
 future.
 ### Action Area 5: Recognise the digital future is here and deliver a high
 quality blended service <!-- PAGE: 52 --> 52 ===
-
 
 Investment made in the e-lending offer during
 lockdown enabled public library services to
@@ -3041,11 +3011,9 @@ Registered Charity No: SC 012799 operating in the UK
 Registered Charity No: 20142957 operating in Ireland
 Incorporated by Royal Charter 1917
 
-
 ---
 
 ## Footnotes
-
 
 [^1]: ‘Lockdown’ is used to reflect the various levels of lockdown measures placed across England, Scotland, Northern Ireland and Wales from the end of March 2020 to June/July 2020. This is the period in which individuals’ ability to leave their homes was restricted; cafes, restaurants and non-essential shops were closed; travel was banned; workers were placed on furlough or required to work from home; and people were instructed to socially distance themselves from those living outside their immediate household.
 
@@ -3075,7 +3043,7 @@ Incorporated by Royal Charter 1917
 
 [^14]: Whilst there is little variation by demographic group in relation to the UK public as a whole, it is possible that there was variation in the demographic profile of who used which services. This level of detail was not captured in the public polling.
 
-[^15]: Reading Agency (2015) Literature Review: The impact of reading for pleasure and empowerment [Online] Available at: https://readingagency.org.uk/adults/impact/research/reading-for-pleasure-and-empowerment.html [Accessed August 2020].
+[^15]: Reading Agency (2015) Literature Review: The impact of reading for pleasure and empowerment [Online] Available at: <https://readingagency.org.uk/adults/impact/research/reading-for-pleasure-and-empowerment.html> [Accessed August 2020].
 
 [^16]: This partnership was part of Small Steps Big Change (SSBC), a Big Lottery funded programme in Nottingham.
 
@@ -3083,91 +3051,91 @@ Incorporated by Royal Charter 1917
 
 [^18]: The Ask a Librarian service enables people to contact a librarian with a reference question using an online form.
 
-[^19]: Good Things Foundation (2020) Digital Nation [Online] Available at: https://www.goodthingsfoundation.org/digital-nation-2020 [Accessed August 2020].
+[^19]: Good Things Foundation (2020) Digital Nation [Online] Available at: <https://www.goodthingsfoundation.org/digital-nation-2020> [Accessed August 2020].
 
 [^20]: A collaborative group of Scottish library services conducted analysis which revealed that across nine services from 23 March to 10 May 2020, people made 8,639 unsuccessful attempts to borrow an e-audiobook due to lack of licenses, representing a 204% increase on the same period in 2019.
 
 [^21]: Between 17%-26% of other age groups said that they received such a service from their public library during lockdown.
 
-[^22]: Department for Culture, Media and Sport (2019) Community life survey 2018-19 [Online] Available at: https://www.gov.uk/government/statistics/community-life-survey-2018-19 [Accessed August 2020].
+[^22]: Department for Culture, Media and Sport (2019) Community life survey 2018-19 [Online] Available at: <https://www.gov.uk/government/statistics/community-life-survey-2018-19> [Accessed August 2020].
 
-[^23]: Scottish Government (2019) Scottish Household Survey 2018 [Online] Available at: https://www.gov.scot/publications/scotlands-people-annual-report-results-2018-scottish-household-survey/pages/8/ [Accessed August 2020].
+[^23]: Scottish Government (2019) Scottish Household Survey 2018 [Online] Available at: <https://www.gov.scot/publications/scotlands-people-annual-report-results-2018-scottish-household-survey/pages/8/> [Accessed August 2020].
 
-[^24]: Welsh Government (2020) National Survey for Wales [Online] Available at: https://gov.wales/national-survey-wales [Accessed August 2020].
+[^24]: Welsh Government (2020) National Survey for Wales [Online] Available at: <https://gov.wales/national-survey-wales> [Accessed August 2020].
 
-[^25]: NISRA (2020) Northern Ireland Continuous Household Survey 2018/19 [Online] Available at: https://www.communities-ni.gov.uk/publications/continuous-household-survey-bulletin-2018-19 [Accessed August 2020].
+[^25]: NISRA (2020) Northern Ireland Continuous Household Survey 2018/19 [Online] Available at: <https://www.communities-ni.gov.uk/publications/continuous-household-survey-bulletin-2018-19> [Accessed August 2020].
 
-[^26]: BBC Media Centre (2018) ’16-24 year olds are the loneliest age group according to new BBC Radio 4 survey’ [Online] Available at: https://www.bbc.co.uk/mediacentre/latestnews/2018/loneliness-experiment-results [Accessed August 2020].
+[^26]: BBC Media Centre (2018) ’16-24 year olds are the loneliest age group according to new BBC Radio 4 survey’ [Online] Available at: <https://www.bbc.co.uk/mediacentre/latestnews/2018/loneliness-experiment-results> [Accessed August 2020].
 
-[^27]: ONS (2020) Coronavirus and Loneliness [Online] Available at: https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/bulletins/coronavirusandlonelinessgreatbritain/3aprilto3may2020 [Accessed August 2020].
+[^27]: ONS (2020) Coronavirus and Loneliness [Online] Available at: <https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/bulletins/coronavirusandlonelinessgreatbritain/3aprilto3may2020> [Accessed August 2020].
 
-[^28]: Reading Agency (2020) New survey reveals reading groups offer insight into different cultures and help people feel connected during lockdown [Online] Available at: https://readingagency.org.uk/news/media/new-survey-reveals-reading-groups-offer-insight-into-different-cultures-and-help-people-feel-connected-during-lockdown.html [Accessed August 2020].
+[^28]: Reading Agency (2020) New survey reveals reading groups offer insight into different cultures and help people feel connected during lockdown [Online] Available at: <https://readingagency.org.uk/news/media/new-survey-reveals-reading-groups-offer-insight-into-different-cultures-and-help-people-feel-connected-during-lockdown.html> [Accessed August 2020].
 
-[^29]: Office for Budgetary Responsibility (2020) Coronavirus Analysis [Online] Available at: https://obr.uk/coronavirus-analysis/ [Accessed August 2020].
+[^29]: Office for Budgetary Responsibility (2020) Coronavirus Analysis [Online] Available at: <https://obr.uk/coronavirus-analysis/> [Accessed August 2020].
 
-[^30]: Standard Life Foundation (2020) Coronavirus Financial Impact Tracker [Online] Available at: https://www.standardlifefoundation.org.uk/our-work/coronavirus-financial-impact-tracker [Accessed August 2020].
+[^30]: Standard Life Foundation (2020) Coronavirus Financial Impact Tracker [Online] Available at: <https://www.standardlifefoundation.org.uk/our-work/coronavirus-financial-impact-tracker> [Accessed August 2020].
 
-[^31]: Simply Business (2020) Article New Survey: the impact of coronavirus on UK small businesses [Online] Available at: https://www.simplybusiness.co.uk/knowledge/articles/2020/05/impact-of-coronavirus-on-uk-small-business-survey/ [Accessed August 2020].
+[^31]: Simply Business (2020) Article New Survey: the impact of coronavirus on UK small businesses [Online] Available at: <https://www.simplybusiness.co.uk/knowledge/articles/2020/05/impact-of-coronavirus-on-uk-small-business-survey/> [Accessed August 2020].
 
-[^32]: Resolution Foundation (2020) The Truth Will Out [Online] Available at: https://www.resolutionfoundation.org/publications/the-truth-will-out/ [Accessed August 2020].
+[^32]: Resolution Foundation (2020) The Truth Will Out [Online] Available at: <https://www.resolutionfoundation.org/publications/the-truth-will-out/> [Accessed August 2020].
 
-[^33]: Standard Life Foundation (2020) Coronavirus Financial Impact Tracker [Online] Available at: https://www.standardlifefoundation.org.uk/our-work/coronavirus-financial-impact-tracker [Accessed August 2020].
+[^33]: Standard Life Foundation (2020) Coronavirus Financial Impact Tracker [Online] Available at: <https://www.standardlifefoundation.org.uk/our-work/coronavirus-financial-impact-tracker> [Accessed August 2020].
 
 [^34]: For example, in Battersea, 3 in 10 used the PCs for job seeking and over 50% of PC usage was for work, study, job seeking, benefit claims or communication with government departments.
 
-[^35]: ACE (2019) Democratising Entrepreneurship [Online] Available at: https://www.artscouncil.org.uk/publication/democratising-entrepreneurship-library [Accessed August 2020].
+[^35]: ACE (2019) Democratising Entrepreneurship [Online] Available at: <https://www.artscouncil.org.uk/publication/democratising-entrepreneurship-library> [Accessed August 2020].
 
-[^36]: Research conducted by CILIP in partnership with CPAG, referenced in article ACE (2019) Poverty and Public Libraries [Online] Available at: https://www.cilip.org.uk/news/442080/Poverty-and-public-libraries-.htm [Accessed August 2020].
+[^36]: Research conducted by CILIP in partnership with CPAG, referenced in article ACE (2019) Poverty and Public Libraries [Online] Available at: <https://www.cilip.org.uk/news/442080/Poverty-and-public-libraries-.htm> [Accessed August 2020].
 
-[^37]: Green, F. (2020) Schoolwork in lockdown: new evidence on the epidemic of educational poverty [Online] Available at: https://www.llakes.ac.uk/sites/default/files/LLAKES%20Working%20Paper%2067_0.pdf [Accessed August 2020].
+[^37]: Green, F. (2020) Schoolwork in lockdown: new evidence on the epidemic of educational poverty [Online] Available at: <https://www.llakes.ac.uk/sites/default/files/LLAKES%20Working%20Paper%2067_0.pdf> [Accessed August 2020].
 
-[^38]: The Sutton Trust (2020) Covid-19 Impacts: School Shutdown [Online] Available at: https://www.suttontrust.com/our-research/covid-19-and-social-mobility-impact-brief/ [Accessed August 2020].
+[^38]: The Sutton Trust (2020) Covid-19 Impacts: School Shutdown [Online] Available at: <https://www.suttontrust.com/our-research/covid-19-and-social-mobility-impact-brief/> [Accessed August 2020].
 
-[^39]: Bailey, G. (2020) Out of sight: how do we protect children in lockdown? [Online] Available at: https://www.childrenscommissioner.gov.uk/2020/04/23/out-of-sight-how-do-we-protect-children-in-lockdown/ [Accessed August 2020].
+[^39]: Bailey, G. (2020) Out of sight: how do we protect children in lockdown? [Online] Available at: <https://www.childrenscommissioner.gov.uk/2020/04/23/out-of-sight-how-do-we-protect-children-in-lockdown/> [Accessed August 2020].
 
-[^40]: Whittaker, F. and S. Booth (2020) Coronavirus: attainment gap could widen by 75% [Online] Available at: https://schoolsweek.co.uk/coronavirus-attainment-gap-could-widen-by-75/ [Accessed August 2020].
+[^40]: Whittaker, F. and S. Booth (2020) Coronavirus: attainment gap could widen by 75% [Online] Available at: <https://schoolsweek.co.uk/coronavirus-attainment-gap-could-widen-by-75/> [Accessed August 2020].
 
-[^41]: Research by National Literacy Trust, referenced in Libraries Connected (2020) Libraries: An essential part of local recovery [Online] Available at: https://www.librariesconnected.org.uk/resource/libraries-essential-part-local-recovery [Accessed August 2020].
+[^41]: Research by National Literacy Trust, referenced in Libraries Connected (2020) Libraries: An essential part of local recovery [Online] Available at: <https://www.librariesconnected.org.uk/resource/libraries-essential-part-local-recovery> [Accessed August 2020].
 
-[^42]: Good Things Foundation (2020) Digital Nation [Online] Available at: https://www.goodthingsfoundation.org/digital-nation-2020 [Accessed August 2020].
+[^42]: Good Things Foundation (2020) Digital Nation [Online] Available at: <https://www.goodthingsfoundation.org/digital-nation-2020> [Accessed August 2020].
 
-[^43]: Digital Access for All (2020) Ofcom Technology Tracker 2020 [Online] Available at: https://www.digitalaccessforall.org.uk/stats [Accessed August 2020].
+[^43]: Digital Access for All (2020) Ofcom Technology Tracker 2020 [Online] Available at: <https://www.digitalaccessforall.org.uk/stats> [Accessed August 2020].
 
-[^44]: DCMS (2019) No Longer Optional: Employer demand for digital skills [Online] Available at: https://www.gov.uk/government/publications/no-longer-optional-employer-demand-for-digital-skills [Accessed August 2020].
+[^44]: DCMS (2019) No Longer Optional: Employer demand for digital skills [Online] Available at: <https://www.gov.uk/government/publications/no-longer-optional-employer-demand-for-digital-skills> [Accessed August 2020].
 
-[^45]: Libraries Connected (2020) Libraries: An essential part of local recovery [Online] Available at: https://www.librariesconnected.org.uk/resource/libraries-essential-part-local-recovery [Accessed August 2020].
+[^45]: Libraries Connected (2020) Libraries: An essential part of local recovery [Online] Available at: <https://www.librariesconnected.org.uk/resource/libraries-essential-part-local-recovery> [Accessed August 2020].
 
-[^46]: House of Commons Library (2020) Mental Health Statistics for England: prevalence, services and funding [Online] Available at: https://commonslibrary.parliament.uk/research-briefings/cbp-6988/ [Accessed August 2020].
+[^46]: House of Commons Library (2020) Mental Health Statistics for England: prevalence, services and funding [Online] Available at: <https://commonslibrary.parliament.uk/research-briefings/cbp-6988/> [Accessed August 2020].
 
-[^47]: Scottish Government (2020) Mental Health [Online] Available at: https://www.gov.scot/policies/mental-health/ [Accessed August 2020].
+[^47]: Scottish Government (2020) Mental Health [Online] Available at: <https://www.gov.scot/policies/mental-health/> [Accessed August 2020].
 
-[^48]: Welsh Government (2012) Together for Mental Health: A strategy for mental health and wellbeing in Wales [Online] Available at: https://gov.wales/together-mental-health-strategy [Accessed August 2020].
+[^48]: Welsh Government (2012) Together for Mental Health: A strategy for mental health and wellbeing in Wales [Online] Available at: <https://gov.wales/together-mental-health-strategy> [Accessed August 2020].
 
-[^49]: Information Analysis Directorate (2020) Health Survey NI First Results 2018/19 [Online] Available at: https://www.health-ni.gov.uk/publications/health-survey-northern-ireland-first-results-201819 [Accessed August 2020].
+[^49]: Information Analysis Directorate (2020) Health Survey NI First Results 2018/19 [Online] Available at: <https://www.health-ni.gov.uk/publications/health-survey-northern-ireland-first-results-201819> [Accessed August 2020].
 
-[^50]: Mental Health Foundation (2020) Millions still feeling hopeless as lockdown eases – study [Online] Available at: https://www.mentalhealth.org.uk/news/millions-still-feeling-hopeless-lockdown-eases-study [Accessed August 2020].
+[^50]: Mental Health Foundation (2020) Millions still feeling hopeless as lockdown eases – study [Online] Available at: <https://www.mentalhealth.org.uk/news/millions-still-feeling-hopeless-lockdown-eases-study> [Accessed August 2020].
 
-[^51]: Reading Agency (2015) Literature Review: The Impact of reading for pleasure and empowerment [Online] Available at: https://readingagency.org.uk/adults/impact/research/reading-for-pleasure-and-empowerment.html [Accessed August 2020].
+[^51]: Reading Agency (2015) Literature Review: The Impact of reading for pleasure and empowerment [Online] Available at: <https://readingagency.org.uk/adults/impact/research/reading-for-pleasure-and-empowerment.html> [Accessed August 2020].
 
-[^52]: WHO (2020) Coronavirus disease (Covid-19) advice for the public: mythbusters [Online] Available at: https://www.who.int/emergencies/diseases/novel-coronavirus-2019/advice-for-public/myth-busters [Accessed August 2020].
+[^52]: WHO (2020) Coronavirus disease (Covid-19) advice for the public: mythbusters [Online] Available at: <https://www.who.int/emergencies/diseases/novel-coronavirus-2019/advice-for-public/myth-busters> [Accessed August 2020].
 
-[^53]: Greenhough, J. (2020) Covid-19: searching for truth in post truth times [Online] Available at: https://www.carnegieuktrust.org.uk/blog-posts/covid-19-searching-for-truth-in-post-truth-times/ [Accessed August 2020].
+[^53]: Greenhough, J. (2020) Covid-19: searching for truth in post truth times [Online] Available at: <https://www.carnegieuktrust.org.uk/blog-posts/covid-19-searching-for-truth-in-post-truth-times/> [Accessed August 2020].
 
-[^54]: Britain Thinks (2020) Coronavirus Diaries: 10 insights from lockdown [Online] Available at: https://britainthinks.com/news/coronavirus-diaries-10-insights-from-lockdown [Accessed August 2020].
+[^54]: Britain Thinks (2020) Coronavirus Diaries: 10 insights from lockdown [Online] Available at: <https://britainthinks.com/news/coronavirus-diaries-10-insights-from-lockdown> [Accessed August 2020].
 
-[^55]: Research conducted by YouGov on behalf of Positive Money: Dewhirst, H. A (2020) A green and fair recovery from Covid-19 [Online] Available at: https://positivemoney.org/2020/06/green-and-fair-recovery/ [Accessed August 2020].
+[^55]: Research conducted by YouGov on behalf of Positive Money: Dewhirst, H. A (2020) A green and fair recovery from Covid-19 [Online] Available at: <https://positivemoney.org/2020/06/green-and-fair-recovery/> [Accessed August 2020].
 
-[^56]: Oxford Economics (2020) The Projected Economic Impact of Covid-19 on the UK Creative Industries [Online] Available at: https://www.oxfordeconomics.com/recent-releases/The-Projected-Economic-Impact-of-COVID-19-on-the-UK-Creative-Industries [Accessed August 2020].
+[^56]: Oxford Economics (2020) The Projected Economic Impact of Covid-19 on the UK Creative Industries [Online] Available at: <https://www.oxfordeconomics.com/recent-releases/The-Projected-Economic-Impact-of-COVID-19-on-the-UK-Creative-Industries> [Accessed August 2020].
 
-[^57]: SHAPE (2020) What is Shape? [Online] Available at: https://thisisshape.org.uk/ [Accessed August 2020].
+[^57]: SHAPE (2020) What is Shape? [Online] Available at: <https://thisisshape.org.uk/> [Accessed August 2020].
 
-[^58]: National Literacy Trust, Adult Literacy [Online] Available at: https://literacytrust.org.uk/parents-and-families/adult-literacy/ [Accessed August 2020].
+[^58]: National Literacy Trust, Adult Literacy [Online] Available at: <https://literacytrust.org.uk/parents-and-families/adult-literacy/> [Accessed August 2020].
 
-[^59]: Reading Agency, Reading Facts [Online] Available at: https://readingagency.org.uk/about/reading-facts.html [Accessed August 2020].
+[^59]: Reading Agency, Reading Facts [Online] Available at: <https://readingagency.org.uk/about/reading-facts.html> [Accessed August 2020].
 
-[^60]: World Literacy Foundation (2019) The Economic and Social Cost of Illiteracy [Online] Available at: https://worldliteracyfoundation.org/wp-content/uploads/2019/06/The-Economic-Social-Cost-of-Illiteracy-2019.pdf [Accessed August 2020].
+[^60]: World Literacy Foundation (2019) The Economic and Social Cost of Illiteracy [Online] Available at: <https://worldliteracyfoundation.org/wp-content/uploads/2019/06/The-Economic-Social-Cost-of-Illiteracy-2019.pdf> [Accessed August 2020].
 
-[^61]: IFS (2020) Living standards, poverty and inequality in the UK: 2020 [Online] Available at: https://www.ifs.org.uk/publications/14901 [Accessed August 2020].
+[^61]: IFS (2020) Living standards, poverty and inequality in the UK: 2020 [Online] Available at: <https://www.ifs.org.uk/publications/14901> [Accessed August 2020].
 
 [^62]: There is a broader point here in relation to the need for a more fundamental rethink of the library building and its potential within a capital budget, beyond maintenance and repairs, and considering the building as part of a wider community ecosystem.
 

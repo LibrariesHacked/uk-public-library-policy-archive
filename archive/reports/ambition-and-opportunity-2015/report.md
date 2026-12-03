@@ -26,9 +26,9 @@ review_level: converted
 
 The Scottish Library and Information Council (SLIC) is the independent advisory body to the Scottish Government on library and information services. SLIC offers leadership focus and support to the Scottish library and information sector, coordinating and promoting national service developments to benefit Scotland’s people and enrich our cultural, educational and economic landscape. [www.scottishlibraries.org](http://www.scottishlibraries.org)
 
-Scottish Library and Information Council  
-Suite 5.5, 5th Floor, 180 West Regent Street, Glasgow G2 4RW  
-Tel: 0141 202 2884  
+Scottish Library and Information Council
+Suite 5.5, 5th Floor, 180 West Regent Street, Glasgow G2 4RW
+Tel: 0141 202 2884
 Email: info@scottishlibraries.org
 
 Published by the Scottish Library and Information Council, June 2015.
@@ -94,21 +94,21 @@ My hope is that an agreed and widely supported national strategy for public libr
 - Underpin continuous improvement in services and provide support for innovation and leadership.
 - Provide a platform for greater collaboration across library services, local authorities and wider public services.
 
-**Martyn Evans**  
-Chair, National Strategy for Public Libraries in Scotland Strategic Group  
+**Martyn Evans**
+Chair, National Strategy for Public Libraries in Scotland Strategic Group
 Chief Executive, Carnegie UK Trust
 
 ---
 
 ### A Strategic Approach to Public Libraries in Scotland
 
-> **VISION statement**  
+> **VISION statement**
 > Scotland’s public libraries are trusted guides connecting all of our people to the world’s possibilities and opportunities.
 
-> **MISSION statement**  
+> **MISSION statement**
 > Scotland’s public libraries are part of a shared civic ambition to fulfil the potential of individuals and communities.
 
-> **Outcome statement**  
+> **Outcome statement**
 > Every step individuals and communities take towards fulfilling their potential adds to Scotland’s social, economic and cultural wellbeing.
 
 <!-- PAGE: 6 -->
@@ -204,7 +204,7 @@ Reading is the most popular form of cultural participation in Scotland, with 68%
 - Acts as a trusted source of unbiased public information.
 - Provides a welcoming physical space for civic life, social interaction, and community engagement.
 
-> "Libraries provide a neutral, safe and welcoming space for all members of the community to meet, be informed, research, discover."  
+> "Libraries provide a neutral, safe and welcoming space for all members of the community to meet, be informed, research, discover."
 > — *Respondent to Consultation*
 
 <!-- PAGE: 11 -->
@@ -302,7 +302,7 @@ The Scottish Library and Information Council’s *How Good is our Public Library
 
 ### Strategic Aim 1: Libraries Promoting Reading, Literacy and Learning
 
-> **STRATEGIC AIM**  
+> **STRATEGIC AIM**
 > Public libraries in Scotland promote education and learning for all, supporting early years, school pupils, adults and families.
 
 #### Recommendations
@@ -361,7 +361,7 @@ Public libraries in Scotland also provide essential support for adult literacy, 
 
 ### Strategic Aim 2: Libraries Promoting Digital Inclusion
 
-> **STRATEGIC AIM**  
+> **STRATEGIC AIM**
 > Public libraries in Scotland are champions of digital inclusion, providing free high-speed broadband, digital devices, and skilled staff assistance to enable all citizens to participate fully in modern society.
 
 #### Recommendations
@@ -419,7 +419,7 @@ The Strategic Group believes that the provision of free Wi-Fi in all public libr
 
 ### Strategic Aim 3: Libraries Promoting Economic Wellbeing
 
-> **STRATEGIC AIM**  
+> **STRATEGIC AIM**
 > Public libraries in Scotland contribute to Scotland’s economic wellbeing, supporting jobseekers into work, providing business intelligence for enterprises, and fostering entrepreneurship.
 
 #### Recommendations
@@ -469,7 +469,7 @@ Furthermore, public libraries are democratising access to business information a
 
 ### Strategic Aim 4: Libraries Promoting Social Wellbeing
 
-> **STRATEGIC AIM**  
+> **STRATEGIC AIM**
 > Public libraries in Scotland promote social wellbeing and tackle loneliness and social isolation, acting as trusted community anchors that support mental health, community cohesion, and social capital.
 
 #### Recommendations
@@ -517,7 +517,7 @@ Libraries also actively promote health and wellbeing through bibliotherapy and s
 
 > #### Case Study: The Volunteer Perspective
 >
-> "When I became unemployed, finding a volunteering role at my local library gave me structure, purpose, and confidence. Supporting older people to get online showed me how much libraries mean to the community, and the skills I gained helped me secure full-time employment."  
+> "When I became unemployed, finding a volunteering role at my local library gave me structure, purpose, and confidence. Supporting older people to get online showed me how much libraries mean to the community, and the skills I gained helped me secure full-time employment."
 > — *Library Volunteer, Scottish Borders*
 
 <!-- PAGE: 31 -->
@@ -530,7 +530,7 @@ Libraries also actively promote health and wellbeing through bibliotherapy and s
 
 ### Strategic Aim 5: Libraries Promoting Culture and Creativity
 
-> **STRATEGIC AIM**  
+> **STRATEGIC AIM**
 > Public libraries in Scotland are vibrant cultural venues, celebrating local identity, safeguarding historical memory, and nurturing contemporary creative expression.
 
 #### Recommendations
@@ -569,7 +569,7 @@ Libraries hold the memory of their communities. Local studies collections, photo
 
 ### Strategic Aim 6: Libraries as Excellent Public Services
 
-> **STRATEGIC AIM**  
+> **STRATEGIC AIM**
 > Public libraries in Scotland are continuously improving, efficient, high-performing public services with dynamic leadership, a skilled workforce, and evidence-based standards.
 
 #### Recommendations
@@ -725,22 +725,21 @@ The National Strategy for Public Libraries in Scotland Strategic Group puts forw
 
 ![Partner Logos: Scottish Government, SLIC, COSLA, Carnegie UK Trust](assets/figure-p01-6.jpeg)
 
-Scottish Library and Information Council  
-Suite 5.5, 5th Floor, 180 West Regent Street, Glasgow G2 4RW  
+Scottish Library and Information Council
+Suite 5.5, 5th Floor, 180 West Regent Street, Glasgow G2 4RW
 [www.scottishlibraries.org](http://www.scottishlibraries.org)
 
-Carnegie UK Trust  
-Andrew Carnegie House, Pittencrieff Street, Dunfermline, Fife KY12 8AW  
+Carnegie UK Trust
+Andrew Carnegie House, Pittencrieff Street, Dunfermline, Fife KY12 8AW
 [www.carnegieuktrust.org.uk](http://www.carnegieuktrust.org.uk)
 
-Convention of Scottish Local Authorities (COSLA)  
-Verity House, 19 Haymarket Yards, Edinburgh EH12 5BH  
+Convention of Scottish Local Authorities (COSLA)
+Verity House, 19 Haymarket Yards, Edinburgh EH12 5BH
 [www.cosla.gov.uk](http://www.cosla.gov.uk)
 
-Scottish Government  
-St Andrew's House, Regent Road, Edinburgh EH1 3DG  
+Scottish Government
+St Andrew's House, Regent Road, Edinburgh EH1 3DG
 [www.gov.scot](http://www.gov.scot)
-
 
 ## Footnotes
 

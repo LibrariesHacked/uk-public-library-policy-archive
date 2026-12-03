@@ -32,7 +32,7 @@ review_level: "converted"
 
 ## Findings and Framework
 
-**Children North East**  
+**Children North East**
 *In partnership with Libraries Connected, thanks to funding from Arts Council England*
 
 <!-- PAGE: 2 -->
@@ -109,8 +109,6 @@ However, a number of common barriers were identified:
 * Transport difficulties, parking costs and poor external signage can make libraries physically hard to access.
 * Limited or unclear promotion of services, particularly offline; many families are unaware of available support and activities.
 * Limited engagement with underserved communities and low awareness of existing services reduce understanding of community needs and opportunities for service improvement.
-
-
 
 <!-- PAGE: 6 -->
 
@@ -214,10 +212,10 @@ When people feel respected, listened to and able to ask for help without judgeme
 
 This sense of welcome is not just a "nice to have", it actively reduces barriers, counters stigma and helps ensure that individuals facing financial hardship can access community, information and opportunities.
 
-> "I've felt so welcome and supported here over the years…the library has given me friends and community and really been a lifeline. The staff are great."  
+> "I've felt so welcome and supported here over the years…the library has given me friends and community and really been a lifeline. The staff are great."
 > — *Community Member*
 
-> "If I had any issues, I'd go straight to the staff - they're lovely and I'd feel fine approaching them about absolutely anything. They're always on hand to ask about anything happening and are always knowledgeable."  
+> "If I had any issues, I'd go straight to the staff - they're lovely and I'd feel fine approaching them about absolutely anything. They're always on hand to ask about anything happening and are always knowledgeable."
 > — *Community Member*
 
 ### Affordable IT services (and support)
@@ -228,16 +226,16 @@ Free computer use, low-cost printing and supportive staff create an environment 
 
 For those who cannot afford home broadband, devices or ongoing data costs, the library becomes a vital point of access, helping them maintain independence, apply for jobs, manage benefits, stay in touch with services and participate fully in their community.
 
-> "It’s 10p a sheet for printing and that’s ok; I’ve done that today and used the computer. They’re helpful the people here too. I once came and didn’t have cash but they let me off."  
+> "It’s 10p a sheet for printing and that’s ok; I’ve done that today and used the computer. They’re helpful the people here too. I once came and didn’t have cash but they let me off."
 > — *Community Member*
 
-> "I’ve been coming to the library near enough every day for the past 9 years. It’s my favourite place. It’s quiet and I can borrow books and use the computers. The staff are really friendly too."  
+> "I’ve been coming to the library near enough every day for the past 9 years. It’s my favourite place. It’s quiet and I can borrow books and use the computers. The staff are really friendly too."
 > — *Young Person*
 
-> "I go to the library whenever I run out of Wi-Fi, which is quite often."  
+> "I go to the library whenever I run out of Wi-Fi, which is quite often."
 > — *Community Member*
 
-> "I can use the computer for free, it’s really good. Don't need money here."  
+> "I can use the computer for free, it’s really good. Don't need money here."
 > — *Community Member*
 
 <!-- PAGE: 11 -->
@@ -250,10 +248,10 @@ When a space is easy to navigate, with signage that is visible, readable and wel
 
 A well-laid-out environment removes hidden barriers, supports independence, and helps ensure that everyone can move through the space without needing to ask for help or worry about making mistakes.
 
-> "We find the layout really nice and easy to navigate. It's great that the space is so light and airy and well laid out. The signage is easy to read and helpful."  
+> "We find the layout really nice and easy to navigate. It's great that the space is so light and airy and well laid out. The signage is easy to read and helpful."
 > — *Community Member*
 
-> "Signage is helpful and the space is well laid out and easy to navigate."  
+> "Signage is helpful and the space is well laid out and easy to navigate."
 > — *Community Member*
 
 ### Feeling of belonging
@@ -264,13 +262,13 @@ When individuals feel recognised, safe and connected, the library becomes more t
 
 Belonging reduces barriers, encourages engagement and provides emotional as well as practical support.
 
-> "I find the staff really helpful - I have dementia and the staff support and connection I feel to the library has been really important to me. They look after me."  
+> "I find the staff really helpful - I have dementia and the staff support and connection I feel to the library has been really important to me. They look after me."
 > — *Community Member*
 
-> "We do feel it's a safe place and representative of our diverse community."  
+> "We do feel it's a safe place and representative of our diverse community."
 > — *Young Person*
 
-> "I’m really happy with the library. It helps give the towns and cities a sense of community. It gave me a sense of belonging after being new and moving here."  
+> "I’m really happy with the library. It helps give the towns and cities a sense of community. It gave me a sense of belonging after being new and moving here."
 > — *Community Member*
 
 <!-- PAGE: 12 -->
@@ -283,10 +281,10 @@ By providing welcoming spaces, free refreshments and access to multiple supporti
 
 This kind of accessible community infrastructure helps counter isolation, strengthens wellbeing and ensures that those experiencing poverty can still engage in enriching, social and developmental opportunities.
 
-> "There's all these free groups and it's great that we can come to this session and then go straight up to weigh and play, being able to plan a full day's activities, that are social and supportive is such a benefit to parents, especially for me on a low income."  
+> "There's all these free groups and it's great that we can come to this session and then go straight up to weigh and play, being able to plan a full day's activities, that are social and supportive is such a benefit to parents, especially for me on a low income."
 > — *Community Member*
 
-> "You can get free tea and coffee here."  
+> "You can get free tea and coffee here."
 > — *Community Member*
 
 <!-- PAGE: 13 -->
@@ -301,13 +299,13 @@ When no food, drink or water is available, it can unintentionally create barrier
 
 Free tea, coffee or water stations help reduce these pressures, support people to stay longer, and ensure that the library remains a genuinely inclusive space, especially during colder months when warm spaces are essential.
 
-> "It was really good when they had free tea and coffee that you could just help yourself to, it was good to just make a brew and sit here, they’ve stopped doing it now though. It would be good if they could bring that back."  
+> "It was really good when they had free tea and coffee that you could just help yourself to, it was good to just make a brew and sit here, they’ve stopped doing it now though. It would be good if they could bring that back."
 > — *Community Member*
 
-> "No there is no food or drink allowed, and no water provision that I know."  
+> "No there is no food or drink allowed, and no water provision that I know."
 > — *Community Member*
 
-> "I think free tea and coffee would be good. Especially in the winter. We’ve got warm spaces but certainly if you live that end of town, it would be really good."  
+> "I think free tea and coffee would be good. Especially in the winter. We’ve got warm spaces but certainly if you live that end of town, it would be really good."
 > — *Community Member*
 
 ### Secondary Spend (Cafés and gift shops)
@@ -318,13 +316,13 @@ For families who rely on the library as an affordable, accessible space, encount
 
 These barriers can also shorten visits, limit participation and reinforce the sense that certain parts of the space are "not for them," reducing the overall inclusivity of the library experience.
 
-> "There’s no menu when you go in, you have to go round the corner to see in the café."  
+> "There’s no menu when you go in, you have to go round the corner to see in the café."
 > — *Community Member*
 
-> "I think the cafe is just pay by card, that would be a barrier for some people."  
+> "I think the cafe is just pay by card, that would be a barrier for some people."
 > — *Community Member*
 
-> "We wanted to visit the café; however, it was closed by 3 pm. Instead, we explored the gift shop...we found them (items) to be quite pricey."  
+> "We wanted to visit the café; however, it was closed by 3 pm. Instead, we explored the gift shop...we found them (items) to be quite pricey."
 > — *Community Member*
 
 <!-- PAGE: 14 -->
@@ -337,13 +335,13 @@ When families experiencing poverty are not routinely invited to share their expe
 
 This lack of structured feedback can lead to services that unintentionally overlook the needs of those who rely on the library most, reinforcing feelings of exclusion and limiting opportunities for improvement. Actively seeking input, perhaps with a different approach such as conversations rather than online or paper surveys, particularly with groups who often feel unheard, is a crucial step in creating more equitable and responsive services.
 
-> "Never been asked for feedback or opinions on rhyme time."  
+> "Never been asked for feedback or opinions on rhyme time."
 > — *Community Member*
 
-> "I’m really glad you came and asked. Our age group often feels excluded so having access to someone to give our opinion to is great."  
+> "I’m really glad you came and asked. Our age group often feels excluded so having access to someone to give our opinion to is great."
 > — *Community Member*
 
-> "Nobody has ever asked us for feedback in any of the sessions we've visited or the libraries we visit."  
+> "Nobody has ever asked us for feedback in any of the sessions we've visited or the libraries we visit."
 > — *Community Member*
 
 ### Community outreach
@@ -354,10 +352,10 @@ A lack of visibility in neighbourhoods, community groups and informal gathering 
 
 Where libraries deliver a range of outreach activities, it is not always clear that these are library-led. Libraries should promote their community work more visibly and use local partnerships to strengthen family engagement, helping families build familiarity and confidence when visiting the library.
 
-> "The library staff have never come here to speak with us but it’s a good idea. Also, the mobile thing [library] where they could bring it to the car park and I think more would use it."  
+> "The library staff have never come here to speak with us but it’s a good idea. Also, the mobile thing [library] where they could bring it to the car park and I think more would use it."
 > — *Community Member*
 
-> "I haven't heard of any library outreach into the community and no one from the library has visited our group before to do anything with us."  
+> "I haven't heard of any library outreach into the community and no one from the library has visited our group before to do anything with us."
 > — *Community Member*
 
 <!-- PAGE: 15 -->
@@ -368,13 +366,13 @@ Clear, accessible communication about events is essential for ensuring that fami
 
 Poor communication can mean families miss out on opportunities that would otherwise support learning, wellbeing and social connection – reinforcing existing inequalities and limiting the library’s reach to those who could benefit most.
 
-> "I think that’s the problem, you don’t hear about what’s going on even when there is plenty of stuff on. I think leaflet drops in the local areas to the libraries would work best."  
+> "I think that’s the problem, you don’t hear about what’s going on even when there is plenty of stuff on. I think leaflet drops in the local areas to the libraries would work best."
 > — *Community Member*
 
-> "I don’t see anything advertised. If there is stuff on, I might go but if it’s something that would interest these [children], it’s expensive visiting different places these days so be good if advertised better about anything that was on during the school holidays."  
+> "I don’t see anything advertised. If there is stuff on, I might go but if it’s something that would interest these [children], it’s expensive visiting different places these days so be good if advertised better about anything that was on during the school holidays."
 > — *Community Member*
 
-> "All the things we do are online or advertised within the library; accessing smartphone or coming in is what people need to do to be able to know."  
+> "All the things we do are online or advertised within the library; accessing smartphone or coming in is what people need to do to be able to know."
 > — *Staff*
 
 ### Target audiences catered for
@@ -383,13 +381,13 @@ When activities and events are designed primarily for certain age groups or demo
 
 This gap can deepen inequalities, as young people who cannot afford paid activities elsewhere miss out on opportunities to build skills, confidence and community. Ensuring that all age groups feel represented and catered for is essential to making the library a genuinely inclusive space.
 
-> "Nothing is designed for us and we just get bored. We are bored, there is nothing for us to do so we just mess on."  
+> "Nothing is designed for us and we just get bored. We are bored, there is nothing for us to do so we just mess on."
 > — *Young Person*
 
-> "It’s more, like, younger kids’ stuff that’s on there, there’s not really anything for us (16-18yrs)."  
+> "It’s more, like, younger kids’ stuff that’s on there, there’s not really anything for us (16-18yrs)."
 > — *Young Person*
 
-> "I don't feel the library is particularly inclusive. I feel that they cater to a particular demographic and their 'regulars' - middle aged to older mainly women and very young children."  
+> "I don't feel the library is particularly inclusive. I feel that they cater to a particular demographic and their 'regulars' - middle aged to older mainly women and very young children."
 > — *Young Person*
 
 <!-- PAGE: 16 -->
@@ -404,10 +402,10 @@ These concerns can be heightened when families have multiple children, when item
 
 Even with supportive staff, the systems themselves, especially self-service blocks, can unintentionally cause stress, shame or exclusion. Reducing these financial anxieties is essential to keeping libraries genuinely accessible and welcoming.
 
-> "I don’t have a library card because I know I’d forget to take books back and what if they [children] break them? I just buy books from charity shops for them now, then at least if they break them it’s their book. I’d be embarrassed taking back a broken book."  
+> "I don’t have a library card because I know I’d forget to take books back and what if they [children] break them? I just buy books from charity shops for them now, then at least if they break them it’s their book. I’d be embarrassed taking back a broken book."
 > — *Community Member*
 
-> "I did get a letter about an overdue book that I loaned a friend, I asked her to bring it back but they didn’t, I’m not sure now if there is a charge I need to pay on my account?"  
+> "I did get a letter about an overdue book that I loaned a friend, I asked her to bring it back but they didn’t, I’m not sure now if there is a charge I need to pay on my account?"
 > — *Community Member*
 
 ### General communications around library offer
@@ -418,10 +416,10 @@ When information is limited, inconsistent, or only shared online, it can reinfor
 
 Families may miss out on free activities, support and learning opportunities simply through lack of awareness, a gap that hits low-income households hardest, who often stand to benefit most. Strengthening non-digital, neighbourhood-level communication is key to raising awareness and helping more people feel welcomed to take part.
 
-> "I don’t use libraries really. I don’t read so don’t see a reason for me to go."  
+> "I don’t use libraries really. I don’t read so don’t see a reason for me to go."
 > — *Community Member*
 
-> "I think if they had more on social media people would know what's on offer. I can't read - well, I can but I'm dead slow, by the time I get to the end of a page I've forgotten what I just read, it takes me that long - so that puts me off."  
+> "I think if they had more on social media people would know what's on offer. I can't read - well, I can but I'm dead slow, by the time I get to the end of a page I've forgotten what I just read, it takes me that long - so that puts me off."
 > — *Community Member*
 
 <!-- PAGE: 17 -->
@@ -436,10 +434,10 @@ These unspoken assumed rules can reinforce feelings of judgement or not belongin
 
 By creating and communicating a more openly family-friendly, noise-tolerant environment it can help to reduce this anxiety and ensure that all families feel welcome.
 
-> "It’s supposed to be a quiet place really isn’t it, so there’s only so much you can do in them with kids really because they get rowdy."  
+> "It’s supposed to be a quiet place really isn’t it, so there’s only so much you can do in them with kids really because they get rowdy."
 > — *Community Member*
 
-> "I think there’s still a preconception that libraries need to be quiet so it puts me off going."  
+> "I think there’s still a preconception that libraries need to be quiet so it puts me off going."
 > — *Community Member*
 
 ### Diverse representation
@@ -452,10 +450,10 @@ For low-income families this lack of representation can deepen feelings of exclu
 
 Ensuring that collections and outreach reflect the full diversity of the local community is key to breaking down these barriers and helping everyone feel seen, valued and invited in.
 
-> "The only problem I find not so nice is some books were there for Polish [individuals] but what about the other communities? Makes me wonder why we are not all being represented and I felt disappointed. There are so many communities in this area. I’ve heard there is an international library but you have to pay."  
+> "The only problem I find not so nice is some books were there for Polish [individuals] but what about the other communities? Makes me wonder why we are not all being represented and I felt disappointed. There are so many communities in this area. I’ve heard there is an international library but you have to pay."
 > — *Community Member*
 
-> "I’m from a different religion, a different world. I don’t know what the library would or could do to attract a young person like me."  
+> "I’m from a different religion, a different world. I don’t know what the library would or could do to attract a young person like me."
 > — *Community Member*
 
 <!-- PAGE: 18 -->
@@ -470,10 +468,10 @@ Transport barriers can therefore deepen inequalities, limiting access to learnin
 
 While it is not individual libraries or library services’ responsibility to help families overcome these barriers, having an awareness of the challenges and where possible advocating for transport service improvement would be a welcome step.
 
-> "Local bus never comes on time or just don’t come at all. My little boy is 5 and we need to get the bus as it’s half an hours walk and he can’t do it. We can get an 824 but it is so bad getting there on time so then we’re late. I wouldn’t trust it for an important appointment."  
+> "Local bus never comes on time or just don’t come at all. My little boy is 5 and we need to get the bus as it’s half an hours walk and he can’t do it. We can get an 824 but it is so bad getting there on time so then we’re late. I wouldn’t trust it for an important appointment."
 > — *Community Member*
 
-> "Buses don't run after 6pm in other villages around here."  
+> "Buses don't run after 6pm in other villages around here."
 > — *Community Member*
 
 ### Parking
@@ -484,10 +482,10 @@ For those who rely on cars, especially in areas with poor public transport, youn
 
 High parking fees can make regular attendance unsustainable, even when the activities themselves are free, while distant parking adds physical strain and reduces accessibility. These barriers can discourage families from engaging with library services.
 
-> "I parked miles away; I’m still out of breath!"  
+> "I parked miles away; I’m still out of breath!"
 > — *Community Member*
 
-> "In the winter we might drive but the price for parking is ridiculous. For one session it’s over £4-6 for twice a week. £12 is ridiculous when the activities you’re going to are free."  
+> "In the winter we might drive but the price for parking is ridiculous. For one session it’s over £4-6 for twice a week. £12 is ridiculous when the activities you’re going to are free."
 > — *Community Member*
 
 <!-- PAGE: 19 -->
@@ -502,10 +500,10 @@ Families may walk past without realising a library is there, or feel unsure abou
 
 These barriers can discourage visits, reduce engagement and reinforce the sense that the library is not an open, welcoming space for all.
 
-> "Street connectivity is a massive issue. There’s no safe spaces to cross, it’s hard enough when you’re mobile enough to run across, never mind if you’re not. The signage is bad, it’s behind you as you turn in and then there’s a big wall and it doesn’t even look like a library, it’s not inviting at all / we’re also on school grounds which is interesting because people might feel like they’re almost trespassing on school grounds."  
+> "Street connectivity is a massive issue. There’s no safe spaces to cross, it’s hard enough when you’re mobile enough to run across, never mind if you’re not. The signage is bad, it’s behind you as you turn in and then there’s a big wall and it doesn’t even look like a library, it’s not inviting at all / we’re also on school grounds which is interesting because people might feel like they’re almost trespassing on school grounds."
 > — *Staff*
 
-> "They need a clear sign somewhere on the High Street as I had no idea there was even a library here, where is it?"  
+> "They need a clear sign somewhere on the High Street as I had no idea there was even a library here, where is it?"
 > — *Community Member*
 
 <!-- PAGE: 20 -->
@@ -585,9 +583,9 @@ Even small or unexpected costs can be a major deterrent for families on low inco
 
 | Element | Score | Evidence | Next Steps |
 |:---|:---:|:---|:---|
-| All potential costs are communicated transparently and accessibly (including those related to lost or damaged books) | | | |
-| Staff reassure visitors that spending money is not required | | | |
-| Hidden or unexpected costs have been identified and removed | | | |
+| All potential costs are communicated transparently and accessibly (including those related to lost or damaged books) | — | — | — |
+| Staff reassure visitors that spending money is not required | — | — | — |
+| Hidden or unexpected costs have been identified and removed | — | — | — |
 
 <!-- PAGE: 24 -->
 
@@ -597,10 +595,10 @@ Cafés, gift shops, and paid refreshments can unintentionally create a sense tha
 
 | Element | Score | Evidence | Next Steps |
 |:---|:---:|:---|:---|
-| Low-cost or free refreshments are available | | | |
-| Café/gift-shop areas do not create pressure to buy | | | |
-| Paid items are positioned to avoid stress for families | | | |
-| There is a clear pricing in place with costs shown (e.g. café menu online and outside the café) | | | |
+| Low-cost or free refreshments are available | — | — | — |
+| Café/gift-shop areas do not create pressure to buy | — | — | — |
+| Paid items are positioned to avoid stress for families | — | — | — |
+| There is a clear pricing in place with costs shown (e.g. café menu online and outside the café) | — | — | — |
 
 <!-- PAGE: 25 -->
 
@@ -610,10 +608,10 @@ Events are often the gateway to deeper engagement, but if they involve fees, equ
 
 | Element | Score | Evidence | Next Steps |
 |:---|:---:|:---|:---|
-| Events and activities are free or low-cost | | | |
-| All costs and resources required are shared ahead of the event or activity | | | |
-| Free alternatives are high-quality and accessible | | | |
-| Booking systems do not disadvantage families without digital access or bank cards | | | |
+| Events and activities are free or low-cost | — | — | — |
+| All costs and resources required are shared ahead of the event or activity | — | — | — |
+| Free alternatives are high-quality and accessible | — | — | — |
+| Booking systems do not disadvantage families without digital access or bank cards | — | — | — |
 
 <!-- PAGE: 26 -->
 
@@ -623,10 +621,10 @@ Language, tone, and clarity matter. Communications that assume disposable income
 
 | Element | Score | Evidence | Next Steps |
 |:---|:---:|:---|:---|
-| Event descriptions use clear, accessible language | | | |
-| Communications emphasise that the library is for everyone | | | |
-| Free offers and concessions are proactively communicated (particularly around café/refreshments) | | | |
-| Communication is shared through digital and analogue channels (e.g. social media, posters and local information) | | | |
+| Event descriptions use clear, accessible language | — | — | — |
+| Communications emphasise that the library is for everyone | — | — | — |
+| Free offers and concessions are proactively communicated (particularly around café/refreshments) | — | — | — |
+| Communication is shared through digital and analogue channels (e.g. social media, posters and local information) | — | — | — |
 
 <!-- PAGE: 27 -->
 
@@ -636,10 +634,10 @@ Families are more likely to attend when they see themselves reflected in the spa
 
 | Element | Score | Evidence | Next Steps |
 |:---|:---:|:---|:---|
-| Feedback shows that programme of activities reflect interest of community | | | |
-| Target audiences are inclusive and avoid assumptions | | | |
-| Imagery and displays show diverse families and cultures | | | |
-| Some activities and events appeal to teenagers providing a safe space for young people | | | |
+| Feedback shows that programme of activities reflect interest of community | — | — | — |
+| Target audiences are inclusive and avoid assumptions | — | — | — |
+| Imagery and displays show diverse families and cultures | — | — | — |
+| Some activities and events appeal to teenagers providing a safe space for young people | — | — | — |
 
 <!-- PAGE: 28 -->
 
@@ -649,10 +647,10 @@ The first few minutes shape whether a family feels they belong. Low-income famil
 
 | Element | Score | Evidence | Next Steps |
 |:---|:---:|:---|:---|
-| Entrance is welcoming and easy to navigate | | | |
-| Staff interactions signal warmth and inclusion | | | |
-| Families can stay without spending money or feeling monitored | | | |
-| It is clear that silence is not expected in the library | | | |
+| Entrance is welcoming and easy to navigate | — | — | — |
+| Staff interactions signal warmth and inclusion | — | — | — |
+| Families can stay without spending money or feeling monitored | — | — | — |
+| It is clear that silence is not expected in the library | — | — | — |
 
 <!-- PAGE: 29 -->
 
@@ -662,9 +660,9 @@ If people can’t easily find their way around, they may feel embarrassed or out
 
 | Element | Score | Evidence | Next Steps |
 |:---|:---:|:---|:---|
-| Signage is clear and accessible for different literacy levels | | | |
-| Key areas are easy to find without needing to ask | | | |
-| Rules and processes are explained simply and without jargon | | | |
+| Signage is clear and accessible for different literacy levels | — | — | — |
+| Key areas are easy to find without needing to ask | — | — | — |
+| Rules and processes are explained simply and without jargon | — | — | — |
 
 <!-- PAGE: 30 -->
 
@@ -674,9 +672,9 @@ Transport costs and logistics are major barriers for low-income families. If get
 
 | Element | Score | Evidence | Next Steps |
 |:---|:---:|:---|:---|
-| Library is accessible by affordable public transport | | | |
-| Parking is affordable and easy to understand | | | |
-| Event times consider transport realities and school schedules | | | |
+| Library is accessible by affordable public transport | — | — | — |
+| Parking is affordable and easy to understand | — | — | — |
+| Event times consider transport realities and school schedules | — | — | — |
 
 <!-- PAGE: 31 -->
 
@@ -686,8 +684,8 @@ Families experiencing poverty may not naturally gravitate towards library servic
 
 | Element | Score | Evidence | Next Steps |
 |:---|:---:|:---|:---|
-| Outreach targets communities who are least likely to engage | | | |
-| Partnerships exist with schools, VCSE groups, and community organisations | | | |
+| Outreach targets communities who are least likely to engage | — | — | — |
+| Partnerships exist with schools, VCSE groups, and community organisations | — | — | — |
 
 <!-- PAGE: 32 -->
 
@@ -697,9 +695,9 @@ Low-income families often feel unheard in public services. Creating accessible, 
 
 | Element | Score | Evidence | Next Steps |
 |:---|:---:|:---|:---|
-| Feedback is collected in accessible, low-barrier ways | | | |
-| Families see evidence that feedback leads to change | | | |
-| Low-income families are invited to share experiences to support continuous improvement | | | |
+| Feedback is collected in accessible, low-barrier ways | — | — | — |
+| Families see evidence that feedback leads to change | — | — | — |
+| Low-income families are invited to share experiences to support continuous improvement | — | — | — |
 
 <!-- PAGE: 33 -->
 
@@ -787,8 +785,8 @@ This report was compiled with support from:
 
 ## Contact
 
-**Children North East**  
-Website: `children-ne.org.uk`  
+**Children North East**
+Website: `children-ne.org.uk`
 Charity number: 222041
 
 ---

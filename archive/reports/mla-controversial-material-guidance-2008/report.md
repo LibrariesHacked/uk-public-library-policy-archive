@@ -851,8 +851,8 @@ follow these conditions. It also requires of them that they do not access web pa
 or web sites, which involve
 illegal material or activities •
 pornography •
-•	 racism, hatred and intolerance
-•	 violence
+- racism, hatred and intolerance
+- violence
 security risks and computer misuse. •
 What happens when someone breaks these conditions of use
 Anyone who breaks the conditions will first be asked to stop by a member of
@@ -1144,7 +1144,6 @@ South Kensington, London SW7 5HD
 T: 020 7273 1444 E: info@mla.gov.uk
 www.mla.gov.uk
 Registered Charity No: 1079666
-
 
 ## Footnotes
 

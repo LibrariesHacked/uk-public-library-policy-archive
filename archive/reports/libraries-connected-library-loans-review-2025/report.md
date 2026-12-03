@@ -30,7 +30,7 @@ review_level: "converted"
 
 # Library Loans Review: Report for Libraries Connected
 
-**Independent Mind**  
+**Independent Mind**
 **17 October 2025**
 
 <!-- PAGE: 2 -->

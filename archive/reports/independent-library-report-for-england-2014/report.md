@@ -12,10 +12,9 @@ review_level: reviewed
 
 ![Independent Library Report for England cover illustration](assets/cover-illustration.png)
 
-
 # Independent Library Report for England
 
-**Department for Culture, Media & Sport**  
+**Department for Culture, Media & Sport**
 *18 December 2014*
 
 <!-- PAGE: 2 -->
@@ -103,7 +102,7 @@ The whole point of the work of this panel has been to ensure that this vital ser
 
 We are extremely grateful to all those involved for their useful insights and contributions. This report is for the government who commissioned it, but there is a great deal here for all those involved in, or appreciative of, the library sector, to think about and pursue. By working together we can have considerable influence in sustaining, and shaping the public library service of England.
 
-**William Sieghart & Panel**  
+**William Sieghart & Panel**
 *Independent Library Report*
 
 <!-- PAGE: 9 -->

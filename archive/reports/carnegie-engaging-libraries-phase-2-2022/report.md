@@ -23,14 +23,14 @@ review_level: "converted"
 
 ![Engaging Libraries Phase 2: Findings in Brief](assets/cover.jpg)
 
-**Marge Ainsley**  
+**Marge Ainsley**
 External Evaluator.
 
 <!-- PAGE: 2 -->
 
 This report is a summary of an independent evaluation of Engaging Libraries Phase 2 carried out by Marge Ainsley. The findings relate to evidence captured and made available between November 2019 and November 2021. As with any evaluation there are limitations, and further information about the method can be supplied on request.
 
-The text of this work is licensed under the Creative Commons Attribution-ShareAlike 3.0 Unported License. To view a copy of this license visit, http://creativecommons.org/licenses/by-sa/3.0/ or send a letter to Creative Commons, 444 Castro Street, Suite 900, Mountain View, California, 94041, USA.
+The text of this work is licensed under the Creative Commons Attribution-ShareAlike 3.0 Unported License. To view a copy of this license visit, <http://creativecommons.org/licenses/by-sa/3.0/> or send a letter to Creative Commons, 444 Castro Street, Suite 900, Mountain View, California, 94041, USA.
 
 Any enquiries should be directed to Rachel Heydecker: rachelh@carnegieuk.org.
 
@@ -110,27 +110,27 @@ An abridged version of the logic model can be found in further information on pa
 
 ![Public events delivered](assets/page-7-img-5.png)
 
-**321**  
+**321**
 public events/activities delivered.
 
 ![People engaged](assets/page-7-img-1.png)
 
-**12,393**  
+**12,393**
 number of people engaged.
 
 ![Non-library users engaged](assets/page-7-img-2.png)
 
-**3,470**  
+**3,470**
 estimated number of non-library users engaged.
 
 ![Staff engagements](assets/page-7-img-4.png)
 
-**302**  
+**302**
 library staff engagements in the development programme.
 
 ![Partners engaged](assets/page-7-img-3.png)
 
-**57**  
+**57**
 partners across academia and community/culture engaged.
 
 <!-- PAGE: 8 -->
@@ -328,7 +328,7 @@ There are opportunities to take the evaluation findings and use them for advocac
 
 | Category | People (Audience / Users) | Library Staff / Services (incl Local Authorities) | Partners: University, Research, Community / Cultural |
 | :--- | :--- | :--- | :--- |
-| **Aims** | 1) Energise and empower people through engagement with research<br>2) Enable public libraries to build upon and explore their civic role as safe spaces for participation and engagement with research<br>3) Facilitate partnerships between public libraries and universities or Independent Research Organisations (IROs) | | |
+| **Aims** | 1) Energise and empower people through engagement with research<br>2) Enable public libraries to build upon and explore their civic role as safe spaces for participation and engagement with research<br>3) Facilitate partnerships between public libraries and universities or Independent Research Organisations (IROs) | — | — |
 | **Who** | People (audience/users) | Library staff/services (incl Local Authorities) | Partners: university, research, community/cultural |
 | **Outputs** | • Number of people engaged / new people<br>• Profile of people | • Number / duration of events / activities delivered<br>• Number of staff involved in development programme | • Number of partners involved<br>• Number of new partnerships |
 | **Outcomes** | • People have accessed/used research they wouldn't ordinarily<br>• People learn something new<br>• People increase understanding of value of research<br>• People feel research is more relevant to lives<br>• People engage in critical thinking<br>• People are more curious/interested in a topic<br>• People are inspired to act or learn more<br>• People perceive libraries as safe spaces for dialogue<br>• People enjoy their experiences<br>• People perceive public libraries as places of discovery | • Status of public libraries in local authorities is enhanced<br>• Staff increase confidence in working with universities/IROs<br>• Staff feel more confident in delivering new public engagement activities<br>• Staff recognise value of working with different partners<br>• Staff more readily see potential of library spaces for varying activity<br>• Staff improve skills across creative evaluation, digital, and project management<br>• Libraries build solid evidence base for strategic use | • New sustainable partnerships are developed<br>• Universities increase understanding of public libraries' potential to reach new audiences<br>• Universities develop appetite to take research to new audiences in future<br>• Researchers increase confidence in delivering public engagement activities<br>• Universities' relationship with community is strengthened<br>• Universities successfully demonstrate civic role<br>• Partners increase confidence in working with public libraries<br>• Successful models of public engagement developed for sector use<br>• Researchers collaborate and co-create with library users |
@@ -347,24 +347,24 @@ There are opportunities to take the evaluation findings and use them for advocac
 
 | Library service/s | Partner | Topic | Project overview |
 | :--- | :--- | :--- | :--- |
-| **Redbridge / Kirklees / Newcastle** | University of Northumbria<br>CHOL Theatre<br>The Good Grief Project<br>Kirkwood Hospice<br>Marie Curie<br>The Loss Project | Death and dying | *Tickets to the Afterlife* was a jointly delivered project in three library services which explored the role of public libraries as death positive spaces where conversations, debates, and explorations about death take place. By using books, creative activities and social events organised by libraries the project team aimed to create deeper public engagement into questions about death and dying in an accessible and non-threatening way. See more at https://afterlifetickets.co.uk |
-| **West Lothian** | Heriot-Watt University<br>Education Services | Co-creation with communities: brain health, robotics, AI | The aim of *Lothian Lugs* was to listen to communities to explore how to share cutting edge research with them, and how they can help shape future research, covering brain health, body representation, social interaction, robotics, and artificial intelligence. See more at https://www.westlothian.gov.uk/Lothian-Lugs |
-| **Calderdale Libraries** | Calderdale Council Air Quality Management Strategy Group<br>University of Manchester<br>Bolton Brow Primary Academy Sowerby Bridge | Air quality | *Something in the Air?* engaged members of the public in the West Yorkshire town of Sowerby Bridge with research and issues around air quality and health, empowering them to make a response. See more at https://www.youtube.com/watch?v=7rOpkbCgdr8 |
+| **Redbridge / Kirklees / Newcastle** | University of Northumbria<br>CHOL Theatre<br>The Good Grief Project<br>Kirkwood Hospice<br>Marie Curie<br>The Loss Project | Death and dying | *Tickets to the Afterlife* was a jointly delivered project in three library services which explored the role of public libraries as death positive spaces where conversations, debates, and explorations about death take place. By using books, creative activities and social events organised by libraries the project team aimed to create deeper public engagement into questions about death and dying in an accessible and non-threatening way. See more at <https://afterlifetickets.co.uk> |
+| **West Lothian** | Heriot-Watt University<br>Education Services | Co-creation with communities: brain health, robotics, AI | The aim of *Lothian Lugs* was to listen to communities to explore how to share cutting edge research with them, and how they can help shape future research, covering brain health, body representation, social interaction, robotics, and artificial intelligence. See more at <https://www.westlothian.gov.uk/Lothian-Lugs> |
+| **Calderdale Libraries** | Calderdale Council Air Quality Management Strategy Group<br>University of Manchester<br>Bolton Brow Primary Academy Sowerby Bridge | Air quality | *Something in the Air?* engaged members of the public in the West Yorkshire town of Sowerby Bridge with research and issues around air quality and health, empowering them to make a response. See more at <https://www.youtube.com/watch?v=7rOpkbCgdr8> |
 
 <!-- PAGE: 24 -->
 
 | Library service/s | Partner | Topic | Project overview |
 | :--- | :--- | :--- | :--- |
-| **Fife** | University of Bristol<br>Tricky Hat<br>ONFife Programming Team<br>NHS Fife<br>Let's Talk Menopause<br>Menopause Café<br>Bread in Fife<br>5 x freelance individual practitioners | Menopause | *Pause not Full Stop* aimed to break down the taboos surrounding the menopause and start conversations, making achieving the menopause a natural part of the lifecycle through sharing experiences. The team hoped this would give those transitioning through the menopause the confidence to seek out help if required. See more at https://www.onfife.com/libraries-archives/pause-not-full-stop/ |
+| **Fife** | University of Bristol<br>Tricky Hat<br>ONFife Programming Team<br>NHS Fife<br>Let's Talk Menopause<br>Menopause Café<br>Bread in Fife<br>5 x freelance individual practitioners | Menopause | *Pause not Full Stop* aimed to break down the taboos surrounding the menopause and start conversations, making achieving the menopause a natural part of the lifecycle through sharing experiences. The team hoped this would give those transitioning through the menopause the confidence to seek out help if required. See more at <https://www.onfife.com/libraries-archives/pause-not-full-stop/> |
 | **London Borough of Hammersmith and Fulham** | Imperial College London (SCARU)<br>Richard Neville Storyteller<br>London Institute of Medical Sciences<br>Mother and Child Welfare Organisation<br>Addison Community Champions | Self-care | The library service wanted to work with a diverse audience to create exploratory and creative conversations about life-science research and self-care between library audiences and scientists. They also wanted to use the conversations to create new ideas, new partnerships and a 'street corner' engagement with science. |
-| **Treorchy Library** | The University of Liverpool<br>Parc and Dare Theatre<br>Treorchy Primary School | Fake news | The project aimed to raise awareness of the topic of Fake News and to promote and develop critical thinking among participants, who included Year 6 school children and other members of the local community. See more at http://www.fakenewsimmunitywebsite.co.uk/ |
+| **Treorchy Library** | The University of Liverpool<br>Parc and Dare Theatre<br>Treorchy Primary School | Fake news | The project aimed to raise awareness of the topic of Fake News and to promote and develop critical thinking among participants, who included Year 6 school children and other members of the local community. See more at <http://www.fakenewsimmunitywebsite.co.uk/> |
 
 <!-- PAGE: 25 -->
 
 | Library service/s | Partner | Topic | Project overview |
 | :--- | :--- | :--- | :--- |
 | **Falmouth, Cornwall** | FoAM (now known as Then Try This)<br>ECEHH | Climate, environment, and health | Falmouth Libraries worked in collaboration with Then Try This (previously known as FoAM) to learn how to deliver AccessLab workshops, a workshop designed to demystify the world of academic research and show people how to access peer reviewed articles and information. The aims were to reach new library users and to provide new, challenging and quality learning experiences for regular library users and volunteers. |
-| **Western Isles** | Division of Rural Health, University of Highlands and Islands<br>Science Ceilidh<br>Alice Macleod, project artist<br>Fiona Rennie, photographer and podcaster | Culture and connectivity in rural and socially isolated areas | This project aimed to connect with communities in a meaningful way and give them a voice to express their feelings and hopes for the future through social dreaming. The focus of engagement was the importance of local place, culture, creativity, and community in a rural and remote area. See more at https://lecheiletogether.wordpress.com/ |
+| **Western Isles** | Division of Rural Health, University of Highlands and Islands<br>Science Ceilidh<br>Alice Macleod, project artist<br>Fiona Rennie, photographer and podcaster | Culture and connectivity in rural and socially isolated areas | This project aimed to connect with communities in a meaningful way and give them a voice to express their feelings and hopes for the future through social dreaming. The focus of engagement was the importance of local place, culture, creativity, and community in a rural and remote area. See more at <https://lecheiletogether.wordpress.com/> |
 | **City of London - Barbican Library** | Made by Play<br>Goldsmiths University | Social isolation | This project aimed to engage the community with research on the concept of 'bumping spaces' as an antidote to social isolation by encouraging informal, playful interactions that might spark connection. They also wanted to encourage people to think of the library as a bumping space. |
 
 <!-- PAGE: 26 -->
@@ -372,8 +372,8 @@ There are opportunities to take the evaluation findings and use them for advocac
 | Library service/s | Partner | Topic | Project overview |
 | :--- | :--- | :--- | :--- |
 | **Glasgow** | University of Edinburgh<br>University of Dundee<br>Connecting Scotland<br>Education Services – Early Years<br>Claire Mills / Listen Think Draw | Children's literacy | *Sharing Stories* enabled parents/carers of children aged 3–5 years to engage with and critically assess the research around early brain and literacy development, to deepen their knowledge and understanding of the subject and to produce a practical resource to share their learning with other parents/carers. |
-| **London Borough of Sutton** | University of Birmingham<br>Adam Dixon<br>Glenthorne High School<br>Stanley Park Junior School<br>Lucas Maxwell | Misinformation | In an ever-increasing digital age, *Newsflash!*'s core aim was to explore how young people experience and react to fake news. The project team wanted to create a digital platform where this specific target audience could explore the topic of fake news / news misinformation, and which would also reinforce the civic role libraries hold as safe spaces for participation and engagement with research. View the game at https://www.newsflashgame.org/ |
-| **London Borough of Camden** | UCL<br>Artist Richard DeDomenici | Place shapers / Yourtopia | The project sought to engage people from three local areas in Camden to discuss the past, present and future of their communities. The aim was to draw this together with events and exhibitions that could be shared with a wider audience. See more at http://yourtopia.uk/ |
+| **London Borough of Sutton** | University of Birmingham<br>Adam Dixon<br>Glenthorne High School<br>Stanley Park Junior School<br>Lucas Maxwell | Misinformation | In an ever-increasing digital age, *Newsflash!*'s core aim was to explore how young people experience and react to fake news. The project team wanted to create a digital platform where this specific target audience could explore the topic of fake news / news misinformation, and which would also reinforce the civic role libraries hold as safe spaces for participation and engagement with research. View the game at <https://www.newsflashgame.org/> |
+| **London Borough of Camden** | UCL<br>Artist Richard DeDomenici | Place shapers / Yourtopia | The project sought to engage people from three local areas in Camden to discuss the past, present and future of their communities. The aim was to draw this together with events and exhibitions that could be shared with a wider audience. See more at <http://yourtopia.uk/> |
 
 <!-- PAGE: 27 -->
 
@@ -395,21 +395,21 @@ Images from Engaging Libraries project activities: City of London, Hammersmith a
 
 ## Publishing Information
 
-**Carnegie UK**  
-Andrew Carnegie House  
-Pittencrieff Street  
-Dunfermline  
-Fife, Scotland  
-KY12 8AW  
+**Carnegie UK**
+Andrew Carnegie House
+Pittencrieff Street
+Dunfermline
+Fife, Scotland
+KY12 8AW
 
-Tel: +44 (0)1383 721445  
-Web: [www.carnegieuk.org](https://www.carnegieuk.org)  
+Tel: +44 (0)1383 721445
+Web: [www.carnegieuk.org](https://www.carnegieuk.org)
 
-Published: March 2022  
-Carnegie United Kingdom Trust  
-Registered Charity No: SC 012799 operating in the UK  
-Registered Charity No: 20142957 operating in Ireland  
-Incorporated by Royal Charter 1917.  
+Published: March 2022
+Carnegie United Kingdom Trust
+Registered Charity No: SC 012799 operating in the UK
+Registered Charity No: 20142957 operating in Ireland
+Incorporated by Royal Charter 1917.
 
 ---
 
@@ -419,15 +419,15 @@ Incorporated by Royal Charter 1917.
 [^2]: For the purposes of this evaluation, the HEFCE definition of 'public' as 'individuals and groups who do not currently have a formal relationship with an HEI [higher education institution] through teaching, research or knowledge transfer' is used (i.e. this may include existing library users or those who are new to the library and drawn in by the public engagement event – both adults and children).
 [^3]: Outcomes are defined as the benefit, difference or change the project team want to make for beneficiaries (public, library staff, partners) as a result of Engaging Libraries.
 [^4]: Whilst each project was not expected to achieve every single outcome, the project team believed that collectively working towards these would lead to the successful achievement of the overall project aims.
-[^5]: Reed et al., *A common standard for the evaluation of public engagement with research* (2018): http://www.apenetwork.it/application/files/4315/9972/1332/2018_Reed_et_al._A_common_standard_for_the_evaluation_of_public_engagement_with_research.pdf
+[^5]: Reed et al., *A common standard for the evaluation of public engagement with research* (2018): <http://www.apenetwork.it/application/files/4315/9972/1332/2018_Reed_et_al._A_common_standard_for_the_evaluation_of_public_engagement_with_research.pdf>
 [^6]: Evaluation of initial design and redesign was intended to be undertaken by the library services in the design phase, with the independent evaluator focusing on the delivery and impacts of engagement.
-[^7]: For example, in the data shared in The Audience Agency's Cultural Participation Monitor, and in Indigo/Baker Richards 'Missing Audiences' findings: https://www.indigo-ltd.com/research-programmes/missing-audiences
-[^8]: This fund is a Scottish Government initiative which was set up in response to coronavirus. Glasgow Libraries successfully applied for a grant which meant that families could continue to take part in activity when it moved from face-to-face sessions. See https://connecting.scot/for-organisations/welcome-pack
-[^9]: https://www.theguardian.com/books/2021/jul/25/uk-libraries-become-death-positive-with-books-and-art-on-dying
-[^10]: https://www.librariesconnected.org.uk/news/libraries-connected-awards-winners-announced
+[^7]: For example, in the data shared in The Audience Agency's Cultural Participation Monitor, and in Indigo/Baker Richards 'Missing Audiences' findings: <https://www.indigo-ltd.com/research-programmes/missing-audiences>
+[^8]: This fund is a Scottish Government initiative which was set up in response to coronavirus. Glasgow Libraries successfully applied for a grant which meant that families could continue to take part in activity when it moved from face-to-face sessions. See <https://connecting.scot/for-organisations/welcome-pack>
+[^9]: <https://www.theguardian.com/books/2021/jul/25/uk-libraries-become-death-positive-with-books-and-art-on-dying>
+[^10]: <https://www.librariesconnected.org.uk/news/libraries-connected-awards-winners-announced>
 [^11]: Partners include those who are academic/IROs, cultural and community. Note that multiple researchers from one academic institution are counted as one partner.
-[^12]: A libraries toolkit for public engagement is being developed by the development consultant and many of these practical recommendations would be useful to include or draw upon within the content. The 'Engaging the public with research' toolkit is available on the Libraries Connected website at https://public-engagement.librariesconnected.org.uk/
+[^12]: A libraries toolkit for public engagement is being developed by the development consultant and many of these practical recommendations would be useful to include or draw upon within the content. The 'Engaging the public with research' toolkit is available on the Libraries Connected website at <https://public-engagement.librariesconnected.org.uk/>
 [^13]: The Research Excellence Framework (REF) is the UK's system for assessing the excellence of research in UK higher education providers (HEPs). The REF outcomes are used to inform the allocation of around £2 billion per year of public funding for universities' research (source: UKRI). Researchers are encouraged to submit case studies featuring public engagement as a route to evidencing impact within their REF submission.
-[^14]: Delivering Public Engagement Digitally: https://d1ssu070pg2v9i.cloudfront.net/pex/carnegie_uk_trust/2020/12/08112724/Delivering-Public-Engagement-Digitally.pdf
-[^15]: Centre for Cultural Value Evaluation Principles: https://www.culturalvalue.org.uk/our-work/evaluation/evaluation-principles/
-[^16]: NCCPE Guides to Evaluating Public Engagement: https://www.publicengagement.ac.uk/do-engagement/evaluating-public-engagement
+[^14]: Delivering Public Engagement Digitally: <https://d1ssu070pg2v9i.cloudfront.net/pex/carnegie_uk_trust/2020/12/08112724/Delivering-Public-Engagement-Digitally.pdf>
+[^15]: Centre for Cultural Value Evaluation Principles: <https://www.culturalvalue.org.uk/our-work/evaluation/evaluation-principles/>
+[^16]: NCCPE Guides to Evaluating Public Engagement: <https://www.publicengagement.ac.uk/do-engagement/evaluating-public-engagement>

@@ -27,24 +27,24 @@ review_level: "reviewed"
 
 ![Lord Parkinson of Whitley Bay Signature](assets/signature-lord-parkinson.png)
 
-Lord Parkinson of Whitley Bay  
-Minister for Arts & Heritage  
-1st Floor  
-100 Parliament Street  
-London SW1A 2BQ  
+Lord Parkinson of Whitley Bay
+Minister for Arts & Heritage
+1st Floor
+100 Parliament Street
+London SW1A 2BQ
 
-E: enquiries@dcms.gov.uk  
-www.gov.uk/dcms  
+E: enquiries@dcms.gov.uk
+www.gov.uk/dcms
 
-Councillor Jane Scullion  
-Leader  
-Calderdale Council  
-c/o Town Hall  
-Crossley Street  
-Halifax HX1 1UJ  
+Councillor Jane Scullion
+Leader
+Calderdale Council
+c/o Town Hall
+Crossley Street
+Halifax HX1 1UJ
 
-21 December 2023  
-INT2023/12128/DC  
+21 December 2023
+INT2023/12128/DC
 
 Dear Councillor Scullion,
 
@@ -106,5 +106,5 @@ Dear Councillor Scullion,
 
 ![Lord Parkinson of Whitley Bay Signature](assets/signature-lord-parkinson.png)
 
-Lord Parkinson of Whitley Bay  
-Minister for Arts & Heritage  
+Lord Parkinson of Whitley Bay
+Minister for Arts & Heritage

@@ -21,7 +21,7 @@ source_url: "https://carnegieuk.org/wp-content/uploads/2024/10/Policy-Report-Shi
 
 ### Policy Report
 
-**Dr Jenny Peachey**  
+**Dr Jenny Peachey**
 *Carnegie UK Trust*
 
 <!-- PAGE: 2 -->
@@ -94,7 +94,7 @@ This Policy Report sets out the strategic lessons from the research. It proposes
 
 ![Martyn Evans signature](assets/page-5-signature.png)
 
-**Martyn Evans**  
+**Martyn Evans**
 *Chief Executive Officer, Carnegie UK Trust*
 
 <!-- PAGE: 6 -->
@@ -325,17 +325,17 @@ To ensure public libraries thrive into the future, the Carnegie UK Trust makes t
 
 ![Carnegie UK Trust logo](assets/page-23-logo.png)
 
-**Carnegie United Kingdom Trust**  
-Andrew Carnegie House  
-Pittencrieff Street  
-Dunfermline, Fife  
+**Carnegie United Kingdom Trust**
+Andrew Carnegie House
+Pittencrieff Street
+Dunfermline, Fife
 KY12 8AW
 
-Tel: +44 (0)1383 721445  
-Email: info@carnegieuk.org  
+Tel: +44 (0)1383 721445
+Email: info@carnegieuk.org
 Website: [www.carnegieuktrust.org.uk](https://www.carnegieuk.org)
 
-Scottish charity SC 012799 operating in the UK and Ireland  
+Scottish charity SC 012799 operating in the UK and Ireland
 Incorporated by Royal Charter 1917
 
 ## Footnotes

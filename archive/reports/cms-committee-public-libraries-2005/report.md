@@ -14,35 +14,35 @@ review_level: "converted"
 ---
 
 <!-- PAGE: 1 -->
-House of Commons  
-Culture, Media and Sport Committee  
+House of Commons
+Culture, Media and Sport Committee
 
 # Public Libraries
 
-**Third Report of Session 2004–05**  
-**Volume I**  
-Report, together with formal minutes.  
+**Third Report of Session 2004–05**
+**Volume I**
+Report, together with formal minutes.
 
-Ordered by The House of Commons to be printed 24 February 2005.  
+Ordered by The House of Commons to be printed 24 February 2005.
 
 **HC 81-I.**
 
 <!-- PAGE: 2 -->
 
 <!-- PAGE: 3 -->
-House of Commons  
-Culture, Media and Sport Committee  
+House of Commons
+Culture, Media and Sport Committee
 
 ## Public Libraries
 
-**Third Report of Session 2004–05**  
-**Volume I**  
-Report, together with formal minutes.  
+**Third Report of Session 2004–05**
+**Volume I**
+Report, together with formal minutes.
 
-Ordered by The House of Commons to be printed 24 February 2005.  
+Ordered by The House of Commons to be printed 24 February 2005.
 
-**HC 81-I.**  
-Published on 10 March 2005 by authority of the House of Commons.  
+**HC 81-I.**
+Published on 10 March 2005 by authority of the House of Commons.
 London: The Stationery Office Limited.
 
 <!-- PAGE: 4 -->
@@ -271,11 +271,11 @@ vii. the performance and maintenance of the People’s Network.
 
 | Payment bands (£) | Authors earning | Total |
 |:---|:---|:---|
-| 5–49 | 10,140 | |
-| 50–499 | 6,609 | |
-| 500–2,499 | 1,653 | |
-| 2,500–5,999 | 415 | |
-| 6,000 (maximum) | 245 | |
+| 5–49 | 10,140 | — |
+| 50–499 | 6,609 | — |
+| 500–2,499 | 1,653 | — |
+| 2,500–5,999 | 415 | — |
+| 6,000 (maximum) | 245 | — |
 | **Total** | **19,062** | **£6,194,517** |
 
 *Source: National Audit Office: HC 1139 of 2001–2002.*

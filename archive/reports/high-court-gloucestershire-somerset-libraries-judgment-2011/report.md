@@ -1913,7 +1913,6 @@ submissions at the oral hearing and I therefore invite both parties to file and 
 written submissions on the issue of the appropriate relief to be granted within 7 days
 of receipt of the draft of this Judgment.
 
-
 ## Footnotes
 
 [^1]: Standards of Public Library Services in England & Wales GCB page 742 and following

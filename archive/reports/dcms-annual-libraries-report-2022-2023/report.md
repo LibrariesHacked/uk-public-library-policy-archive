@@ -43,7 +43,7 @@ Department for Culture, Media & Sport
 
 © Crown copyright 2023
 
-This publication is licensed under the terms of the Open Government Licence v3.0 except where otherwise stated. To view this licence, visit https://nationalarchives.gov.uk/doc/open-government-licence/version/3/
+This publication is licensed under the terms of the Open Government Licence v3.0 except where otherwise stated. To view this licence, visit <https://nationalarchives.gov.uk/doc/open-government-licence/version/3/>
 
 Where we have identified any third party copyright information you will need to obtain permission from the copyright holders concerned.
 
@@ -51,7 +51,7 @@ This publication is available at www.gov.uk/official-documents.
 
 Any enquiries regarding this publication should be sent to us at enquiries@dcms.gov.uk
 
-ISBN 978-1-5286-4378-8  
+ISBN 978-1-5286-4378-8
 E02932501.
 
 <!-- PAGE: 4 -->
@@ -74,7 +74,7 @@ I was also thrilled to see a further 27 successful projects benefiting from £4.
 
 Throughout this period, the DCMS libraries team has continued to help me as I support the Secretary of State in her role to superintend and promote the improvement of public library services provided by local authorities in England. During this period the team has spoken to numerous councils to assist and provide guidance on issues such as local authority restructuring and its implications for library services, public consultations, new library openings, or potential new local strategies for public libraries provision. These conversations are invaluable to help the Department continue to provide the support needed, and I would encourage library services to keep us informed of their work. This report describes what we have done this year.
 
-**Lord Parkinson of Whitley Bay**  
+**Lord Parkinson of Whitley Bay**
 Minister for Arts and Heritage.
 
 <!-- PAGE: 6 -->
@@ -294,9 +294,9 @@ Libraries Connected’s other major development programmes included:
 
 <!-- PAGE: 19 -->
 
-4th Floor, 100 Parliament Street  
-London SW1A 2BQ  
+4th Floor, 100 Parliament Street
+London SW1A 2BQ
 www.gov.uk/dcms
 
-E02932501  
+E02932501
 ISBN 978-1-5286-4378-8

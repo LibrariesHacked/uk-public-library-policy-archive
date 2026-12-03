@@ -28,11 +28,10 @@ review_level: "reviewed"
 
 ![Libraries on the Move: The impact of mobile library services in Scotland](assets/cover.jpg)
 
-
 # Libraries on the Move: The Impact of Mobile Library Services in Scotland
 
-**Dr Alyson Tyler**  
-*Scottish Library and Information Council (SLIC)*  
+**Dr Alyson Tyler**
+*Scottish Library and Information Council (SLIC)*
 *March 2019*
 
 ---
@@ -190,7 +189,6 @@ The survey for users focused on questions which would elicit evidence of impact 
 <!-- PAGE: 7 -->
 
 ![Mobile library van in rural setting](assets/figure-p07.jpg)
-
 
 The overall objective of a mobile
 
@@ -749,7 +747,6 @@ Several users referred to the mobile library as a “lifeline”. One example wa
 
 ![Mobile library exterior with community user](assets/figure-p25.jpg)
 
-
 <!-- PAGE: 26 -->
 
 ## 5  Rural issues
@@ -1057,7 +1054,6 @@ Although there was a significant level of resistance to e-books, several users s
 
 ![Mobile library van in scenic Scottish landscape](assets/figure-p35.jpg)
 
-
 <!-- PAGE: 36 -->
 
 ## 8  Alternatives, options and innovations
@@ -1136,7 +1132,6 @@ There is potential with open data to create more accessible information about mo
 
 ![Mobile library digital and technology services](assets/figure-p39.jpg)
 
-
 mapping has been created by Libraries Hacked, for example for Somerset Libraries.67
 
 There is potential with open data to create more
@@ -1188,7 +1183,6 @@ changes to the mobile library service, open conversations should be held early o
 <!-- PAGE: 41 -->
 
 ![Mobile library community visit](assets/figure-p41.jpg)
-
 
 ### 9.3 Strategic planning
 
@@ -1263,17 +1257,17 @@ These questions raise issues that need discussing at local and national level wi
 
 2 Ibid.
 
-3 Legislation.gov.uk (n.d.) Local Government (Scotland) Act 1973. Available from: https://www.legislation. gov.uk/ukpga/1973/65/section/163
+3 Legislation.gov.uk (n.d.) Local Government (Scotland) Act 1973. Available from: <https://www.legislation>. gov.uk/ukpga/1973/65/section/163
 
 4 Orton, I. (1980) An illustrated history of mobile library services in the United Kingdom.
 
 5 Ibid.
 
-6 LISU (1997) Libraries & Information Statistics Tables. Available from: http://www.lboro.ac.uk/microsites/ infosci/lisu/list97/publib97.html
+6 LISU (1997) Libraries & Information Statistics Tables. Available from: <http://www.lboro.ac.uk/microsites/> infosci/lisu/list97/publib97.html
 
 7 Yarrow, A. & McAllister, S. (2018) Trends in mobile and outreach services, Public Library Quarterly, 37 (2), 195-208.
 
-8 LISU (1997) Libraries & Information Statistics Tables. Available from: http://www.lboro.ac.uk/microsites/ infosci/lisu/list97/publib97.html
+8 LISU (1997) Libraries & Information Statistics Tables. Available from: <http://www.lboro.ac.uk/microsites/> infosci/lisu/list97/publib97.html
 
 9 Creaser, C., Maynard, S. & White. S. (2006) Annual Library Statistics. Featuring trend analysis of UK public and academic libraries 1995-2005. LISU.
 
@@ -1289,9 +1283,9 @@ These questions raise issues that need discussing at local and national level wi
 
 15 Libraries.fi (2018) Library Statistics. Available from: Libraries.fi
 
-16 Aljazeera (2018) Reading North: Books in the Arctic. Available from: https://www.aljazeera.com/ programmes/witness/2018/04/reading-north-books-arctic-180418150652882.html
+16 Aljazeera (2018) Reading North: Books in the Arctic. Available from: <https://www.aljazeera.com/> programmes/witness/2018/04/reading-north-books-arctic-180418150652882.html
 
-17 Scottish Library and Information Council (2018) Highland Libraries Head to Austria. Available from https://scottishlibraries.org/about-us/news/highland-libraries-head-to-austria/
+17 Scottish Library and Information Council (2018) Highland Libraries Head to Austria. Available from <https://scottishlibraries.org/about-us/news/highland-libraries-head-to-austria/>
 
 18 Yarrow, A. & McAllister, S. (2018) Trends in mobile and outreach services, Public Library Quarterly, 37 (2), 195-208.
 
@@ -1329,7 +1323,7 @@ These questions raise issues that need discussing at local and national level wi
 
 34 Williams, D., Wavell, C. & Morrison, K. (2013) Impact of school libraries on learning: critical review of published evidence to inform the work of the Scottish education community.
 
-35 Institute of Education (2013) Reading for pleasure puts children ahead in the classroom, study finds. Available from: https://bcs70.info/reading-for-pleasure-puts-children-ahead-in-the-classroom-study- finds/
+35 Institute of Education (2013) Reading for pleasure puts children ahead in the classroom, study finds. Available from: <https://bcs70.info/reading-for-pleasure-puts-children-ahead-in-the-classroom-study-> finds/
 
 36 Reading Agency (n.d.) Reading Facts. Save the Children (2014) Read On. Get On. How reading can help children escape poverty.
 
@@ -1363,7 +1357,7 @@ These questions raise issues that need discussing at local and national level wi
 
 50 American Library Association (n.d.) Handbook for Mobile Services Staff.
 
-51 Australasian Mobile Library & Outreach Services Network https://amlosn.org.au/
+51 Australasian Mobile Library & Outreach Services Network <https://amlosn.org.au/>
 
 52 International Federation of Library Associations and Institutions (2010) Mobile Library Guidelines. Professional Reports No. 123.
 
@@ -1373,31 +1367,31 @@ These questions raise issues that need discussing at local and national level wi
 
 55 Arts Council England (2014) Rural library services in England: exploring recent changes and possible futures.
 
-56 Newport City Council (2018) Book Express. Available from http://www.newport.gov.uk/en/Leisure- Tourism/Libraries/Join-Newport-Libraries/Book-Express.aspx
+56 Newport City Council (2018) Book Express. Available from <http://www.newport.gov.uk/en/Leisure-> Tourism/Libraries/Join-Newport-Libraries/Book-Express.aspx
 
-57 SCONUL (2019) SCONUL Access. Available from https://www.sconul.ac.uk/sconul-access
+57 SCONUL (2019) SCONUL Access. Available from <https://www.sconul.ac.uk/sconul-access>
 
 58 Welsh Higher Education Libraries Forum (2019) Access and borrowing schemes. Available from http:// whelf.ac.uk/access-and-borrowing-schemes/
 
-59 Scottish Confederation of University and Research Libraries (2012) SCURL Walk-in Access Project Report. Available from http://scurl.ac.uk/wp-content/uploads/2013/02/SCURLWalkInAccessFinalReport4website. pdf
+59 Scottish Confederation of University and Research Libraries (2012) SCURL Walk-in Access Project Report. Available from <http://scurl.ac.uk/wp-content/uploads/2013/02/SCURLWalkInAccessFinalReport4website>. pdf
 
 60 Yarrow, A. & McAllister, S. (2018) Trends in mobile and outreach services, Public Library Quarterly, 37 (2), 195-208.
 
-61 Anaheim, California (n.d.) Books on the Go at ARTIC. Available from:  https://www.anaheim.net/Facilities/ Facility/Details/Books-on-the-Go-at-ARTIC-122
+61 Anaheim, California (n.d.) Books on the Go at ARTIC. Available from:  <https://www.anaheim.net/Facilities/> Facility/Details/Books-on-the-Go-at-ARTIC-122
 
 62 State Library New South Wales (2015) Mobile & Outreach Services NSW Public Libraries: Practice, Standards and Guidelines.
 
 63 State Library New South Wales (2018) Public Library News, 24 (1), 1-13
 
-64 De Boer, J. (2014) The business case of FryskLab, Europe’s first mobile library FabLab. Available from https://medium.com/@jtdeboer/frysklab-europes-first-mobile-library-fablab-46e329ffb06c
+64 De Boer, J. (2014) The business case of FryskLab, Europe’s first mobile library FabLab. Available from <https://medium.com/@jtdeboer/frysklab-europes-first-mobile-library-fablab-46e329ffb06c>
 
-65 Food Train (n.d.) Outreach Library Service. Available from: http://thefoodtrain.co.uk/our-services/ outreach-library-service
+65 Food Train (n.d.) Outreach Library Service. Available from: <http://thefoodtrain.co.uk/our-services/> outreach-library-service
 
 66 Arts Council England (2014) Rural library services in England: exploring recent changes and possible futures.
 
-67 Libraries Hacked (n.d.) https://librarieshacked.org/projects
+67 Libraries Hacked (n.d.) <https://librarieshacked.org/projects>
 
-68 Traffic Scotland (n.d.) https://trafficscotland.org/wintergritterinfo/ <!-- PAGE: 47 -->
+68 Traffic Scotland (n.d.) <https://trafficscotland.org/wintergritterinfo/> <!-- PAGE: 47 -->
 
 ![Montage of mobile library vans from across Scotland: Aberdeenshire, North Lanarkshire, Perth & Kinross, East Ayrshire, Edinburgh, High Life Highland, Live Borders, Moray, North Ayrshire, Orkney, Shetland, West Dunbartonshire](assets/figure-p47-mobile-vans.jpg)
  Thanks to the following library services for supplying images of their mobile library vans: Aberdeenshire Council; Culture North Lanarkshire Ltd; Culture Perth & Kinross; East Ayrshire Leisure; City of Edinburgh Council; High Life Highland; Live Borders; Moray Council; North Ayrshire Council; Orkney Library; Shetland Library; West Dunbartonshire Council.

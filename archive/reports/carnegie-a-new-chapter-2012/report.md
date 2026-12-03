@@ -30,8 +30,8 @@ review_level: "converted"
 
 # A New Chapter: Public library services in the 21st century
 
-**Liz Macdonald**  
-**Carnegie UK Trust**  
+**Liz Macdonald**
+**Carnegie UK Trust**
 May 2012.
 
 <!-- PAGE: 2 -->
@@ -48,19 +48,19 @@ The research was carried out and this report was written by Liz Macdonald, Senio
 
 ---
 
-Published by the Carnegie UK Trust  
-Andrew Carnegie House  
-Pittencrieff Street  
-Dunfermline  
-Fife KY12 8AW  
+Published by the Carnegie UK Trust
+Andrew Carnegie House
+Pittencrieff Street
+Dunfermline
+Fife KY12 8AW
 
-- **Tel:** +44 (0)1383 721445  
-- **Fax:** +44 (0)1383 749799  
-- **Email:** info@carnegieuk.org  
-- **Web:** [www.carnegieuktrust.org.uk](http://www.carnegieuktrust.org.uk)  
+- **Tel:** +44 (0)1383 721445
+- **Fax:** +44 (0)1383 749799
+- **Email:** info@carnegieuk.org
+- **Web:** [www.carnegieuktrust.org.uk](http://www.carnegieuktrust.org.uk)
 
-ISBN: 978-0-900259-86-9  
-Scottish charity SC 012799  
+ISBN: 978-0-900259-86-9
+Scottish charity SC 012799
 
 © Carnegie UK Trust 2012.
 
@@ -116,7 +116,11 @@ There has been a vociferous campaign against library closures over the last few 
 
 2.2 A changed environment There are several defining features of the current context within which the role of libraries needs to be located:
 
-• the knowledge economy and the UK, Ireland and devolved governments’ visions for the digital future • the public service reform agenda with its emphasis on more effective cross-sectoral working • the aspiration to put citizens and communities at the heart of public services • the changing needs of citizens and communities • the importance of strong communities supported by and building on community assets.
+- the knowledge economy and the UK, Ireland and devolved governments’ visions for the digital future
+- the public service reform agenda with its emphasis on more effective cross-sectoral working
+- the aspiration to put citizens and communities at the heart of public services
+- the changing needs of citizens and communities
+- the importance of strong communities supported by and building on community assets.
 
 The challenges associated with this changing context are dealt with in more detail in section 4. It is important to recognise that people’s behaviour both as readers and as information seekers has been dramatically changed by technology and by changed lifestyles. In the 21st century people increasingly seek information and knowledge from a computer or a smartphone, and many read books in an electronic format which no longer relies upon a physical product. The library of the future has to respond to these changes, or, as Peter Preston has argued in the Guardian, the public library is in danger of being ‘innately conservative’ in the age of the Kindle, smartphone.1 iPad and “And the point, however unwelcome, is that time and infinite possibilities are passing Andrew Carnegie’s legacy by. We can’t embrace something fresh without leaving older ways behind.” There may also be wider social trends which affect the behaviour and expectations of library users. The increase in people buying rather than borrowing books may be related to other preferences, such as preferring private ownership over shared resources, preferring home ownership to renting, private housing to social housing, personal and individualised music and reading resources held on iPods or Kindles rather than communal shared resources. People seek knowledge and entertainment through a wide range of products and services, including the media, television and cinema, which had a more limited role in the early days of public library provision.
 
@@ -132,7 +136,10 @@ The Scottish Government has no single articulated policy on public library provi
 
 In Northern Ireland, the Department of Culture, Arts and Leisure (DCAL) leads policy development, and there is a single library authority, Libraries NI, a non-departmental body created by the Libraries (Northern Ireland) Act 2008, which provides the service. DCAL’s vision for the public library service is to provide ‘a dynamic focal point in the community and assist people to fulfil their potential’. The policy framework is contained in Delivering Tomorrow’s 2006.2 published in Libraries The Irish Government has a national strategy for the Branching out – Future Directions development of the library service. This strategy is presented in slightly different terms from those used in other jurisdictions. Rather than focusing internally on the aims of the library service, the document promises:
 
-• a greater role for the library service in promoting integration of the ‘new Irish’; • a greater role for library buildings as cultural centres; • continued development of new libraries, particularly as part of a new emphasis on sustainable integrated developments; and • a new emphasis on protecting and enhancing the stock of architecturally important library buildings.
+- a greater role for the library service in promoting integration of the ‘new Irish’;
+- a greater role for library buildings as cultural centres;
+- continued development of new libraries, particularly as part of a new emphasis on sustainable integrated developments; and
+- a new emphasis on protecting and enhancing the stock of architecturally important library buildings.
 
 Ireland also provides a wide range of national services, many of them accessible on-line. Other jurisdictions have also introduced national online services in recent years.
 
@@ -176,7 +183,9 @@ England Scotland Wales Northern Ireland x x x x x x x x x x x x x x x x x x x x 
 
 and opportunities The challenges facing the public library service come from various sources:
 
-• The implications of cuts in public spending • The public sector reform agenda • The impact of new technology and digital services This section sets out these challenges and opportunities in more detail.
+- The implications of cuts in public spending
+- The public sector reform agenda
+- The impact of new technology and digital services This section sets out these challenges and opportunities in more detail.
 
 4.1 The implications of public spending cuts The Institute for Fiscal Studies has stated that the planned cuts in public spending over the five years from April 2011 will be larger in real terms than the UK has experienced in any other five-year period War14. since the end of the Second World As a result of the coalition government’s Comprehensive Spending Review of November 2010 English local authorities face cuts of the order of 27% to their grant from central government over the next four years. Overall spending power will be reduced by an average of 9%, but with variation between different areas.15 This has led to the introduction of austerity budgets, in which difficult decisions are being made about prioritising local services.
 
@@ -202,13 +211,20 @@ Between 2006 and 2007, the Big Lottery provided funding through its Community Li
 
 In Scotland, the report of the Christie Commission on the Future Delivery of Public Services makes no explicit reference to library services, but several of the key points made in the report are relevant service.25 These include the to the public library following:
 
-• recognising that effective services must be designed with and for people and communities − not delivered ‘top down’ for administrative convenience • driving continuing reform across all public services based on outcomes, improved performance and cost reduction • making provision in the proposed Community Empowerment and Renewal Bill to embed community participation in the design and delivery of services • implementing new inter-agency training to reduce silo mentalities, drive forward service integration and build a common public service ethos.
+- recognising that effective services must be designed with and for people and communities − not delivered ‘top down’ for administrative convenience
+- driving continuing reform across all public services based on outcomes, improved performance and cost reduction
+- making provision in the proposed Community Empowerment and Renewal Bill to embed community participation in the design and delivery of services
+- implementing new inter-agency training to reduce silo mentalities, drive forward service integration and build a common public service ethos.
 
 There is a section in the report on community empowerment, and the term ‘co-production’ is referred to at several points in the report. There is, however, no reference in the report to the Big Society which is such an important strand in English work on public service reform since the 2010 UK election.
 
 Prime Minister David Cameron has announced his ambition for the achievement of the ‘complete modernisation of our public services’, which he describes as involving opening them up, making them competitive, more local and more transparent26. Cameron reiterates his commitment to the role of the Big Society in this agenda and refers to the possibility of service providers taking over a service and providing it as a co-operative or mutual organisation. The Open Public Services 201127 White Paper published in July sets out five principles on which public sector reform in England will be based:
 
-• increased choice wherever possible • public services decentralised to lowest appropriate level • public services open to a wide range of providers • fair access to public services • public services accountable to users and to tax-payers.
+- increased choice wherever possible
+- public services decentralised to lowest appropriate level
+- public services open to a wide range of providers
+- fair access to public services
+- public services accountable to users and to tax-payers.
 
 While the focus of the white paper is on education and health, there are also examples of other service areas, including one example of decentralisation which is of a parish council taking responsibility for the local library. The community right to buy is described as including giving communities or local people the right to buy community assets including public libraries, under the Localism Bill.
 
@@ -228,13 +244,13 @@ In all five jurisdictions, it appears inevitable that public libraries will need
 
 4.3 Developments in information and communications technology Developments in information and communications technology (ICT) affect libraries in four main ways:
 
-• They introduce new ways in which people can access knowledge and reading for leisure, for example using smartphones and eBooks.
+- They introduce new ways in which people can access knowledge and reading for leisure, for example using smartphones and eBooks.
 
-• They allow libraries to provide their services in new ways, for example using self-service machines for issuing and returning books or providing online reference facilities.
+- They allow libraries to provide their services in new ways, for example using self-service machines for issuing and returning books or providing online reference facilities.
 
-• They provide an opportunity for libraries to play a key role in promoting access to IT and the digital economy more generally.
+- They provide an opportunity for libraries to play a key role in promoting access to IT and the digital economy more generally.
 
-• They can support greater efficiency in the way the service is provided, and make it easier for library authorities to share functions and services.
+- They can support greater efficiency in the way the service is provided, and make it easier for library authorities to share functions and services.
 
 Other possibilities are opened up by new technology. CILIP has identified the potential for libraries to provide access to local archive material, special collections and community information online or in digital format. CILIP has also suggested that it will be possible to provide some services on a national basis, such as a national enquiry service, or a website directory of recommended sources. CILIP also emphasises that libraries will have a key role in engaging with citizens and supporting them to use the new 32 technology.
 
@@ -248,7 +264,9 @@ In Wales, 14 out of 22 library authorities are cooperating with support from CyM
 
 EBook lending services are currently held back by the fact that many publishers are not making content available in this format for lending. There are ongoing discussions about copyright in this area.36 4.3.2 Providing access to IT and IT skills (digital participation) The Digital Britain white paper produced by the Labour Government in 2009 identified three key areas in which the Government wanted to improve access to IT. These were through:
 
-• improving affordability of equipment • ensuring citizens have the skills and confidence they need and • ensuring wide availability of broadband services37.
+- improving affordability of equipment
+- ensuring citizens have the skills and confidence they need and
+- ensuring wide availability of broadband services37.
 
 There are continuing challenges associated with the digital ambitions of governments and service providers in relation to those who are at risk of exclusion from services as a result of their exclusion from the necessary IT infrastructure. Public libraries have a particular role to play in tackling this through opening up and supporting access to IT for those who do not have access to this in their own homes.
 
@@ -284,11 +302,13 @@ think % Essential % Very important % Fairly important 28% % Not very important %
 
 think public libraries are as a service to the important 76 74 65 29% 79 77 September 2-8; Northern Ireland September 16-25 5.2 Library usage Alongside what people say they value, either for the community or for themselves as individuals, it is useful to have data about how people actually use the service. The key findings from the surveys are that:
 
-• between 40% (N Ireland) and 61% (Scotland) had used or contacted a public library service at least once in the preceding 12 months • in line with other studies, around a quarter in each jurisdiction said they used libraries at least once a month • usage was more common among women, people who had children in the household, and people who were prolific readers (those who read at least one book every 6 weeks)
+- between 40% (N Ireland) and 61% (Scotland) had used or contacted a public library service at least once in the preceding 12 months
+- in line with other studies, around a quarter in each jurisdiction said they used libraries at least once a month
+- usage was more common among women, people who had children in the household, and people who were prolific readers (those who read at least one book every 6 weeks)
 
 <!-- PAGE: 27 -->
 
-• people working part-time or not working (excluding retired people in some jurisdictions) are more likely to use the service.
+- people working part-time or not working (excluding retired people in some jurisdictions) are more likely to use the service.
 
 The context for these statistics is that there have been changes in the pattern of use of public libraries over the last 20 years. There was a period of falling use between 1992 and 2002, with both use of falling.45 Visits to libraries and spending on books libraries in England fell by 17% and loans by 25%. Spending on books fell by one third, and the number of libraries open for 30 or more hours a week fell by 9%, while the average cost of a visit increased by 18%. There was, however, an increase in numbers between 2002 and 2006 following the installation of the People’s Network providing internet access in UK libraries.
 
@@ -438,15 +458,16 @@ As a result, a programme of capital grants for new buildings was introduced in W
 
 of the library to encourage the development of a shared vision of the public library service in the 21st century, it is necessary to answer some key questions. these include the following:
 
-• What is the library service for in the 21st century? • Should the library service continue to be a universal public service?
+- What is the library service for in the 21st century?
+- Should the library service continue to be a universal public service?
 
-• Is it possible to define a core or ‘floor level’ service which should be universally available, leaving flexibility for local service providers or alternative providers to build the additional or complementary services needed in different communities?
+- Is it possible to define a core or ‘floor level’ service which should be universally available, leaving flexibility for local service providers or alternative providers to build the additional or complementary services needed in different communities?
 
-• How should this service be provided?
+- How should this service be provided?
 
-• Are there alternative ways of providing this service which would meet the needs of users more effectively?
+- Are there alternative ways of providing this service which would meet the needs of users more effectively?
 
-• Would the public library service be strengthened by a clear link to national policy?
+- Would the public library service be strengthened by a clear link to national policy?
 
 6.1 What is the public library service for?
 
@@ -456,13 +477,22 @@ of the future • to provide support for reading and learning • to provide inf
 
 In addition, some commentators have suggested additional more specific aims such as:
 
-• to provide employment and self-employment spaces62 by providing working • to provide cultural space for arts activities materials63 • to provide access to local heritage • to provide learning grids, learning cafes and information commons (though this is more libraries).64 relevant to academic Although the Da Vinci Institute has presented alternative options and challenges for library services, its executive director, Thomas Frey, is very clear that libraries will continue to exist and have a role in the future, arguing that even though the role and function of libraries may change, they will continue to be ‘powerful entities around which gather’.65 communities will 62 Da Vinci Institute, future, http://www. Visualising the library of the davinciinstitute.com/papers/the-future-of-libraries-interview-with-thomas-frey/ 63 CILIP, England, 2010 Response to Modernisation of the Library Service in 64 Brewerton A, ‘Future librarians: how today’s young professionals see tomorrow’s profession’, Spring 2007 SCONUL Focus <!-- PAGE: 44 --> 6.2 Should the public library service continue to be a universal service?
+- to provide employment and self-employment spaces62 by providing working
+- to provide cultural space for arts activities materials63
+- to provide access to local heritage
+- to provide learning grids, learning cafes and information commons (though this is more libraries).64 relevant to academic Although the Da Vinci Institute has presented alternative options and challenges for library services, its executive director, Thomas Frey, is very clear that libraries will continue to exist and have a role in the future, arguing that even though the role and function of libraries may change, they will continue to be ‘powerful entities around which gather’.65 communities will 62 Da Vinci Institute, future, <http://www>. Visualising the library of the davinciinstitute.com/papers/the-future-of-libraries-interview-with-thomas-frey/ 63 CILIP, England, 2010 Response to Modernisation of the Library Service in 64 Brewerton A, ‘Future librarians: how today’s young professionals see tomorrow’s profession’, Spring 2007 SCONUL Focus <!-- PAGE: 44 --> 6.2 Should the public library service continue to be a universal service?
 
 The services provided by public libraries appear to have the potential to contribute directly to individual and community wellbeing. If this is the case, they should continue to be provided to all, with the core service provided free of charge. There is a strong link between library services and education, digital participation, access to information, the promotion of literacy and social inclusion which support the argument for this service remaining a universal public service. 6.3 What is the ‘core’ library service?
 
 In its public consultation on the modernisation of library services in England in 2010, the Department of Culture, Media and Sport proposed a core library service which should be guaranteed on a national basis. This included the following elements:
 
-• library membership from birth; and opportunity to be a member of all libraries in England • opportunity for the public to help shape the service; and services that reach out to local people • free access to a range and quality of book stock and online resources and information; 24-hour access through online catalogues and services; and access to the national book collection • connecting a community of readers though reading groups, activities and recommendations • free internet access for all and help to get online • commitment to customer service and expert, helpful staff • a safe local space that is accessible and convenient; and flexible opening hours to suit local need links to other public services and opportunities66.
+- library membership from birth; and opportunity to be a member of all libraries in England
+- opportunity for the public to help shape the service; and services that reach out to local people
+- free access to a range and quality of book stock and online resources and information; 24-hour access through online catalogues and services; and access to the national book collection
+- connecting a community of readers though reading groups, activities and recommendations
+- free internet access for all and help to get online
+- commitment to customer service and expert, helpful staff
+- a safe local space that is accessible and convenient; and flexible opening hours to suit local need links to other public services and opportunities66.
 
 6.3.1 Core services and other services The definition of a ‘core’ service is taken to mean that part of the service for which there are no charges. The Laser Foundation sponsored a report in 2005 which sought the views of young library middle managers about the future of the service years67. over the next 15 They were quite positive, believing that there was a continuing need for a free public library service, but that premium services such as home delivery and professional research should be provided on a cost recovery basis.
 
@@ -470,13 +500,24 @@ In its public consultation on the modernisation of library services in England i
 
 In Wales, these entitlements are:
 
-• libraries are free to join • members can borrow books for free • free reservation of requests for books within Wales • people can borrow anywhere and return anywhere in Wales • there are no overdue charges for children • free use of the Internet and computers • free use of online information resources help68. • friendly staff on hand to 67 The Futures Group, 2015, Libraries: a vision. The public library service in London 2005 68 http://www.wlga.gov.uk/english/press-releases/customers-come-first-at- <!-- PAGE: 45 --> In 2007, the Scottish Government published a list of 10 public entitlements in Building On Success: matrix, some a public library quality improvement of which are similar to the Welsh entitlements, but also include access to local authority policies as well as access to a range of Scottish authors and Scottish publishers.
+- libraries are free to join
+- members can borrow books for free
+- free reservation of requests for books within Wales
+- people can borrow anywhere and return anywhere in Wales
+- there are no overdue charges for children
+- free use of the Internet and computers
+- free use of online information resources help68.
+- friendly staff on hand to 67 The Futures Group, 2015, Libraries: a vision. The public library service in London 2005 68 <http://www.wlga.gov.uk/english/press-releases/customers-come-first-at-> <!-- PAGE: 45 --> In 2007, the Scottish Government published a list of 10 public entitlements in Building On Success: matrix, some a public library quality improvement of which are similar to the Welsh entitlements, but also include access to local authority policies as well as access to a range of Scottish authors and Scottish publishers.
 
 6.4 How the public library service is provided: practical considerations The question of how the public library service should be provided can involve considerations about • the type of building or setting within which the service is provided • the kind of skills librarians should have • how staff interact with members of the public • the impact of IT on how the service is provided • opening hours and accessibility.
 
 6.4.1 Physical location Libraries can be provided in different settings, including:
 
-• single purpose library buildings • community hubs bringing together different services69 local authority • community hubs bringing together libraries, museums, local archives and performing or exhibition spaces, as in Wales and some Scandinavian countries • as electronic outposts in community gathering spaces, containing gaming stations, cybercafés rooms70 and reading • through mobile services.
+- single purpose library buildings
+- community hubs bringing together different services69 local authority
+- community hubs bringing together libraries, museums, local archives and performing or exhibition spaces, as in Wales and some Scandinavian countries
+- as electronic outposts in community gathering spaces, containing gaming stations, cybercafés rooms70 and reading
+- through mobile services.
 
 The physical assets available in particular communities will affect decisions about where library services are provided. There is no right or wrong model, but if public libraries are believed to be an essential community service, there will need to be enough outlets to meet the needs of these communities.
 
@@ -490,15 +531,25 @@ The places which currently demonstrate the strongest commitment to public librar
 
 Between 2006 and 2007, the Big Lottery provided funding through its Community Libraries Programme which resourced 58 local authorities in England with a total of £80 million. The local authorities received grants to renovate, extend or build new libraries in order to provide a broader range of activities to their communities. One of the key features of this programme was the requirement to involve the community in the development, services.74 delivery and management of their library This programme was evaluated by ERS Ltd which published their evaluation in June 2010. The evaluation showed among other things that:
 
-• the effort of engaging with non-users had made a positive impact on perceptions of local libraries; • new or refurbished libraries led to higher levels of use and a more diverse user profile, particularly where volunteers were involved in service provision, and where staff had been appropriately trained; • community engagement was more effective when community development staff were involved; • existing partnerships with other agencies were strengthened and new partnerships were created, particularly where library facilities were able to provide appropriate venues for voluntary and community groups; • evidence of more participation in learning activities; • particular increases of use amongst children people75. and young The findings of the first phase of the Future Libraries Programme include guidance on public engagement, stating that:
+- the effort of engaging with non-users had made a positive impact on perceptions of local libraries;
+- new or refurbished libraries led to higher levels of use and a more diverse user profile, particularly where volunteers were involved in service provision, and where staff had been appropriately trained;
+- community engagement was more effective when community development staff were involved;
+- existing partnerships with other agencies were strengthened and new partnerships were created, particularly where library facilities were able to provide appropriate venues for voluntary and community groups;
+- evidence of more participation in learning activities;
+- particular increases of use amongst children people75. and young The findings of the first phase of the Future Libraries Programme include guidance on public engagement, stating that:
 
-74 B ig Lottery Fund, 2007 http://www.biglotteryfund.org.uk/prog_community_ <!-- PAGE: 47 --> An effective service can only be achieved by understanding community needs in general and specifically in relation to particular sections of the community.
+74 B ig Lottery Fund, 2007 <http://www.biglotteryfund.org.uk/prog_community_> <!-- PAGE: 47 --> An effective service can only be achieved by understanding community needs in general and specifically in relation to particular sections of the community.
 
 It was a particularly clear finding of the Charteris enquiry into the decision of Wirral to close some of its libraries, which was found to be in breach of its duties under the Public Libraries and Museums Act 1964, as a result of its failure to make an needs.76 assessment of local Sue Charteris, the local reporter in the enquiry, states that:
 
 ‘. . . the implicit and explicit interpretation of the 1964 Act that a comprehensive and efficient service is one that is based on local needs (hence why there can be no single definition which is true to all library authorities in England), and if those needs are not fully assessed and taken into account, it becomes a rational impossibility for a library authority to design a service which comprehensively and efficiently meets those needs in a demonstrable way.’ 6.6 Alternative models of provision The following alternative models of providing the public library service are currently being pursued in different parts of the UK:
 
-• creation of arm’s length companies or trusts; • the use of volunteers; • community-managed services; • shared services with other local authorities; and • use of the private sector • providing the library service as a single regional/national service.
+- creation of arm’s length companies or trusts;
+- the use of volunteers;
+- community-managed services;
+- shared services with other local authorities; and
+- use of the private sector
+- providing the library service as a single regional/national service.
 
 The use of volunteers and community-managed services, both of which are being pursued primarily in England, can be seen as part of the Big Society initiative. CILIP has organised a number of wellattended executive briefings looking at alternative governance and outsourcing for public libraries. CILIP thinks that as many as a third of the public library authorities in England have either commissioned or undertaken an analysis of their options. Suffolk County Council has described this move away from direct local authority provision as ‘divestment’, with the local authority seen as having an enabling role.
 
@@ -510,7 +561,10 @@ As well as uncertainty about the impact on the statutory responsibilities of loc
 
 6.6.2 Community-managed services The findings of the first phase of the Future Libraries Programme show that a range of approaches are underway in England. These include:
 
-• transfer of the library asset to an existing community development trust, voluntary body or social enterprise • transfer of the library asset to a newly created community organisation or social enterprise • transfer of library management to a new or existing community organisation • increased use of volunteers to work alongside professionals78. library The main concerns about community-managed services focus on the reduced accountability of the service, the possibility that a fragmented service will be created, and the difficulty of transferring responsibilities.79 CILIP has said that it assets and is not clear whether community-managed libraries would be part of, or outside the local library network, and what level of support these libraries service.80 would get from the library It would not be possible for these libraries to introduce charges to cover their costs if they are part of the public
+- transfer of the library asset to an existing community development trust, voluntary body or social enterprise
+- transfer of the library asset to a newly created community organisation or social enterprise
+- transfer of library management to a new or existing community organisation
+- increased use of volunteers to work alongside professionals78. library The main concerns about community-managed services focus on the reduced accountability of the service, the possibility that a fragmented service will be created, and the difficulty of transferring responsibilities.79 CILIP has said that it assets and is not clear whether community-managed libraries would be part of, or outside the local library network, and what level of support these libraries service.80 would get from the library It would not be possible for these libraries to introduce charges to cover their costs if they are part of the public
 
 library network, and CILIP has called on the government to provide guidance on best practice libraries.81 for community-managed The learning from the Future Libraries Programme pilots suggests that councils which follow this path need to develop a strong commissioning model that provides a framework setting out how the council will discharge its statutory duty to provide a library service. This will require both legal advice, and community involvement to encourage creative solutions and engagement with more disadvantaged communities.
 
@@ -530,11 +584,15 @@ The Plunkett Foundation has experience and expertise in the use of volunteers in
 
 A particularly ambitious project, the SPINE project in the East of England, covered library management services for seven authorities, including four counties. The initial partner councils were Cambridgeshire, Essex, Hertfordshire, Norfolk, Southend, Suffolk and Thurrock. They hoped sharing services would improve the efficiency of service delivery and reduce costs, whilst maintaining or improving standards of service to the customer. These authorities worked together in hope of making minimum savings of between 20 and 30%. This attempt ran into difficulties with three of the authorities leaving the project for various reasons.
 
-The results were relatively modest: they agreed to support the option of sharing back-office and support functions − as opposed to options which involved the creation of a single library service as a separate legal entity. This delivered a 71% saving on those items but this only represented 4% of the total budget over four years. Original expectations were that shared services might save up to 70% of spend in scope, after a transition 84 MLA, March 2011 http://www.lgyh.gov. Guidance on shared library services, <!-- PAGE: 50 --> period of up to two years. There is now recognition that the involvement of a commercial company to provide services may bring greater savings. When Suffolk withdrew from the partnership for stock management, it opted to start to negotiate with a major book provider which would bring similar benefits to those expected from the SPINE project. The SPINE project focused on engaging key stakeholders, considering how to involve local communities, councillors, and the business and voluntary sectors in the design and delivery of services. This required extensive consultation between the parties involved, with cost and resource implications. TUPE transfer issues also became a major block, leading to an alternative to the original delivery model being developed.
+The results were relatively modest: they agreed to support the option of sharing back-office and support functions − as opposed to options which involved the creation of a single library service as a separate legal entity. This delivered a 71% saving on those items but this only represented 4% of the total budget over four years. Original expectations were that shared services might save up to 70% of spend in scope, after a transition 84 MLA, March 2011 <http://www.lgyh.gov>. Guidance on shared library services, <!-- PAGE: 50 --> period of up to two years. There is now recognition that the involvement of a commercial company to provide services may bring greater savings. When Suffolk withdrew from the partnership for stock management, it opted to start to negotiate with a major book provider which would bring similar benefits to those expected from the SPINE project. The SPINE project focused on engaging key stakeholders, considering how to involve local communities, councillors, and the business and voluntary sectors in the design and delivery of services. This required extensive consultation between the parties involved, with cost and resource implications. TUPE transfer issues also became a major block, leading to an alternative to the original delivery model being developed.
 
 There are various considerations involved in moving to a shared model. These include:
 
-• concerns about the loss of political control • the possible need to close some services and make staff redundant • loss of branding and local identity of the service • harmonising pay scales and terms and conditions of employment • need for investment in single library management systems.
+- concerns about the loss of political control
+- the possible need to close some services and make staff redundant
+- loss of branding and local identity of the service
+- harmonising pay scales and terms and conditions of employment
+- need for investment in single library management systems.
 
 The experience of the pilots in the Future Libraries Programme suggest that to be effective, shared services need a convenor to lead the process. Emerging evidence suggests that merging back office functions can save 5-10%, while full service merger across a number of services can produce savings of 10-25% depending on the number of councils involved. There is, however, a suggestion emerging from this work that shared services should not be considered as the first option, because of the difficulties involved in terms of quantifying the benefits and of aligning the culture of different organisations.85
 
@@ -542,9 +600,14 @@ The experience of the pilots in the Future Libraries Programme suggest that to b
 
 While there has been considerable debate about the role of the private sector in public service delivery, it has generally been agreed that the public library service should remain in the public sector. Two major private sector consultancies, KPMG and PricewaterhouseCoopers, have done work in this field, commenting on the failure of any marketisation in the library sector, or any development of market area86. In 1995, KPMG argued that solutions in this although compulsory competitive tendering (CCT) was possible in relation to library provision, it was unlikely to produce either cost savings or service improvements.87 quality However, a study carried out more recently for the MLA explored the potential for out-sourcing and externalisation in libraries. A weighted decision matrix was produced which aimed to support decision making about whether services could be outsourced.88 PricewaterhouseCoopers has suggested that the library service can usefully be divided into four main functions for the purposes of consider the scope for outsourcing. These are:
 
-• core library service • library ‘back office’, book purchasing, support services and finance 86 Davies S, London: Taking Stock: the future of our public library service, Unison 2008 p39 87 D epartment of Natural Heritage, DNH study: contracting out in public libraries, KPMG/ CPI 1995 <!-- PAGE: 51 --> • the library property portfolio • community functions, including links to lifelong learning, community support and wider service information.89 PricewaterhouseCoopers has argued that there are three possible new models of library service provision, which should be considered along with the proposals for integrated stock procurement and supply chain management, which in themselves might increase the possibility of involvement90. private market These three models are as follows:
+- core library service
+- library ‘back office’, book purchasing, support services and finance 86 Davies S, London: Taking Stock: the future of our public library service, Unison 2008 p39 87 D epartment of Natural Heritage, DNH study: contracting out in public libraries, KPMG/ CPI 1995 <!-- PAGE: 51 -->
+- the library property portfolio
+- community functions, including links to lifelong learning, community support and wider service information.89 PricewaterhouseCoopers has argued that there are three possible new models of library service provision, which should be considered along with the proposals for integrated stock procurement and supply chain management, which in themselves might increase the possibility of involvement90. private market These three models are as follows:
 
-• joint working, inter-authority ‘trading’ and shared services; • an increased contribution from the private or voluntary sector in service delivery; and • increasing neighbourhood ownership and/or libraries.91 management of local branch By 2010, one English local authority, the London Borough of Hounslow, had contracted their public libraries to a private sector company (John Laing Integrated Services) for a 15-year period. This remains the sole example of private provision in the UK, and has not been immune from the need to make savings, and this model is unlikely to remove the threats of redundancies or closures of particular branches.
+- joint working, inter-authority ‘trading’ and shared services;
+- an increased contribution from the private or voluntary sector in service delivery; and
+- increasing neighbourhood ownership and/or libraries.91 management of local branch By 2010, one English local authority, the London Borough of Hounslow, had contracted their public libraries to a private sector company (John Laing Integrated Services) for a 15-year period. This remains the sole example of private provision in the UK, and has not been immune from the need to make savings, and this model is unlikely to remove the threats of redundancies or closures of particular branches.
 
 While there has not been extensive use of the Private Finance Initiative for libraries, there are examples of imaginative new-build projects which have led to increased use of libraries and which would not have happened without PFI. In 2005, the House of Commons Select Committee estimated that £90 million of its PFI credits had
 
@@ -568,11 +631,15 @@ in Scotland, and is partly funded by affiliation fees from library services. In 
 
 In the Republic of Ireland, the Library Council, An Chomhairle Leabharlanna (ACL), has advised the department and the library authorities on public library development and co-operation since its creation by the Public Libraries Act 1947. Its functions as set out in the Local Government Act 2001, included advising the local authorities and the Minister, the promotion of library co-operation 93 ACL and the operation of the central library. will close in 2012 with its function passing to a new government agency, and leaves a significant question about national leadership in Ireland in the future.
 
-6.7.2 Clear link with national policy Public libraries can contribute to different national policy agendas. Commentators like Charles Leadbetter have argued that in England, with different government departments involved, there was a lack of strategic direction in the sector.94 He argued that there were too many library authorities in England, funded by different departments each with its own agenda. At that time, the DCMS was responsible for the library policy, but had no money; the Office of the Deputy Prime Minister was the major funder, but set no goals; the Department for Education and Skills and the National Lottery provided finance but had little influence over the national network: 93 http://www.librarycouncil.ie/about/ 94 Leadbetter C, Laser Overdue: how to create a modern library service, Foundation report, London: Demos 2003 <!-- PAGE: 53 --> Public service renewal requires strong political leadership to challenge complacency, set ambitious goals and legitimise innovation. Libraries lack such leadership.
+6.7.2 Clear link with national policy Public libraries can contribute to different national policy agendas. Commentators like Charles Leadbetter have argued that in England, with different government departments involved, there was a lack of strategic direction in the sector.94 He argued that there were too many library authorities in England, funded by different departments each with its own agenda. At that time, the DCMS was responsible for the library policy, but had no money; the Office of the Deputy Prime Minister was the major funder, but set no goals; the Department for Education and Skills and the National Lottery provided finance but had little influence over the national network: 93 <http://www.librarycouncil.ie/about/> 94 Leadbetter C, Laser Overdue: how to create a modern library service, Foundation report, London: Demos 2003 <!-- PAGE: 53 --> Public service renewal requires strong political leadership to challenge complacency, set ambitious goals and legitimise innovation. Libraries lack such leadership.
 
 He called for a National Library Development Agency in England with a ten-year public service agreement with the Treasury to deliver:
 
-• policy making and funding; • standards; • the taking over by other bodies of persistently failing services; • workplace development planning; and • investment in innovation.
+- policy making and funding;
+- standards;
+- the taking over by other bodies of persistently failing services;
+- workplace development planning; and
+- investment in innovation.
 
 The Chartered Institute of Librarians and Information Professionals (CILIP) has also argued that there may be a need for a national agency to lead on the services which may be most effectively provided or co-ordinated on a national basis. It also suggests the rationalisation of advisory bodies in England into one, and proposes that the British Library and CILIP should be seen as having a leadership role in relation to the management and delivery of public library services.
 
@@ -586,7 +653,12 @@ Some commentators have suggested that the library service sits most comfortably 
 
 Ireland has provided particularly strong evidence of the impact which a national agency can have. The Library Council (ACH), a statutory body, managed several programmes with funding from different government departments, providing services which are consistently available throughout Ireland. These include:
 
-• a national book search facility (Borrow a book), allowing readers to order a book online from any part of the Irish library system, with the library97; book being delivered to their local • an online digitised resource containing unique, unusual and local material from library and museum archives to create a national internet resource for culture; • an online environmental resource, managed by the Library Council on behalf of the Department of the Environment, Community and Local Government; • a Europe direct service providing access to EU information and documents at eight libraries; • an online database of library buildings in Ireland which includes some examples of very well restored or extended Carnegie libraries; and • a Pathway to Learning programme operating in two libraries in Ireland.
+- a national book search facility (Borrow a book), allowing readers to order a book online from any part of the Irish library system, with the library97; book being delivered to their local
+- an online digitised resource containing unique, unusual and local material from library and museum archives to create a national internet resource for culture;
+- an online environmental resource, managed by the Library Council on behalf of the Department of the Environment, Community and Local Government;
+- a Europe direct service providing access to EU information and documents at eight libraries;
+- an online database of library buildings in Ireland which includes some examples of very well restored or extended Carnegie libraries; and
+- a Pathway to Learning programme operating in two libraries in Ireland.
 
 In addition, in Ireland there is a body known as COLICO, the Centre on Library Co-operation in Ireland, set up in 1977, whose function is to maximise the collective value of the libraries of Northern Ireland and the Republic for their users. A report from the Library Council in Ireland in 1999 emphasised the necessity for co-operation amongst libraries, and one of its recommendations was ‘a public access network to connect all libraries and information services in Ireland’.
 
@@ -602,9 +674,12 @@ The Laser Foundation funded PricewaterhouseCoopers (PWC) to produce a report on 
 
 A major study was carried out in the state of Victoria, Australia, into the socio-economic value of public libraries. The report demonstrated the value of libraries in four main areas:
 
-• free public access to computer and information technology resources • creating better informed communities • promoting lifelong learning and literacy • building connections between individuals, government.100 groups and It showed that for every dollar invested in library services, the community received at least 3.6 times as much value in return. This is consistent with findings in other jurisdictions, including the British Library (£4.40 benefit for invested).101 In Wales, research on the every £1 modernisation of one library showed a social £3.42.102 return on investment of However, there are debates about how to measure value and return on investment, and different approaches to this, which mean that these studies are not necessarily directly comparable.
+- free public access to computer and information technology resources
+- creating better informed communities
+- promoting lifelong learning and literacy
+- building connections between individuals, government.100 groups and It showed that for every dollar invested in library services, the community received at least 3.6 times as much value in return. This is consistent with findings in other jurisdictions, including the British Library (£4.40 benefit for invested).101 In Wales, research on the every £1 modernisation of one library showed a social £3.42.102 return on investment of However, there are debates about how to measure value and return on investment, and different approaches to this, which mean that these studies are not necessarily directly comparable.
 
-100 SGC Economics and Planning, State Dollars, Sense and Public Libraries, Library of Victoria 2011 101 Spectrum Strategy Consultants and Independent Consulting, Measuring London: British Library 2003 the economic impact of the British Library, 102 http://wales.gov.uk/topics/cultureandsport/museumsarchiveslibraries/ cymal/researchandevidence/lflevaluation/?lang=en <!-- PAGE: 56 --> *(Chapter 7 Opener illustration)*
+100 SGC Economics and Planning, State Dollars, Sense and Public Libraries, Library of Victoria 2011 101 Spectrum Strategy Consultants and Independent Consulting, Measuring London: British Library 2003 the economic impact of the British Library, 102 <http://wales.gov.uk/topics/cultureandsport/museumsarchiveslibraries/> cymal/researchandevidence/lflevaluation/?lang=en <!-- PAGE: 56 --> *(Chapter 7 Opener illustration)*
 
 <!-- PAGE: 57 -->
 
@@ -630,57 +705,67 @@ Strengths Weaknesses Extensive network of Many premises require premises moderni
 
 1 There is a continuing and important link between the services provided by public libraries and individual wellbeing.
 
-• Public libraries provide services to people who might otherwise be excluded from opportunities to read books, newspapers, journals and other reference material.
+- Public libraries provide services to people who might otherwise be excluded from opportunities to read books, newspapers, journals and other reference material.
 
-• Library services can support citizens to access information which can support independent and fulfilling lives.
+- Library services can support citizens to access information which can support independent and fulfilling lives.
 
 Opportunities Threats Capacity to contribute In prioritising services to digital participation for cuts, libraries may be fairly low on the agenda Capacity to contribute Falling levels of use to achieving wider make it easier for social goals local authorities to cut services Capacity to contribute to education policy, information literacy and other types of literacy, eg health literacy.
 
-• Public libraries can provide access to IT and online services and support to use these for those who would otherwise be excluded from these services. • Public libraries can provide one of several key access points for public services.
+- Public libraries can provide access to IT and online services and support to use these for those who would otherwise be excluded from these services.
+- Public libraries can provide one of several key access points for public services.
 
-• Public libraries can become particularly important at different life stages, for example, families with young children.
+- Public libraries can become particularly important at different life stages, for example, families with young children.
 
-• Public libraries provide safe, neutral spaces within communities which can be used by people without any requirement to spend money or communicate with others.
+- Public libraries provide safe, neutral spaces within communities which can be used by people without any requirement to spend money or communicate with others.
 
 <!-- PAGE: 59 -->
 
 2 There is at least a potential link between libraries and community wellbeing.
 
-• Public libraries are valued as community assets. • Public libraries represent a very extensive network of buildings and spaces which can be used to provide a wide range of social services. • Libraries provide spaces within which communities can create and provide their own services and organise community activity.
+- Public libraries are valued as community assets.
+- Public libraries represent a very extensive network of buildings and spaces which can be used to provide a wide range of social services.
+- Libraries provide spaces within which communities can create and provide their own services and organise community activity.
 
-• Public libraries can contribute to social cohesion and the integration of new communities.
+- Public libraries can contribute to social cohesion and the integration of new communities.
 
-• Public libraries can contribute directly to many of the social priorities and agendas of local and national government.
+- Public libraries can contribute directly to many of the social priorities and agendas of local and national government.
 
 3 The enduring link between public libraries and individual and community wellbeing means that the public library should continue to be a core public service, provided on a universal basis to all citizens. 4 This core needs to be redefined for the 21st century, but all citizens in the UK and Ireland are entitled to a core library service to be provided free of charge.
 
-• The core or ‘floor’ service should be defined on a national basis in each jurisdiction to ensure that citizens are entitled to the same level of provision and quality of service wherever they live.
+- The core or ‘floor’ service should be defined on a national basis in each jurisdiction to ensure that citizens are entitled to the same level of provision and quality of service wherever they live.
 
-• This core should be defined in terms of individual entitlements.
+- This core should be defined in terms of individual entitlements.
 
-• Agreeing this core service across the five jurisdictions could have added benefits in terms of the ease of communicating it.
+- Agreeing this core service across the five jurisdictions could have added benefits in terms of the ease of communicating it.
 
-• It would be reasonable for additional , ‘premium’ or innovative services beyond the core service, developed in response to particular needs or demands to be provided on a different basis, for example with appropriate charges being made, or involving alternative providers.
+- It would be reasonable for additional , ‘premium’ or innovative services beyond the core service, developed in response to particular needs or demands to be provided on a different basis, for example with appropriate charges being made, or involving alternative providers.
 
 5 Encouraging reading through the provision of books and other information should remain a core part of the library service.
 
-• This role would be strengthened by stronger links to the education service.
+- This role would be strengthened by stronger links to the education service.
 
 6 There is a need for national policy and leadership in the area of library provision in each jurisdiction. This is important in relation to the following:
 
-• agreeing what the core library service should consist of • setting out criteria for library services which relate directly to measures of individual and community wellbeing • ensuring appropriate engagement and involvement of local communities in decisions about proposed changes or developments of public library services • providing guidance on alternative models of provision such as arm’s length trusts, community managed services and the use of volunteers • promoting the role of public libraries in promoting digital inclusion and participation, alongside other approaches • promoting the development of effective ways of responding to spending cuts across local authority boundaries • promoting the most effective use of IT to improve efficiency and the way in which library services are provided • exploring services which can most effectively be provided on a national basis.
+- agreeing what the core library service should consist of
+- setting out criteria for library services which relate directly to measures of individual and community wellbeing
+- ensuring appropriate engagement and involvement of local communities in decisions about proposed changes or developments of public library services
+- providing guidance on alternative models of provision such as arm’s length trusts, community managed services and the use of volunteers
+- promoting the role of public libraries in promoting digital inclusion and participation, alongside other approaches
+- promoting the development of effective ways of responding to spending cuts across local authority boundaries
+- promoting the most effective use of IT to improve efficiency and the way in which library services are provided
+- exploring services which can most effectively be provided on a national basis.
 
 <!-- PAGE: 60 -->
 
 7 Local authorities need to consider how to communicate more effectively and more creatively about the services they provide, particularly to those who do not currently use the service, but might benefit most from it.
 
-• This may also involve considering where services can be provided, and how they can be opened up to more people, for example by open shop fronts or cafes in the front of premises.
+- This may also involve considering where services can be provided, and how they can be opened up to more people, for example by open shop fronts or cafes in the front of premises.
 
-• The lower levels of use by retired or older people in some of the jurisdictions covered by our research needs to be addressed.
+- The lower levels of use by retired or older people in some of the jurisdictions covered by our research needs to be addressed.
 
 8 Library buildings, and their place in their communities, must be considered separately from the public library service itself.
 
-• The impact of new or refurbished buildings as locations for library services should not be underestimated, as shown in various pieces of research.
+The impact of new or refurbished buildings as locations for library services should not be underestimated, as shown in various pieces of research.
 
 7.3 Next steps During 2012, the Carnegie UK Trust aims to support and facilitate joint learning across the five jurisdictions to develop better shared understanding of the threats to the public library service, the opportunities which exist, and the kind of solutions which will contribute to the long term sustainability of the public library service.
 
@@ -696,13 +781,20 @@ An attempt to share learning across the five jurisdictions could result in a str
 
 The Trust can make the following contributions to this debate:
 
-• facilitate and support the development of a shared vision of the role of the public library service in the 21st century; • facilitate and support the development of a definition of a ‘core’ public library service; • bring together experience and learning from the five jurisdictions in which the Trust works in such a way as to challenge and stimulate thought and action in all five jurisdictions; • support and promote innovative practice as models for further development or replication; and • contribute to the debate about public service reform by using public libraries as a test case.
+- facilitate and support the development of a shared vision of the role of the public library service in the 21st century;
+- facilitate and support the development of a definition of a ‘core’ public library service;
+- bring together experience and learning from the five jurisdictions in which the Trust works in such a way as to challenge and stimulate thought and action in all five jurisdictions;
+- support and promote innovative practice as models for further development or replication; and
+- contribute to the debate about public service reform by using public libraries as a test case.
 
 The Trust will carry out a programme of work in consultation with key stakeholders in each jurisdiction.
 
 We hope that our work will contribute to:
 
-• a better understanding of the role of public library services in relation to individual and community wellbeing amongst policy makers at national and local level; • the development of clear national policies on public library provision in each jurisdiction; • the encouragement of forward thinking by local authorities about services such as public libraries, and of joint working between local authorities and between services within local authorities; • greater involvement in and acceptance by local communities of decisions about the redesign of public services, including public library services. In carrying out this work, the Trust will not be constrained by a historic model of the library service, or by the historic legacy of buildings created with support from Andrew Carnegie or the Trust. Library services will not be considered on their own, but as part of a local authority’s response to the needs and priorities of particular communities.
+- a better understanding of the role of public library services in relation to individual and community wellbeing amongst policy makers at national and local level;
+- the development of clear national policies on public library provision in each jurisdiction;
+- the encouragement of forward thinking by local authorities about services such as public libraries, and of joint working between local authorities and between services within local authorities;
+- greater involvement in and acceptance by local communities of decisions about the redesign of public services, including public library services. In carrying out this work, the Trust will not be constrained by a historic model of the library service, or by the historic legacy of buildings created with support from Andrew Carnegie or the Trust. Library services will not be considered on their own, but as part of a local authority’s response to the needs and priorities of particular communities.
 
 <!-- PAGE: 62 -->
 
@@ -768,15 +860,15 @@ The Trust called for libraries to include improved reading facilities, homework 
 
 Libraries could be located in other places, such as museums, galleries, or community centres. The Trust called for an expansion of libraries to include amenities which would expand their appeal to the wider community, and opposed any further closure of libraries or reductions in service. 2.2 Other involvement The Trust has continued to engage with key stakeholders in the area of library services, particularly the Chartered Institute of Library and Information Professionals (CILIP) through its support of the Carnegie Medal for children’s literature, and of the shadowing scheme for <!-- PAGE: 69 --> 3 The philosophy underpinning this legacy There are certain features of this historical legacy which are important in understanding why libraries were considered important, but also in understanding the role of philanthropy as exemplified by Carnegie and the Carnegie UK Trust in this area.
 
-• The library was seen as providing access to education and learning, and through this, to increase social mobility. At the time, setting up a library was the single most effective way of promoting access to information and knowledge for people who might otherwise be unable to access it.
+- The library was seen as providing access to education and learning, and through this, to increase social mobility. At the time, setting up a library was the single most effective way of promoting access to information and knowledge for people who might otherwise be unable to access it.
 
-• The policy was not an unconditional gift: it required local authorities to play their part by levying a library rate which allowed them to staff and resource the building which the Carnegie money helped to build. This was building in the future responsibility of local authorities for library provision, and aiming to ensure the sustainability of the service.
+- The policy was not an unconditional gift: it required local authorities to play their part by levying a library rate which allowed them to staff and resource the building which the Carnegie money helped to build. This was building in the future responsibility of local authorities for library provision, and aiming to ensure the sustainability of the service.
 
-• The success of the policy depended on people wanting to use the service. It was not a gift presented to people, but an offer which people had to respond to and make some effort to gain the benefit, by joining the library and taking on the responsibilities of a library user.
+- The success of the policy depended on people wanting to use the service. It was not a gift presented to people, but an offer which people had to respond to and make some effort to gain the benefit, by joining the library and taking on the responsibilities of a library user.
 
-• The Trust recognised that a service provided by local authorities would benefit from some degree of national co-ordination and support, and as a result the initial funding of local services was followed up with the creation of national structures which would promote inter-library cooperation.
+- The Trust recognised that a service provided by local authorities would benefit from some degree of national co-ordination and support, and as a result the initial funding of local services was followed up with the creation of national structures which would promote inter-library cooperation.
 
-• As it has done in other areas, the Trust almost took on the role of the state in implementing its policy on library provision in the hope that the responsibility for the service being continued would lie with other agencies, whether national or local government, or voluntary sector organisations.
+- As it has done in other areas, the Trust almost took on the role of the state in implementing its policy on library provision in the hope that the responsibility for the service being continued would lie with other agencies, whether national or local government, or voluntary sector organisations.
 
 <!-- PAGE: 70 -->
 
@@ -807,24 +899,21 @@ All these are available from the website: [www.carnegieuktrust.org.uk](http://ww
 
 The Carnegie UK Trust was established by Scots-American philanthropist Andrew Carnegie in 1913.
 
-Andrew Carnegie House  
-Pittencrieff Street  
-Dunfermline  
-KY12 8AW  
+Andrew Carnegie House
+Pittencrieff Street
+Dunfermline
+KY12 8AW
 
-- **Tel:** +44 (0)1383 721445  
-- **Fax:** +44 (0)1383 749799  
-- **Email:** info@carnegieuk.org  
-- **Web:** [www.carnegieuktrust.org.uk](http://www.carnegieuktrust.org.uk)  
+- **Tel:** +44 (0)1383 721445
+- **Fax:** +44 (0)1383 749799
+- **Email:** info@carnegieuk.org
+- **Web:** [www.carnegieuktrust.org.uk](http://www.carnegieuktrust.org.uk)
 
-*This report was written by Liz Macdonald, Senior Policy Officer, May 2012.*  
-Carnegie United Kingdom Trust  
+*This report was written by Liz Macdonald, Senior Policy Officer, May 2012.*
+Carnegie United Kingdom Trust
 Scottish charity SC 012799.
 
-
-
 ## Footnotes
-
 
 [^1]: Preston P, ‘Make way for the new in the book world’, Guardian,
 
@@ -834,9 +923,9 @@ Scottish charity SC 012799.
 
 [^6]: February 2011
 
-[^7]: http://wales.gov.uk/publications/accessinfo/drnewhomepage/
+[^7]: <http://wales.gov.uk/publications/accessinfo/drnewhomepage/>
 
-[^8]: http://wales.gov.uk/docs/drah/publications/110223howgoodisyourlibrary
+[^8]: <http://wales.gov.uk/docs/drah/publications/110223howgoodisyourlibrary>
 
 [^9]: Davies S, Taking Stock: The Future of Our Public Library Service, London:
 
@@ -846,11 +935,11 @@ Scottish charity SC 012799.
 
 [^14]: Institute for Fiscal Studies, The Green Budget 2011, chapter 6, February
 
-[^15]: Financial Times, 22 March 2011, http://www.ft.com/cms/s/0/f11f1a48- 18 http://www.librarycouncil.ie/about-public-libraries-in-ireland/public-libraries-
+[^15]: Financial Times, 22 March 2011, <http://www.ft.com/cms/s/0/f11f1a48-> 18 <http://www.librarycouncil.ie/about-public-libraries-in-ireland/public-libraries->
 
 [^16]: The Scottish Government, Scottish Spending Review 2011 and Draft Budget
 
-[^19]: Public Library News http://www.publiclibrariesnews.com/
+[^19]: Public Library News <http://www.publiclibrariesnews.com/>
 
 [^20]: Scottish Library and Information Council, Public Library Quality independent advice agencies, London: NCC 1978
 
@@ -858,19 +947,19 @@ Scottish charity SC 012799.
 
 [^23]: National Consumer Council, The fourth right of citizenship: a review of
 
-[^24]: Big Lottery Fund, 2007 http://www.biglotteryfund.org.uk/prog_
+[^24]: Big Lottery Fund, 2007 <http://www.biglotteryfund.org.uk/prog_>
 
-[^25]: Christie Commission, Commission on the Future Delivery of Public Services, 27 http://files.openpublicservices.cabinetoffice.gov.uk/OpenPublicServices-
+[^25]: Christie Commission, Commission on the Future Delivery of Public Services, 27 <http://files.openpublicservices.cabinetoffice.gov.uk/OpenPublicServices->
 
 [^30]: Derek Birrell, Public sector reform in Northern Ireland and a comparison with
 
-[^31]: http://www.taoiseach.gov.ie/eng/Publications/Publications_2011/
+[^31]: <http://www.taoiseach.gov.ie/eng/Publications/Publications_2011/>
 
 [^32]: CILIP, Response to Modernisation of the Library Service in England, 2010 Dr James Dearnley, e-serials in public libraries, Laser Foundation, 2004
 
 [^33]: MLA, Local Government Group, Future libraries: change, options and how
 
-[^36]: http://communities.cilip.org.uk/forums/p/23538/87144.aspx
+[^36]: <http://communities.cilip.org.uk/forums/p/23538/87144.aspx>
 
 [^37]: BIS, DCMS, Digital Britain, 2009 participation, London: Museums, Libraries and Archives Council 2010
 
@@ -884,7 +973,7 @@ Scottish charity SC 012799.
 
 [^43]: MLA, What does the public want from public libraries, London 2010
 
-[^44]: http://www.consumerfocus.org.uk/scotland/files/2011/08/Accessing-Local-
+[^44]: <http://www.consumerfocus.org.uk/scotland/files/2011/08/Accessing-Local->
 
 [^45]: Audit Commission, Building Better Library Services, Briefing paper, 2002
 
@@ -892,7 +981,7 @@ Scottish charity SC 012799.
 
 [^47]: The Publishers’ Association, Book Trade Yearbook 2000
 
-[^48]: http://www.guardian.co.uk/media/2011/may/03/ebook-sales-amazon-kindle 49 W elsh Assembly Government, Libraries Inspire: draft strategic framework for
+[^48]: <http://www.guardian.co.uk/media/2011/may/03/ebook-sales-amazon-kindle> 49 W elsh Assembly Government, Libraries Inspire: draft strategic framework for
 
 [^50]: Scottish Household Survey; Taking part: the national survey of culture,
 
@@ -906,11 +995,11 @@ Scottish charity SC 012799.
 
 [^57]: Goulding A, ‘Who’s afraid of Who’s in charge?’ Journal of Librarianship and
 
-[^58]: Khan A, ‘Who’s in charge?’, Open access, vol 47 (3), July 2004 http://www.
+[^58]: Khan A, ‘Who’s in charge?’, Open access, vol 47 (3), July 2004 <http://www>.
 
-[^59]: h ttp://www.worldarchitecturenews.com/index.php?fuseaction=wanappln. 60 http://www.worldarchitecturenews.com/index.php?fuseaction=wanappln.
+[^59]: h ttp://www.worldarchitecturenews.com/index.php?fuseaction=wanappln. 60 <http://www.worldarchitecturenews.com/index.php?fuseaction=wanappln>.
 
-[^61]: S tate Library of New South Wales, Bookends Scenarios: alternative futures for 65 Da Vinci Institute, Visualising the library of the future, http://www.
+[^61]: S tate Library of New South Wales, Bookends Scenarios: alternative futures for 65 Da Vinci Institute, Visualising the library of the future, <http://www>.
 
 [^63]: CILIP, Response to Modernisation of the Library Service in England, 2010
 
@@ -920,17 +1009,17 @@ Scottish charity SC 012799.
 
 [^67]: The Futures Group, Libraries: a vision. The public library service in 2015,
 
-[^68]: http://www.wlga.gov.uk/english/press-releases/customers-come-first-at-
+[^68]: <http://www.wlga.gov.uk/english/press-releases/customers-come-first-at->
 
 [^69]: Kentwood Associates, A strategic review of the library, archive and
 
-[^70]: Da Vinci Institute, The Library of the Future, part 3 http://www. 71 M LA and Local Government Group, Future Libraries: change, options and
+[^70]: Da Vinci Institute, The Library of the Future, part 3 <http://www>. 71 M LA and Local Government Group, Future Libraries: change, options and
 
 [^72]: C ILIP, The Modernisation Review of Public Libraries: the response of CILIP, libraries?tab=1&
 
 [^73]: B rewerton A, ‘Future librarians: how today’s young professionals see an evaluation of the Big Lottery Fund’s Community Libraries Programme,
 
-[^74]: B ig Lottery Fund, 2007 http://www.biglotteryfund.org.uk/prog_community_
+[^74]: B ig Lottery Fund, 2007 <http://www.biglotteryfund.org.uk/prog_community_>
 
 [^75]: ERS Research and Consultancy, Community engagement in public libraries:
 
@@ -942,11 +1031,11 @@ Scottish charity SC 012799.
 
 [^80]: C ILIP, A CILIP statement on the position of the public library service in
 
-[^82]: http://locality.org.uk/
+[^82]: <http://locality.org.uk/>
 
 [^83]: Daines G, Head of Policy at CILIP, CILIP NEWS 22 March 2003 March%202011.pdf
 
-[^84]: MLA, Guidance on shared library services, March 2011 http://www.lgyh.gov.
+[^84]: MLA, Guidance on shared library services, March 2011 <http://www.lgyh.gov>.
 
 [^85]: M LA, Local Government Group, Future libraries: change, options and how 88 Ball D, Barton D, Earl C, Dunk L, A study of outsourcing and externalisation
 
@@ -958,7 +1047,7 @@ Scottish charity SC 012799.
 
 [^92]: DCMS, Government Response to the Third Report of the Culture Media and
 
-[^93]: http://www.librarycouncil.ie/about/
+[^93]: <http://www.librarycouncil.ie/about/>
 
 [^94]: Leadbetter C, Overdue: how to create a modern library service, Laser
 
@@ -966,7 +1055,7 @@ Scottish charity SC 012799.
 
 [^96]: Newcombe L, Library Cooperation in the British Isles, 1937 p48. This source
 
-[^97]: http://www.librarycouncil.ie/what-we-do/borrowbooks/ a digital age, Dublin 1999, p 121
+[^97]: <http://www.librarycouncil.ie/what-we-do/borrowbooks/> a digital age, Dublin 1999, p 121
 
 [^98]: L ibrary Council, Joining forces: delivering library and information services in
 
@@ -974,7 +1063,7 @@ Scottish charity SC 012799.
 
 [^101]: Spectrum Strategy Consultants and Independent Consulting, Measuring
 
-[^102]: http://wales.gov.uk/topics/cultureandsport/museumsarchiveslibraries/
+[^102]: <http://wales.gov.uk/topics/cultureandsport/museumsarchiveslibraries/>
 
 [^103]: B efore the creation of the CUKT, the grant assessment and grant giving
 

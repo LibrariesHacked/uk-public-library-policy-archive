@@ -180,13 +180,13 @@ We must all thank the Poet Laureate, Ted Hughes CBE, for augmenting this report 
 | Public Library Statistics | Hear It Again - Ted Hughes | Chairman's note to the report |
 | --- | --- | --- |
 
-| Introduction | | 6 Copyright and licensing issues |
+| Introduction | — | 6 Copyright and licensing issues |
 | --- | --- | --- |
-| 1 Access to knowledge, imagination & learning | | 7 Performance evaluation |
-| 2 Listening to the people | | 8 Implementation - creating the momentum |
-| 3 Skills for the new librarian | | 9 A summary of recommendations & costs |
-| 4 The network infrastructure | | Appendices An international perspective Qualitative research on library users Acknowledgements Terms of reference Glossary Addendum - November 1997 |
-| 5 Investment & income | | |
+| 1 Access to knowledge, imagination & learning | — | 7 Performance evaluation |
+| 2 Listening to the people | — | 8 Implementation - creating the momentum |
+| 3 Skills for the new librarian | — | 9 A summary of recommendations & costs |
+| 4 The network infrastructure | — | Appendices An international perspective Qualitative research on library users Acknowledgements Terms of reference Glossary Addendum - November 1997 |
+| 5 Investment & income | — | — |
 
 | Cofiannau - Dafydd Pritchard | Endnotes | Library Quotations | Library Questions |
 | --- | --- | --- | --- |
@@ -585,7 +585,7 @@ Harriet looks to the future - by discovering her past
 
 ## Costing summary
 
-| | £ million |
+| — | £ million |
 | --- | --- |
 | Central purchasing of commercial publications | 2.0 |
 | UK consortia purchasing team | 0.3 |
@@ -1645,23 +1645,23 @@ CIPFA (1995). * Public Library Statistics: Actuals 1993-4*. London: CIPFA.
 | Elements | Funding |
 | --- | --- |
 | Public Library Networking Agency | Central |
-| Content | |
+| Content | — |
 | | |
 | Commercial: purchased/licensed | Centrally negotiated,locally procured |
 | Consortia purchasing team | Central |
 | Government/public information | Central/partnership |
 | Library-/library+partners-generated | Central/local and partnership funding(education sector/DTI/government; local authority as information provider) |
 | Digitisation of rare and special collections | Central/local/partnership |
-| Internet | |
+| Internet | — |
 | Gateways | Central/local |
 | Subscription | Central/local |
 | Common information framework | Central |
-| Training and development | |
+| Training and development | — |
 | Training programme management | Central/local |
 | Networked courses: delivery and accreditation | Central |
 | Staff release | Local |
 | Local training incentive fund | Central |
-| Network infrastructure | |
+| Network infrastructure | — |
 | | |
 | UK 'backbone'/Public Library Network (PLN) | Central/partnership |
 | Local library networks to PLN standards,plus associated kit | Central/local or Central/local/partners(where metropolitan area networks, distributed access to catalogues, etc. are in development) |
@@ -2354,33 +2354,33 @@ For government * - to take a lead in developing and delivering an integrated nat
 
 **9.7** For each element of cost, the recommended source - a 'central' fund for UK-wide investment, funding from the library authority, or contribution by partners - was indicated in paragraph 5.9. There will be an initial period during which the funding source is confirmed. The first step of implementation will be to establish the Public Library Networking Agency, which will address this task in partnership with the Library and Information Commission, the Department for Culture, Media and Sport, and other appropriate government offices and departments.
 
-| | £ million in year | | | | | | |
+| — | £ million in year | — | — | — | — | — | — |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+| — | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
 | Public Library Networking Agency | 0.5 | 0.5 | 0.5 | 0.5 | 0.5 | 0.5 | 0.5 |
-| Content | | | | | | | |
-| Commercial publications | | 2.0 | 2.0 | 2.0 | 2.0 | 2.0 | |
-| Consortia purchasing team | 0.3 | 0.3 | 0.3 | 0.3 | 0.3 | 0.3 | |
-| Government/public information | | 2.0 | 2.0 | 2.0 | 2.0 | 2.0 | |
-| Library/partnership new resources | | 6.0 | 6.0 | 6.0 | 6.0 | 6.0 | |
-| Digitisation of special collections | | 6.0 | 6.0 | 6.0 | 6.0 | 6.0 | |
-| Internet access | | 0.6 | 0.6 | 0.6 | 0.6 | 0.6 | |
-| Common information framework | 0.1 | 0.1 | 0.1 | 0.1 | 0.1 | 0.1 | |
-| Training and development | | | | | | | |
-| Training programme management | 0.2 | 0.2 | 0.2 | 0.2 | 0.2 | 0.2 | |
-| Networked courses, delivery and accreditation | 1.4 | 2.8 | 2.8 | 2.8 | 2.8 | 2.8 | |
-| Staff release (50 per cent of total) | | 2.0 | 2.0 | 2.0 | 2.0 | 2.0 | |
-| Local training incentive fund | 0.3 | 0.3 | 0.3 | 0.3 | 0.3 | 0.3 | |
-| Network infrastructure | | | | | | | |
-| UK 'backbone' - Public Library Network | | | | | | | |
-| set-up | 5.0 | 5.0 | | | | | |
-| ongoing | | 18.0 | 36.0 | 36.0 | 36.0 | 36.0 | |
-| Local networks | | | | | | | |
-| set-up/grade | 10.0 | 26.0 | | | | | |
-| ongoing | | 20.0 | 48.0 | 48.0 | 48.0 | 48.0 | |
-| Local 'kit' (terminals, printers, etc.) | | | | | | | |
-| set-up | 40.0 | 40.0 | 40.0 | | | | |
-| ongoing | | 6.0 | 12.0 | 18.0 | 18.0 | 18.0 | |
+| Content | — | — | — | — | — | — | — |
+| Commercial publications | — | 2.0 | 2.0 | 2.0 | 2.0 | 2.0 | — |
+| Consortia purchasing team | 0.3 | 0.3 | 0.3 | 0.3 | 0.3 | 0.3 | — |
+| Government/public information | — | 2.0 | 2.0 | 2.0 | 2.0 | 2.0 | — |
+| Library/partnership new resources | — | 6.0 | 6.0 | 6.0 | 6.0 | 6.0 | — |
+| Digitisation of special collections | — | 6.0 | 6.0 | 6.0 | 6.0 | 6.0 | — |
+| Internet access | — | 0.6 | 0.6 | 0.6 | 0.6 | 0.6 | — |
+| Common information framework | 0.1 | 0.1 | 0.1 | 0.1 | 0.1 | 0.1 | — |
+| Training and development | — | — | — | — | — | — | — |
+| Training programme management | 0.2 | 0.2 | 0.2 | 0.2 | 0.2 | 0.2 | — |
+| Networked courses, delivery and accreditation | 1.4 | 2.8 | 2.8 | 2.8 | 2.8 | 2.8 | — |
+| Staff release (50 per cent of total) | — | 2.0 | 2.0 | 2.0 | 2.0 | 2.0 | — |
+| Local training incentive fund | 0.3 | 0.3 | 0.3 | 0.3 | 0.3 | 0.3 | — |
+| Network infrastructure | — | — | — | — | — | — | — |
+| UK 'backbone' - Public Library Network | — | — | — | — | — | — | — |
+| set-up | 5.0 | 5.0 | — | — | — | — | — |
+| ongoing | — | 18.0 | 36.0 | 36.0 | 36.0 | 36.0 | — |
+| Local networks | — | — | — | — | — | — | — |
+| set-up/grade | 10.0 | 26.0 | — | — | — | — | — |
+| ongoing | — | 20.0 | 48.0 | 48.0 | 48.0 | 48.0 | — |
+| Local 'kit' (terminals, printers, etc.) | — | — | — | — | — | — | — |
+| set-up | 40.0 | 40.0 | 40.0 | — | — | — | — |
+| ongoing | — | 6.0 | 12.0 | 18.0 | 18.0 | 18.0 | — |
 
 **9.8** All the elements of the plan should be funded up to and including Year 6. In Year 7 the Public Library Networking Agency, in consultation with the Department for Culture, Media and Sport, other government offices and departments and any other relevent body, should undertake a review in order to redefine the strategy for the ensuing period.
 
@@ -2655,86 +2655,86 @@ In the 21st century, the basis of all wealth and achievement will be knowledge a
 
 **Australia**
 
-Broadband Services Expert Group (1994). *Networking Australia's Future: Final Report of the Broadband Services Expert Group* (online). Available at http://www.dca.gov.au/pubs/network/toc.htm (accessed 30 June 1997).
+Broadband Services Expert Group (1994). *Networking Australia's Future: Final Report of the Broadband Services Expert Group* (online). Available at <http://www.dca.gov.au/pubs/network/toc.htm> (accessed 30 June 1997).
 
 **Canada**
 
-Information Highway Advisory Council Secretariat (1996). *Building the Information Society: Moving Canada into the 21st Century * (online). Available at http://strategis.ic.gc.ca/SSG/ih01103e.html (accessed 29 January 1998).
+Information Highway Advisory Council Secretariat (1996). *Building the Information Society: Moving Canada into the 21st Century * (online). Available at <http://strategis.ic.gc.ca/SSG/ih01103e.html> (accessed 29 January 1998).
 Please note this url has been updated and therefore is different to the url published in the paper copy of this report.*
 
-Information Highway Advisory Council Secretariat (1995). * Connection, Community, Content: The Challenge of the Information Highway * (online). Available at http://strategis.ic.gc.ca/SSG/ih01070e.html(accessed 29 January 1998).
+Information Highway Advisory Council Secretariat (1995). * Connection, Community, Content: The Challenge of the Information Highway * (online). Available at <http://strategis.ic.gc.ca/SSG/ih01070e.html(accessed> 29 January 1998).
 Please note this url has been updated and therefore is different to the url published in the paper copy of this report.*
 
 **Denmark**
 
-Ministry of Research (1994). *Info-Society 2000* (online). Available at http://www.fsk.dk/fsk/publ/info2000-uk/ (accessed 21 May 1997).
+Ministry of Research (1994). *Info-Society 2000* (online). Available at <http://www.fsk.dk/fsk/publ/info2000-uk/> (accessed 21 May 1997).
 
 **European Union**
 
-Information Society Forum (1996). *Networks for People and their Communities: Making the Most of the Information Society in the European Community * (online). Available at http://www.ispo.cec.be/infoforum/pub.html (accessed 21 May 1997).
+Information Society Forum (1996). *Networks for People and their Communities: Making the Most of the Information Society in the European Community * (online). Available at <http://www.ispo.cec.be/infoforum/pub.html> (accessed 21 May 1997).
 
-Bangemann, M., et al. (1994). * Europe and the Global Information Society. Recommendations to the European Council *(online). Available at http://www.ispo.cec.be/infosoc/backg/bangeman.html (accessed 20 May 1997).
+Bangemann, M., et al. (1994). * Europe and the Global Information Society. Recommendations to the European Council *(online). Available at <http://www.ispo.cec.be/infosoc/backg/bangeman.html> (accessed 20 May 1997).
 
-Pigott, I. (1997). * Green Paper on the Role of Libraries in the Information Society* (online). Available at http://www2.echo.lu/libraries/en/green.html (accessed 23 May 1997).
+Pigott, I. (1997). * Green Paper on the Role of Libraries in the Information Society* (online). Available at <http://www2.echo.lu/libraries/en/green.html> (accessed 23 May 1997).
 
 **Finland**
 
-*Finland's Way to the Information Society* (1996) (online). Available at http://www.ncb.gov.sg/nii/96scan1/finland.html (accessed 21 May 1997).
+*Finland's Way to the Information Society* (1996) (online). Available at <http://www.ncb.gov.sg/nii/96scan1/finland.html> (accessed 21 May 1997).
 
 **Germany**
 
 Council for Research, Technology and Innovation (1995). *The Information Society: Opportunities, Innovations and Challenges. Assessment and Recommendations *. Bonn: Ministry of Education, Science, Research and Technology.
 
-Federal Ministry of Economics (1996). * Info 2000: Germany's Way to the Information Society* (online). Available at http://www.bmwi-info2000.de/gip/programme/info2000/info2000_e.html (accessed 23 May 1997).
+Federal Ministry of Economics (1996). * Info 2000: Germany's Way to the Information Society* (online). Available at <http://www.bmwi-info2000.de/gip/programme/info2000/info2000_e.html> (accessed 23 May 1997).
 
 **Iceland**
 
-*The Icelandic Government's Vision of the Information Society* (1997) (online). Available at http://www.stjr.is/framt/vision00.htm (accessed 3 June 1997).
+*The Icelandic Government's Vision of the Information Society* (1997) (online). Available at <http://www.stjr.is/framt/vision00.htm> (accessed 3 June 1997).
 
 **Ireland**
 
-Information Society Steering Committee (1996). *Information Society Ireland: Strategy for Action * (online). Dublin: Department of Enterprise and Employment, Irish Government. Available at http://www.forfas.ie/infosoc/ (accessed 29 January 1998).
+Information Society Steering Committee (1996). *Information Society Ireland: Strategy for Action * (online). Dublin: Department of Enterprise and Employment, Irish Government. Available at <http://www.forfas.ie/infosoc/> (accessed 29 January 1998).
 *Please note this url has been updated and therefore is different to the url published in the paper copy of this report.*
 
 **Japan**
 
-Telecommunications Council (1994). *Reforms toward the Intellectually Creative Society of the 21st Century * (online). Available at http://www.mpt.go.jp/Report/Report1993No5/contents.html (accessed 30 June 1997).
+Telecommunications Council (1994). *Reforms toward the Intellectually Creative Society of the 21st Century * (online). Available at <http://www.mpt.go.jp/Report/Report1993No5/contents.html> (accessed 30 June 1997).
 
-Ministry of International Trade and Industry (1994). * Program for Advanced Information Infrastructure* (online). Available at http://www.glocom.ac.jp/NEWS/MITI-doc.html (accessed 30 June 1997).
+Ministry of International Trade and Industry (1994). * Program for Advanced Information Infrastructure* (online). Available at <http://www.glocom.ac.jp/NEWS/MITI-doc.html> (accessed 30 June 1997).
 
 **Netherlands**
 
-Information Superhighway Steering Group (1995). *A Vision for Acceleration: Working Plan for the Information Superhighway* (online). Available at http://www.minez.nl/nota/snelweg/englisch.htm (accessed 23 May 1997).
+Information Superhighway Steering Group (1995). *A Vision for Acceleration: Working Plan for the Information Superhighway* (online). Available at <http://www.minez.nl/nota/snelweg/englisch.htm> (accessed 23 May 1997).
 
 **Norway**
 
-Ministry of Transport and Communications (1997). *The Norwegian Way to the Information Society. Bit by Bit: Report from the State Secretary Committee for IT* (online). Oslo: ODIN. Available at http://odin.dep.no/it/it-way/ (accessed 20 May 1997).
+Ministry of Transport and Communications (1997). *The Norwegian Way to the Information Society. Bit by Bit: Report from the State Secretary Committee for IT* (online). Oslo: ODIN. Available at <http://odin.dep.no/it/it-way/> (accessed 20 May 1997).
 
 **Singapore**
 
-*IT 2000 - A Vision of an Intelligent Island * (n.d.) (online). Available at http://www.ncb.gov.sg/ncb/vision.asp (accessed 20 May 1997).
+*IT 2000 - A Vision of an Intelligent Island * (n.d.) (online). Available at <http://www.ncb.gov.sg/ncb/vision.asp> (accessed 20 May 1997).
 
-* The Library 2000 Report * (n.d.) (online). Available at http://www.asianconnect.com.8080/library/gw/lib-12000.pl (accessed 8 July 1997).
+* The Library 2000 Report * (n.d.) (online). Available at <http://www.asianconnect.com.8080/library/gw/lib-12000.pl> (accessed 8 July 1997).
 * N.B. unable to acess site as of 29 January 1998 *
 
-Yeo, G. (Minister for Information and the Arts) (1996). * Libraries for a Renaissance City* (speech) (online). Available at http://www.gov.sg/mita/speech/speeches/v20n4011.htm (accessed 8 July 1997).
+Yeo, G. (Minister for Information and the Arts) (1996). * Libraries for a Renaissance City* (speech) (online). Available at <http://www.gov.sg/mita/speech/speeches/v20n4011.htm> (accessed 8 July 1997).
 
 **Sweden**
 
-Swedish IT Commission (1995). *Communication Without Frontiers* (online). Available at http://www.itkommissionen.se/rapporter/rapport1/eindex.htm (accessed 23 May 1997.
+Swedish IT Commission (1995). *Communication Without Frontiers* (online). Available at <http://www.itkommissionen.se/rapporter/rapport1/eindex.htm> (accessed 23 May 1997.
 
 **Thailand**
 
-National Information Technology Committee (n.d.). *Social Equity and Prosperity: Thailand IT Policy into the 21st Century * (online). Available at http://www.nitc.go.th/itplan/itplane.html (accessed 21 May 1997).
+National Information Technology Committee (n.d.). *Social Equity and Prosperity: Thailand IT Policy into the 21st Century * (online). Available at <http://www.nitc.go.th/itplan/itplane.html> (accessed 21 May 1997).
 * N.B. unable to acess site as of 29 January 1998*
 
 **USA**
 
-United States Advisory Council on the National Information Structure (1996). *A Nation of Opportunity: Realising the Promise of the Information Superhighway * (online). Washington, DC: National Telecommunications and Information Administration, US Department of Commerce. Available at http://www.benton.org/Library/KickStart/nation.home.html (accessed 20 May 1997).
+United States Advisory Council on the National Information Structure (1996). *A Nation of Opportunity: Realising the Promise of the Information Superhighway * (online). Washington, DC: National Telecommunications and Information Administration, US Department of Commerce. Available at <http://www.benton.org/Library/KickStart/nation.home.html> (accessed 20 May 1997).
 
-(1994). * Libraries and the NII: Draft for Public Comment *(online). Available at http://ifla.inist.fr/ifla/documents/infopol/us/niilibry.txt (accessed 20 May 1997).
+(1994). * Libraries and the NII: Draft for Public Comment *(online). Available at <http://ifla.inist.fr/ifla/documents/infopol/us/niilibry.txt> (accessed 20 May 1997).
 
-United States Advisory Council on the National Information Structure (1996). * KickStart Initiative: Connecting America's Communities to the Information Superhighway*(online). Washington, DC: National Telecommunications and Information Administration, US Department of Commerce. Available at http://www.benton.org/Library/KickStart/kick.home.html (accessed 20 May 1997).
+United States Advisory Council on the National Information Structure (1996). * KickStart Initiative: Connecting America's Communities to the Information Superhighway*(online). Washington, DC: National Telecommunications and Information Administration, US Department of Commerce. Available at <http://www.benton.org/Library/KickStart/kick.home.html> (accessed 20 May 1997).
 
 ---
 

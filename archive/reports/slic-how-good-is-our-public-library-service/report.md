@@ -28,8 +28,8 @@ review_level: converted
 
 ![Scottish Government and SLIC](assets/figure-p02-1.jpeg)
 
-Scottish Library and Information Council  
-Suite 5.5, 5th Floor, 180 West Regent Street, Glasgow G2 4RW  
+Scottish Library and Information Council
+Suite 5.5, 5th Floor, 180 West Regent Street, Glasgow G2 4RW
 [www.scottishlibraries.org](https://scottishlibraries.org)
 
 <!-- PAGE: 3 -->
@@ -543,6 +543,6 @@ When submitting the Self-Evaluation Report to the Peer Review Panel, services sh
 
 ---
 
-Published by the Scottish Library and Information Council (SLIC), 2022.  
-Third Edition.  
+Published by the Scottish Library and Information Council (SLIC), 2022.
+Third Edition.
 [www.scottishlibraries.org](https://scottishlibraries.org)

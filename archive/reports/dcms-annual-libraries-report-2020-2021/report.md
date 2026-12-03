@@ -39,7 +39,7 @@ Department for Digital, Culture, Media & Sport
 
 You may re-use this information (excluding logos) free of charge in any format or medium, under the terms of the Open Government Licence.
 
-To view this licence, visit http://www.nationalarchives.gov.uk/doc/open-government-licence/ or e-mail: psi@nationalarchives.gov.uk
+To view this licence, visit <http://www.nationalarchives.gov.uk/doc/open-government-licence/> or e-mail: psi@nationalarchives.gov.uk
 
 Where we have identified any third party copyright information you will need to obtain permission from the copyright holders concerned.
 
@@ -63,7 +63,7 @@ Throughout the pandemic the DCMS libraries team has also continued to support me
 
 I hope that library services can continue to build on the successes of this extraordinary year, and reflect positively upon the lessons we have all have learned about how best to meet changing user demands and plan for the future. Libraries are vital to the national recovery, and a treasured asset to celebrate.
 
-**Caroline Dinenage MP**  
+**Caroline Dinenage MP**
 Minister of State for Digital and Culture.
 
 <!-- PAGE: 4 -->
@@ -266,6 +266,6 @@ Libraries Connected continued the BBC Novels that Changed the World programme su
 
 <!-- PAGE: 15 -->
 
-4th Floor, 100 Parliament Street  
-London SW1A 2BQ  
+4th Floor, 100 Parliament Street
+London SW1A 2BQ
 www.gov.uk/dcms.

@@ -29,7 +29,7 @@ review_level: "converted"
 
 # Public Libraries Universal Culture Offer
 
-**Version 4.0**  
+**Version 4.0**
 **28 March 2017**
 
 Prepared by **MetaValue** on behalf of the **Society of Chief Librarians (SCL)**.
@@ -226,7 +226,7 @@ into and across the UK’s diverse local philosophy, heritage and books. Watched
 
 **7.** Public libraries are a gateway to a community or
 
-There are over 3000 public region’s wider cultural offer, including museums, galleries, libraries in England and more theatres, heritage projects, and the creative industries. than 225 million visits per year to Regional Bridge Organisations and local Arts Development libraries and 98 million visits to Officers and Agencies help libraries make the links to arts library websites2. and culture organisations, while libraries provide a means for arts and culture organisations to reach local Many libraries are co-located communities and people less likely to access the arts. 81 with or work in partnership with per cent of library services who responded to SCL’s culture survey said that they partnership arrangements in place museums, art galleries and other with the arts, museums and galleries sector. To find your cultural destinations. local Bridge organisation visit: http://www.artscouncil.org.uk/children-and-young- £6.6 million has been invested in people/bridge-organisations 141 projects through Grants for the Arts Libraries Fund since
+There are over 3000 public region’s wider cultural offer, including museums, galleries, libraries in England and more theatres, heritage projects, and the creative industries. than 225 million visits per year to Regional Bridge Organisations and local Arts Development libraries and 98 million visits to Officers and Agencies help libraries make the links to arts library websites2. and culture organisations, while libraries provide a means for arts and culture organisations to reach local Many libraries are co-located communities and people less likely to access the arts. 81 with or work in partnership with per cent of library services who responded to SCL’s culture survey said that they partnership arrangements in place museums, art galleries and other with the arts, museums and galleries sector. To find your cultural destinations. local Bridge organisation visit: <http://www.artscouncil.org.uk/children-and-young-> £6.6 million has been invested in people/bridge-organisations 141 projects through Grants for the Arts Libraries Fund since
 
 **8.** Libraries have a strong track record in supporting the
 
@@ -432,7 +432,6 @@ programmes: Summer Reading Challenge, World Book Day and Night, Get Online
 
 ![Cultural activity participation in libraries](assets/fig-page-13-110.jpg)
 
-
 Week, and Celebrating Shakespeare. An emerging number of libraries, around 40 per cent, said they were offering Fun Palaces.
 
 i. Partnerships: 81 per cent of library services had some form of cultural partnership in
@@ -622,7 +621,6 @@ Physical space of How can libraries physical space be maximised to promote the l
 <!-- PAGE: 22 -->
 
 ![The Cultural Sector and Public Libraries](assets/fig-page-22-84.jpg)
-
 
 ## 2. Literature Review
 
@@ -898,7 +896,6 @@ In 2013 Arts Council England carried out in depth research through its Envisagin
 
 ![Audience Spectrum segments](assets/fig-page-32-144.jpg)
 
-
 2.9 Audience development and opportunities for collaboration There is an opportunity for the public libraries sector to collaborate with the arts sector to attract new library customers through arts and culture, and for the arts sector to realise benefits by bringing their audiences to libraries and making use of library space. Libraries’ culture offer has a core audience of 27 per cent of people who both attend libraries and participate in the arts sector. In the year ending September 2015, 48.5 per cent of people engaged in the arts sector, but did not engage in public libraries, while 17.5 per cent of people did not engage in the arts or public libraries. This contrasts with greater synergies between the arts sector and museums and heritage, where there is closer alignment of audiences. By collaborating with the arts sector, public libraries can in turn reach audiences who visit museums and heritage sites and activities. Source: DCMS (April 2016) 'Taking Part focus on: cross-sector participation‘. Figure 2. The graph shows the overlap in participation between the arts and public libraries sector in the year to September 2015 (October 2014 to September 2015). 2.9.1 Audience opportunities This analysis identifies four key audiences for public libraries. These audiences are made up of a range of different groups of people, but there are some observations that can be drawn out from DCMS cross-participation data.
 
 * People who participate in libraries only. Slightly more likely to be 75+, non-white and in
@@ -923,7 +920,6 @@ age group and not working, in the lower socio-economic group and more likely to 
 
 ![Cultural participation across England](assets/fig-page-33-104.jpg)
 
-
 long-standing illness or disability. An audience that libraries should seek to support through partnership working and targeted projects and programmes. Figure three below shows the DCMS data on which these observations have been drawn. In addition, drawing on the Audience Agency’s analysis of Box Office Data for 2015-16, libraries outside of London should seek to collaborate with the arts and cultural sector to attract what the agency segments as ‘Dormitory Dependables’ and ‘Commuterland Culturebuffs’ as part of a stretch offer. See section 2.8.2. below for a description of these market segments. While libraries in London should ensure their culture offer appeals to a younger audience segment identified as ‘Metroculturals’. Figure 3: Participation between the arts and public libraries sector in the year to September 2015 (October 2014 to September 2015). Key: Attends art events/activities AND libraries Attends art only Attends libraries only Does not attend art or libraries
 
 ---
@@ -937,7 +933,6 @@ long-standing illness or disability. An audience that libraries should seek to s
 <!-- PAGE: 35 -->
 
 ![Arts Council England Quality Principles](assets/fig-page-35-53.jpg)
-
 
 interests. Tend to be comfortably off and living in the heart of suburbia. Children range in ages, and include young people still living at home. With a strong preference for mainstream arts and popular culture like musicals and familiar drama, mixed in with days out to museums and heritage sites. This group are led by their children’s interests and strongly influenced by friends and family.” The dominant age category of London attenders was 25-34 compared to a much older age profile of 45 and over in the UK regions. ‘To be entertained’ was the top motivation for attending arts and culture in the majority of the regions, with the exceptions of London, where ‘visual art as an important part of who I am’ was a greater motivator, and North East where ‘spending time with friends/family’ was more important. Table 4: Audience Finder Box Office Data for 2015-16 extracted from Audience Finder Regions and local authority libraries are encouraged to explore their own area profiles using national tools such as the Audience Agency’s Audience Finder and Spectrum as well as a local understanding of need. As an example in practice, Manchester Libraries have used Audience Finder and Spectrum to analyse their local data in the context of national box office data as part of their cultural programme Libraries Live, to evaluate impact and identify opportunities for cultural engagement. Audience data sharing is also a requirement for organisations applying for NPO status.
 
@@ -999,7 +994,6 @@ limitations. Buildings not always appropriate.
 
 ![Library cultural activities by artform](assets/fig-page-37-78.jpg)
 
-
 3.1.3 Cultural resources and products Over 80 per cent of library services provides the following cultural activities at least monthly or quarterly: group reading activities, music activities, digital, arts and crafts, board games, and creative writing. Business support for local creative businesses and music downloads and podcasts were provided less frequently identifying them as proposed ‘stretch’ resources. How frequently does your library service as a whole provide the following products / resources? 3.1.4 Cultural activities Over 80 per cent of library services provide the following cultural activities at least monthly or quarterly: group reading activities, music activities, digital, arts and crafts, board games, and creative writing. Performances, photography and film-making were provided less frequently and identified as stretch activities. How frequently does your library service as a whole provide the following activities?
 
 ---
@@ -1010,7 +1004,6 @@ limitations. Buildings not always appropriate.
 
 ![Barriers to developing cultural programming](assets/fig-page-38-52.jpg)
 
-
 3.1.5 Cultural Events Over 80 per cent of library services said they organised events connected with books such as talks and workshops with authors and writers, at least monthly or quarterly, while over 60 per cent organised the following events yearly or more than once a year: film screenings, events involving digital, video or electronic art, dance performances, theatre performances and concerts. How frequently does your library service as a whole provide the following events? 3.1.6 Cultural Programmes and Calendar Spikes Over 80 per cent of library services offered the following specific programmes: summer reading challenge, world book day and night, get online week, celebrating Shakespeare. While an emerging number of libraries, around 30 per cent, said they were offering innovative programmes such as Fun Palaces. Does your library service offer the following specific programmes?
 
 ---
@@ -1019,7 +1012,6 @@ limitations. Buildings not always appropriate.
 
 ![Funding sources for cultural activities in libraries](assets/fig-page-39-73.jpg)
 
-
 3.1.7 Cultural Space 94 per cent of library services provide or hire out space for people to experience cultural activities in their libraries. 3.1.8 Cultural Partnerships 81 per cent of library services had some form of cultural partnership in place with the arts, museums and galleries sector, and 82 per cent did so with the heritage sector. An emerging 40 per cent of library services have cultural education partnerships and digital partnerships in place, while 34 per cent have partnerships in place relating to sport and physical activity and 26 per cent reported economic partnerships with creative businesses. Does your library service have cultural partnership arrangements in place? 3.1.9 Regional Observations Library services in the Midlands and East of England appear to offer music downloads less frequently than nationally, although this is generally not frequently provided by libraries. Library services in London appear to provide concerts, film-screenings and events which involve digital, video or electronic art more frequently than other regions. Film-making and photography is provided more frequently in London than other regions, and less frequently than nationally in the South of England. Fun Palaces appear to be more frequently provided in the North of England, than in London and the South. Cultural Education Partnerships appear to be more established in the Midlands and East of England, and less developed in London, while digital partnerships appear to be more developed in the South.
 
 ---
@@ -1027,7 +1019,6 @@ limitations. Buildings not always appropriate.
 <!-- PAGE: 40 -->
 
 ![Staff skills and training needs for cultural delivery](assets/fig-page-40-51.jpg)
-
 
 ### 3.2 Qualitative research findings
 
@@ -1038,7 +1029,6 @@ limitations. Buildings not always appropriate.
 <!-- PAGE: 41 -->
 
 ![Partnership working with arts and cultural organisations](assets/fig-page-41-85.jpg)
-
 
 It is not unsurprising to see partnership working with the arts and cultural sector as the joint top theme, alongside communications, marketing and having a clear core programme, as this was a particular focus of the research project and a theme that featured in the introductory presentations in the regional workshops. Comments focussed on the opportunities for collaboration with arts and cultural organisations, working with the Bridge organisations to reach children and young people and their families, and the importance of an arts ‘co-ordinator’ role to help libraries make the links to galleries, museums and theatres. The following comments are reflective of the wider set of comments made on this theme.
 
@@ -1126,7 +1116,6 @@ directly involved in planning and delivery. Partnerships were crucial to success
 
 ![Qualitative feedback on cultural commissioning](assets/fig-page-43-113.jpg)
 
-
 Library service as the > “commissioner-curator”. Being able to take risks is key to delivering quality, getting the project up and running and then evolving it, and creating it in a way you can’t always predict. The tour was phenomenally successful. People would travel to attend the performances. We rolled this out to North Yorkshire. Important to work across boundaries not just your area.
 
 * > “Everything we do is a pilot”. Importance of staff being able to experiment, pilot and develop
@@ -1156,7 +1145,6 @@ linked up with schools to bring children into libraries. We have run digital roa
 <!-- PAGE: 44 -->
 
 ![Approaches to creative commissioning in libraries](assets/fig-page-44-116.jpg)
-
 
 * Kensington and Chelsea’s Black Archives and Refugee project and memory wall, Notting Hill
 
@@ -1198,7 +1186,6 @@ organisations. Original project used a bit of funding from our arts pot which gi
 
 ![Audience engagement framework](assets/fig-page-45-86.jpg)
 
-
 After communications and branding, and responding to local demand and trends, (highlighted above), the importance of supporting children and young people and their families, outreach work, and leveraging partnerships were the next most common comments in relation to audience development.
 
 * Family experience is key
@@ -1226,7 +1213,6 @@ by a cultural co-ordinator applying for funding and delivering projects such as 
 <!-- PAGE: 46 -->
 
 ![Regional delivery model](assets/fig-page-46-130.jpg)
-
 
 * Importance of regional offer (e.g. The Word in South Shields, National Centre for the Written
 
@@ -1275,7 +1261,6 @@ links. Networking at a more strategic level, and digital up-skilling.
 <!-- PAGE: 47 -->
 
 ![The Universal Culture Offer delivery matrix](assets/fig-page-47-109.jpg)
-
 
 * Brokerage role between library staff and artist. (e.g. English is Everywhere and Digital Light
 

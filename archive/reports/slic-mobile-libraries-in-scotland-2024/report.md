@@ -27,10 +27,9 @@ review_level: "reviewed"
 
 ![Mobile Libraries in Scotland 2024 Report cover](assets/cover.jpg)
 
-
 # Mobile Libraries in Scotland 2024 Report
 
-**Scottish Library and Information Council (SLIC)**  
+**Scottish Library and Information Council (SLIC)**
 *July 2024*
 
 ---
@@ -42,7 +41,6 @@ Mobile libraries in Scotland
 <!-- PAGE: 2 -->
 
 ![Mobile library van interior](assets/figure-p02.jpg)
-
 
 Contents
 
@@ -97,7 +95,6 @@ The report is based on desk research, survey results, interviews with library st
 
 ![Mobile library landscape banner](assets/figure-p04-banner.jpg)
 
-
 Continued future provision is uncertain, with councils facing financial difficulties. Of prime concern is the ageing fleet. Scottish Government support to invest in modern, ICT equipped, and possibly electric public access vehicles is one of this report's main recommendations, to enable these valuable services to continue.
 
 ![Dog friendly mobile library service in Midlothian](assets/figure-p04-midlothian-dog-friendly.jpg)
@@ -130,7 +127,6 @@ ages of the vehicles range from 1 year to
 
 ![Mobile library in community](assets/figure-p06.jpg)
 
-
 Introduction <!-- PAGE: 7 --> ## 2  Introduction
 
 The five years since Libraries on the Move1 (a report on Scottish mobile library provision and benefits) was published have been tumultuous. The pandemic affected library services for over two years; the cost of living crisis led to many static libraries becoming official ‘warm spaces’; there are rising levels of rural poverty; and local government finances are under considerable pressure.
@@ -150,7 +146,7 @@ Libraries on the Move contained extensive evidence of the benefits of mobile lib
 
 The research undertaken for this new report included an updated literature search using a variety of different databases and search terms. Very few relevant articles have been published since 2018/19. They have been included where appropriate within this report.
 
-Scottish Library and Information Council (2019) Libraries on the Move. From: https://scottishlibraries.org/about- us/our-publications/special-studies/ <!-- PAGE: 8 --> The report continues with the following sections:
+Scottish Library and Information Council (2019) Libraries on the Move. From: <https://scottishlibraries.org/about-> us/our-publications/special-studies/ <!-- PAGE: 8 --> The report continues with the following sections:
 
 Mobile libraries during the pandemic
 
@@ -184,7 +180,7 @@ For a service which is essentially a person, a vehicle and a collection of resou
 
 (NB Quotes are from survey responses by library managers unless otherwise specified.)
 
-Moray Council (2023) Budget 2023/24. From: http://www.moray.gov.uk/moray_standard/page_150885.html <!-- PAGE: 9 -->
+Moray Council (2023) Budget 2023/24. From: <http://www.moray.gov.uk/moray_standard/page_150885.html> <!-- PAGE: 9 -->
 
 ![Mobile library stopping at rural settlement](assets/figure-p09.jpg)
  Mobile libraries during the pandemic <!-- PAGE: 10 --> 3  Mobile libraries during the pandemic
@@ -203,7 +199,7 @@ The survey found that some mobile library services didn’t return to full on-bo
 
 The Accounts Commission’s 2022 report on local government said that “most library services were still operating a reduced service in early 2022, compared to pre-pandemic.”5
 
-SLIC/ Peter Reid & Lyndsay Bloice (2021) Libraries in Lockdown. From https://scottishlibraries.org/about-us/ our-publications/special-studies/ The Scottish Parliament (2023) Timeline of Coronavirus (COVID-19) in Scotland. From: https://spice-spotlight. scot/2023/05/10/timeline-of-coronavirus-covid-19-in-scotland/ Accounts Commission (2022) Local government in Scotland Overview 2022. From https://www.audit-scotland. gov.uk/publications/local-government-in-scotland-overview-2022 <!-- PAGE: 11 --> These efforts were greatly appreciated by customers. One service provided sample comments received from users during the pandemic:
+SLIC/ Peter Reid & Lyndsay Bloice (2021) Libraries in Lockdown. From <https://scottishlibraries.org/about-us/> our-publications/special-studies/ The Scottish Parliament (2023) Timeline of Coronavirus (COVID-19) in Scotland. From: <https://spice-spotlight>. scot/2023/05/10/timeline-of-coronavirus-covid-19-in-scotland/ Accounts Commission (2022) Local government in Scotland Overview 2022. From <https://www.audit-scotland>. gov.uk/publications/local-government-in-scotland-overview-2022 <!-- PAGE: 11 --> These efforts were greatly appreciated by customers. One service provided sample comments received from users during the pandemic:
 
 ### 3.1.1 Engaging with customers
 
@@ -235,7 +231,7 @@ However, some services were thwarted in what they were allowed to do. Quotes fro
 
 We have tried three to four times to get the home library service up and running but we haven’t been able to pass the risk assessments.”6
 
-Carnegie UK Trust (2020) Making a Difference: Libraries, lockdown and looking ahead. From: https:// carnegieuktrust.org.uk/publications/making-a-difference-libraries-lockdown-and-looking-ahead/ Diouri, A. (2021) Library Letters: Pen-pal project that brought Perth and Kinross community together to continue. The Courier. From: https://www.thecourier.co.uk/fp/news/perth-kinross/2382541/library-letters-pen-pal- project-that-brought-perth-and-kinross-community-together-to-continue/ <!-- PAGE: 12 --> 3.1.2 Use of mobile vehicles during the pandemic
+Carnegie UK Trust (2020) Making a Difference: Libraries, lockdown and looking ahead. From: https:// carnegieuktrust.org.uk/publications/making-a-difference-libraries-lockdown-and-looking-ahead/ Diouri, A. (2021) Library Letters: Pen-pal project that brought Perth and Kinross community together to continue. The Courier. From: <https://www.thecourier.co.uk/fp/news/perth-kinross/2382541/library-letters-pen-pal-> project-that-brought-perth-and-kinross-community-together-to-continue/ <!-- PAGE: 12 --> 3.1.2 Use of mobile vehicles during the pandemic
 
 ### 3.2 Post-pandemic recovery
 
@@ -273,7 +269,7 @@ Some library services used their mobile vehicles for outreach activities at comm
 
 Some mobiles were used for other purposes, including non-library roles. For example, in summer 2021 Aberdeenshire converted its mobile libraries into mobile testing centres for Covid-19.9
 
-Swanson, I. (2022) Edinburgh council performs partial u-turn in row over libraries closed to provide Covid test centres. Edinburgh Evening News, 7 Feb. Accessed via NewsBank. Robertson, L. (2021) Council rolls out more mobile testing across Aberdeenshire. The Press & Journal. From: https://www.pressandjournal.co.uk/fp/news/aberdeen-aberdeenshire/3271654/council-takes-mobile- testing-to-residents-across-aberdeenshire/ 10	 Accounts Commission (2023) Local Government in Scotland: Overview 2023. From https://www.audit-scotland. gov.uk/publications/local-government-in-scotland-overview-2023 <!-- PAGE: 13 --> Other services have taken the opportunity to continue or tweak pandemic schemes which proved successful, sometimes enabling other positive changes to take place as well:
+Swanson, I. (2022) Edinburgh council performs partial u-turn in row over libraries closed to provide Covid test centres. Edinburgh Evening News, 7 Feb. Accessed via NewsBank. Robertson, L. (2021) Council rolls out more mobile testing across Aberdeenshire. The Press & Journal. From: <https://www.pressandjournal.co.uk/fp/news/aberdeen-aberdeenshire/3271654/council-takes-mobile-> testing-to-residents-across-aberdeenshire/ 10  Accounts Commission (2023) Local Government in Scotland: Overview 2023. From <https://www.audit-scotland>. gov.uk/publications/local-government-in-scotland-overview-2023 <!-- PAGE: 13 --> Other services have taken the opportunity to continue or tweak pandemic schemes which proved successful, sometimes enabling other positive changes to take place as well:
 
 This has implications for services which have, or are considering, blending the mobile and home delivery service into one (discussed later in section 9). However it’s not universal, as another service found that some customers prefer the door to door service.
 
@@ -300,7 +296,6 @@ Library services, and the staff in particular, adapted well to the fluctuating r
 <!-- PAGE: 14 -->
 
 ![Mobile library interior browsing](assets/figure-p14.jpg)
-
 
 Current mobile library provision <!-- PAGE: 15 --> 4  Current mobile library provision
 
@@ -344,7 +339,7 @@ Sources: CIPFA Public Library Statistics Actuals; 2018 and 2023 Scottish survey 
 
 In Scotland, the number of mobile libraries has fallen by 23% since 2018/19. The National Benchmarking Overview Report 2020/21 notes that Scottish public library expenditure has fallen 29% since 2010/11 to 2020/21 as a whole. But the figures above show a fall in mobiles from 2010/11 to 2023 of 50%. This may be in part because the benchmarking report also noted that rural authorities saw greater cost reductions on average than urban or semi-rural authorities in the 10 year period,11 and it is predominantly rural authorities which have mobile libraries.
 
-11	 Improvement Service (2021) National Benchmarking Overview Report 2020-21. From: www.improvementservice. org.uk/benchmarking <!-- PAGE: 16 -->
+11  Improvement Service (2021) National Benchmarking Overview Report 2020-21. From: www.improvementservice. org.uk/benchmarking <!-- PAGE: 16 -->
 
 ![Mobile library exterior side profile](assets/figure-p16.jpg)
  ### 4.1.1 Comparison with 2018/19
@@ -355,7 +350,7 @@ In most cases they are a service’s oldest vehicles which have been removed and
 
 The number of authorities providing a mobile library service has fallen from 22 to 19 since the 2018/19 survey. Three library services have either temporarily or permanently withdrawn all their mobiles in the last five years; these are Aberdeenshire, Dundee and South Lanarkshire. For example, Aberdeenshire council removed the three mobile library vehicles permanently in October 2021. They had previously been turned into temporary Covid-19 testing centres. It has replaced them with two smaller vans for home delivery.12
 
-12	 Proctor, D. (2021) Mobile libraries scrapped in favour of home deliveries. The Press & Journal. From: https:// www.pressandjournal.co.uk/fp/education/schools/3542988/mobile-libraries-scrapped-in-favour-of-home- deliveries/ <!-- PAGE: 17 --> In 2023 the following 19 local authorities had mobile libraries.
+12  Proctor, D. (2021) Mobile libraries scrapped in favour of home deliveries. The Press & Journal. From: https:// www.pressandjournal.co.uk/fp/education/schools/3542988/mobile-libraries-scrapped-in-favour-of-home- deliveries/ <!-- PAGE: 17 --> In 2023 the following 19 local authorities had mobile libraries.
 
 Table 2: Local library services with mobiles
 
@@ -451,7 +446,7 @@ Registered mobile users 28,575
 
 *Figures from 17 of 19 mobile library services
 
-13	 Moray Council (2023) Moray Council publishes summary of latest budget consultation feedback. From: https:// newsroom.moray.gov.uk/news/moray-council-publishes-summary-of-latest-budget-consultation-feedback 14	 Welsh Government. Public library service annual reports 2019 to 2020; Welsh public library standards: annual reports 2021 to 2022. From: https://www.gov.wales/libraries-archives 15	 Powys County Council (2021) Transformation of mobile library service into an outreach and housebound model. From at: https://powys.moderngov.co.uk/documents/s66432/Mobile%20library%20transformation%20 paper%20FINAL.pdf <!-- PAGE: 19 --> Although it’s not possible to directly compare usage figures with 2018/19 because there are fewer mobile libraries now, current usage levels are lower than five years ago from between 22% to nearly 50%. This is not only because of 11 fewer mobile vehicles and no figures from two services but also from the impact of the pandemic.
+13  Moray Council (2023) Moray Council publishes summary of latest budget consultation feedback. From: https:// newsroom.moray.gov.uk/news/moray-council-publishes-summary-of-latest-budget-consultation-feedback 14  Welsh Government. Public library service annual reports 2019 to 2020; Welsh public library standards: annual reports 2021 to 2022. From: <https://www.gov.wales/libraries-archives> 15  Powys County Council (2021) Transformation of mobile library service into an outreach and housebound model. From at: <https://powys.moderngov.co.uk/documents/s66432/Mobile%20library%20transformation%20> paper%20FINAL.pdf <!-- PAGE: 19 --> Although it’s not possible to directly compare usage figures with 2018/19 because there are fewer mobile libraries now, current usage levels are lower than five years ago from between 22% to nearly 50%. This is not only because of 11 fewer mobile vehicles and no figures from two services but also from the impact of the pandemic.
 
 During one interview, a manager noted that, anecdotally, lower usage seems to be a result of people having got out of the habit of using the mobile, rather than being concerned about touching shared books, or mixing on the van. Indeed, another service noted that because the vehicles were off the road for one to two years during the pandemic, when consulted many customers no longer required a mobile library service as they’d found alternatives, or needed a more personalised doorstep delivery option.
 
@@ -475,7 +470,7 @@ Routes with new vehicles tend to have seen a return to pre-pandemic levels of us
 
 One possible reason for lower usage levels than pre-pandemic is because a large cohort of mobile library users are older people, some of whom may feel uncomfortable with socialising in a small space. Some services noted that whilst many customers have returned to the mobiles, some have stopped using the public access vehicle and switched to home delivery (where available), the digital library offer, or are no longer using the library service. And, as one service delicately put it, usage is lower than pre-pandemic, partly due to “an unfortunate reduction in older users since the pandemic.”
 
-16	 ONS (2022) Homeworking in the UK – regional patterns: 2019 to 2022. From: https://www.ons.gov. uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/articles/ homeworkingintheukregionalpatterns/2019to2022 <!-- PAGE: 20 --> ### 4.1.4 Children’s mobiles
+16  ONS (2022) Homeworking in the UK – regional patterns: 2019 to 2022. From: <https://www.ons.gov>. uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/articles/ homeworkingintheukregionalpatterns/2019to2022 <!-- PAGE: 20 --> ### 4.1.4 Children’s mobiles
 
 4.1.5 The mobile library service within the wider service
 
@@ -567,7 +562,7 @@ Stirling recently invested in two new mobile vehicles with Wi-Fi (2019). The Cou
 
 As well as providing library services, several mobiles also provide additional services. These are often things which are available in static libraries, ensuring equity of access. The main additional service was hearing aid batteries, and currently just under half the local authorities provide this on their mobiles. New during this survey is free period products, with four providing these items. One or two services also mentioned they process National Entitlement Cards and bus passes, collect batteries for recycling, or provide ferrules for walking sticks.
 
-17	 Stirling Council (2023) The big conversation: Stirling Council budget. From: https://engage.stirling.gov.uk/en-GB/ projects/stirling-council-budget 18	 Stirling Council (2023) Mobile Libraries Consultation. From: https://engage.stirling.gov.uk/en-GB/projects/ mobile-libraries-consultation/3 <!-- PAGE: 23 --> Word of mouth was noted by some services as a powerful marketing tool, although not one a service can directly influence.
+17  Stirling Council (2023) The big conversation: Stirling Council budget. From: <https://engage.stirling.gov.uk/en-GB/> projects/stirling-council-budget 18  Stirling Council (2023) Mobile Libraries Consultation. From: <https://engage.stirling.gov.uk/en-GB/projects/> mobile-libraries-consultation/3 <!-- PAGE: 23 --> Word of mouth was noted by some services as a powerful marketing tool, although not one a service can directly influence.
 
 ### 4.4.1 Websites
 
@@ -606,7 +601,7 @@ The less helpful pages had no contact details, had not been updated for several 
 
 Some mobile libraries have names (particularly new vehicles, and often chosen through school competitions which is good for publicity), and some have social media presence such as BookyMcBookface (Orkney), with impressive reach and engagement on X/Twitter.
 
-19	 SLIC/ Peter Reid & Lyndsay Bloice (2021) Libraries in Lockdown. From https://scottishlibraries.org/about-us/ our-publications/special-studies/ <!-- PAGE: 24 --> Only three services have maps (Angus, Edinburgh and Midlothian) and unfortunately one of these has out of date links in it. With mobiles service covering large geographic areas, it’s a shame there are not more maps which would highlight how they reach dispersed populations and bring services to people.
+19  SLIC/ Peter Reid & Lyndsay Bloice (2021) Libraries in Lockdown. From <https://scottishlibraries.org/about-us/> our-publications/special-studies/ <!-- PAGE: 24 --> Only three services have maps (Angus, Edinburgh and Midlothian) and unfortunately one of these has out of date links in it. With mobiles service covering large geographic areas, it’s a shame there are not more maps which would highlight how they reach dispersed populations and bring services to people.
 
 ### 4.4.2 Mobiles Libraries Day
 
@@ -640,7 +635,7 @@ Even for paused or permanent changes to provision, few services appear to have u
 
 Images: X/Twitter screenshots of English and Australian organisations promoting Mobile Libraries Day
 
-20	 Perth and Kinross Council (2023) Transformation review of arms length external organisations. From: https:// perth-and-kinross.cmis.uk.com/perth-and-kinross/Meetings/tabid/70/ctl/ViewMeetingPublic/mid/397/ Meeting/3465/Committee/7/Default.aspx 21	 Equality and Human Rights Commission (2022) Public Sector Equality Duty: specific duties in Scotland. From: https://www.equalityhumanrights.com/guidance/public-sector-equality-duty/public-sector-equality-duty- specific-duties-scotland <!-- PAGE: 26 --> To be fair to library services though, this finding is echoed across Scottish councils, for all their services, as noted by the Accounts Commission:
+20  Perth and Kinross Council (2023) Transformation review of arms length external organisations. From: https:// perth-and-kinross.cmis.uk.com/perth-and-kinross/Meetings/tabid/70/ctl/ViewMeetingPublic/mid/397/ Meeting/3465/Committee/7/Default.aspx 21  Equality and Human Rights Commission (2022) Public Sector Equality Duty: specific duties in Scotland. From: <https://www.equalityhumanrights.com/guidance/public-sector-equality-duty/public-sector-equality-duty-> specific-duties-scotland <!-- PAGE: 26 --> To be fair to library services though, this finding is echoed across Scottish councils, for all their services, as noted by the Accounts Commission:
 
 In more positive news, some services are either exploring options for buying a new vehicle, or are nearing completion of placing an order. However, even when an order is placed it can take 6 months to a year before the vehicle is ready and delivered for use, depending on the specifications required and supply chain delays.26
 
@@ -662,7 +657,7 @@ There is scope for improvements to marketing and promotion, particularly with we
 
 Unfortunately this is often due to funding issues. Moray Council’s website states that removing the old mobile library vehicle could save £20,000 p.a., but it acknowledges that “for some individuals it is the only in person social connection they may have during the week” and that “[s]ince the pandemic the function of the mobile library service has changed significantly, with the footfall exceeding some of our smaller rural libraries.”25
 
-22	 Accounts Commission (2022) Local government in Scotland overview 2022. From https://www.audit-scotland. gov.uk/publications/local-government-in-scotland-overview-2022 23	 Moray Council (2023) Budget 2024/25. From http://www.moray.gov.uk/moray_standard/page_150885.html 24	 Stirling Council (2023) Stirling Council budget saving proposals 2023. From: https://engage.stirling.gov.uk/en- GB/projects/stirling-council-budget 25	 Moray Council (2023) Budget 2024/25. From: http://www.moray.gov.uk/moray_standard/page_150885.html 26	 MV Tech (2022) Mobile library repair and refurbishment. From: https://www.multivehicletechnology.co.uk/blog/ mobile-library-repair-and-refurbishment/ <!-- PAGE: 27 -->
+22  Accounts Commission (2022) Local government in Scotland overview 2022. From <https://www.audit-scotland>. gov.uk/publications/local-government-in-scotland-overview-2022 23  Moray Council (2023) Budget 2024/25. From <http://www.moray.gov.uk/moray_standard/page_150885.html> 24  Stirling Council (2023) Stirling Council budget saving proposals 2023. From: <https://engage.stirling.gov.uk/en-> GB/projects/stirling-council-budget 25  Moray Council (2023) Budget 2024/25. From: <http://www.moray.gov.uk/moray_standard/page_150885.html> 26  MV Tech (2022) Mobile library repair and refurbishment. From: <https://www.multivehicletechnology.co.uk/blog/> mobile-library-repair-and-refurbishment/ <!-- PAGE: 27 -->
 
 ![Mobile library service in action](assets/figure-p27.jpg)
  Mobile library vehicles <!-- PAGE: 28 --> 5  Mobile library vehicles
@@ -687,7 +682,7 @@ Number of vehicles (29)
 
 NB There are eight additional vehicles with unknown size in tonnes; figures are for 2022/23.
 
-27	 Dawlish Gazette (2023) Mobile libraries axed by cash-strapped DCC. From: https://www.dawlish-today.co.uk/ news/mobile-libraries-axed-by-cash-strapped-dcc-650970 <!-- PAGE: 29 --> One service said the large old vehicles were “expensive to run, not environmentally sustainable being diesel powered and not as accessible to remote parts of the authority as the vehicles were large.”
+27  Dawlish Gazette (2023) Mobile libraries axed by cash-strapped DCC. From: <https://www.dawlish-today.co.uk/> news/mobile-libraries-axed-by-cash-strapped-dcc-650970 <!-- PAGE: 29 --> One service said the large old vehicles were “expensive to run, not environmentally sustainable being diesel powered and not as accessible to remote parts of the authority as the vehicles were large.”
 
 ### 5.2 New vehicles since 2019 report
 
@@ -766,7 +761,7 @@ Satellite technology has meant better communications and greater ability to assi
 
 Carnegie UK Trust notes that “since the outbreak of Covid-19, the scale of digital exclusion in the UK has been exposed and exacerbated beyond previous understanding.”29 Although libraries in general are recognised and well placed to help address digital exclusion, it’s harder for mobile libraries which predominantly operate in rural areas where digital exclusion is already more likely.30
 
-28	 Stirling Observer (Scotland) (2023) Tablets join books on library shelves. 5 April, p.10 (NewsBank). 29	 Carnegie UK Trust (2020) Learning from lockdown: 12 steps to eliminate digital exclusion. From: https:// carnegieuktrust.org.uk/publications/learning-from-lockdown-12-steps-to-eliminate-digital-exclusion/ 30	 Scottish Government (2021) A changing nation: How Scotland will thrive in a digital world. From: https://www.gov. scot/publications/a-changing-nation-how-scotland-will-thrive-in-a-digital-world/documents/ 31	 Neat Vehicles (n.d.) Essex County Council Mobile Library Vehicles. From https://www.neatvehicles.com/our- products/essex-county-council-mobile-library-vehicles/ 32	 Admiral (2023) Pros and cons of running an electric van. Admiral. From: https://www.admiral.com/magazine/ guides/van/pros-and-cons-of-running-an-electric-van <!-- PAGE: 31 --> Electric vehicles cost more initially, although they have lower operational costs. But for financially-challenged councils, an electric vehicle may not be possible. Whilst they have broader positive impacts, such as reduced air pollution, reduced noise pollution and reduced impact on climate change,33 these aren’t tangible financial savings for a council or library trust.
+28  Stirling Observer (Scotland) (2023) Tablets join books on library shelves. 5 April, p.10 (NewsBank). 29  Carnegie UK Trust (2020) Learning from lockdown: 12 steps to eliminate digital exclusion. From: https:// carnegieuktrust.org.uk/publications/learning-from-lockdown-12-steps-to-eliminate-digital-exclusion/ 30  Scottish Government (2021) A changing nation: How Scotland will thrive in a digital world. From: <https://www.gov>. scot/publications/a-changing-nation-how-scotland-will-thrive-in-a-digital-world/documents/ 31  Neat Vehicles (n.d.) Essex County Council Mobile Library Vehicles. From <https://www.neatvehicles.com/our-> products/essex-county-council-mobile-library-vehicles/ 32  Admiral (2023) Pros and cons of running an electric van. Admiral. From: <https://www.admiral.com/magazine/> guides/van/pros-and-cons-of-running-an-electric-van <!-- PAGE: 31 --> Electric vehicles cost more initially, although they have lower operational costs. But for financially-challenged councils, an electric vehicle may not be possible. Whilst they have broader positive impacts, such as reduced air pollution, reduced noise pollution and reduced impact on climate change,33 these aren’t tangible financial savings for a council or library trust.
 
 For island, very rural and sparsely populated areas, availability of charging infrastructure is a key concern. Some routes may be very long and lack charging opportunities. Until the infrastructure is in place across Scotland, particularly the Highlands and islands, electric mobiles may not be a viable option for some library services. Having said that, Orkney library service does have a small electric delivery van.
 
@@ -778,7 +773,7 @@ Whilst there are currently no public access electric mobile library vehicles in 
 
 The heavier weight of electric vehicles is not just a concern for roads, but also pedestrians, cyclists and other road users. Articles citing the growing size and weight of consumer-focused electric cars highlight that the additional weight puts other roads users at risk if they were to crash, as they could do more harm.35, 36
 
-33	 Borén, S. (2020) Electric buses’ sustainability effects, noise, energy use, and costs. International Journal of Sustainable Transportation, 14:12, 956-971, DOI: 10.1080/15568318.2019.1666324. From https://www.tandfonline. com/doi/full/10.1080/15568318.2019.1666324 34	 Techround Team (2023) EVs Damage Roads Twice As Much As Petrol Vehicles, Study Finds. From: https:// techround.co.uk/news/electric-vehicles-impact-uk-roads/ 35	 Gitlin, J. (2023) EVs are getting too heavy and too powerful, safety chief says. ARS Technica. From: https:// arstechnica.com/cars/2023/01/top-safety-advisor-raises-alarm-about-ever-heavier-evs/ 36	 Peters, A. (2021) Electric vehicles have a weight problem. Fast Company. From: https://www.fastcompany. com/90686171/electric-vehicles-have-a-weight-problem 37	 Roberts, G. (2023) Updated: Driver training dropped for 4.25 tonne electric van licensing. Fleet News. From: https://www.fleetnews.co.uk/news/driver-training-requirement-dropped-for-425-tonne-electric-van-licensing 38	 Cheshire West and Chester (2023) Library service introduces new electric mobile library. From:  https://www. cheshirewestandchester.gov.uk/news/library-service-introduces-new-electric-mobile-library 39	 Warwickshire County Council (2023) New timetables coming soon to Warwickshire’s mobile libraries. From https://www.warwickshire.gov.uk/news/article/4571/new-timetables-coming-soon-to-warwickshire-s- mobile-libraries 40	 Kempower (2021) The world’s first electric mobile library bus in Turku runs on power from Kempower’s charger. From: https://kempower.com/news/electric-mobile-library-bus/ 41	 Volvo (2020) Electric mobile libraries on a silent mission for an equitable city. From: https://www.volvobuses. com/en/news/2020/sep/electric-mobile-libraries-on-a-silent-mission-for-an-equitable-city.html 42	 Udell, E. (n.d.) Meet Evie, Colorado’s first all-electric mobile library. Coloradoan. From: https://eu.coloradoan. com/story/life/2023/04/08/meet-evie-colorados-first-all-electric-mobile-library/70075757007/ <!-- PAGE: 32 --> In Chester, the new electric library vans also have additional features most older vehicles don’t have:
+33  Borén, S. (2020) Electric buses’ sustainability effects, noise, energy use, and costs. International Journal of Sustainable Transportation, 14:12, 956-971, DOI: 10.1080/15568318.2019.1666324. From <https://www.tandfonline>. com/doi/full/10.1080/15568318.2019.1666324 34  Techround Team (2023) EVs Damage Roads Twice As Much As Petrol Vehicles, Study Finds. From: https:// techround.co.uk/news/electric-vehicles-impact-uk-roads/ 35  Gitlin, J. (2023) EVs are getting too heavy and too powerful, safety chief says. ARS Technica. From: https:// arstechnica.com/cars/2023/01/top-safety-advisor-raises-alarm-about-ever-heavier-evs/ 36  Peters, A. (2021) Electric vehicles have a weight problem. Fast Company. From: <https://www.fastcompany>. com/90686171/electric-vehicles-have-a-weight-problem 37  Roberts, G. (2023) Updated: Driver training dropped for 4.25 tonne electric van licensing. Fleet News. From: <https://www.fleetnews.co.uk/news/driver-training-requirement-dropped-for-425-tonne-electric-van-licensing> 38  Cheshire West and Chester (2023) Library service introduces new electric mobile library. From:  <https://www>. cheshirewestandchester.gov.uk/news/library-service-introduces-new-electric-mobile-library 39  Warwickshire County Council (2023) New timetables coming soon to Warwickshire’s mobile libraries. From <https://www.warwickshire.gov.uk/news/article/4571/new-timetables-coming-soon-to-warwickshire-s-> mobile-libraries 40  Kempower (2021) The world’s first electric mobile library bus in Turku runs on power from Kempower’s charger. From: <https://kempower.com/news/electric-mobile-library-bus/> 41  Volvo (2020) Electric mobile libraries on a silent mission for an equitable city. From: <https://www.volvobuses>. com/en/news/2020/sep/electric-mobile-libraries-on-a-silent-mission-for-an-equitable-city.html 42  Udell, E. (n.d.) Meet Evie, Colorado’s first all-electric mobile library. Coloradoan. From: <https://eu.coloradoan>. com/story/life/2023/04/08/meet-evie-colorados-first-all-electric-mobile-library/70075757007/ <!-- PAGE: 32 --> In Chester, the new electric library vans also have additional features most older vehicles don’t have:
 
 ### 5.3.1 Smaller electric delivery vans
 
@@ -796,7 +791,7 @@ There are more electric buses in the UK (and other large vehicles such as waste 
 
 *Image: East Dunbartonshire’s Wee Green Library electric van*
 
-43	 Cheshire West and Chester (2023) Library service introduces new electric mobile library. From: https://www. cheshirewestandchester.gov.uk/news/library-service-introduces-new-electric-mobile-library 44	 Warwickshire County Council (2023) New timetables coming soon to Warwickshire’s mobile libraries. From https://www.warwickshire.gov.uk/news/article/4571/new-timetables-coming-soon-to-warwickshire-s- mobile-libraries 45	 Sustainable Bus (2018) Electric buses, including costs on climate and health, are cheaper than diesel. From: https://www.sustainable-bus.com/news/taking-into-account-external-costs-health-and-climate-electric- buses-already-offer-a-lower-tco-than-diesel/ 46	 Proctor, D. (2021) Mobile libraries scrapped in favour of home deliveries. Press & Journal. From: https://www. pressandjournal.co.uk/fp/education/schools/3542988/mobile-libraries-scrapped-in-favour-of-home- deliveries/ 47	 Warwickshire County Council (2023). Warwickshire Libraries unveils service’s first electric-powered vehicle at celebration event for library volunteers. From: https://www.warwickshire.gov.uk/news/article/4794/ warwickshire-libraries-unveils-service-s-first-electric-powered-vehicle-at-celebration-event-for-library- volunteers <!-- PAGE: 33 --> A new small electric van was recently procured in East Dunbartonshire48 with a grant from the Scottish Government Public Library Covid Relief Fund, to help reconnect libraries with their communities. The new library van is specifically for children and family engagement. The Wee Green Library takes books to primary schools and community groups, and also transports materials for craft workshops and classes. Outside of these activities it supports the local libraries, for example, moving books between branches to fulfil customer requests.
+43  Cheshire West and Chester (2023) Library service introduces new electric mobile library. From: <https://www>. cheshirewestandchester.gov.uk/news/library-service-introduces-new-electric-mobile-library 44  Warwickshire County Council (2023) New timetables coming soon to Warwickshire’s mobile libraries. From <https://www.warwickshire.gov.uk/news/article/4571/new-timetables-coming-soon-to-warwickshire-s-> mobile-libraries 45  Sustainable Bus (2018) Electric buses, including costs on climate and health, are cheaper than diesel. From: <https://www.sustainable-bus.com/news/taking-into-account-external-costs-health-and-climate-electric-> buses-already-offer-a-lower-tco-than-diesel/ 46  Proctor, D. (2021) Mobile libraries scrapped in favour of home deliveries. Press & Journal. From: <https://www>. pressandjournal.co.uk/fp/education/schools/3542988/mobile-libraries-scrapped-in-favour-of-home- deliveries/ 47  Warwickshire County Council (2023). Warwickshire Libraries unveils service’s first electric-powered vehicle at celebration event for library volunteers. From: <https://www.warwickshire.gov.uk/news/article/4794/> warwickshire-libraries-unveils-service-s-first-electric-powered-vehicle-at-celebration-event-for-library- volunteers <!-- PAGE: 33 --> A new small electric van was recently procured in East Dunbartonshire48 with a grant from the Scottish Government Public Library Covid Relief Fund, to help reconnect libraries with their communities. The new library van is specifically for children and family engagement. The Wee Green Library takes books to primary schools and community groups, and also transports materials for craft workshops and classes. Outside of these activities it supports the local libraries, for example, moving books between branches to fulfil customer requests.
 
 Instead of a traditional small delivery van, Portsmouth51 library service has invested in two electric ‘tuk-tuks’ (automated rickshaws) more commonly seen across Asia. The three wheel vehicle is small and well suited to busy urban streets. Whilst no on-board access is available, it does allow users to browse the collection which is stored along the outsides of the vehicle, under shutters, and chat to other users. Whilst probably not suitable for routes with extensive mileage and rigorous conditions, such as those in more exposed weather conditions, it could be an interesting option for some authorities.
 
@@ -806,7 +801,7 @@ Although the main reasons for switching to smaller electric delivery vehicles ma
 
 Image:  X/Twitter screenshot of Portsmouth’s new electric tuk-tuk mobile library
 
-48	 East Dunbartonshire Council (2023) Green machine is a novel way to spread the word about libraries. From: https://www.eastdunbarton.gov.uk/news/green-machine-novel-way-spread-word-about-libraries 49	 Cyngor Gwynedd (2021) Review of the mobile library service. From https://democracy.gwynedd.llyw.cymru/ documents/s29882/Review%20of%20the%20Mobile%20Libraries%20Service.pdf 50	 CILIPS (2021) #CILIPSGoGreen x Orkney Library & Archive. From: https://www.cilips.org.uk/cilipsgogreen-x- orkney-library/ 51	 Portsmouth City Council (2024) Library tuk-tuk ready to deliver books. From: https://www.portsmouth.gov. uk/2024/01/17/library-tuk-tuk-ready-to-deliver-books/ <!-- PAGE: 34 --> ### 5.3.2 Low carbon and net zero targets
+48  East Dunbartonshire Council (2023) Green machine is a novel way to spread the word about libraries. From: <https://www.eastdunbarton.gov.uk/news/green-machine-novel-way-spread-word-about-libraries> 49  Cyngor Gwynedd (2021) Review of the mobile library service. From <https://democracy.gwynedd.llyw.cymru/> documents/s29882/Review%20of%20the%20Mobile%20Libraries%20Service.pdf 50  CILIPS (2021) #CILIPSGoGreen x Orkney Library & Archive. From: <https://www.cilips.org.uk/cilipsgogreen-x-> orkney-library/ 51  Portsmouth City Council (2024) Library tuk-tuk ready to deliver books. From: <https://www.portsmouth.gov>. uk/2024/01/17/library-tuk-tuk-ready-to-deliver-books/ <!-- PAGE: 34 --> ### 5.3.2 Low carbon and net zero targets
 
 ### 5.4 Summary of vehicle provision
 
@@ -824,7 +819,7 @@ Mobile library services have health, social, cultural, and learning impacts, and
 
 Whilst the Scottish Government has a commitment to decarbonise the public sector car fleet by 202554, it would be beneficial if funding could be allocated to update and decarbonise the mobile library fleet as well.
 
-52	 Neat Vehicles (n.d.) Essex County Council Mobile Library Vehicles. From https://www.neatvehicles.com/our- products/essex-county-council-mobile-library-vehicles/ 53	 Iveco (2021) Kent County Council takes delivery of five new IVECO Daily 7.2 tonne mobile libraries to modernise its fleet. From: https://www.iveco.com/uk/press-room/release/Pages/Kent-County-Council-takes-delivery-of- five-new-IVECO-Daily-7-2-tonne-mobile-libraries-to-modernise-its-fleet.aspx 54	 Scottish Government (2021) Climate Change: Leadership in the public sector. From: https://www.gov.scot/ policies/climate-change/decarbonisation-in-the-public-sector/ <!-- PAGE: 35 -->
+52  Neat Vehicles (n.d.) Essex County Council Mobile Library Vehicles. From <https://www.neatvehicles.com/our-> products/essex-county-council-mobile-library-vehicles/ 53  Iveco (2021) Kent County Council takes delivery of five new IVECO Daily 7.2 tonne mobile libraries to modernise its fleet. From: <https://www.iveco.com/uk/press-room/release/Pages/Kent-County-Council-takes-delivery-of-> five-new-IVECO-Daily-7-2-tonne-mobile-libraries-to-modernise-its-fleet.aspx 54  Scottish Government (2021) Climate Change: Leadership in the public sector. From: <https://www.gov.scot/> policies/climate-change/decarbonisation-in-the-public-sector/ <!-- PAGE: 35 -->
 
 ![Mobile library visiting remote community](assets/figure-p35.jpg)
  Costs of mobile library provision <!-- PAGE: 36 --> 6  Costs of mobile library provision
@@ -843,12 +838,11 @@ In additional there may be other costs and logistics the library service has to 
 
 Survey evidence indicates that lack of funding is one of the main reasons why mobile library services cease. With most councils facing significant budget deficits many are unable to afford either new vehicles or ongoing running costs.
 
-55	 Brown, G. (2018) New Angus mobile libraries lined up at cost of £270,000. The Courier. From https://www. thecourier.co.uk/fp/news/angus-mearns/639833/new-angus-mobile-libraries-lined-up-at-cost-of-270000/ 56	 OnFife (2021) Welcome aboard Fife’s new mobile libraries. From: https://www.onfife.com/2021/12/08/welcome- aboard-fifes-new-mobile-libraries/ 57	 Marjoribanks, K. (2019) Van-tastic mobile libraries hit roads: Ageing vehicles replaced, Stirling Observer (Scotland), 7 Jun, p. 5, (online NewsBank).
+55  Brown, G. (2018) New Angus mobile libraries lined up at cost of £270,000. The Courier. From <https://www>. thecourier.co.uk/fp/news/angus-mearns/639833/new-angus-mobile-libraries-lined-up-at-cost-of-270000/ 56  OnFife (2021) Welcome aboard Fife’s new mobile libraries. From: <https://www.onfife.com/2021/12/08/welcome-> aboard-fifes-new-mobile-libraries/ 57  Marjoribanks, K. (2019) Van-tastic mobile libraries hit roads: Ageing vehicles replaced, Stirling Observer (Scotland), 7 Jun, p. 5, (online NewsBank).
 
 <!-- PAGE: 37 -->
 
 ![Mobile library vehicle maintenance and charging](assets/figure-p37.jpg)
-
 
 Unfortunately for Scottish public library services, “Covid-19 has impacted on capital projects and volatility in capital funding allocations could affect councils’ recovery and investment plans”.58 In addition, public library services have seen a 29 per cent reduction in spend 2010/11 to 2020/21, yet the same period saw a 42 per cent growth in visit numbers (physical and virtual visits).59
 
@@ -864,7 +858,7 @@ One service noted that they hope to utilise the local authority’s Place Based 
 
 This funding situation is not restricted to councils in Scotland. Powys County Council in Wales recently reviewed its mobile library service and noted that it cost £90,000+ to provide each year, but changing it into a volunteer home delivery service could bring the annual costs down to £10,000 per year.61
 
-58	 Accounts Commission (2022) Local government in Scotland Overview 2022. From https://www.audit-scotland. gov.uk/publications/local-government-in-scotland-overview-2022 59	 Accounts Commission (2022) Local government in Scotland Overview 2022. From https://www.audit-scotland. gov.uk/publications/local-government-in-scotland-overview-2022 60	 Accounts Commission (2022) Local government in Scotland Overview 2022. From https://www.audit-scotland. gov.uk/publications/local-government-in-scotland-overview-2022 61	 Cyngor Sir Powys County Council (2021) Transformation of mobile library service into an outreach and housebound model. From: https://powys.moderngov.co.uk/documents/s66432/Mobile%20library%20 transformation%20paper%20FINAL.pdf 62	 Strachan, G. (2019) New mobile libraries ready to serve rural Angus communities, Dundee Courier, 24 June, p. 9, (online NewsBank). 63	 Our Place (n.d.) Place Based Investment & Infrastructure. From: https://www.ourplace.scot/about-place/ themes/place-based-investment/place-based-investment-infrastructure <!-- PAGE: 38 --> Outwith Scotland, Libraries Unlimited, which is an external body delivering library services in Devon, crowdfunded to raise £13,500 to refurbish a secondhand mobile library which the council bought for £15,000.64 However, just three years later Devon County Council made UK news headlines when it proposed to remove all four mobile libraries. Despite public support from a number of celebrities and petitions, the council voted to end the mobile library service in 2023. Members of the public urged the council to look at alternatives such as sponsorship, but the response was not favourable:
+58  Accounts Commission (2022) Local government in Scotland Overview 2022. From <https://www.audit-scotland>. gov.uk/publications/local-government-in-scotland-overview-2022 59  Accounts Commission (2022) Local government in Scotland Overview 2022. From <https://www.audit-scotland>. gov.uk/publications/local-government-in-scotland-overview-2022 60  Accounts Commission (2022) Local government in Scotland Overview 2022. From <https://www.audit-scotland>. gov.uk/publications/local-government-in-scotland-overview-2022 61  Cyngor Sir Powys County Council (2021) Transformation of mobile library service into an outreach and housebound model. From: <https://powys.moderngov.co.uk/documents/s66432/Mobile%20library%20> transformation%20paper%20FINAL.pdf 62  Strachan, G. (2019) New mobile libraries ready to serve rural Angus communities, Dundee Courier, 24 June, p. 9, (online NewsBank). 63  Our Place (n.d.) Place Based Investment & Infrastructure. From: <https://www.ourplace.scot/about-place/> themes/place-based-investment/place-based-investment-infrastructure <!-- PAGE: 38 --> Outwith Scotland, Libraries Unlimited, which is an external body delivering library services in Devon, crowdfunded to raise £13,500 to refurbish a secondhand mobile library which the council bought for £15,000.64 However, just three years later Devon County Council made UK news headlines when it proposed to remove all four mobile libraries. Despite public support from a number of celebrities and petitions, the council voted to end the mobile library service in 2023. Members of the public urged the council to look at alternatives such as sponsorship, but the response was not favourable:
 
 ### 6.1.1 Is leasing a viable option?
 
@@ -882,7 +876,7 @@ With many Scottish councils facing financial difficulty, replacing or even maint
 
 The Isle of Man also recently lost funding for its mobile library service. This is now delivered by a charity with one vehicle visiting rural communities across the island. The charity also operates a home delivery service from a smaller van.66
 
-64	 Libraries Unlimited (2022) New mobile library connects rural communities in the South Hams and West Devon. From: https://www.librariesunlimited.org.uk/news/new-mobile-library-connects-rural-communities-in-the- south-hams-and-west-devon/ 65	 Mid Devon Advertiser (2023) Devon County Council’s new drive to create bespoke community libraries. From: https://www.middevonadvertiser.co.uk/news/devon-county-councils-new-drive-to-create-bespoke- community-libraries-649437 66	 Family Library (n.d.) Mobile Service. From: https://www.familylibrary.im/mobile 67	 Mid Devon Advertiser (2023) Devon County Council’s new drive to create bespoke community libraries. From: https://www.middevonadvertiser.co.uk/news/devon-county-councils-new-drive-to-create-bespoke- community-libraries-649437 68	 Transport Engineer (2022) On a charge – the economics of electric buses. From: https://www.transportengineer. org.uk/transport-engineer-features/on-a-charge-the-economics-of-electric-buses/246924/ <!-- PAGE: 39 -->
+64  Libraries Unlimited (2022) New mobile library connects rural communities in the South Hams and West Devon. From: <https://www.librariesunlimited.org.uk/news/new-mobile-library-connects-rural-communities-in-the-> south-hams-and-west-devon/ 65  Mid Devon Advertiser (2023) Devon County Council’s new drive to create bespoke community libraries. From: <https://www.middevonadvertiser.co.uk/news/devon-county-councils-new-drive-to-create-bespoke-> community-libraries-649437 66  Family Library (n.d.) Mobile Service. From: <https://www.familylibrary.im/mobile> 67  Mid Devon Advertiser (2023) Devon County Council’s new drive to create bespoke community libraries. From: <https://www.middevonadvertiser.co.uk/news/devon-county-councils-new-drive-to-create-bespoke-> community-libraries-649437 68  Transport Engineer (2022) On a charge – the economics of electric buses. From: <https://www.transportengineer>. org.uk/transport-engineer-features/on-a-charge-the-economics-of-electric-buses/246924/ <!-- PAGE: 39 -->
 
 ![Mobile library books and resources](assets/figure-p39.jpg)
  Benefits and strategic fit of mobile libraries <!-- PAGE: 40 --> 7  Benefits and strategic fit of mobile libraries
@@ -899,7 +893,7 @@ This has not changed in the last five years, and in fact, with more people feeli
 
 Follow up interviews for this report found that anecdotal evidence from mobile library staff suggests that many people missed the mobile library service during the pandemic, particularly from a social aspect. One interviewee said that the social side of using the mobile library had become more important and meaningful since the pandemic and lockdowns.
 
-69	 Scottish Government (2023) Recovering our Connections 2023-2026. From: https://www.gov.scot/publications/ recovering-connections-2023-2026/ 70	 Lo, P. & Stark, A. (2020) Examining the relationship between social inclusion and mobile libraries in the age of Internet connectivity: A qualitative study of mobile librarians around the globe. Journal of Librarianship and Information Science, 53 (2), pp 245-270. From: https://journals.sagepub.com/doi/10.1177/0961000620935476 71	 Scottish Government (2020) Scotland’s Wellbeing: The Impact of COVID-19. From https://nationalperformance. gov.scot/scotlands-wellbeing-impact-covid-19; Scottish Government (2023) Recovering our Connections 2023- 2026: A Plan to take forward the delivery of A Connected Scotland. From https://www.gov.scot/publications/ recovering-connections-2023-2026/ <!-- PAGE: 41 --> Another service commented:
+69  Scottish Government (2023) Recovering our Connections 2023-2026. From: <https://www.gov.scot/publications/> recovering-connections-2023-2026/ 70  Lo, P. & Stark, A. (2020) Examining the relationship between social inclusion and mobile libraries in the age of Internet connectivity: A qualitative study of mobile librarians around the globe. Journal of Librarianship and Information Science, 53 (2), pp 245-270. From: <https://journals.sagepub.com/doi/10.1177/0961000620935476> 71  Scottish Government (2020) Scotland’s Wellbeing: The Impact of COVID-19. From <https://nationalperformance>. gov.scot/scotlands-wellbeing-impact-covid-19; Scottish Government (2023) Recovering our Connections 2023- 2026: A Plan to take forward the delivery of A Connected Scotland. From <https://www.gov.scot/publications/> recovering-connections-2023-2026/ <!-- PAGE: 41 --> Another service commented:
 
 The SHS also found that 17% of respondents had attended a library in the previous 12 months; this was the 7th most popular cultural activity in list. This activity came with high satisfaction results: “In 2022, just under nine out of ten users were satisfied with local authority libraries (89%).”
 
@@ -933,7 +927,7 @@ The mobile library is a very visible and much appreciated service in rural commu
 
 As noted in the above quote, alongside the social, health and wellbeing benefits of mobile libraries, the books are loved by many. Reading for pleasure is the main cultural activity for people in Scotland, according to the latest Scottish Household Survey (SHS). When asked about participation in cultural events in the previous 12 months, 64% of respondents said they had read for pleasure. The next highest activity was viewing performances online at 20%.72
 
-72	 Scottish Government (2023) Scottish Household Survey 2022: Key Findings (2023). From: https://www.gov.scot/ publications/scottish-household-survey-2022-key-findings/ <!-- PAGE: 42 --> Services emphasised the inclusive nature of the mobile library in many spheres including rurality, digital engagement, and learning. One service noted that they ensure their mobile serves areas of high multiple deprivations. Another said “equality is the key behind the mobile, to increase accessibility”.
+72  Scottish Government (2023) Scottish Household Survey 2022: Key Findings (2023). From: <https://www.gov.scot/> publications/scottish-household-survey-2022-key-findings/ <!-- PAGE: 42 --> Services emphasised the inclusive nature of the mobile library in many spheres including rurality, digital engagement, and learning. One service noted that they ensure their mobile serves areas of high multiple deprivations. Another said “equality is the key behind the mobile, to increase accessibility”.
 
 7.3 Putting a price on the value of mobile libraries
 
@@ -967,12 +961,11 @@ The Mobile Libraries Day is part of strategic aim 2.2 (community delivery) and i
 
 They are therefore a key element for many library services in contributing towards the successful delivery of Forward.
 
-73	 SLIC (2021) Forward: Scotland’s Public Library Strategy 2021-2025. From: https://scottishlibraries.org/advice- guidance/national-strategies/forward-scotlands-public-library-strategy/ 74	 Gordon, J. et al (2023) Libraries for living, and for living better: The value and impact of public libraries in the East of England. UEA Publishing Project. From: https://www.ueapublishingproject.com/ A report for Libraries Connected East, see p.18 and p.71.
+73  SLIC (2021) Forward: Scotland’s Public Library Strategy 2021-2025. From: <https://scottishlibraries.org/advice-> guidance/national-strategies/forward-scotlands-public-library-strategy/ 74  Gordon, J. et al (2023) Libraries for living, and for living better: The value and impact of public libraries in the East of England. UEA Publishing Project. From: <https://www.ueapublishingproject.com/> A report for Libraries Connected East, see p.18 and p.71.
 
 <!-- PAGE: 43 -->
 
 ![Mobile library route and community stop](assets/figure-p43.jpg)
-
 
 Rural and island communities <!-- PAGE: 44 --> 8  Rural and island communities
 
@@ -992,7 +985,7 @@ The government’s system distinguishes between rural and urban areas, as well a
 
 People living on islands or in rural areas are likely to be some distance away from their nearest static library branch. Even if there is a library 10 miles away, a number of factors may prevent them from using it, such as no private transport vehicle available, cost of fuel and cost of public transport (both higher in rural and island areas78), little or no public transport, inconvenient opening hours, or opening hours which don’t align with transport availability, and personal factors such as inability to use public transport. For these reasons, access to a mobile library service (or a home delivery service) is essential.
 
-75	 Scottish Government (2021) Rural Scotland Key Facts 2021. From: https://www.gov.scot/publications/rural- scotland-key-facts-2021/documents/ 76	 Scottish Government (2021) Poverty in rural Scotland: evidence review. From: https://www.gov.scot/ publications/poverty-rural-scotland-review-evidence/ 77	 Scottish Government (2021) Rural Scotland Key Facts 2021. From: https://www.gov.scot/publications/rural- scotland-key-facts-2021/documents/ 78	 UK Parliament (2023) Scottish Affairs Committee: Inquiry Cost of living: impact on rural communities in Scotland. Oral evidence, 3 July 2023. From: https://committees.parliament.uk/event/18562/formal-meeting-oral- evidence-session/ 79	 Scottish Government (2022) Scottish Government Urban Rural Classification 2020. From:  https://www.gov.scot/ publications/scottish-government-urban-rural-classification-2020/ <!-- PAGE: 45 --> The table below shows in bold the council areas which have accessible rural or remote rural populations above the Scottish average, and if the combined rural population is above the Scottish average of 17.1%.
+75  Scottish Government (2021) Rural Scotland Key Facts 2021. From: <https://www.gov.scot/publications/rural-> scotland-key-facts-2021/documents/ 76  Scottish Government (2021) Poverty in rural Scotland: evidence review. From: <https://www.gov.scot/> publications/poverty-rural-scotland-review-evidence/ 77  Scottish Government (2021) Rural Scotland Key Facts 2021. From: <https://www.gov.scot/publications/rural-> scotland-key-facts-2021/documents/ 78  UK Parliament (2023) Scottish Affairs Committee: Inquiry Cost of living: impact on rural communities in Scotland. Oral evidence, 3 July 2023. From: <https://committees.parliament.uk/event/18562/formal-meeting-oral-> evidence-session/ 79  Scottish Government (2022) Scottish Government Urban Rural Classification 2020. From:  <https://www.gov.scot/> publications/scottish-government-urban-rural-classification-2020/ <!-- PAGE: 45 --> The table below shows in bold the council areas which have accessible rural or remote rural populations above the Scottish average, and if the combined rural population is above the Scottish average of 17.1%.
 
 Table 7: Percentage of population in rural classifications, and number of mobiles, presented alphabetically by council area
 
@@ -1054,7 +1047,7 @@ The table highlights Aberdeenshire and Dumfries and Galloway as having a high ru
 
 Communities in rural and island areas of Scotland are ageing at a faster rate than those in cities.81 Across Scotland in general, the older population is increasing faster than in other parts of the UK, with an 85% increase in those aged 75+ in Scotland.82 There is a higher proportion of older people in rural Scotland, particularly in areas categorised as ‘remote rural’.83
 
-80	 Scottish Government (2021) Rural Scotland Key Facts 2021. From: https://www.gov.scot/publications/rural- scotland-key-facts-2021/documents/ 81	 National Records of Scotland (2020) Population ageing in rural communities. From https://www.nrscotland.gov. uk/news/2020/population-ageing-in-rural-communities 82	 University of Stirling (n.d.) Healthy Ageing in Scotland. From: https://www.stir.ac.uk/research/research- spotlights/healthy-ageing-in-scotland/ 83	 Scottish Government (2021) Rural Scotland Key Facts 2021. From: https://www.gov.scot/publications/rural- scotland-key-facts-2021/documents/ <!-- PAGE: 47 --> This has implications for rural councils as a large proportion of mobile library users are elderly. Library services may need to increase their mobile library and home delivery/ housebound services in order to meet any increase in demand from a growing ageing population.
+80  Scottish Government (2021) Rural Scotland Key Facts 2021. From: <https://www.gov.scot/publications/rural-> scotland-key-facts-2021/documents/ 81  National Records of Scotland (2020) Population ageing in rural communities. From <https://www.nrscotland.gov>. uk/news/2020/population-ageing-in-rural-communities 82  University of Stirling (n.d.) Healthy Ageing in Scotland. From: <https://www.stir.ac.uk/research/research-> spotlights/healthy-ageing-in-scotland/ 83  Scottish Government (2021) Rural Scotland Key Facts 2021. From: <https://www.gov.scot/publications/rural-> scotland-key-facts-2021/documents/ <!-- PAGE: 47 --> This has implications for rural councils as a large proportion of mobile library users are elderly. Library services may need to increase their mobile library and home delivery/ housebound services in order to meet any increase in demand from a growing ageing population.
 
 8.4 Summary of rural and island aspects
 
@@ -1063,7 +1056,6 @@ Most of the Scottish mobile libraries operate in accessible rural and remote rur
 <!-- PAGE: 48 -->
 
 ![Mobile library staff and customer interactions](assets/figure-p48.jpg)
-
 
 Alternatives to mobile libraries <!-- PAGE: 49 --> 9  Alternatives to mobile libraries
 
@@ -1083,7 +1075,7 @@ The library service has been working with some of the community response teams a
 
 Devon County Council announced a £25,000 “transition fund to help vulnerable mobile library users, and an additional £15,000 for community groups and parish councils to apply for small grants to facilitate local community library development”.84
 
-84	 Dawlish Gazette (2023) Mobile libraries axed by cash-strapped DCC. From: https://www.dawlish-today.co.uk/ news/mobile-libraries-axed-by-cash-strapped-dcc-650970 85	 Mid Devon Advertiser (2023) Devon County Council’s new drive to create bespoke community libraries. From: https://www.middevonadvertiser.co.uk/news/devon-county-councils-new-drive-to-create-bespoke- community-libraries-649437 86	 Gov.uk (2017) Research and analysis to explore the service effectiveness and sustainability of community managed libraries in England. From: https://www.gov.uk/government/publications/research-and-analysis-to-explore- the-service-effectiveness-and-sustainability-of-community-managed-libraries-in-england 87	 Public Library News (n.d.) Cons: reasons against volunteer “community libraries”. From:   https://www. publiclibrariesnews.com/campaigning/volunteer-run-libraries/cons 88	 Powys County Council (2021) Transformation of mobile library service into an outreach and housebound model. From: https://powys.moderngov.co.uk/documents/s66432/Mobile%20library%20transformation%20paper%20 FINAL.pdf <!-- PAGE: 50 --> This can include reading packs prepared by staff members or requests for particular books”.89
+84  Dawlish Gazette (2023) Mobile libraries axed by cash-strapped DCC. From: <https://www.dawlish-today.co.uk/> news/mobile-libraries-axed-by-cash-strapped-dcc-650970 85  Mid Devon Advertiser (2023) Devon County Council’s new drive to create bespoke community libraries. From: <https://www.middevonadvertiser.co.uk/news/devon-county-councils-new-drive-to-create-bespoke-> community-libraries-649437 86  Gov.uk (2017) Research and analysis to explore the service effectiveness and sustainability of community managed libraries in England. From: <https://www.gov.uk/government/publications/research-and-analysis-to-explore-> the-service-effectiveness-and-sustainability-of-community-managed-libraries-in-england 87  Public Library News (n.d.) Cons: reasons against volunteer “community libraries”. From:   <https://www>. publiclibrariesnews.com/campaigning/volunteer-run-libraries/cons 88  Powys County Council (2021) Transformation of mobile library service into an outreach and housebound model. From: <https://powys.moderngov.co.uk/documents/s66432/Mobile%20library%20transformation%20paper%20> FINAL.pdf <!-- PAGE: 50 --> This can include reading packs prepared by staff members or requests for particular books”.89
 
 ### 9.1 Home delivery
 
@@ -1111,7 +1103,7 @@ And if the home delivery isn’t expanded beyond the traditional ‘housebound�
 
 From a service wide perspective, home delivery may be more economical, and easier driving conditions for staff. However, there is also a potential negative impact on staff, as noted by one interviewee who said that some drivers may be less keen on carrying crates of
 
-89	 Cyngor Gwynedd (2021) Review of the mobile library service. From https://democracy.gwynedd.llyw.cymru/ documents/s29882/Review%20of%20the%20Mobile%20Libraries%20Service.pdf <!-- PAGE: 51 --> books in and out of the vehicle for school visits. There is also less public socialising, and there may be less staff/public engagement with a home delivery service, and we know from user evidence that this is a key part of the mobile library service.
+89  Cyngor Gwynedd (2021) Review of the mobile library service. From <https://democracy.gwynedd.llyw.cymru/> documents/s29882/Review%20of%20the%20Mobile%20Libraries%20Service.pdf <!-- PAGE: 51 --> books in and out of the vehicle for school visits. There is also less public socialising, and there may be less staff/public engagement with a home delivery service, and we know from user evidence that this is a key part of the mobile library service.
 
 The Carnegie UK report also recognised that whilst beneficial, digital services are not equivalent to, or replacement for, usual contact with the library service:
 
@@ -1131,7 +1123,7 @@ The Carnegie UK Trust report on libraries during lockdown found that there are b
 
 The YouGov survey found 32% of people surveyed used library e-resources during lockdown.91 However, it also found that 57% of people surveyed tended to disagree or strongly disagreed that “digital services are an adequate replacement for traditional library services.”92
 
-90	 McMenemy, D. et al (2023) The Impact of COVID-19 Lockdowns on Public Libraries in the UK: Findings from a National Study, Public Library Quarterly, 42:1, pp 92-110, DOI: 10.1080/01616846.2022.2058860. From https:// www.tandfonline.com/doi/full/10.1080/01616846.2022.2058860 91	 Carnegie UK Trust (2020) Making a Difference: Libraries, lockdown and looking ahead. From: https:// carnegieuktrust.org.uk/publications/making-a-difference-libraries-lockdown-and-looking-ahead/ 92	 University of Strathclyde Glasgow (2022) Digital services “are no substitute” for traditional libraries. From: https:// www.strath.ac.uk/whystrathclyde/news/2022/digitalservicesarenosubstitutefortraditionallibraries/ 93	 Carnegie UK Trust (2020) Making a Difference: Libraries, lockdown and looking ahead. From: https:// carnegieuktrust.org.uk/publications/making-a-difference-libraries-lockdown-and-looking-ahead/ 94	 University of Strathclyde Glasgow (2022) Digital services “are no substitute” for traditional libraries. From: https:// www.strath.ac.uk/whystrathclyde/news/2022/digitalservicesarenosubstitutefortraditionallibraries/ <!-- PAGE: 52 --> Whilst the quality of library services inevitably varies by council, this became more apparent during lockdown when some services could offer extensive digital collections of e-books, e-audio books, e-magazines, digital newspapers etc, and others had a much smaller collection and long waiting lists. This was noted in the Carnegie UK Trust report. That report also noted that England, Wales and Northern Ireland governmental bodies provided additional money for public library e-books and digital stock at the beginning of the pandemic.95 (The Scottish Government provided financial support for libraries to reconnect with their communities via grant funding administered by SLIC, in November 2021.96)
+90  McMenemy, D. et al (2023) The Impact of COVID-19 Lockdowns on Public Libraries in the UK: Findings from a National Study, Public Library Quarterly, 42:1, pp 92-110, DOI: 10.1080/01616846.2022.2058860. From https:// www.tandfonline.com/doi/full/10.1080/01616846.2022.2058860 91  Carnegie UK Trust (2020) Making a Difference: Libraries, lockdown and looking ahead. From: https:// carnegieuktrust.org.uk/publications/making-a-difference-libraries-lockdown-and-looking-ahead/ 92  University of Strathclyde Glasgow (2022) Digital services “are no substitute” for traditional libraries. From: https:// www.strath.ac.uk/whystrathclyde/news/2022/digitalservicesarenosubstitutefortraditionallibraries/ 93  Carnegie UK Trust (2020) Making a Difference: Libraries, lockdown and looking ahead. From: https:// carnegieuktrust.org.uk/publications/making-a-difference-libraries-lockdown-and-looking-ahead/ 94  University of Strathclyde Glasgow (2022) Digital services “are no substitute” for traditional libraries. From: https:// www.strath.ac.uk/whystrathclyde/news/2022/digitalservicesarenosubstitutefortraditionallibraries/ <!-- PAGE: 52 --> Whilst the quality of library services inevitably varies by council, this became more apparent during lockdown when some services could offer extensive digital collections of e-books, e-audio books, e-magazines, digital newspapers etc, and others had a much smaller collection and long waiting lists. This was noted in the Carnegie UK Trust report. That report also noted that England, Wales and Northern Ireland governmental bodies provided additional money for public library e-books and digital stock at the beginning of the pandemic.95 (The Scottish Government provided financial support for libraries to reconnect with their communities via grant funding administered by SLIC, in November 2021.96)
 
 9.3 What else can you do with a mobile library?
 
@@ -1145,7 +1137,7 @@ Two services in Scotland have received Scottish Government Public Libraries Impr
 
 However, as noted in the first mobile library report, a digital service does not replace the human connection and wider benefits of a mobile library service.
 
-95	 Carnegie UK Trust (2020) Making a Difference: Libraries, lockdown and looking ahead. From: https:// carnegieuktrust.org.uk/publications/making-a-difference-libraries-lockdown-and-looking-ahead/ 96	 Scottish Government (2021) Lifeline for libraries. From: https://www.gov.scot/news/lifeline-for-libraries/ 97	 Cheshire West and Chester (2023) Mobile Library Service consultation. From: https://www. cheshirewestandchester.gov.uk/your-council/consultations-and-petitions/consultations/closed-council- consultations/mobile-library-service-consultation <!-- PAGE: 53 --> A more unusual use for a mobile library vehicle can be seen in Essex. There, a new mobile vehicle provides the library service by day, but a youth space by night. After the library route has finished for the day, the vehicle goes back to base and has its books and shelves removed, and fold down desks and folding chairs are deployed to transform it into a youth vehicle with desks, laptops, screen, internet and Wi-Fi. The vehicle is energy efficient and also self sufficient and has solar panels on the roof. On board is a toilet, a kitchen area with hot and cold running water and a fridge and microwave, a laptop cupboard with charging station, literature holders, pinboard display panels, child-safe barriers, diesel fired heater systems and blowers which run from the batteries, a lift, double air-powered doors, third passenger seat which slots into rails on the floor, and a wind-out awning for outdoor exhibitions.98
+95  Carnegie UK Trust (2020) Making a Difference: Libraries, lockdown and looking ahead. From: https:// carnegieuktrust.org.uk/publications/making-a-difference-libraries-lockdown-and-looking-ahead/ 96  Scottish Government (2021) Lifeline for libraries. From: <https://www.gov.scot/news/lifeline-for-libraries/> 97  Cheshire West and Chester (2023) Mobile Library Service consultation. From: <https://www>. cheshirewestandchester.gov.uk/your-council/consultations-and-petitions/consultations/closed-council- consultations/mobile-library-service-consultation <!-- PAGE: 53 --> A more unusual use for a mobile library vehicle can be seen in Essex. There, a new mobile vehicle provides the library service by day, but a youth space by night. After the library route has finished for the day, the vehicle goes back to base and has its books and shelves removed, and fold down desks and folding chairs are deployed to transform it into a youth vehicle with desks, laptops, screen, internet and Wi-Fi. The vehicle is energy efficient and also self sufficient and has solar panels on the roof. On board is a toilet, a kitchen area with hot and cold running water and a fridge and microwave, a laptop cupboard with charging station, literature holders, pinboard display panels, child-safe barriers, diesel fired heater systems and blowers which run from the batteries, a lift, double air-powered doors, third passenger seat which slots into rails on the floor, and a wind-out awning for outdoor exhibitions.98
 
 9.4 Summary of alternatives to mobiles
 
@@ -1159,7 +1151,7 @@ Although third party private services, or additional council services, could wor
 
 With many rural areas losing banking and post office services, is there scope to have a combined public service with a private company? A funding agreement could be established whereby the bank or post office could pay for being able to conduct business on the mobiles, accessing customers in areas where there may be little or no banking or post office provision. Although this could make mobile libraries more financially viable, it again depends on enough space and internet connectivity for the services to operate, and so would be currently impossible for most of the mobiles to offer.
 
-98	 Neat Vehicles (n.d.) Essex County Council Mobile Library Vehicles. From https://www.neatvehicles.com/our- products/essex-county-council-mobile-library-vehicles/ <!-- PAGE: 54 -->
+98  Neat Vehicles (n.d.) Essex County Council Mobile Library Vehicles. From <https://www.neatvehicles.com/our-> products/essex-county-council-mobile-library-vehicles/ <!-- PAGE: 54 -->
 
 ![Mobile library stopping in rural area](assets/figure-p54.jpg)
  Impacts of changes to provision <!-- PAGE: 55 --> 10  Impacts of changes to provision
@@ -1182,13 +1174,13 @@ This is because of the wide benefits a mobile library service brings.
 
 Moray’s recent review of a number of services including the mobile library noted that a “reduction in social connection and increased travel” were cited as the most common impacts if the mobile library service was removed.99 This ties in with the social value of the mobile library service.
 
-99	 Moray Council (2023) Moray Council publishes summary of latest budget consultation feedback. From: https:// newsroom.moray.gov.uk/news/moray-council-publishes-summary-of-latest-budget-consultation-feedback <!-- PAGE: 56 --> A consultation in Powys, rural mid Wales, found what people valued about the mobile library when asking about proposed changes to the services. Some people said they wouldn’t use alternatives, and that the “mobile library is one of very few services received by taxpayers in rural areas, highly valued for the knowledgeable friendly staff, opportunities to browse books, meet with neighbours, and obtain information. … Others value their independence highly, and do not want others to bring books for them. The impact on playgroups and children who use the mobile library was also highlighted.”100
+99  Moray Council (2023) Moray Council publishes summary of latest budget consultation feedback. From: https:// newsroom.moray.gov.uk/news/moray-council-publishes-summary-of-latest-budget-consultation-feedback <!-- PAGE: 56 --> A consultation in Powys, rural mid Wales, found what people valued about the mobile library when asking about proposed changes to the services. Some people said they wouldn’t use alternatives, and that the “mobile library is one of very few services received by taxpayers in rural areas, highly valued for the knowledgeable friendly staff, opportunities to browse books, meet with neighbours, and obtain information. … Others value their independence highly, and do not want others to bring books for them. The impact on playgroups and children who use the mobile library was also highlighted.”100
 
 Another impact of the loss of a mobile vehicle noted by services includes increased wear and tear on any remaining vehicles which then have to cover a larger geographic area. This can also have a knock-on effect on staffing, particularly longer days for drivers.
 
 Given the number of mobile vehicles discontinued in the last five years it’s disappointing there is not much rigorous evidence of the potential and actual impact on people from the loss of the mobile service. This could be useful at a local level for planning alternative services, as well as helping inform national discussions and help other library services minimise any impact of loss of service.
 
-100	Powys County Council (2021) Transformation of mobile library service into an outreach and housebound model. From: https://powys.moderngov.co.uk/documents/s66432/Mobile%20library%20transformation%20paper%20FINAL.pdf <!-- PAGE: 57 -->
+100 Powys County Council (2021) Transformation of mobile library service into an outreach and housebound model. From: <https://powys.moderngov.co.uk/documents/s66432/Mobile%20library%20transformation%20paper%20FINAL.pdf> <!-- PAGE: 57 -->
 
 ![Mobile library community users](assets/figure-p57.jpg)
  Recommendations for the future <!-- PAGE: 58 --> 11  Recommendations for the future
@@ -1214,7 +1206,6 @@ The recommendations below fall into two broad categories: marketing and manageme
 
 ![Mobile library service overview](assets/figure-p59.jpg)
 
-
 Conclusion <!-- PAGE: 60 --> 12  Conclusion
 
 Public access mobile library vehicles help achieve local and national objectives including equality, opportunity and community – the key components of the current Programme for Government in Scotland.
@@ -1237,7 +1228,7 @@ But, despite all their strengths, mobile libraries are vulnerable to funding cut
 
 This report would not have been possible without the time and input from library services who responded to the survey, and the follow up interviews. I am very grateful for the staff time and effort taken to complete the survey. I’m also grateful to SLIC for provision of additional information.
 
-Dr Alyson Tyler, independent researcher, https://alysontyler-research.uk/
+Dr Alyson Tyler, independent researcher, <https://alysontyler-research.uk/>
 
 January 2024 <!-- PAGE: 62 --> Scottish Library and Information Council Turnberry House 175 West George Street Glasgow G2 2LB
 

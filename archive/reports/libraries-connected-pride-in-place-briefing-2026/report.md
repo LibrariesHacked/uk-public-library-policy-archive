@@ -27,9 +27,9 @@ review_level: "converted"
 
 ![Cover: Briefing: Pride in Place Strategy and Funding](assets/cover.jpg)
 
-**Libraries Connected**  
-Mailbox 1201, Maggie O'Neill Business and Training Centre, 433 Liverpool Road, Huyton, Liverpool L36 8HT  
-Company Registration Number: 07559747 | Registered Charity Number: 1176482  
+**Libraries Connected**
+Mailbox 1201, Maggie O'Neill Business and Training Centre, 433 Liverpool Road, Huyton, Liverpool L36 8HT
+Company Registration Number: 07559747 | Registered Charity Number: 1176482
 
 # Briefing: Pride in Place Strategy and Funding
 

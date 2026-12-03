@@ -17,7 +17,7 @@ review_level: converted
 
 # Libraries Connected Peer Mentoring Scheme 2025: Evaluation Report
 
-**By Kevin Bolton (Kazky)**  
+**By Kevin Bolton (Kazky)**
 **Libraries Connected**
 
 <!-- PAGE: 2 -->

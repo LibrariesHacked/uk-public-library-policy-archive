@@ -3,9 +3,7 @@ id: dcms-barnet-library-inquiry-decision-2019
 title: "Final decision letter on public library provision in Barnet"
 subtitle: "Letter from Minister for Arts, Heritage and Tourism stating the Secretary of State's decision not to hold a local inquiry into Barnet Council's library provision"
 creators:
-  - "![Michael Ellis MP Signature](assets/signature-michael-ellis.jpg)
-
-Michael Ellis MP"
+  - "Michael Ellis MP"
   - "Department for Digital, Culture, Media and Sport"
 publisher: "Department for Digital, Culture, Media and Sport"
 publication_date: "2019-04-10"
@@ -27,23 +25,23 @@ review_level: "reviewed"
 
 ![Michael Ellis MP Signature](assets/signature-michael-ellis.jpg)
 
-Michael Ellis MP  
-Minister for Arts, Heritage and Tourism  
-4th Floor  
-100 Parliament Street  
-London SW1A 2BQ  
-www.gov.uk/dcms  
-enquiries@culture.gov.uk  
+Michael Ellis MP
+Minister for Arts, Heritage and Tourism
+4th Floor
+100 Parliament Street
+London SW1A 2BQ
+www.gov.uk/dcms
+enquiries@culture.gov.uk
 
-Councillor Richard Cornelius  
-Leader of Barnet Council  
-The London Borough of Barnet  
-North London Business Park  
-Oakleigh Road South  
-London N11 1NP  
+Councillor Richard Cornelius
+Leader of Barnet Council
+The London Borough of Barnet
+North London Business Park
+Oakleigh Road South
+London N11 1NP
 
-TO2019/03450/DC  
-April 2019  
+TO2019/03450/DC
+April 2019
 
 # Local inquiry into library provision in Barnet
 
@@ -268,5 +266,5 @@ fiction e-books & e-audio books, online encyclopaedia, back issues of newspapers
 
 ![Michael Ellis MP Signature](assets/signature-michael-ellis.jpg)
 
-Michael Ellis MP  
-Minister for Arts, Heritage and Tourism  
+Michael Ellis MP
+Minister for Arts, Heritage and Tourism

@@ -1160,7 +1160,7 @@ We met people who were regular readers or occasional readers, but also those who
 
 ### What was the aim of this project?
 
-Making it REAL (Raising Early Achievement in Literacy) is a targeted project that was originally devised by Cathy Nutbrown and Peter Hannon from the University of Sheffield. More information about the aims of the project can be found here: http://www.real- online.group.shef.ac.uk/aboutreal-text.html In January 2016, Bolton Library & Museum Service were approached by Bolton Council’s Early years and Childcare Team, who coordinate Making it REAL in Bolton, to be involved with the project. The project involves early years practitioners visiting families at home, as well as holding events both within and outside their setting, to promote family literacy activities.
+Making it REAL (Raising Early Achievement in Literacy) is a targeted project that was originally devised by Cathy Nutbrown and Peter Hannon from the University of Sheffield. More information about the aims of the project can be found here: <http://www.real-> online.group.shef.ac.uk/aboutreal-text.html In January 2016, Bolton Library & Museum Service were approached by Bolton Council’s Early years and Childcare Team, who coordinate Making it REAL in Bolton, to be involved with the project. The project involves early years practitioners visiting families at home, as well as holding events both within and outside their setting, to promote family literacy activities.
 
 ### What did you do?
 
@@ -1305,7 +1305,7 @@ The aim of the Make Friends With a Book Project  is to reduce social isolation a
 - The project was trialled in libraries serving three diverse communities.  In each setting, groups were formed with existing and new customers who participated in a series of taster sessions which would allow them to try out different experiences and identify preferred programmes for later development.
 - Once individual groups had identified their primary areas of interest, related collections of non- fiction books were purchased and allocated to the relevant library.
 - The sessions were facilitated by Action Factory, a community arts organisation who mentored the groups and reported progress to a project management group, sharing ideas and good practise.
-- A virtual project was created, recording and collecting ‘living e-books’ covering diverse topics. Volunteers shared experiences, knowledge and memories, including a series of ‘How to’ demonstrations using a YouTube channel which was specially created for the purpose. https://www.youtube.com/channel/UCd3McVqILNdGedvj079Nwww
+- A virtual project was created, recording and collecting ‘living e-books’ covering diverse topics. Volunteers shared experiences, knowledge and memories, including a series of ‘How to’ demonstrations using a YouTube channel which was specially created for the purpose. <https://www.youtube.com/channel/UCd3McVqILNdGedvj079Nwww>
 
 ### What was the outcome?
 

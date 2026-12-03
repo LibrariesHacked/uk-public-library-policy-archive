@@ -225,7 +225,7 @@ The next stage of our development will be to ensure our staff and trustees repre
 
 As a membership body during the pandemic we created a role for ourselves we had not foreseen. We provided essential support to public libraries to support their service delivery during lockdown with the #LibrariesFromHome programme, working with government to produce the official COVID secure guidance for public libraries, and supporting service recovery through a series of webinars, data collection, advocacy publications and skills toolkits.
 
-> ‘Thank you so much to you and Libraries Connected for unbelievable support, resources, materials, guidance and contacts. It would not have been possible to get to this position without Libraries Connected.’  
+> ‘Thank you so much to you and Libraries Connected for unbelievable support, resources, materials, guidance and contacts. It would not have been possible to get to this position without Libraries Connected.’
 > — Head of library service, and member of Libraries Connected.
 
 Our ability to add value during the upheaval of the past two years, while maturing as a new organisation, leaves us in an extremely strong position - in some ways stronger than we imagined back in 2018 – to deliver our core mission as a connecter and catalyst for public library services.
@@ -299,13 +299,13 @@ We will diversify our financial base by developing new commercial offers in part
 
 <!-- PAGE: 16 -->
 
-Libraries Connected,  
-3rd Floor, Islington Central Library,  
-2 Fieldway Crescent, Highbury East,  
-London N5 1PF.  
-Email: info@librariesconnected.org.uk.  
-Twitter: @libsconnected.  
+Libraries Connected,
+3rd Floor, Islington Central Library,
+2 Fieldway Crescent, Highbury East,
+London N5 1PF.
+Email: info@librariesconnected.org.uk.
+Twitter: @libsconnected.
 Or join our mailing list at: [librariesconnected.org.uk/signup](https://www.librariesconnected.org.uk/signup).
 
-© Libraries Connected, 2022.  
+© Libraries Connected, 2022.
 Registered Charity Number: 1176482.

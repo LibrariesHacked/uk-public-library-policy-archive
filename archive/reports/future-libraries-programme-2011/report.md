@@ -92,10 +92,10 @@ We hope that the early ideas presented here will add to those you are exploring 
 
 We would be very interested in receiving your comments on this document. Please email feedback to `museums.libraries@artscouncil.org.uk` and we look forward to keeping you updated on progress.
 
-**Ed Vaizey**  
+**Ed Vaizey**
 Minister for Culture, Communications and Creative Industries.
 
-**Councillor Chris White**  
+**Councillor Chris White**
 Chair, LG Group Culture, Tourism and Sport Programme Board.
 
 <!-- PAGE: 6 -->
@@ -216,7 +216,7 @@ The Bradford pilot is developing ‘Library Link points’ in shops across the c
 
 The key support required is needs and data identification, service planning tools and external consultant or peer support and challenge to the service planning process.
 
-> *"The focus for the service will be to extend access to the service involving partner organisations and commercial outlets and use self-service, digital access and outreach services to bring the service to a wider community than is currently served by the network of static libraries and mobile library provision."*  
+> *"The focus for the service will be to extend access to the service involving partner organisations and commercial outlets and use self-service, digital access and outreach services to bring the service to a wider community than is currently served by the network of static libraries and mobile library provision."*
 > — **Bradford Council**
 
 When services are co-located it becomes easier to create community hubs that offer a range of services from the library. For example, Essex County Council’s library staff provided customers of Braintree District Council with a front office service that includes giving advice and recording details. This includes a range of services from waste and recycling to parking and council tax advice.
@@ -235,10 +235,10 @@ A private sector provider now operates in Hounslow and other new providers are e
 
 Perhaps because library service managers have not had the experience of compulsory competitive tendering and externalisation, as experienced in other services such as leisure management, they may be less familiar with commissioning and procurement processes. A service specification will be needed and other support will be required from the council’s corporate procurement and legal teams. The key support required appears to be in commissioning, procurement and options appraisal.
 
-> *"We had legal advice in relation to external providers, looking at different delivery models including private sector provision, trusts and social enterprises. We needed to understand the procurement, governance, property and employee/pension issues, and the impact of the statutory duty for each model."*  
+> *"We had legal advice in relation to external providers, looking at different delivery models including private sector provision, trusts and social enterprises. We needed to understand the procurement, governance, property and employee/pension issues, and the impact of the statutory duty for each model."*
 > — **Lewisham Council**
 
-> *"Slough has commissioned library management support from Essex County Council. Under this arrangement a service head from Essex is managing Slough’s library service for an initial two year period, helping to modernise the service and identify efficiencies."*  
+> *"Slough has commissioned library management support from Essex County Council. Under this arrangement a service head from Essex is managing Slough’s library service for an initial two year period, helping to modernise the service and identify efficiencies."*
 > — **Slough Borough Council and Essex County Council**
 
 ### Model 3: Shared Services Across Council Boundaries
@@ -261,10 +261,10 @@ The key support required includes financial expertise to develop transparent cos
 
 <!-- PAGE: 15 -->
 
-> *"The aim of the south west consortium was to design a single entity to be able to deliver the ‘library technical’ elements of library provision – particularly systems and processes relating to stock procurement and management. Through this collaborative approach it was estimated that savings between 4 per cent and 15 per cent could be achieved."*  
+> *"The aim of the south west consortium was to design a single entity to be able to deliver the ‘library technical’ elements of library provision – particularly systems and processes relating to stock procurement and management. Through this collaborative approach it was estimated that savings between 4 per cent and 15 per cent could be achieved."*
 > — **South West Peninsula**
 
-> *"Our pilot involved the preparation of a feasibility business case for a combined library service. We believe that the proposal to operate as a combined service is a significant step change in service delivery; one that has potential to enable existing vulnerable specialist services thrive whilst offering users access to a much larger and deeper collection across a significantly larger geographical area."*  
+> *"Our pilot involved the preparation of a feasibility business case for a combined library service. We believe that the proposal to operate as a combined service is a significant step change in service delivery; one that has potential to enable existing vulnerable specialist services thrive whilst offering users access to a much larger and deeper collection across a significantly larger geographical area."*
 > — **Kensington and Chelsea, Hammersmith and Fulham and Westminster Councils**
 
 ### Model 4: Empowering Communities to Do Things Their Way
@@ -291,10 +291,10 @@ Many councils will observe progress in places like Suffolk County Council before
 
 The key support required for this approach appears to be legal. The Suffolk County Council project is clear that having external legal support has been extremely beneficial. Going forward, as councils try to judge what they wish to achieve against the statutory requirement, this sort of support will continue to be needed. Sophisticated community engagement skills are also essential to encourage creative solutions but also to connect with the most disadvantaged and disempowered communities.
 
-> *"The main objective is to implement Suffolk County Council’s new strategic direction in a library context. This includes investigating options for community governance of libraries, along with other council services. Communities will be given more say and choice over services so that library services can be delivered through, for example, town or parish councils or other community organisations."*  
+> *"The main objective is to implement Suffolk County Council’s new strategic direction in a library context. This includes investigating options for community governance of libraries, along with other council services. Communities will be given more say and choice over services so that library services can be delivered through, for example, town or parish councils or other community organisations."*
 > — **Suffolk County Council**
 
-> *"Staff and councillors have been meeting with people and organisations expressing an interest in taking on their library and attending parish council meetings. They have also taken part in technical meetings organised by SALC (Suffolk Association of Local Councils) with representatives from other council services preparing for divestment."*  
+> *"Staff and councillors have been meeting with people and organisations expressing an interest in taking on their library and attending parish council meetings. They have also taken part in technical meetings organised by SALC (Suffolk Association of Local Councils) with representatives from other council services preparing for divestment."*
 > — **Suffolk County Council**
 
 <!-- PAGE: 17 -->
@@ -335,10 +335,10 @@ The delivery models outlined in part one have very clear political implications 
 
 Managerial leadership is equally important, not only at a library head of service level but also corporately at chief executive and director levels to secure corporate input and maximise cross-service opportunities. A ‘champion’ at executive director level is essential.
 
-> *"Through the member based sessions, the programme has enabled the political process, which will lead to key decisions being better informed around the needs, aspirations and challenges facing the library service."*  
+> *"Through the member based sessions, the programme has enabled the political process, which will lead to key decisions being better informed around the needs, aspirations and challenges facing the library service."*
 > — **Herefordshire and Shropshire Councils**
 
-> *"The local political desire to share more services across three areas served to ensure that savings should be identified as part of this process. A specific, facilitated session was held with senior officers and finance specialists from each borough and savings identified, initially by proposing to rationalise management costs."*  
+> *"The local political desire to share more services across three areas served to ensure that savings should be identified as part of this process. A specific, facilitated session was held with senior officers and finance specialists from each borough and savings identified, initially by proposing to rationalise management costs."*
 > — **Kensington and Chelsea, Hammersmith and Fulham and Westminster Councils**
 
 ### Ingredient 2: Governance Arrangements
@@ -355,7 +355,7 @@ The ‘Lincolnshire group’ of councils combined working across boundaries and 
 
 Suffolk County Council is developing a commissioning model for its libraries based on a core service specification and service level agreements with community providers.
 
-> *"The pilot helped to identify the political and constitutional requirements for the development of a joint committee to govern a shared library management service."*  
+> *"The pilot helped to identify the political and constitutional requirements for the development of a joint committee to govern a shared library management service."*
 > — **Herefordshire and Shropshire Councils**
 
 ### Ingredient 3: Positioning Library Services to Help Achieve Priority Outcomes
@@ -370,12 +370,12 @@ The alignment can operate at a number of levels, from how libraries contribute t
 
 Demonstrating this contribution with hard data and compelling case studies helps build corporate support across council directorates.
 
-> *"Libraries are uniquely placed in the hearts of communities. By linking our review directly to the council's wider regeneration, health and customer access strategies, we have shown how modern library spaces can deliver on cross-cutting corporate priorities."*  
+> *"Libraries are uniquely placed in the hearts of communities. By linking our review directly to the council's wider regeneration, health and customer access strategies, we have shown how modern library spaces can deliver on cross-cutting corporate priorities."*
 > — **Future Libraries Pilot Participant**
 
 <!-- PAGE: 22 -->
 
-> *"The project linked into the ‘Changing our Council’ (CoC) programme underway across both authorities. This ensured that our library redesign aligned with corporate transformation priorities and secured the active engagement of corporate transformation teams."*  
+> *"The project linked into the ‘Changing our Council’ (CoC) programme underway across both authorities. This ensured that our library redesign aligned with corporate transformation priorities and secured the active engagement of corporate transformation teams."*
 > — **Northumberland and Durham Councils**
 
 ### Ingredient 4: Internal Capacity to Support Change
@@ -394,10 +394,10 @@ Successful pilots assembled cross-departmental project teams comprising:
 
 Human resource support is also vital, especially to support regular engagement of staff and trades unions and to keep everyone informed of the personnel implications and regulations. This clearly increases as the models develop and move towards consultation and decision making, prior to implementation, but early involvement of staff and trades union is essential to the success of the process.
 
-> *"Day to day management of the project was through a joint project team convened with senior membership. This was key to the success of the project. The joint Northumberland and Durham council project team met weekly throughout the project in person or by conference call. It was co-chaired by the heads of libraries and culture in Northumberland and Durham and also included senior library service managers, senior ICT officers, other services as required and the MLA. Northumberland also assigned a project co-ordinator to support the project team."*  
+> *"Day to day management of the project was through a joint project team convened with senior membership. This was key to the success of the project. The joint Northumberland and Durham council project team met weekly throughout the project in person or by conference call. It was co-chaired by the heads of libraries and culture in Northumberland and Durham and also included senior library service managers, senior ICT officers, other services as required and the MLA. Northumberland also assigned a project co-ordinator to support the project team."*
 > — **Northumberland and Durham Councils**
 
-> *"We had the support of a member of the council’s legal team to assist us in our meetings with our external consultancy support, Bevan Brittan, to get the most from our time with them and who also found their advice helpful. Similarly the ‘in-house’ finance team were able to analyse and represent budgetary information to provide ourselves and our communities with indicative costings and comparative unit costs. Our key learning from the project is around understanding our statutory responsibilities under the Public Libraries and Museums Act and how they could be discharged through a delegated service model. We have also worked up a core service offer. This has resulted in a devolved governance model with a light touch service description which we feel will work in Suffolk with its emphasis on communities, but could be used elsewhere. We have learned that the model we are following is far more complex to achieve than we originally thought, and things we thought were straight forward such as TUPE and asset transfer are not that clear cut."*  
+> *"We had the support of a member of the council’s legal team to assist us in our meetings with our external consultancy support, Bevan Brittan, to get the most from our time with them and who also found their advice helpful. Similarly the ‘in-house’ finance team were able to analyse and represent budgetary information to provide ourselves and our communities with indicative costings and comparative unit costs. Our key learning from the project is around understanding our statutory responsibilities under the Public Libraries and Museums Act and how they could be discharged through a delegated service model. We have also worked up a core service offer. This has resulted in a devolved governance model with a light touch service description which we feel will work in Suffolk with its emphasis on communities, but could be used elsewhere. We have learned that the model we are following is far more complex to achieve than we originally thought, and things we thought were straight forward such as TUPE and asset transfer are not that clear cut."*
 > — **Suffolk County Council**
 
 <!-- PAGE: 24 -->
@@ -417,10 +417,10 @@ Broadly, there are digital opportunities in four spheres:
 
 Some digital initiatives require investment up front in order to realise savings. Others generate savings or open up new opportunities for users without necessarily reducing costs.
 
-> *"Library Lookup is a way of checking whether books on Amazon are available in your local library. Library Lookup is released under ‘creative commons’, so can be implemented for free. It uses two accessible datasets (the Amazon catalogue and the library catalogue) and compares ISBN numbers. This ‘mashup’ creates a new service that wasn’t available before."*  
+> *"Library Lookup is a way of checking whether books on Amazon are available in your local library. Library Lookup is released under ‘creative commons’, so can be implemented for free. It uses two accessible datasets (the Amazon catalogue and the library catalogue) and compares ISBN numbers. This ‘mashup’ creates a new service that wasn’t available before."*
 > — **Future Libraries Programme Digital Research Project**
 
-> *"Age UK and Sure Start centres are involved in the e-Reader pilot so that outcomes for older people and children and young people can be evaluated."*  
+> *"Age UK and Sure Start centres are involved in the e-Reader pilot so that outcomes for older people and children and young people can be evaluated."*
 > — **Northumberland and Durham Councils**
 
 <!-- PAGE: 25 -->
@@ -439,12 +439,12 @@ The programme nationally invited partners to offer expertise, knowledge and chal
 
 This range of external support is a key ingredient to help councils learn from the experiences of others and to provide a check and challenge to their emerging approach.
 
-> *"The support provided was initially used to facilitate meetings and discussions between senior officers from the three boroughs to identify the preconditions of success for this proposal (e.g. identifying a common core libraries offer and identifying material considerations such as buildings and technology). Views of local lead members were also captured via this support package. Further support was provided to undertake business analysis (user data, staffing rates and structures) on behalf of the three boroughs. In the latter stages, the consultancy support pulled together the information gathered from the above activities into a draft report for officers in each of the boroughs to consider."*  
+> *"The support provided was initially used to facilitate meetings and discussions between senior officers from the three boroughs to identify the preconditions of success for this proposal (e.g. identifying a common core libraries offer and identifying material considerations such as buildings and technology). Views of local lead members were also captured via this support package. Further support was provided to undertake business analysis (user data, staffing rates and structures) on behalf of the three boroughs. In the latter stages, the consultancy support pulled together the information gathered from the above activities into a draft report for officers in each of the boroughs to consider."*
 > — **Kensington and Chelsea, Hammersmith and Fulham, and Westminster Councils**
 
 <!-- PAGE: 26 -->
 
-> *"We had the input of a peer who challenged and stimulated the pilot."*  
+> *"We had the input of a peer who challenged and stimulated the pilot."*
 > — **South East London Libraries Performance Improvement Group**
 
 ### Ingredient 7: Analysis of Need
@@ -457,12 +457,12 @@ In terms of the needs of particular sections of the community, a number of pilot
 
 Needs assessment must take account of trends and future projections and particularly the needs of the most disadvantaged communities. Equality analyses (which have replaced equality impact assessments) should be applied rigorously throughout the process.
 
-> *"Audiences UK (through &Co) were commissioned to carry out geographical data assessment (including mapping) of service usage, need and demand in the boundary zones. The partners asked for intelligence on the crossover of catchments of libraries on the borders of councils, the variations and themes in levels of provision (including socio-demographic information, travel/drive times, multi-service point usage and over/under provision) and for Audiences UK to make recommendations for a standard approach to analysing library data across council boundaries."*  
+> *"Audiences UK (through &Co) were commissioned to carry out geographical data assessment (including mapping) of service usage, need and demand in the boundary zones. The partners asked for intelligence on the crossover of catchments of libraries on the borders of councils, the variations and themes in levels of provision (including socio-demographic information, travel/drive times, multi-service point usage and over/under provision) and for Audiences UK to make recommendations for a standard approach to analysing library data across council boundaries."*
 > — **Beyond Boundaries (Lincolnshire, Rutland, Cambridgeshire, North East Lincolnshire, Peterborough)**
 
 <!-- PAGE: 27 -->
 
-> *"The main objective of our project was to understand better user and non-user needs and behaviours. We are using the analytical tool that we have developed to progress this work further in a number of areas. These include: examining the geographic and demographic profile of active borrowers; analysing the physical capacity of our libraries; mapping drive-time and walk-time accessibility; and segmenting our customer base to inform targeted services."*  
+> *"The main objective of our project was to understand better user and non-user needs and behaviours. We are using the analytical tool that we have developed to progress this work further in a number of areas. These include: examining the geographic and demographic profile of active borrowers; analysing the physical capacity of our libraries; mapping drive-time and walk-time accessibility; and segmenting our customer base to inform targeted services."*
 > — **Greater Manchester Libraries Pilot**
 
 ### Ingredient 8: Understanding Current Cost and Performance
@@ -477,7 +477,7 @@ At this point in the Future Libraries Programme most of the pilots have identifi
 
 The pilots have shown that significant savings can be achieved across back-office functions, senior management rationalisation, joint procurement, shared technology and streamlined logistical operations without reducing service quality.
 
-> *"The aim was to drive out costs in the library back office function and to encourage channel shift towards digital and self-service, protecting frontline services while achieving essential budget targets."*  
+> *"The aim was to drive out costs in the library back office function and to encourage channel shift towards digital and self-service, protecting frontline services while achieving essential budget targets."*
 > — **Future Libraries Pilot Participant**
 
 ### Ingredient 9: User and Community Engagement
@@ -490,10 +490,10 @@ Libraries inspire intense community affection. Proposals for change must be hand
 
 There needs to be confidence from the community that the process is an open and transparent one, that options can be explored before a preferred option is identified and that there will be no decisions until after effective consultation. New ideas should be piloted transparently to test if they can work, focusing on identifying the “bottom up benefits” to users and communities before top down benefits in terms of savings, so generating greater “buy in”.
 
-> *"The solution is likely to be different in each community. Through the continued support of and communication with community groups, the ‘prototypes’ that have emerged through the pilot could achieve real ‘bottom up’ benefits to both councils. Delivering prototypes is actually a form of action research where communities are fully engaged in the trial and its evaluation, to help identify the benefits and disadvantages of the scheme. This will enable any subsequent roll out to be based on sound and robust information and experience. It will increase the chance of obtaining widespread community support."*  
+> *"The solution is likely to be different in each community. Through the continued support of and communication with community groups, the ‘prototypes’ that have emerged through the pilot could achieve real ‘bottom up’ benefits to both councils. Delivering prototypes is actually a form of action research where communities are fully engaged in the trial and its evaluation, to help identify the benefits and disadvantages of the scheme. This will enable any subsequent roll out to be based on sound and robust information and experience. It will increase the chance of obtaining widespread community support."*
 > — **Northumberland and Durham Councils**
 
-> *"The engagement and consultation has had a significant impact on the recommendation of the report. This will inform the future community engagement activity, including service level agreements with voluntary organisations and development of community libraries in community shops and post offices to enable access to stock. However, the engagement also highlighted the need to have ‘professional’ support and backing through the local authority."*  
+> *"The engagement and consultation has had a significant impact on the recommendation of the report. This will inform the future community engagement activity, including service level agreements with voluntary organisations and development of community libraries in community shops and post offices to enable access to stock. However, the engagement also highlighted the need to have ‘professional’ support and backing through the local authority."*
 > — **Herefordshire and Shropshire Councils**
 
 ### Ingredient 10: Partner and Stakeholder Engagement
@@ -506,10 +506,10 @@ The benefits of partnership are well documented and those pilots that invested t
 
 <!-- PAGE: 30 -->
 
-> *"We have had three workshops with staff. The first two were intended to get staff thinking on the library offer and to look at the proposed governance model in a way that would challenge our initial ideas. The third was for mainly frontline staff who had been less involved in the project, to review the final documentation and how it would work in practice. We found the sessions challenging and interesting. They have definitely helped to engage staff in the process. We had a representative from SAVO (Suffolk Association of Voluntary Organisations) on the project board who was looking at the process from the potential provider standpoint which was helpful when we came to the service description. This in turn helped them gain an insight into the potential help community groups might need to undertake running a library. Stradbroke Parish Council reviewed the documentation and gave us feedback on its helpfulness. The Suffolk Association of Local Councils has been very supportive, circulating information, giving feedback and facilitating events for town and parish councils to discuss the issues with Suffolk County Council representatives."*  
+> *"We have had three workshops with staff. The first two were intended to get staff thinking on the library offer and to look at the proposed governance model in a way that would challenge our initial ideas. The third was for mainly frontline staff who had been less involved in the project, to review the final documentation and how it would work in practice. We found the sessions challenging and interesting. They have definitely helped to engage staff in the process. We had a representative from SAVO (Suffolk Association of Voluntary Organisations) on the project board who was looking at the process from the potential provider standpoint which was helpful when we came to the service description. This in turn helped them gain an insight into the potential help community groups might need to undertake running a library. Stradbroke Parish Council reviewed the documentation and gave us feedback on its helpfulness. The Suffolk Association of Local Councils has been very supportive, circulating information, giving feedback and facilitating events for town and parish councils to discuss the issues with Suffolk County Council representatives."*
 > — **Suffolk County Council**
 
-> *"What has been striking about the project is the extent that other partners and stakeholders have been willing to help us as library managers confront the challenges we face, solve problems, and seek innovative new service models. The project has received direct support from individuals in over 50 partner organisations who attended the 2 cross authority prototype development workshops. Those who contributed to the process have come from other teams in the two local authorities (e.g. Sure Start and Connexions); other public agencies including colleges and universities; local community organisations, village halls, charities and development trusts; and businesses including the Post Office. The workshops were then followed up with individual meetings to develop viable prototypes for trial."*  
+> *"What has been striking about the project is the extent that other partners and stakeholders have been willing to help us as library managers confront the challenges we face, solve problems, and seek innovative new service models. The project has received direct support from individuals in over 50 partner organisations who attended the 2 cross authority prototype development workshops. Those who contributed to the process have come from other teams in the two local authorities (e.g. Sure Start and Connexions); other public agencies including colleges and universities; local community organisations, village halls, charities and development trusts; and businesses including the Post Office. The workshops were then followed up with individual meetings to develop viable prototypes for trial."*
 > — **Northumberland and Durham Councils**
 
 <!-- PAGE: 31 -->
@@ -547,23 +547,23 @@ What is already clear, as ever, is that investment in a good process will achiev
 
 ## Further Information and Resources
 
-- **Future Libraries Programme: Final Reports from Pilots (March 2011)**  
+- **Future Libraries Programme: Final Reports from Pilots (March 2011)**
   MLA documentation and project summaries detailing the ten phase one pilot initiatives.
-- **Future Libraries Programme: Final Report to Governance Board**  
+- **Future Libraries Programme: Final Report to Governance Board**
   Executive summary of programme outcomes, financial analysis, and strategic recommendations.
-- **Future Libraries Programme: Thinking About Digital Initiatives**  
+- **Future Libraries Programme: Thinking About Digital Initiatives**
   Research paper exploring digital innovation, eBooks, APIs, shared catalogues, and web 2.0 tools for public libraries.
-- **Community Managed Libraries Toolkit**  
+- **Community Managed Libraries Toolkit**
   Guidance on legal frameworks, volunteering, asset transfer, and service level agreements for community-led provision.
-- **What Do the Public Want from Libraries: A Practitioner Guide (2010)**  
+- **What Do the Public Want from Libraries: A Practitioner Guide (2010)**
   Research into user and non-user perceptions, priorities, and modern customer expectations.
-- **A Local Inquiry into the Public Library Service Provided by Wirral Metropolitan Borough Council (September 2009)**  
+- **A Local Inquiry into the Public Library Service Provided by Wirral Metropolitan Borough Council (September 2009)**
   The landmark Sue Charteris inquiry report defining statutory requirements for comprehensive and efficient library services under the 1964 Act.
-- **Advice and Guidance on Engaging and Consulting with Communities During Change**  
+- **Advice and Guidance on Engaging and Consulting with Communities During Change**
   MLA and LGA good practice guidance for lawful, inclusive, and effective consultation.
-- **The Shared Services Architect’s Toolbox (2009)**  
+- **The Shared Services Architect’s Toolbox (2009)**
   Frameworks, roadmaps, and governance templates for cross-boundary public service collaboration.
-- **LG Group Libraries Community of Practice**  
+- **LG Group Libraries Community of Practice**
   Interactive peer platform for councillors, library authorities, and sector professionals to share resources and case studies.
 
 <!-- PAGE: 35 -->
@@ -572,39 +572,39 @@ What is already clear, as ever, is that investment in a good process will achiev
 
 The ten Phase 1 pilot projects involved 36 local authorities exploring innovative approaches to reform:
 
-1. **Northumberland with Durham Councils**  
+1. **Northumberland with Durham Councils**
    Exploring shared services, cross-boundary mobile library routes, community book points, and rural digital access.
-2. **Greater Manchester**  
+2. **Greater Manchester**
    Bolton, Bury, Manchester, Oldham, Rochdale, Salford, Stockport, Tameside, Trafford, and Wigan councils exploring collaborative procurement, joint LMS feasibility, and customer analytics.
-3. **Bradford Metropolitan Borough Council**  
+3. **Bradford Metropolitan Borough Council**
    Developing urban ‘Library Link points’ in retail outlets and community venues with self-service technology.
-4. **‘Beyond Boundaries’**  
+4. **‘Beyond Boundaries’**
    Lincolnshire, Rutland, Cambridgeshire, North East Lincolnshire, and Peterborough councils analysing cross-border user flows and joint LMS procurement.
-5. **Suffolk County Council**  
+5. **Suffolk County Council**
    Investigating community governance, divestment, and a new commissioning model for local community-run libraries.
-6. **Oxfordshire with Kent Councils**  
+6. **Oxfordshire with Kent Councils**
    Benchmarking costs, exploring shared back-office models, and investigating mutualisation and trust models.
-7. **Herefordshire with Shropshire Councils**  
+7. **Herefordshire with Shropshire Councils**
    Designing a shared library management structure, joint committee governance, and integrated rural service delivery.
-8. **South West Peninsula**  
+8. **South West Peninsula**
    Cornwall, Devon, Plymouth, and Torbay councils creating a business case for a shared technical entity for stock procurement and management.
-9. **South East London Libraries Performance Improvement Group**  
+9. **South East London Libraries Performance Improvement Group**
    Lewisham with Bexley, Bromley, Croydon, Greenwich, Lambeth, and Southwark councils reviewing alternative business models and shared cataloguing.
-10. **Tri-Borough**  
+10. **Tri-Borough**
     Kensington and Chelsea with Hammersmith and Fulham, and Westminster City Council developing a combined library service across three central London boroughs.
 
 <!-- PAGE: 36 -->
 
-**Local Government Group**  
-Local Government House  
-Smith Square  
-London SW1P 3HZ  
+**Local Government Group**
+Local Government House
+Smith Square
+London SW1P 3HZ
 Website: `www.local.gov.uk`
 
-**Museums, Libraries and Archives Council**  
-Wellcome Wolfson Building  
-165 Queen’s Gate  
-London SW7 5HD  
+**Museums, Libraries and Archives Council**
+Wellcome Wolfson Building
+165 Queen’s Gate
+London SW7 5HD
 Website: `www.mla.gov.uk`
 
 *Published August 2011.*

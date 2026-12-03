@@ -19,7 +19,7 @@ review_level: converted
 
 # Local government performance: Spotlight on culture and leisure services
 
-**Prepared by Audit Scotland for the Accounts Commission**  
+**Prepared by Audit Scotland for the Accounts Commission**
 **October 2025**
 
 <!-- PAGE: 2 -->
@@ -117,7 +117,7 @@ In order to make informed decisions about the longer-term costs that may be asso
 **9.** Councils are operating in an increasingly demanding operating environment, with high levels of need across key areas, such as education, homelessness and social care. A key challenge is that culture and leisure services are preventative and have cross-cutting impacts that are captured by other measures, such as health and social care indicators. This can make it difficult to directly attribute changes in performance to individual budget and spending decisions.
 
 > [!NOTE]
-> **Balancing the Budget**  
+> **Balancing the Budget**
 > In 2024/25 and 2025/26 councils used a range of measures to address budget gaps. These included raising council tax rates, identifying savings, drawing on reserves and increasing or introducing charges for accessing some services.
 
 <!-- PAGE: 9 -->
@@ -146,7 +146,7 @@ In order to make informed decisions about the longer-term costs that may be asso
 
 <!-- PAGE: 10 -->
 
-**Exhibit 1: Councils’ net revenue expenditure, in real terms, has been increasing**  
+**Exhibit 1: Councils’ net revenue expenditure, in real terms, has been increasing**
 *Most of councils’ spending is on providing education and social care services, in line with statutory responsibilities.*
 
 | Service Area (£ millions) | 2018/19 | 2019/20 | 2020/21 | 2021/22 | 2022/23 | 2023/24 |

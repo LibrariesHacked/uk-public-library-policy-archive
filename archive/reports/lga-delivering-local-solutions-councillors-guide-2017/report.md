@@ -20,8 +20,8 @@ source_url: "https://www.local.gov.uk/publications/delivering-local-solutions-pu
 
 # Delivering Local Solutions for Public Library Services: A Guide for Councillors
 
-**Guidance**  
-**Local Government Association**  
+**Guidance**
+**Local Government Association**
 **August 2017**
 
 <!-- PAGE: 2 -->
@@ -57,7 +57,7 @@ source_url: "https://www.local.gov.uk/publications/delivering-local-solutions-pu
 
 Millions of people use libraries: in England alone public libraries were visited 225 million times in 2014/15 – more than visits to Premier League football games, the cinema, and the top 10 UK tourist attractions combined. Libraries are trusted spaces, free to enter and open to all. In them, people explore and share reading, information, knowledge and culture. We know that people value the range of books, digital and other resources available, as well as the trained staff who help them. But how people use libraries is changing. If we want our services to continue to be at the heart of communities for generations to come libraries must change as well.
 
-> ‘Libraries change lives for the better. They not only provide access to books and other literature but also help people to help themselves and improve their opportunities, bring people together, and provide practical support and guidance. As a locally accountable service, they are well-placed to respond to local needs and issues.’  
+> ‘Libraries change lives for the better. They not only provide access to books and other literature but also help people to help themselves and improve their opportunities, bring people together, and provide practical support and guidance. As a locally accountable service, they are well-placed to respond to local needs and issues.’
 > — *Libraries Deliver: Ambition for Public Libraries in England, 2016-2021* ([https://www.gov.uk/government/publications/libraries-deliver-ambition-for-public-libraries-in-england-2016-to-2021](https://www.gov.uk/government/publications/libraries-deliver-ambition-for-public-libraries-in-england-2016-to-2021))
 
 Written for all councillors who have an interest in supporting the development of public library services, this guide will take you through the how and why of transformation in your area. Whether you are a portfolio holder with responsibility for libraries and wider cultural services, or a ward councillor who has campaigned tirelessly to keep a local library open in a period of cost-cutting and rationalisation, it will set out ways in which you can ensure your library service excels and meets the needs of your communities.
@@ -82,7 +82,7 @@ There is a statutory requirement for your council to deliver a ‘comprehensive 
 
 ![Councillor Ian Stephens](assets/cllr_ian_stephens.jpg)
 
-**Councillor Ian Stephens**  
+**Councillor Ian Stephens**
 *Chair, LGA Culture, Tourism and Sport Board*
 
 <!-- PAGE: 6 -->
@@ -108,7 +108,7 @@ The joint LGA/DCMS Leadership for Libraries Taskforce published *Libraries Deliv
 
 ## Introduction
 
-> ‘Libraries are places where democracy, freedom and equality are not only respected but celebrated. The unique added value of a library is that it makes these outcomes universally accessible and relevant on equal terms to all members of the community in a way that is highly cost-effective for the public purse.’  
+> ‘Libraries are places where democracy, freedom and equality are not only respected but celebrated. The unique added value of a library is that it makes these outcomes universally accessible and relevant on equal terms to all members of the community in a way that is highly cost-effective for the public purse.’
 > — *Libraries Deliver: Ambition for Public Libraries in England 2016-2021*
 
 In 2014, William Sieghart published his *Independent Library Report for England*, which called for national leadership and a refreshed vision for public library services. In response, the Department for Culture, Media and Sport (DCMS) and the Local Government Association (LGA) jointly established the Libraries Taskforce in March 2015 to provide that leadership and help library services across England to innovate, partner and transform.
@@ -559,16 +559,16 @@ The Local Government Association offers peer challenges, leadership development 
 
 <!-- PAGE: 48 -->
 
-Local Government Association  
-Local Government House  
-Smith Square  
-London SW1P 3HZ  
-Telephone: 020 7664 3000  
-Fax: 020 7664 3030  
-Email: <info@local.gov.uk>  
+Local Government Association
+Local Government House
+Smith Square
+London SW1P 3HZ
+Telephone: 020 7664 3000
+Fax: 020 7664 3030
+Email: <info@local.gov.uk>
 Website: [www.local.gov.uk](https://www.local.gov.uk)
 
 For a copy in Braille, larger print or audio, please contact us on 020 7664 3000. We consider requests on an individual basis.
 
-**REF 12.6**  
+**REF 12.6**
 © Local Government Association, August 2017.

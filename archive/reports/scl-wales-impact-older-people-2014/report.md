@@ -32,11 +32,10 @@ review_level: "converted"
 
 ### A perspective by the Society of Chief Librarians (Wales)
 
-**Karen Eynon**  
-Development Officer for SCL Wales  
+**Karen Eynon**
+Development Officer for SCL Wales
 
 **September 2014**
-
 
 <!-- PAGE: 2 -->
 
@@ -53,7 +52,6 @@ Development Officer for SCL Wales
 - **Conclusions** (page 24)
 - **Comments from our users** (pages 25–30)
 
-
 <!-- PAGE: 3 -->
 
 ## Foreword by the Chair and Vice-Chair
@@ -66,14 +64,13 @@ The growing number of older people across Wales is bringing new challenges and o
 
 The evidence in this report demonstrates the wide range of services public libraries deliver for older people in Wales and the real difference these services make to people's lives. We hope it will be of interest and value to policy makers, service planners, and anyone interested in the wellbeing of older people in Wales.
 
-![Ann Jones, Chair of SCL Wales](assets/ann-jones.jpg)  
-**Ann Jones**  
-Chair of SCL Wales  
+![Ann Jones, Chair of SCL Wales](assets/ann-jones.jpg)
+**Ann Jones**
+Chair of SCL Wales
 
-![Jane Sellwood, Vice-Chair of SCL Wales](assets/jane-sellwood.jpg)  
-**Jane Sellwood**  
+![Jane Sellwood, Vice-Chair of SCL Wales](assets/jane-sellwood.jpg)
+**Jane Sellwood**
 Vice-Chair of SCL Wales.
-
 
 <!-- PAGE: 4 -->
 
@@ -96,7 +93,6 @@ The *Strategy for Older People in Wales 2013–2023* underlines the importance o
 Public libraries also have a key role to play in relation to national policy agendas which are important to older people in the areas of:
 
 - Social Care and Older People
-
 
 <!-- PAGE: 5 -->
 
@@ -126,7 +122,6 @@ Libraries help:
 - Reduce isolation amongst the elderly
 - Support older people to live independent lives
 
-
 <!-- PAGE: 6 -->
 
 - Provide Lifelong Learning opportunities
@@ -146,7 +141,6 @@ Key services libraries provide:
 - **Books of all formats, genres, levels, fact and fiction:** Specifically, libraries provide large print books and audiobooks (on CD, MP3, and downloadable e-audiobooks) which are vital for people with failing sight.
 - **Local Studies and Family History materials:** A higher proportion of over 50s use these services than other age range.
 
-
 <!-- PAGE: 7 -->
 
 - **Talks:** A varied range of talks are provided by library services, for example in relation to local cultural history and events. Many of the talks are requested by groups such as local history societies or U3A.
@@ -157,7 +151,6 @@ Key services libraries provide:
 - **Information services:** Access to reliable public information, local authority services, welfare benefits, health advice, and consumer guidance.
 - **Reminiscence collections and activities:** Multi-sensory packs, memory boxes, and photograph archives used to stimulate memory and communication for people with dementia.
 - **Learning activities:** Courses delivered by library staff (Local Studies and ICT are good examples) or through partner organisations such as U3A, the University of the Third Age. Many of these
-
 
 <!-- PAGE: 8 -->
 
@@ -175,7 +168,6 @@ Libraries are primary providers of non-formal, self-directed lifelong learning. 
 Many older adults experience barriers to participating in formal education (such as cost, qualifications, transport, or lack of confidence). Libraries provide a free, welcoming alternative where people can learn at their own pace.
 
 Learning keeps the mind active and also increases confidence, personal development and self-esteem.
-
 
 <!-- PAGE: 9 -->
 
@@ -195,7 +187,6 @@ Libraries support lifelong learning for older people through:
 - Access to online reference resources (such as Ancestry Library Edition, Oxford Dictionaries, Encyclopaedia Britannica)
 - Structured adult learning classes delivered in partnership with adult education services and colleges
 - Informal learning groups (reading groups, language practice, family history clubs).
-
 
 <!-- PAGE: 10 -->
 
@@ -219,7 +210,6 @@ Public libraries are the primary public network delivering digital inclusion for
 > "I have learnt to use Skype to keep in touch with my daughter in Australia. It has completely changed my life."
 > — Library user
 
-
 <!-- PAGE: 11 -->
 
 ![Lifelong learning in Welsh libraries](assets/lifelong-learning.jpg)
@@ -234,7 +224,6 @@ Libraries provide:
 - Assistance with accessing public services online (NHS Direct Wales, local council portals, bus passes, and pension information)
 - Drop-in "gadget surgeries" where older people can bring their own tablets, e-readers, and smartphones to get help.
 
-
 <!-- PAGE: 12 -->
 
 > ### Did You Know?
@@ -244,7 +233,6 @@ Libraries provide:
 > - For older people who do not have a computer at home, the library is the single most common location to access the internet.[^6]
 
 Without the free computers and staff support provided by public libraries, thousands of older people in Wales would be completely cut off from essential digital public services, communication with family, and online information.
-
 
 <!-- PAGE: 13 -->
 
@@ -257,7 +245,6 @@ Without the free computers and staff support provided by public libraries, thous
 As Martha Lane Fox (UK Digital Champion) noted:
 
 > "The internet is not a luxury, it is an essential utility. Public libraries are the front door to the digital world for millions of citizens who would otherwise be left behind."
-
 
 <!-- PAGE: 14 -->
 
@@ -282,7 +269,6 @@ Activities hosted by libraries to foster social connection include:
 - Board games and scrabble clubs
 - Local history and reminiscence groups.
 
-
 <!-- PAGE: 15 -->
 
 > "The library has always been a part of my life. Since my husband passed away, it has become even more important. It is somewhere I can go where I feel welcomed and safe, and where I can have a chat. Some days, the library staff are the only people I speak to."
@@ -291,7 +277,6 @@ Activities hosted by libraries to foster social connection include:
 For many older adults living alone, a visit to the local library provides routine, a reason to get dressed and leave the house, and essential human contact.
 
 Frontline library staff play an informal welfare and monitoring role: when a regular older user fails to visit for several days, staff notice and often enquire after their wellbeing.
-
 
 <!-- PAGE: 16 -->
 
@@ -304,7 +289,6 @@ Public libraries support these national strategic goals directly:
 - Supporting carers with information, flexible lending rules, and respite activities
 - Facilitating volunteering opportunities that keep older people engaged and active.
 
-
 <!-- PAGE: 17 -->
 
 Public libraries provide a network of community-based services that support older people living in rural and dispersed communities across Wales.
@@ -313,7 +297,6 @@ Mobile libraries and home delivery services ensure that frail, isolated, or hous
 
 > "The mobile library is a lifeline. In our village there is no shop, no pub, and the bus runs only twice a week. When the mobile library arrives, it's not just about the books — the whole lane comes out and we catch up with each other."
 > — Mobile library user, Powys
-
 
 <!-- PAGE: 18 -->
 
@@ -326,7 +309,6 @@ As highlighted in the CyMAL report *Public Libraries: Health, Wellbeing and Soci
 
 > "Public libraries are an essential pillar of community infrastructure. They deliver preventative social value that reduces pressure on primary care and social services."
 
-
 <!-- PAGE: 19 -->
 
 ## Financial Benefits
@@ -338,7 +320,6 @@ Public libraries offer enormous financial value to older people, particularly th
 - **Free warm spaces:** During winter months, libraries provide warm, comfortable spaces where older people can spend time without heating their own homes throughout the day.
 - **Free cultural and educational events:** Free author events, lectures, craft sessions, and clubs that would otherwise cost admission fees.
 - **Financial and benefits information:** Staff guidance on accessing pension credits, Winter Fuel Payments, council tax reductions, and consumer rights advice.
-
 
 <!-- PAGE: 20 -->
 
@@ -355,7 +336,6 @@ The health and wellbeing benefits of public libraries are well established:
 - **Books on Prescription (Llyfrau ar Bresgripsiwn):** A national Welsh scheme providing high-quality, evidence-based self-help books recommended by health professionals for mental health conditions.
 - **Dementia support:** Specialist dementia collections, memory boxes, and reminiscence sessions designed to support individuals living with dementia and their carers.
 
-
 <!-- PAGE: 21 -->
 
 > "I've been very ill with cancer over the last two years. The library was my sanctuary. Reading took my mind off the pain and the worry, and the audiobooks were wonderful when I was too tired to hold a book. I honestly don't know how I would have coped without it."
@@ -363,13 +343,11 @@ The health and wellbeing benefits of public libraries are well established:
 
 Shared reading groups (run in partnership with The Reader Organisation[^8] and local health boards) bring people together to read poems and stories aloud, stimulating lively conversation and personal reflection.
 
-
 <!-- PAGE: 22 -->
 
 Professor Neil Frude, Consultant Clinical Psychologist and founder of the Books on Prescription scheme in Wales, states:
 
 > "Evidence for the effectiveness of bibliotherapy is now overwhelming. Books can change minds, relieve depression, and offer therapeutic strategies that people can practice in their own homes. Public libraries are the delivery vehicle that makes this accessible to everyone, free of charge."
-
 
 <!-- PAGE: 23 -->
 
@@ -379,7 +357,6 @@ Specialist dementia resources available through Welsh public libraries include:
 - **Memory boxes:** Themed collections of artifacts, photographs, music, and smells (e.g. 1950s household items, wartime memories, childhood toys) used for group reminiscence.
 - **Information for carers:** Dedicated collections on caring for someone with dementia, legal affairs, lasting power of attorney, and local support services.
 
-
 <!-- PAGE: 24 -->
 
 Many other health and wellbeing activities take place in Welsh public libraries:
@@ -387,7 +364,6 @@ Many other health and wellbeing activities take place in Welsh public libraries:
 - Gentle exercise classes (chair-based yoga, Tai Chi)
 - Health awareness talks by NHS practitioners and charities (Age Cymru, Alzheimer's Society, Macmillan Cancer Support)
 - Blood pressure checks and hearing aid clinics in partnership with local health boards.
-
 
 <!-- PAGE: 25 -->
 
@@ -412,82 +388,76 @@ SCL Wales urges national and local policy makers, health boards, and community p
 
 Public libraries are not a cost to be cut; they are an investment in the health, dignity, and independence of older people in Wales.
 
-
 <!-- PAGE: 26 -->
 
 ## Comments from Our Older Public Library Users in Wales
 
 Direct feedback from older library users across Welsh local authorities illustrates the personal impact of public library services:
 
-> "The mobile service is invaluable to our household as my husband is disabled and unable to travel. The driver and librarian are always so kind and helpful."  
+> "The mobile service is invaluable to our household as my husband is disabled and unable to travel. The driver and librarian are always so kind and helpful."
 > — *Carmarthenshire*
 
-> "I look forward to my weekly library visit. It's the highlight of my week, meeting friends and choosing my books."  
+> "I look forward to my weekly library visit. It's the highlight of my week, meeting friends and choosing my books."
 > — *Ceredigion*
 
-> "The large print books have allowed me to keep reading even though my eyesight has deteriorated. Reading is my main pleasure."  
+> "The large print books have allowed me to keep reading even though my eyesight has deteriorated. Reading is my main pleasure."
 > — *Conwy*
-
 
 <!-- PAGE: 27 -->
 
-> "The convenience of the service enables me to enjoy a lot of reading. Without it, I would be lost."  
+> "The convenience of the service enables me to enjoy a lot of reading. Without it, I would be lost."
 > — *Denbighshire*
 
-> "I attended the computer classes at the library and now I can manage my own online banking and keep in touch with my grandchildren abroad. It gave me my independence back."  
+> "I attended the computer classes at the library and now I can manage my own online banking and keep in touch with my grandchildren abroad. It gave me my independence back."
 > — *Flintshire*
 
-> "The library staff are wonderful. They always have time for a cheerful word, which means so much when you live on your own."  
+> "The library staff are wonderful. They always have time for a cheerful word, which means so much when you live on your own."
 > — *Gwynedd*
-
 
 <!-- PAGE: 28 -->
 
-> "I have been using the library for many years and always enjoy my visits. I enjoy chatting with the staff and browsing the shelves. Long may it continue."  
+> "I have been using the library for many years and always enjoy my visits. I enjoy chatting with the staff and browsing the shelves. Long may it continue."
 > — *Isle of Anglesey*
 
-> "Glad you have a good selection of large print novels. It keeps me going through the long winter evenings."  
+> "Glad you have a good selection of large print novels. It keeps me going through the long winter evenings."
 > — *Merthyr Tydfil*
 
-> "The knit and natter group has given me a new circle of friends. We laugh, we share patterns, and we look out for each other."  
+> "The knit and natter group has given me a new circle of friends. We laugh, we share patterns, and we look out for each other."
 > — *Newport*
-
 
 <!-- PAGE: 29 -->
 
-> "I never felt comfortable or confident enough to use computers, but the staff here made it so simple and reassuring. Now I look up local history and check the news every day."  
+> "I never felt comfortable or confident enough to use computers, but the staff here made it so simple and reassuring. Now I look up local history and check the news every day."
 > — *Pembrokeshire*
 
-> "The library makes such a positive difference to my elderly parents' lives. The home library service brings them books every fortnight and brightens their day."  
+> "The library makes such a positive difference to my elderly parents' lives. The home library service brings them books every fortnight and brightens their day."
 > — *Powys*
 
-> "The library is a warm, friendly place where you never feel out of place, whatever your age."  
+> "The library is a warm, friendly place where you never feel out of place, whatever your age."
 > — *Rhondda Cynon Taf*
-
 
 <!-- PAGE: 30 -->
 
-> "I like to check my emails on the computer and browse the local history section. When you're on your own, having somewhere welcoming to go makes all the difference."  
+> "I like to check my emails on the computer and browse the local history section. When you're on your own, having somewhere welcoming to go makes all the difference."
 > — *Swansea*
 
-> "Books on Prescription helped me through a very dark patch after I retired. Having the right book recommended by a professional made a huge difference."  
+> "Books on Prescription helped me through a very dark patch after I retired. Having the right book recommended by a professional made a huge difference."
 > — *Torfaen*
 
-> "A wonderful service with dedicated staff who genuinely care about the community."  
+> "A wonderful service with dedicated staff who genuinely care about the community."
 > — *Vale of Glamorgan*
-
 
 <!-- PAGE: 31 -->
 
-> "I wish this service had been available years ago. It has brought so much joy and interest back into my life."  
+> "I wish this service had been available years ago. It has brought so much joy and interest back into my life."
 > — *Wrexham*
 
 ## Acknowledgements
 
 **Society of Chief Librarians (Wales)**
 
-Karen Eynon, Development Officer for SCL Wales  
-Ann Jones, Chair of SCL Wales  
+Karen Eynon, Development Officer for SCL Wales
+Ann Jones, Chair of SCL Wales
 Jane Sellwood, Vice-Chair of SCL Wales.
 
 Thanks to all 22 Welsh public library authorities, CyMAL (Welsh Government), and the older library users of Wales who contributed their thoughts and experiences.

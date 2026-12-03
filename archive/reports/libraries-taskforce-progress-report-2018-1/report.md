@@ -27,7 +27,7 @@ review_level: "reviewed"
 
 # Libraries Taskforce: Six Month Progress Report (April to September 2018)
 
-**Seventh Progress Report to Ministers and the Local Government Association**  
+**Seventh Progress Report to Ministers and the Local Government Association**
 *2018-10-10*
 
 ---
@@ -276,7 +276,7 @@ DCMS also prepared a [draft statutory instrument](https://www.gov.uk/eu-withdraw
 
 ### 3.6 Building sector capability
 
-Arts Council England’s 10 year strategy document, “Great Art and Culture for Everyone” comes to an end in 2020. This strategy and its 5 goals have guided their work, giving a vision and framework for investment and development work. But in an evolving and changing world, the Arts Council recognises that the priorities that once served audiences, artists, arts and culture organisations and the Arts Council itself need re-examining. They are therefore in the process of working on the strategy document that will cover the period 2020 to 2030. 
+Arts Council England’s 10 year strategy document, “Great Art and Culture for Everyone” comes to an end in 2020. This strategy and its 5 goals have guided their work, giving a vision and framework for investment and development work. But in an evolving and changing world, the Arts Council recognises that the priorities that once served audiences, artists, arts and culture organisations and the Arts Council itself need re-examining. They are therefore in the process of working on the strategy document that will cover the period 2020 to 2030.
 For the first time, libraries and museums will be an integral part of the Arts Council as they develop and refine this major document.
 
 The process so far has included direct engagement with stakeholders in all areas that the Arts Council influences, including library services. As well as an online consultation process, in the spring, Arts Council invited a range of library stakeholders to a series of roundtable discussions to talk about libraries issues that should receive consideration as part of this process. That information has been collated and fed back to the team working on the new strategy and has informed the next stage of the process of consultation, which will begin in the autumn.

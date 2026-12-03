@@ -28,9 +28,9 @@ review_level: "converted"
 
 ![Cover: Briefing on prison libraries](assets/cover.jpg)
 
-**Libraries Connected**  
-Mailbox 1201, Maggie O'Neill Business and Training Centre, 433 Liverpool Road, Huyton, Liverpool L36 8HT  
-Company Registration Number: 07559747 | Registered Charity Number: 1176482  
+**Libraries Connected**
+Mailbox 1201, Maggie O'Neill Business and Training Centre, 433 Liverpool Road, Huyton, Liverpool L36 8HT
+Company Registration Number: 07559747 | Registered Charity Number: 1176482
 
 # Briefing on prison libraries
 
@@ -122,6 +122,6 @@ To maintain the positive impacts on rehabilitation outcomes – we would like to
 
 We would be happy to expand on any of the points we have made here, and to assist in any way that would be helpful.
 
-**Emma Hoddinott**  
-Director of Policy, External Affairs and Research  
-`emma.hoddinott@librariesconnected.org.uk` / 07415 322420  
+**Emma Hoddinott**
+Director of Policy, External Affairs and Research
+`emma.hoddinott@librariesconnected.org.uk` / 07415 322420

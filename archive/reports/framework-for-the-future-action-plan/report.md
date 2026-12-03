@@ -31,11 +31,11 @@ review_level: "converted"
 
 <!-- PAGE: 2 -->
 
-**Resource: The Council for Museums, Archives and Libraries**  
-16 Queen Anne’s Gate  
-London SW1H 9AA  
+**Resource: The Council for Museums, Archives and Libraries**
+16 Queen Anne’s Gate
+London SW1H 9AA
 
-© Resource September 2003  
+© Resource September 2003
 
 Resource: The Council for Museums, Archives and Libraries is a strategic agency working for and on behalf of museums, archives and libraries and advising the Government on policy and priorities for the sector. Our mission is to enable the collections and services of museums, archives and libraries to touch the lives of everyone. Resource is a Non-Departmental Public Body sponsored by the Department of Culture, Media and Sport.
 
@@ -130,23 +130,23 @@ Buy-in at local authority level is essential to the success of the Framework Act
 
 | Action | Deliverables | Dates | Outcome | Lead | Partners | Budget |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1.1 Develop and implement a marketing strategy to support the delivery of twenty first century public library services |  |  |  |  |  |  |
+| 1.1 Develop and implement a marketing strategy to support the delivery of twenty first century public library services | — | — | — | — | — | — |
 | 1.1.1<br>Position public libraries to<br>ensure they deliver key<br>national, regional and local<br>priorities | • Complete review of public libraries to<br>understand their role and value in<br>relation to their markets and<br>stakeholders and delivery of key<br>national, regional and local priorities<br>• Define a clear vision, values and<br>positioning for public libraries and<br>complete advocacy and marketing<br>strategies<br>• Use marketing strategy to focus impact<br>evaluation, advocacy and promotional<br>initiatives and to support delivery of key<br>priorities<br>See also 1.2 (impact and advocacy) | Sep 2004<br>Dec 2004<br>Jan 2005+ | 1,2,3,4,5 | Resource | -ACL<br>-BL<br>-CILIP<br>-DCMS<br>-DfES<br>-LGA<br>-RAs<br>-SCL<br>-SOLACE<br>-TRA | 2003/4<br>£75,000<br>2004/5<br>£125,000<br>2005/6<br>£75,000 |
-| 1.2 Evaluate and promote libraries’ impact and contribution effectively |  |  |  |  |  |  |
+| 1.2 Evaluate and promote libraries’ impact and contribution effectively | — | — | — | — | — | — |
 | 1.2.1<br>Evaluate and promote libraries’<br>impact and value at national,<br>regional and local levels | • Apply the Inspiring Learning framework<br>to build an evidence base of the impact<br>of libraries in supporting learning and<br>learner progression and outcomes.<br>• Identify how the economic impact of<br>libraries will be assessed and<br>demonstrated<br>• Collect, evaluate and make available<br>case studies and qualitative and<br>statistical evidence of the cultural,<br>economic, educational and social<br>impact of public libraries<br>• Prepare advocacy materials using case | From Jun<br>2003<br>Mar 2004<br>From Oct<br>2003<br>Mar 2004 | 1,2,3,4,5 | Resource | -ACE<br>-Audit<br>Comm<br>-CILIP<br>-DCMS<br>-DfES<br>-LGA<br>-NLT<br>-RAs<br>-SCL<br>-SOLACE<br>-TRA | Impact &<br>advocacy:<br>2003/4-<br>2005/6<br>£50,000 pa<br>(plus<br>existing<br>budgets) |
 
 <!-- PAGE: 8 -->
 
 | Action | Deliverables | Dates | Outcome | Lead | Partners | Budget |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-|  | studies and research evidence for<br>heads of service and local authority<br>Chief Executives<br>• Using best practice models, develop<br>practical strategies for partnership and<br>advocacy for library and information<br>services for each region<br>• Complete preparation of series of<br>advocacy materials for use with<br>education authorities, learning<br>providers, regional bodies and other<br>government departments and<br>stakeholders<br>See also 1.1.5 (relationship with business<br>community); 2.1.3 (supporting elected<br>Members); 5 and 6 (reading and learning) | Jun 2004<br>Dec 2004 |  |  |  |  |
+| — | studies and research evidence for<br>heads of service and local authority<br>Chief Executives<br>• Using best practice models, develop<br>practical strategies for partnership and<br>advocacy for library and information<br>services for each region<br>• Complete preparation of series of<br>advocacy materials for use with<br>education authorities, learning<br>providers, regional bodies and other<br>government departments and<br>stakeholders<br>See also 1.1.5 (relationship with business<br>community); 2.1.3 (supporting elected<br>Members); 5 and 6 (reading and learning) | Jun 2004<br>Dec 2004 | — | — | — | — |
 | 1.2.2<br>Establish more effective joint<br>working on library issues<br>across government<br>departments | • Initiate joint activity with the DfES to<br>promote libraries and exploit their<br>capacity to support key government<br>targets in learning and skills<br>• Map government departments’ work<br>relating to library services<br>• Establish key national and local<br>government expectations of library<br>performance and identify future trends<br>affecting funding priorities and the role<br>libraries can play<br>• Agree effective joint approaches<br>between central and local government<br>to modernise services and underpin all<br>aspects of delivery of Framework<br>• Establish programme of work and<br>advocacy with all relevant government | Apr 2003+<br>Sep 2003<br>Dec 2003<br>Feb 2004<br>Feb 2004 | 1,2,3,4 | DCMS | -ACL<br>-All Govt<br>depts<br>-Audit<br>Comm<br>-CILIP<br>-LGA<br>-Resource<br>-SCL<br>-SOLACE | (Existing<br>budgets) |
 
 <!-- PAGE: 9 -->
 
 | Action | Deliverables | Dates | Outcome | Lead | Partners | Budget |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-|  | departments, including ODPM<br>• Establish the basis for effective liaison<br>with health policy and planning to<br>identify potential roles and contribution<br>of public libraries<br>See also 1.1.1 (marketing) | Mar 2004 |  |  |  |  |
+| — | departments, including ODPM<br>• Establish the basis for effective liaison<br>with health policy and planning to<br>identify potential roles and contribution<br>of public libraries<br>See also 1.1.1 (marketing) | Mar 2004 | — | — | — | — |
 | 1.2.3<br>Work with advocates for<br>libraries to promote services<br>and support improvement | • Identify the best means of achieving<br>high level advocacy nationally and in<br>regions and establish strong links with<br>communities and business partners | Oct 2003 | 1,2,3,4 | DCMS | -ACL<br>-RAs<br>-Resource<br>-SCL | (Existing<br>budgets) |
 | 1.2.4<br>Develop a new relationship<br>with the business community | • Prepare evidence to support effective<br>partnerships and advocacy with<br>business in regions based on the<br>economic impact of libraries<br>• Prepare proposals for developing<br>regional libraries services for Small and<br>Medium Enterprises in liaison with the<br>British Library<br>• Establish effective partnerships with<br>businesses to implement corporate and<br>social responsibility programmes<br>• With the DTI establish options to<br>improve business information services<br>• Showcase best practice models of<br>working with business to support<br>reading<br>• Work with Arts and Business to develop<br>models of business-library partnership,<br>including mentoring schemes<br>See also 1.2.1 (Advocacy –contribution to<br>regional economic agendas) | From Jun<br>2004<br>Nov 2003<br>From Apr<br>2004<br>May 2004<br>Jun 2004<br>Dec 2004 | 4,5 | RAs | -Arts &<br>Business<br>-Business<br>& the<br>Comm’ty<br>-CILIP<br>-DCMS<br>-DTI<br>-LGA<br>-Resource<br>-SCL<br>-TRA | 2003/4<br>£25,000<br>2004/5<br>£25,000 |
 
@@ -155,7 +155,7 @@ Buy-in at local authority level is essential to the success of the Framework Act
 | Action | Deliverables | Dates | Outcome | Lead | Partners | Budget |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1.2.5<br>Present and promote public<br>library services effectively | • Launch the Framework for the Future<br>implementation plan nationally and in<br>each region to raise the profile of public<br>libraries and advocate their role<br>• Plan a major promotion initiative, seek<br>funding and partners<br>• Implement promotion campaign(s)<br>subject to funding | By Sep<br>2003<br>Sep 2004<br>Jun 2005 | 1,2,3,4 | Resource | -ACE<br>-ACL<br>-BL<br>-CILIP<br>-DCMS<br>-DfES<br>-LGA<br>-RAs<br>-SCL<br>-SOLACE<br>-TRA | 2003/4<br>£20,000<br>2004/5-<br>2005/6<br>To be<br>determined |
-| 2.1 Develop transformational leadership for public libraries |  |  |  |  |  |  |
+| 2.1 Develop transformational leadership for public libraries | — | — | — | — | — | — |
 | 2.1.1<br>Implement a nationally co-<br>ordinated leadership<br>development and management<br>skills programme to build<br>libraries’ capacity to improve | • Complete Resource workforce needs<br>review<br>• Evaluate longer term options and<br>produce proposals which meet the<br>needs of public libraries in the context of<br>an overall workforce strategy<br>• Pilot model for leadership and<br>management skills programme building<br>on the strengths of existing models to<br>embed leadership behaviour through<br>services<br>• Implement proposals for medium term<br>leadership and management skills<br>programme, ensuring effective co-<br>ordination with existing programmes<br>• Implement secondment scheme and<br>network of mentors and critical friends<br>for middle and senior managers and<br>heads of service | Sep 2003<br>Mar 2004<br>Mar 2004<br>2004/5+<br>Mar 2004 | 5 | Resource | -Arts &<br>Business<br>-CILIP<br>-DCMS<br>-IDeA<br>-LGA<br>-NMDC<br>-RAs<br>-SCL | Leadership<br>prog:<br>£80,000<br>Mentoring:<br>£10,000<br>2004/5-<br>2005/6<br>To be<br>determined |
 
 <!-- PAGE: 11 -->
@@ -163,7 +163,7 @@ Buy-in at local authority level is essential to the success of the Framework Act
 | Action | Deliverables | Dates | Outcome | Lead | Partners | Budget |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 2.1.2<br>Implement support for local<br>elected Members in<br>developing and implementing<br>policy for libraries | • Develop and produce case studies<br>highlighting good practice to help<br>Members focus their expectations and<br>develop an effective role in policy<br>formulation and challenging and<br>improving delivery of services | May 2004 | 1,2,3,4,5 | DCMS | -CILIP<br>-IDeA<br>-LGA<br>-RAs<br>-SCL<br>-SOLACE | 2003/4<br>£10,000 |
-| 2.2 Improve the skills of all library staff to deliver excellent twenty first century library services |  |  |  |  |  |  |
+| 2.2 Improve the skills of all library staff to deliver excellent twenty first century library services | — | — | — | — | — | — |
 | 2.2.1<br>Implement a nationally co-<br>ordinated workforce<br>development programme that<br>improves staff skills in<br>delivering high quality services | • Complete Resource workforce needs<br>review<br>• Evaluate longer term options and<br>produce proposals which meet the<br>needs of public libraries in the context of<br>an overall workforce strategy. Include<br>joint development with other sectors<br>and existing models<br>• Implement proposals for workforce<br>development, ensuring effective co-<br>ordination with existing regional and<br>other cross domain programmes<br>• Develop Their Reading Futures (TRF)<br>model for children’s/school library<br>services to support outcomes based<br>planning; evaluation; advocacy work;<br>staff training; core skills/recruitment.<br>• Deliver an online adult reader<br>development training programme<br>including modules on readers, books,<br>design and evaluation as part of<br>Branching Out programme<br>• Explore accreditation of learning<br>packages in association with CILIP | Sep 2003<br>Mar 2004<br>2004/5+<br>From Sep<br>2003<br>2004/5+<br>Sep 2004 | 5 | Resource | -ASCEL<br>-CILIP<br>-DCMS<br>-IDeA<br>-NMDC<br>-OtB<br>-RAs<br>-SCL<br>-TRA<br>-YLG | Workforce:<br>See also<br>2.1.1<br>Leadership<br>for<br>workforce<br>funding<br>Their<br>Reading<br>Futures:<br>2003/4<br>£60,000<br>2004/5<br>£70,000<br>2005/6<br>£50,000<br>(plus<br>existing<br>budgets) |
 
 <!-- PAGE: 12 -->
@@ -171,14 +171,14 @@ Buy-in at local authority level is essential to the success of the Framework Act
 | Action | Deliverables | Dates | Outcome | Lead | Partners | Budget |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 2.2.2<br>Improve the quality of<br>recruitment to public libraries | • Identify barriers to effective recruitment<br>through the Resource workforce<br>strategy (see also 2.2.1)<br>• Agree proposals to address recruitment<br>in terms of qualifications and skills with<br>local authority libraries, CILIP and<br>library schools. | Dec 2003<br>Jun 2004 | 5 | Resource | -ACL<br>-CILIP<br>-DCMS<br>-Library<br>schools<br>-RAs<br>-SCL | (2004/5+<br>Existing<br>budgets) |
-| 3.1 Ensure that all libraries can learn from the best |  |  |  |  |  |  |
+| 3.1 Ensure that all libraries can learn from the best | — | — | — | — | — | — |
 | 3.1.1<br>Establish the critical success<br>factors for the best library<br>services and identify and<br>address barriers to high<br>performance | • Review evidence from high performing<br>authorities and those achieving<br>significant improvement, to establish<br>and measure best practice and the<br>factors that produce market leaders<br>• Identify with library authorities barriers<br>to high performance and reasons for<br>variable levels of service<br>• Implement proposals to address<br>identified barriers to high performance<br>• Produce case studies and practical<br>guides based on best practice and<br>make them available through the<br>Resource website.<br>See also 2.1.1 (mentoring & secondment);<br>4.1.3 (standards); 9.2.1 (model for<br>supporting authorities in establishing<br>libraries at the heart of local communities) | Mar 2004<br>Mar 2004<br>From Apr<br>2004<br>From Nov<br>2003 | 5 | Resource | -ACL<br>-Audit<br>Comm<br>-CILIP<br>-DCMS<br>-IDeA<br>-LGA<br>-RAs<br>-SCL | 2003/4<br>£70,000<br>2004/5<br>£28,000 |
 
 <!-- PAGE: 13 -->
 
 | Action | Deliverables | Dates | Outcome | Lead | Partners | Budget |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 3.2 Develop models for innovative solutions and best use of existing resources |  |  |  |  |  |  |
+| 3.2 Develop models for innovative solutions and best use of existing resources | — | — | — | — | — | — |
 | 3.2.1<br>Achieve improved value<br>through innovative approaches<br>to library stock procurement | • Agree specification for work to review<br>evidence and establish options and<br>potential models<br>• Identify impact of different models of<br>stock acquisition, inc consortiums and<br>supplier selection<br>• Commission further evaluation of<br>potential benefits of alternative models<br>for stock acquisition as required<br>• Develop best practice models and<br>toolkits of stock acquisition based on<br>evidence of cost and benefit and<br>promote through regional seminars<br>See also 7.2.1 Virtual reference shelf – ICT<br>procurement | Jul 2003<br>Mar 2004<br>From Apr<br>2004<br>From Sep<br>2004 | 3,4,5 | ACL | -Audit<br>Comm<br>-IDeA<br>-LGA<br>-NAG<br>-RAs<br>-SCL | 2003/4<br>£25,000<br>2004/5<br>£25,000 |
 | 3.2.2<br>Promote best practice models<br>for joint provision of library<br>services across local authority<br>and sectoral boundaries | • Map current best practice models and<br>identify barriers and political issues<br>• Compile and publish nationwide profile<br>of best practice, including other home<br>countries and international examples<br>• Seed fund projects to encourage and<br>embed best practice models through<br>regions | Jun 2004<br>Sep 2004<br>Dec 2004+ | 5 | SCL | -ACL<br>-DCMS<br>-LGA<br>-RAs<br>-Resource<br>-SOLACE | 2004/5<br>£20,000<br>2005/6<br>£50,000 |
 
@@ -186,9 +186,9 @@ Buy-in at local authority level is essential to the success of the Framework Act
 
 | Action | Deliverables | Dates | Outcome | Lead | Partners | Budget |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 3.3 Achieve a clear understanding of public library funding and priorities for action |  |  |  |  |  |  |
+| 3.3 Achieve a clear understanding of public library funding and priorities for action | — | — | — | — | — | — |
 | 3.3.1<br>Establish underlying issues in<br>public library funding and<br>propose a way forward | • Establish a basis for comparison of<br>funding levels between local authorities,<br>identifying allocations to frontline and<br>support functions, external funding<br>sources, etc.<br>• Clarify how the total spending on public<br>libraries nationally (c£780m) is<br>distributed and allocated<br>• Identify and quantify any investment<br>requirements and propose solutions | Apr 2004<br>Apr 2004<br>Sep 2004 | 5 | CILIP | -ACL<br>-CIPFA<br>-DCMS<br>-LGA<br>-Resource | 2003/4<br>£50,000<br>2004/5<br>£30,000 |
-| 4.1 Implement planning, advice and performance management systems that facilitate and ensure improved standards |  |  |  |  |  |  |
+| 4.1 Implement planning, advice and performance management systems that facilitate and ensure improved standards | — | — | — | — | — | — |
 | 4.1.1<br>Improve the quality of planning<br>for public libraries and ensure<br>improved delivery | • Ensure planning for public libraries is<br>focused on delivering the vision in<br>Framework for the Future<br>• Advocate principles of quality planning<br>and performance management with all<br>local authorities<br>• Encourage incorporation of libraries in<br>key strategic plans, including<br>Community Strategies<br>• Develop measures for success using<br>framework of existing models (IIP,<br>EFQM, Charter Mark, IAG etc)<br>See also 1.2 (impact evaluation and<br>advocacy) | Mar 2004<br>Mar 2004<br>Mar 2004<br>Mar 2004 | 5 | DCMS | -ACL<br>-Audit<br>Comm<br>-IDeA<br>-LGA<br>-Resource<br>-SCL<br>-SOLACE | (Existing<br>budgets<br>DCMS) |
 
 <!-- PAGE: 15 -->
@@ -213,9 +213,9 @@ Buy-in at local authority level is essential to the success of the Framework Act
 
 | Action | Deliverables | Dates | Outcome | Lead | Partners | Budget |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 5.1 Build confidence and promote reading and language development in the early years |  |  |  |  |  |  |
+| 5.1 Build confidence and promote reading and language development in the early years | — | — | — | — | — | — |
 | 5.1.1<br>Create national awareness<br>that every parent and child can<br>turn to their library for support<br>in encouraging and early<br>enjoyment of reading | • Identify and aggregate current early<br>years library activity to identify good<br>practice (Early Years Library Network -<br>EYLN)<br>• Complete research into development<br>needs<br>• Formulate and agree how service offer<br>will be expressed<br>• Promote service offer to communities<br>and stakeholders<br>• Implement quality control mechanisms,<br>including a self evaluation schedule<br>• Identify sustainable medium term<br>funding for Bookstart | May 2003<br>Sep 2003<br>Mar 2004<br>From Apr<br>2004<br>From Jun<br>2004<br>Dec 2003 | 1,2 | EYLN | -ACE<br>-ASCEL<br>-Book<br>Trust<br>-CILIP<br>-DfES<br>-NLT<br>-Resource<br>-SCL<br>-TRA | EYLN:<br>offer<br>develop’t:<br>2003/4<br>£86,000<br>Bookstart:<br>(£500,000<br>DCMS<br>2003/4<br>only) |
-| 5.2 Enable and encourage children to become enthusiastic readers and learners |  |  |  |  |  |  |
+| 5.2 Enable and encourage children to become enthusiastic readers and learners | — | — | — | — | — | — |
 | 5.2.1<br>Increase the access to and<br>improve the quality of study<br>support for children and young<br>people in libraries | • Complete baseline mapping of current<br>study support in libraries<br>• Research need for library study support<br>amongst students and needs and<br>perceptions of teachers and benefits of<br>different models, including online<br>• Complete a development plan for library<br>study support, based on research, and<br>focusing on disseminating best practice<br>and advocacy | Nov 2003<br>Jun 2004<br>Jul 2004 | 1 | ASCEL | -CILIP<br>-DfES<br>-Resource | 2003/4<br>£15,000<br>2004/5<br>£15,000 |
 
 <!-- PAGE: 18 -->
@@ -237,7 +237,7 @@ Buy-in at local authority level is essential to the success of the Framework Act
 | Action | Deliverables | Dates | Outcome | Lead | Partners | Budget |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 5.2.6<br>Help young people find the<br>reading and information they<br>need to support their personal<br>development and participation<br>in society | • Audit recent policy developments<br>affecting services to young people, new<br>funding streams, pilot models such as<br>YouthBOOX and local authority<br>specialist posts. Build on TRA/NYA<br>partnership to investigate closer links to<br>youth sector, integration of reading and<br>information and active participation<br>agenda including Hear by Right.<br>• Develop a strategy for teenage reader<br>development, information and<br>involvement of young people work<br>which integrates libraries’ work with<br>youth services and Connexions policy<br>developments, especially Transforming<br>Youth Work. Explore application to<br>other sectors and disadvantaged young<br>people and young people in care<br>• Deliver plans emerging from strategy. | Apr 2004<br>Sep 2004<br>From Dec<br>2004 | 1,2,3 | TRA | -ASCEL<br>-CILIP<br>-DfES<br>-NYA<br>-Resource<br>-SCL<br>-YLG<br>-CYPU<br>Connexions | 2003/4<br>£10,000<br>2004/5-<br>2005/6<br>£50,000 pa |
-| 5.3 Provide stimulating and contemporary reading experiences for adults |  |  |  |  |  |  |
+| 5.3 Provide stimulating and contemporary reading experiences for adults | — | — | — | — | — | — |
 | 5.3.1<br>Improve the quality of library<br>stock and its presentation | • Develop a toolkit and training package<br>for all stock based on best practice for<br>stock management and presentation<br>(drawn from high performing libraries<br>and retail sector)<br>• Update and implement stock<br>assessment tool used in Best Value<br>inspections as a self-evaluation model<br>See also 3.2.1 (procurement) | Jun 2004<br>Jun 2004 | 1,2,4 | SCL | -Audit<br>Comm<br>-DCMS<br>-RAs<br>-OtB<br>-Resource | Toolkit:<br>2003/4<br>£25,000<br>2004/5<br>£10,000<br>Stock self-<br>assess’t:<br>2004/5-<br>2005/6<br>£10,000 pa |
 
 <!-- PAGE: 21 -->
@@ -251,14 +251,14 @@ Buy-in at local authority level is essential to the success of the Framework Act
 
 | Action | Deliverables | Dates | Outcome | Lead | Partners | Budget |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 6.1 Widen participation and demonstrate the impact of libraries in supporting learning |  |  |  |  |  |  |
+| 6.1 Widen participation and demonstrate the impact of libraries in supporting learning | — | — | — | — | — | — |
 | 6.1.1<br>Ensure libraries play a full part<br>in integrated strategies to<br>improve access to adult<br>learning support and resources | • Revise the terms of reference for the<br>existing DCMS, DfES, CILIP,<br>Ufi/learndirect Resource Working Group<br>and change and extend its membership<br>to become a Libraries Adult Learning<br>Steering Group (LALSG). The Group<br>will steer and agree future strategies for<br>libraries’ support for learning including<br>how they will work with UfI/learndirect<br>• Develop existing learndirect links on<br>People's Network web site into a fully<br>functioning portal<br>• Agree with DfES the minimum ICT skills<br>offer that libraries and other UK Online<br>centres will offer based on the UK<br>Online centre First Steps pilots<br>• Implement links on the People’s<br>Network web site to Open University<br>tasters and introductory materials and<br>agree further developments (inc testing<br>video streaming)<br>• Explore and agree how libraries may<br>work with the NHS University to improve<br>access to learning<br>• Work with the Learning and Skills<br>Council and DfES to ensure that local<br>LSCs see libraries as key partners in<br>their local widening participation<br>strategies and to support the<br>Government’s Skills Strategy<br>• Following the completion and<br>evaluation of the current library and UK | Aug 2003<br>Dec 2003<br>Mar 2004<br>Mar 2004<br>Sep 2003<br>Dec 2003<br>Mar 2004 | 2,4 | DfES | -BSA<br>-CILIP<br>-DCMS<br>-LALSG<br>-learndirect<br>-NHSU<br>-NLT<br>-OU<br>-RAs<br>-Resource<br>-SCL | (Existing<br>budgets/<br>partner<br>funding)<br>plus:<br>Vital Link:<br>2003/4<br>£60,000<br>2004/5<br>£85,000<br>2005/6<br>£75,000 |
 
 <!-- PAGE: 23 -->
 
 | Action | Deliverables | Dates | Outcome | Lead | Partners | Budget |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 6.1.1 (cont.) | online centres pilots for Skills for Life<br>programme, agree a minimum offer that<br>libraries can make to reluctant learners<br>and people with literacy problems<br>• Roll out Vital Link programme providing<br>support for libraries to use reader<br>development as a basis for building<br>partnerships with basic skills providers,<br>working with Learning and Skills<br>Councils. Develop quality mark<br>• Identify how the People's Network<br>online content can be fitted with DfES<br>and LSC's "College on line" plans for<br>developing online learning content for<br>adults to ensure all learners can access<br>online learning materials<br>• Agree a minimum offer that libraries can<br>make with Information Advice and<br>Guidance partnerships to provide<br>potential adult learners with information<br>and advice on learning provision | From Sep<br>2003<br>Mar 2004<br>Mar 2004 |  |  |  |  |
+| 6.1.1 (cont.) | online centres pilots for Skills for Life<br>programme, agree a minimum offer that<br>libraries can make to reluctant learners<br>and people with literacy problems<br>• Roll out Vital Link programme providing<br>support for libraries to use reader<br>development as a basis for building<br>partnerships with basic skills providers,<br>working with Learning and Skills<br>Councils. Develop quality mark<br>• Identify how the People's Network<br>online content can be fitted with DfES<br>and LSC's "College on line" plans for<br>developing online learning content for<br>adults to ensure all learners can access<br>online learning materials<br>• Agree a minimum offer that libraries can<br>make with Information Advice and<br>Guidance partnerships to provide<br>potential adult learners with information<br>and advice on learning provision | From Sep<br>2003<br>Mar 2004<br>Mar 2004 | — | — | — | — |
 | 6.1.2<br>Implement best practice<br>models to improve customer<br>access to resources in<br>academic and public libraries | • Roll out INSPIRE model for access<br>agreements between academic and<br>public libraries to four additional regions<br>(Empowering the Learning Community)<br>• Roll out INSPIRE to final four regions<br>• Work with DfES, LSC, HEFCE and JISC<br>to disseminate models of good practice<br>of public libraries working in partnership<br>with educational libraries to share<br>resources and improve services to<br>users | Mar 2004<br>Mar 2005<br>From Jun<br>2003 | 2,4 | RAs | -BL<br>-CILIP<br>-DCMS<br>-HEFC<br>-NFIP<br>-OeE<br>-Resource<br>-SCL<br>-SCONUL | 2003/4<br>(£40,000<br>DfES)<br>2004/5-<br>2005/6<br>£40,000 pa |
 
 <!-- PAGE: 24 -->
@@ -276,7 +276,7 @@ Buy-in at local authority level is essential to the success of the Framework Act
 
 | Action | Deliverables | Dates | Outcome | Lead | Partners | Budget |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 7.1 Create a new web-based access point into national People's Network services |  |  |  |  |  |  |
+| 7.1 Create a new web-based access point into national People's Network services | — | — | — | — | — | — |
 | 7.1.1<br>Design an appropriate user-<br>interface to deliver key digital<br>services | • Determine the key factors that will<br>engage potential users of a ‘public<br>facing’ People's Network service<br>• Build a first working version of the new<br>service model | Sep 2003<br>Dec 2003 | 1,2,3,4 | Resource | -DCMS<br>-DfES<br>(Cybrarian)<br>-SCL<br>-UKOLN<br>-Web<br>designers | 2003/4<br>(£65,000<br>NOF) |
 | 7.1.2<br>Evaluate the effectiveness of<br>the model | • Identify library services that can help<br>provide feedback on use of the new<br>service<br>• Evaluate feedback from library services<br>and users<br>• Build a second version of the model<br>based on lessons from the first<br>• Formally launch service | Dec 2003<br>Jun 2004<br>Jul 2004<br>Dec 2004 | 3,4 | Resource | -CILIP<br>-SCL<br>-SOCITM<br>-UKOLN | 2003/4-<br>2004/5<br>(£25,000<br>pa NOF) |
 | 7.1.3<br>Implement technical standards<br>that will enable integration of<br>all elements of the new model | • Assess level of accessibility and<br>integration potential of identified<br>services<br>• Test effectiveness of integration model | Sep 2003<br>Dec 2003 | 2 | UKOLN | -Resource<br>-SOCITM | 2003/4<br>(£5,000<br>NOF) |
@@ -287,16 +287,16 @@ Buy-in at local authority level is essential to the success of the Framework Act
 | Action | Deliverables | Dates | Outcome | Lead | Partners | Budget |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 7.1.5<br>Examine the sustainability<br>issues related to the new<br>People's Network service | • Identify the resources required to<br>sustain an up-to-date People's Network<br>service<br>• Clarify the role of Resource and other<br>national organisations in maintaining the<br>new service after completion in<br>December 2004 | Ongoing<br>Sep 2004 | 5 | Resource | -CILIP<br>-SCL | (Existing<br>budgets) |
-| 7.2 Develop key People's Network services |  |  |  |  |  |  |
+| 7.2 Develop key People's Network services | — | — | — | — | — | — |
 | 7.2.1<br>Present a range of key<br>electronic services together<br>under the new People's<br>Network interface | • Electronic enquiry service<br>o Scope project to provide support<br>where necessary to existing<br>initiatives and widen to a national<br>service<br>o Deliver service improvements as<br>required | Dec 2003<br>Mar 2005 | 2,4,5 | Resource | -CILIP<br>-DCMS<br>-DfES<br>-RAs<br>-SCL<br>-SOCITM<br>-UKOLN | 2003/4-<br>2004/5<br>(£25,000<br>pa NOF) |
-|  | • NOF Sense of Place<br>o Explore how the resources can<br>be searched by place, topic, etc<br>to demonstrate potential<br>o Develop and deliver improved<br>services as required | Dec 2003<br>Mar 2005 | 2,4,5 | Resource | -DCMS<br>-NOF<br>-SCL<br>-UKOLN | 2003/4-<br>2004/5<br>(£30,000<br>pa NOF) |
-|  | • Community Information<br>o Explore integration of existing<br>Community Information initiatives<br>into the People's Network<br>gateway and examine scope for<br>widening database and its value<br>in supporting local strategies<br>o Deliver service improvements as<br>required | Mar 2004<br>Mar 2005 | 2,4,5 | Resource | -SCL<br>-SOCITM<br>-UKOLN | 2003/4-<br>2004/5<br>(£25,000<br>pa NOF) |
+| — | • NOF Sense of Place<br>o Explore how the resources can<br>be searched by place, topic, etc<br>to demonstrate potential<br>o Develop and deliver improved<br>services as required | Dec 2003<br>Mar 2005 | 2,4,5 | Resource | -DCMS<br>-NOF<br>-SCL<br>-UKOLN | 2003/4-<br>2004/5<br>(£30,000<br>pa NOF) |
+| — | • Community Information<br>o Explore integration of existing<br>Community Information initiatives<br>into the People's Network<br>gateway and examine scope for<br>widening database and its value<br>in supporting local strategies<br>o Deliver service improvements as<br>required | Mar 2004<br>Mar 2005 | 2,4,5 | Resource | -SCL<br>-SOCITM<br>-UKOLN | 2003/4-<br>2004/5<br>(£25,000<br>pa NOF) |
 
 <!-- PAGE: 27 -->
 
 | Action | Deliverables | Dates | Outcome | Lead | Partners | Budget |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-|  | • Virtual reference shelf<br>o Establish a group of electronic<br>reference experts<br>o Agree specification to review<br>evidence and establish options and<br>potential models.<br>o Review impact of different models of<br>acquisition, including benefits and<br>barriers and potential costs<br>o Determine the key free or low cost<br>electronic resources required to<br>answer common enquiries<br>o Identify steps required to present<br>relevant resources through the<br>People's Network gateway<br>o Engage with content providers to<br>achieve best value for library<br>services and implement Service<br>Level Agreements with relevant<br>organisations co-ordinating identified<br>services<br>o Launch ‘virtual reference shelf’ to be<br>available in all libraries<br>See also 2.2.1 (workforce/training); 5.2.1<br>(study support/homework); 5.3.3 (online<br>reading groups); 6.1.1 (e-learning) | Jun 2003<br>Sep 2003<br>Dec 2003<br>Dec 2003<br>Jun 2004<br>Dec 2004<br>Dec 2004 | 2,4,5 | Resource | -CILIP<br>-DCMS<br>-SCL<br>-UKOLN | 2003/4-<br>2004/5<br>(£35,000<br>pa NOF) |
+| — | • Virtual reference shelf<br>o Establish a group of electronic<br>reference experts<br>o Agree specification to review<br>evidence and establish options and<br>potential models.<br>o Review impact of different models of<br>acquisition, including benefits and<br>barriers and potential costs<br>o Determine the key free or low cost<br>electronic resources required to<br>answer common enquiries<br>o Identify steps required to present<br>relevant resources through the<br>People's Network gateway<br>o Engage with content providers to<br>achieve best value for library<br>services and implement Service<br>Level Agreements with relevant<br>organisations co-ordinating identified<br>services<br>o Launch ‘virtual reference shelf’ to be<br>available in all libraries<br>See also 2.2.1 (workforce/training); 5.2.1<br>(study support/homework); 5.3.3 (online<br>reading groups); 6.1.1 (e-learning) | Jun 2003<br>Sep 2003<br>Dec 2003<br>Dec 2003<br>Jun 2004<br>Dec 2004<br>Dec 2004 | 2,4,5 | Resource | -CILIP<br>-DCMS<br>-SCL<br>-UKOLN | 2003/4-<br>2004/5<br>(£35,000<br>pa NOF) |
 
 <!-- PAGE: 28 -->
 
@@ -310,10 +310,10 @@ Buy-in at local authority level is essential to the success of the Framework Act
 
 | Action | Deliverables | Dates | Outcome | Lead | Partners | Budget |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 8.1 Establish public libraries as a main access point for e-government (e-gov) services |  |  |  |  |  |  |
+| 8.1 Establish public libraries as a main access point for e-government (e-gov) services | — | — | — | — | — | — |
 | 8.1.1<br>Provide a presence for e-<br>government services in all<br>public libraries | • Assist the Office of the e-Envoy (OeE)<br>in selecting the most appropriate<br>models for e-government delivery<br>• Pilot new e-gov services (selected libs)<br>• Develop e-gov toolkit for People's<br>Network | Sep 2003<br>Mar 2004<br>Sep 2004 | 2,5 | Resource | -Cybrarian<br>-DfES<br>-OeE<br>-SCL<br>-Ufi/learn<br>direct | 2003/4-<br>2004/5<br>(£10,000<br>pa NOF) |
 | 8.1.2<br>Promote take-up of e-<br>government by excluded<br>groups | • Identify good practice where library<br>services have engaged excluded<br>groups with successful outreach work<br>• Promote best practice in local e-gov to<br>other library services | Sep 2003<br>Mar 2004 | 2,5 | Resource | -DfES<br>-NIACE<br>-OeE<br>-SCL<br>-SOCITM<br>- Ufi/learn<br>direct | 2003/4-<br>2004/5<br>(£5,000 pa<br>NOF) |
-| 8.2 Promote libraries as e-government (e-gov) access points |  |  |  |  |  |  |
+| 8.2 Promote libraries as e-government (e-gov) access points | — | — | — | — | — | — |
 | 8.2.1<br>Demonstrate value of libraries<br>and e-government services<br>working together. | • Identify local models of good practice in<br>e-gov and how libraries contribute<br>• Compile relevant list of government<br>department e-targets to identify specific<br>delivery role for libraries<br>• Broker partnerships between library<br>services and government departments<br>to deliver e-gov targets<br>• Implement update mechanism for<br>libraries and new e-gov services | Sep 2003<br>Jun 2004<br>Dec 2004<br>Dec 2004 | 2,3,4,5 | Resource | -DCMS<br>-DeFRA<br>-DfES<br>-DTI<br>-ODPM<br>-OeE<br>-SCL<br>-SOCITM<br>- Ufi/learn<br>direct | 2003/4-<br>2004/5<br>(£5,000 pa<br>NOF) |
 | 8.2.2<br>Demonstrate how libraries can<br>enable an online environment<br>for community content creation | • Stage workshop with relevant national<br>organisations to highlight existing<br>successful initiatives<br>• Complete feasibility to translate best<br>local models of e-citizen engagement<br>into regional or national provision | Jun 2004<br>Sep 2004 | 3 | Resource | -BECTA<br>-CDF<br>-DfES<br>-OeE<br>-SCL<br>-SOCITM | 2003/4<br>(£10,000<br>NOF) |
 
@@ -332,7 +332,7 @@ Buy-in at local authority level is essential to the success of the Framework Act
 
 | Action | Deliverables | Dates | Outcome | Lead | Partners | Budget |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 9.1 Understand and respond effectively to community needs |  |  |  |  |  |  |
+| 9.1 Understand and respond effectively to community needs | — | — | — | — | — | — |
 | 9.1.1<br>Improve libraries’ knowledge of<br>community needs | • Develop best practice guides for<br>effective use of existing tools for<br>surveying communities and library users<br>• Publish toolkits to enable libraries to use<br>data effectively to improve services | Aug 2004<br>Dec 2004 | 1,2,3,4 | IPF-PLUS | -DCMS<br>-LGA<br>-Resource<br>-SCL | 2004/5<br>£20,000 |
 | 9.1.2<br>Promote community<br>involvement in libraries | • Test the feasibility of involving<br>volunteers for specific functions in<br>public libraries, linking with existing<br>programmes for volunteering<br>• Identify and promote through case<br>studies best practice models for<br>community involvement in libraries,<br>including decision making, service<br>presentation, promotion, stock, etc | Mar 2004<br>Jun 2004 | 3,5 | DCMS | -CILIP<br>-LTI<br>-Library<br>schools<br>-RAs<br>-Resource<br>-SCL | 2003/4<br>(Existing<br>budgets<br>DCMS) |
 | 9.1.3<br>Ensure all people with<br>disabilities can visit any public<br>library and receive an<br>equivalent service | • Identify best practice and share the<br>learning to develop public libraries as a<br>gateway to other specialist services<br>available (eg National Library for the<br>Blind). Develop service standards<br>• Introduce and continue to sustain the<br>Reveal database of materials for people<br>with disabilities<br>• Complete a feasibility study of the<br>potential for publishers to provide the<br>electronic files of books to agencies for<br>people with visual disabilities before<br>publication<br>See also 7.2.2 (ICT assistive technologies) | Jun 2005<br>Sep 2003<br>Sep 2004 | 2 | Resource | -DCMS<br>-NLB<br>-OtB<br>-RNIB<br>-SCL<br>-StV<br>-TRA | Gateway to<br>resources:<br>2004/5-<br>2005/6<br>£25,000 pa<br>Publishers:<br>2004/5<br>£20,000<br>Reveal:<br>(2003/4-<br>2005/6<br>£100,000<br>pa<br>Resource) |
@@ -341,7 +341,7 @@ Buy-in at local authority level is essential to the success of the Framework Act
 
 | Action | Deliverables | Dates | Outcome | Lead | Partners | Budget |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 9.2 Engage effectively to strengthen libraries’ role in building cohesive communities and addressing social exclusion |  |  |  |  |  |  |
+| 9.2 Engage effectively to strengthen libraries’ role in building cohesive communities and addressing social exclusion | — | — | — | — | — | — |
 | 9.2.1<br>Work with local authorities to<br>develop and test models to<br>assist all libraries to improve<br>performance and establish<br>their role at the heart of local<br>communities | • Evaluate the potential for developing a<br>programme to support 2-4 library<br>services with identified areas of<br>significant weakness through<br>Comprehensive Performance<br>Assessment (CPA) and library plans to<br>model how libraries’ role as agents for<br>community cohesion may be achieved<br>• Scope programme and develop menu of<br>support available (inc. targeted work on<br>workforce, premises, partnerships,<br>advocacy, targeted investment in<br>services, etc) with support from range of<br>partners<br>• Identify library services which will<br>benefit from targeted support to improve<br>services and refine programme with<br>them<br>• Initiate programmes, working with local<br>authorities’ senior managers, Members<br>and library staff to enable them to shape<br>programmes to meet local needs and<br>test transferable lessons. Keep other<br>libraries informed of progress<br>• Complete programmes and disseminate<br>findings<br>• Use findings to identify the best way to<br>support local improvement of library<br>services<br>See also 2.1.1 (mentoring and<br>secondment) | Dec 2004<br>Feb 2004<br>Mar 2004<br>Apr 2004<br>Mar 2005<br>From Apr<br>2005 | 2,3,4,5 | IDeA | -Audit<br>Comm<br>-CILIP<br>-CDF<br>-DCMS<br>-LGA<br>-Local<br>authorities<br>-RAs<br>-Resource<br>-SCL<br>-SEAPN<br>-SOLACE | 2003/4<br>£30,000<br>(2004/5<br>£200,000<br>partner<br>funding to<br>be<br>confirmed) |
 
 <!-- PAGE: 33 -->
@@ -349,14 +349,14 @@ Buy-in at local authority level is essential to the success of the Framework Act
 | Action | Deliverables | Dates | Outcome | Lead | Partners | Budget |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 9.2.2<br>Identify and promote good<br>practice in libraries engaging in<br>supporting community<br>cohesion and diversity | • Audit good practice in community<br>cohesion and diversity and establish<br>progress and barriers to improvement<br>by comparison with previous<br>benchmarks including Open to all.<br>• Apply cohesion indicators developed by<br>CDF to assess how well libraries<br>support diversity and potential areas for<br>improvement | Apr 2004<br>Apr 2005 | 2,5 | CDF | -CILIP<br>-Resource<br>-SCL<br>-SEAPN | 2003/4<br>£10,000 |
-| 9.3 Improve access to library services through better opening hours |  |  |  |  |  |  |
+| 9.3 Improve access to library services through better opening hours | — | — | — | — | — | — |
 | 9.3.1<br>Improve access to libraries by<br>optimising library opening<br>hours | • Identify models where opening hours<br>have been improved<br>• Develop and promote case studies to<br>help others adopt good practice | Jul 2004<br>Oct 2004 | 2,5 | LGA | -RAs<br>-Resource<br>-SCL | 2004/5<br>£10,000 |
 
 <!-- PAGE: 34 -->
 
 | Action | Deliverables | Dates | Outcome | Lead | Partners | Budget |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 10.1 Improve the quality of library buildings to meet community needs |  |  |  |  |  |  |
+| 10.1 Improve the quality of library buildings to meet community needs | — | — | — | — | — | — |
 | 10.1.1<br>Improve the quality of library<br>buildings through improved<br>planning and design | • Produce introductory guide to good<br>practice in library design<br>• Establish a database of new library<br>building projects and refurbishments<br>• Produce best practice case studies in<br>planning and strategy, use of premises,<br>funding models and project<br>management, including academic<br>library models<br>• Promote best practice models through<br>regional and national forums<br>• Refocus public library building awards<br>to encourage innovative and effective<br>design<br>• Audit the current quality of library<br>buildings and identify investment<br>required to bring them to an acceptable<br>level of repair and standard of<br>presentation<br>• Establish benefits of investment, cost<br>work required, build case for investment<br>and seek funding<br>• Deliver regional workshops for all library<br>authorities to build skills and spread<br>best practice in library layout and<br>display<br>• Implement plans for improvement<br>subject to identifying funding | Aug 2003<br>Apr 2004<br>From Sep<br>2004<br>From Sep<br>2004<br>Apr 2004<br>Jul 2004<br>Sep 2004<br>By Aug<br>2004<br>2005/6+ | 2,3,5 | CILIP | -CABE<br>-DCMS<br>-RAs<br>-Resource<br>-SCL | Case<br>studies &<br>database:<br>2003/4-<br>2005/6<br>£10,000 pa<br>Audit:<br>2003/4-<br>2004/5<br>£30,000<br>Layout &<br>display:<br>2003/4-<br>2004/5<br>£20,000 pa |
 
 <!-- PAGE: 35 -->
@@ -421,16 +421,16 @@ Buy-in at local authority level is essential to the success of the Framework Act
 
 Resource provides the strategic leadership, advocacy and advice to enable museums, archives and libraries to touch people’s lives and inspire their imagination, learning and creativity.
 
-Current news, developments and information on our activities are available to view or download from our website:  
+Current news, developments and information on our activities are available to view or download from our website:
 [www.resource.gov.uk](http://www.resource.gov.uk)
 
 Copies of this publication can be provided in alternative formats. Please contact Resource Publications on 020 7273 1458.
 
-Resource: The Council for Museums, Archives and Libraries  
-16 Queen Anne’s Gate  
-London SW1H 9AA  
+Resource: The Council for Museums, Archives and Libraries
+16 Queen Anne’s Gate
+London SW1H 9AA
 
-- **Tel:** 020 7273 1444  
-- **Fax:** 020 7273 1404  
-- **Email:** info@resource.gov.uk  
+- **Tel:** 020 7273 1444
+- **Fax:** 020 7273 1404
+- **Email:** info@resource.gov.uk
 - **Registered Charity No:** 1079666

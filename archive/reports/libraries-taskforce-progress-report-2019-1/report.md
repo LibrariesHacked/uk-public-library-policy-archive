@@ -27,7 +27,7 @@ review_level: "reviewed"
 
 # Libraries Taskforce: Six Month Progress Report (April to September 2019)
 
-**Ninth Progress Report to Ministers and the Local Government Association**  
+**Ninth Progress Report to Ministers and the Local Government Association**
 *2019-11-05*
 
 ---
@@ -149,7 +149,7 @@ Libraries Connected has also updated [its website](http://www.librariesconnected
 
 The LGA in partnership with the Arts Council England ran 9 library [peer challenges](https://protect-eu.mimecast.com/s/gZ3CCvlVgunKXfXUgqH) and 3 cultural services peer challenges between March to July 2019. The LGA’s standard corporate peer challenge has been adapted to meet the specific needs of libraries, helping them to evaluate performance, innovate, and think about the future of their service.
 
-Peer challenges are an improvement tool that offer expert, neutral review and advice, providing constructive analysis of the service and helping to identify further opportunities for innovation. Each challenge is tailored around a service’s specific needs. The sector led peer team is made up of a peer challenge manager, a councillor and a peer officer from the sector. Members of the Taskforce team also attended some of the challenges. 
+Peer challenges are an improvement tool that offer expert, neutral review and advice, providing constructive analysis of the service and helping to identify further opportunities for innovation. Each challenge is tailored around a service’s specific needs. The sector led peer team is made up of a peer challenge manager, a councillor and a peer officer from the sector. Members of the Taskforce team also attended some of the challenges.
 Issues explored included options for different delivery models such as community managed libraries and trusts, the role of volunteers in libraries, commercial opportunities and increased partnership working, strategic planning and visions for the future, how to make the most out of library assets and workforce development and skills in the library sector.
 
 The feedback from the challenges has been extremely positive with many of the senior staff at participating councils going on to become peer officers for other LGA challenges.

@@ -17,7 +17,7 @@ cover_image: "assets/cover.jpg"
 
 # Public Libraries
 
-**House of Commons Library**  
+**House of Commons Library**
 **Briefing Paper Number 5875, 20 June 2019**
 
 By **John Woodhouse** & **Yago Zayed**

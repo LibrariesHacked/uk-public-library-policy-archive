@@ -50,7 +50,7 @@ Department for Culture, Media & Sport
 
 © Crown copyright 2025
 
-ISBN 978-1-5286-5777-8  
+ISBN 978-1-5286-5777-8
 E03135513.
 
 <!-- PAGE: 5 -->
@@ -322,16 +322,16 @@ Jill Terrell - Former Head of Libraries and Information Service. For contributio
 
 During the period of this report 23 library service projects, supported by the first three rounds of the Libraries Improvement Fund, were completed. Examples of these include:
 
-**Barnsley**  
+**Barnsley**
 The children’s area at Wombwell Library area reopened on 30 August 2024 following a refurbishment enabled by LIF funding. The updated space features a sensory story wall, cosy hideaways, bespoke furniture, tiered soft seating and new shelving. All the new additions have been installed whilst preserving the historic character of the building.
 
-**London Borough of Newham**  
+**London Borough of Newham**
 LIF enabled the library service to turn the Rotunda gallery space at Beckton Globe Library into a multifunctional performance area / community room. To deliver this acoustics needed to be improved; lighting reviewed and lighting rigs installed; sound and lighting tech installed; along with new wooden (sprung) flooring and bleacher seating. The result is a unique room for the community that will be used as a rehearsal room, meeting room or event space.
 
-**Wigan**  
+**Wigan**
 A £110,000 investment at Leigh Library has delivered a redesigned space which includes the creation of an accessible toilet and baby change, movable shelving to maximise use of space for community groups and a flexible stage/seating area for accessible, inclusive community usage, and increased collaboration with a wider range of cultural partners.
 
 <!-- PAGE: 17 --> <!-- PAGE: 18 -->
 
-ISBN 978-1-5286-5777-8  
+ISBN 978-1-5286-5777-8
 E03135513

@@ -72,13 +72,13 @@ Libraries Connected has published a toolkit enabling library services across the
 
 Visit [librariesconnected.org.uk](https://www.librariesconnected.org.uk) or email [chad.bentley@librariesconnected.org.uk](mailto:chad.bentley@librariesconnected.org.uk) to find out more.
 
-> “I found when I came everybody made me feel so welcome. It makes you want to come back again, because you get accepted. You’re nervous that first time when you meet a group of people. But if they don’t like you, what can you do? But I found most people, especially in a knitting group, very friendly. People just swap around. I’ve don’t think I’ve ever sat in the same place. I enjoy that, it’s quite refreshing.”  
+> “I found when I came everybody made me feel so welcome. It makes you want to come back again, because you get accepted. You’re nervous that first time when you meet a group of people. But if they don’t like you, what can you do? But I found most people, especially in a knitting group, very friendly. People just swap around. I’ve don’t think I’ve ever sat in the same place. I enjoy that, it’s quite refreshing.”
 > — Knit and Natter participant, Maidenhead Library.
 
-> “He died in the April and I came here in May - that was two and a half years ago. It brought me out. When I first came here, I wasn’t sure if I could, because I’m not very good at speaking. I was very shy and I was very nervous, because I had stayed indoors all the time, looking after my husband. But when I came I stuck it out, and it’s great now because I know everybody. Talking to people, even at home, even down my road, they all say how different I am. I feel a lot better.”  
+> “He died in the April and I came here in May - that was two and a half years ago. It brought me out. When I first came here, I wasn’t sure if I could, because I’m not very good at speaking. I was very shy and I was very nervous, because I had stayed indoors all the time, looking after my husband. But when I came I stuck it out, and it’s great now because I know everybody. Talking to people, even at home, even down my road, they all say how different I am. I feel a lot better.”
 > — Volunteer, Portsmouth Library.
 
-> “It’s fascinating, because you will always get one or two that love something that you dislike, or have seen something in the book that you hadn’t thought about. It’s tremendously stimulating... I think you have to be stimulated, particularly when you’re older. You can’t live your life if you don’t actually get on and enjoy it and participate in it. And that’s, I think, half the joy of the book club.”  
+> “It’s fascinating, because you will always get one or two that love something that you dislike, or have seen something in the book that you hadn’t thought about. It’s tremendously stimulating... I think you have to be stimulated, particularly when you’re older. You can’t live your life if you don’t actually get on and enjoy it and participate in it. And that’s, I think, half the joy of the book club.”
 > — Book group participant, Cranleigh Library (Surrey).
 
 <!-- PAGE: 4 -->

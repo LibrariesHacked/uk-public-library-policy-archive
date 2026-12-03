@@ -376,41 +376,41 @@ For Northern Ireland, the single-authority structure under Libraries NI provides
 [^3]: The number of libraries has since been reduced to 99.
 [^4]: Boughey, A. & Cooper, M. 2010. ‘Public libraries: Political vision versus public demand’, *Aslib Proceedings: New Information Perspectives*. Vol 62(2) p189.
 [^5]: This calculation was made in March 2011, and does not reflect recent library closures in, for example, NI and England.
-[^6]: Welsh Assembly Government. 2.6.10. ‘Wales leads the way in public library usage’: http://goo.gl/8Qp7G
+[^6]: Welsh Assembly Government. 2.6.10. ‘Wales leads the way in public library usage’: <http://goo.gl/8Qp7G>
 [^7]: Information from Continuous Household Surveys: the proportion of respondents who said they had visited a library in the last 12 months has risen from 26% in 2008/09 to 29% in 2009/10 and 32% in 2010/11.
 [^8]: These figures derive from CIPFA public library statistics, and were compiled in March 2011 – they do not reflect recent library closures in, for example, England and Northern Ireland.
-[^9]: Libraries NI website: http://www.librariesni.org.uk Accessed 13.9.10.
+[^9]: Libraries NI website: <http://www.librariesni.org.uk> Accessed 13.9.10.
 [^10]: Libraries NI. 7.1.11. Submission to Culture, Arts and Leisure Committee on the implications of Draft Budget 2010: presented to the CAL Committee 13.1.11.
 [^11]: DCAL. 25.5.11. Final budget allocations and consultation responses (Table D): written submission to the CAL Committee for meeting on 2.6.11.
 [^12]: DCAL. 25.5.11. Final budget allocations and consultation responses (Table D): written submission to the CAL Committee for meeting on 2.6.11; the actual allocations will differ slightly from these outline figures for various reasons: for example, the DCAL Minister announced additional resources for Libraries NI in January 2012.
-[^13]: Libraries NI. March 2012. *Opening Hours Review: Final Report*: http://nia1.me/u6 p15.
+[^13]: Libraries NI. March 2012. *Opening Hours Review: Final Report*: <http://nia1.me/u6> p15.
 [^14]: Ibid: p12.
-[^15]: Department of Culture, Arts and Leisure. 2006. *Delivering Tomorrow’s Libraries: Principles and priorities for the development of public libraries in Northern Ireland*: http://nia1.me/gp.
+[^15]: Department of Culture, Arts and Leisure. 2006. *Delivering Tomorrow’s Libraries: Principles and priorities for the development of public libraries in Northern Ireland*: <http://nia1.me/gp>.
 [^16]: Ibid: p9.
 [^17]: DCAL response to Assembly information request, 11.4.12.
 [^18]: Boyle, L & Hull, D. 2012. *Analysis of Public Library Standard Two (PLS2)*. Northern Ireland Assembly Research and Information Service Briefing Paper NIAR 622-11.
-[^19]: Libraries NI. March 2012. *Opening Hours Review: Final Report*: http://nia1.me/u6 p52.
+[^19]: Libraries NI. March 2012. *Opening Hours Review: Final Report*: <http://nia1.me/u6> p52.
 [^20]: From LNI – may be subject to amendment (information provided by DCAL in response to an Assembly information request 11.4.12).
 [^21]: Planned – as set out in draft LNI Business Plan 2012-13.
-[^22]: Libraries NI. (no date). ‘Public access terminals (PATs) in libraries’: http://nia1.me/u3.
-[^23]: *Experience of Library Usage in Northern Ireland: Findings from the Continuous Household Survey*. DCAL Research Findings 2/2012: http://www.dcalni.gov.uk/libraries_chs_201011_bulletin_.pdf.
-[^24]: Libraries NI. *Meeting the Demands of a Modern Public Library Service within Northern Ireland – Stage 2*: http://goo.gl/uK5ro p3.
-[^25]: Libraries NI. March 2012. *Opening Hours Review: Final Report*: http://nia1.me/u6 p52.
-[^26]: DCAL website. ‘Future building projects’: http://nia1.me/u2 Accessed 3.4.12.
+[^22]: Libraries NI. (no date). ‘Public access terminals (PATs) in libraries’: <http://nia1.me/u3>.
+[^23]: *Experience of Library Usage in Northern Ireland: Findings from the Continuous Household Survey*. DCAL Research Findings 2/2012: <http://www.dcalni.gov.uk/libraries_chs_201011_bulletin_.pdf>.
+[^24]: Libraries NI. *Meeting the Demands of a Modern Public Library Service within Northern Ireland – Stage 2*: <http://goo.gl/uK5ro> p3.
+[^25]: Libraries NI. March 2012. *Opening Hours Review: Final Report*: <http://nia1.me/u6> p52.
+[^26]: DCAL website. ‘Future building projects’: <http://nia1.me/u2> Accessed 3.4.12.
 [^27]: Northern Ireland Executive. 2012. *Programme for Government 2011–2015*: www.northernireland.gov.uk/pfg.
-[^28]: Northern Ireland Executive. 2011. *Draft Investment Strategy for Northern Ireland 2012–2021*: http://goo.gl/ZKsxY.
+[^28]: Northern Ireland Executive. 2011. *Draft Investment Strategy for Northern Ireland 2012–2021*: <http://goo.gl/ZKsxY>.
 [^29]: Ibid: p25.
 [^30]: Ibid: p22.
-[^31]: Assembly Research and Information Service Briefing Paper. 10.6.11. *Background briefing: Northern Ireland Library Authority (Libraries NI)*. NIAR 259-11: http://nia1.me/ua.
-[^32]: Chartered Institute of Library and Information Professionals. 2012. *The eye of the storm? A survey of public library authorities in England, Wales and Northern Ireland 2011/12*: http://nia1.me/u5.
+[^31]: Assembly Research and Information Service Briefing Paper. 10.6.11. *Background briefing: Northern Ireland Library Authority (Libraries NI)*. NIAR 259-11: <http://nia1.me/ua>.
+[^32]: Chartered Institute of Library and Information Professionals. 2012. *The eye of the storm? A survey of public library authorities in England, Wales and Northern Ireland 2011/12*: <http://nia1.me/u5>.
 [^33]: Boughey, A. & Cooper, M. 2010. ‘Public libraries: Political vision versus public demand’, *Aslib Proceedings: New Information Perspectives*. Vol 62(2) pp196-197.
-[^34]: Ibid: p197; also Museums, Libraries and Archives. 2010. *What do the public want from libraries? User and non-user research: full research report*: http://nia1.me/u4.
+[^34]: Ibid: p197; also Museums, Libraries and Archives. 2010. *What do the public want from libraries? User and non-user research: full research report*: <http://nia1.me/u4>.
 [^35]: Cooper, Gill & Cooper, Genevieve. 2011. *Public Library Closures*. House of Commons Library Standard Note SN/HA/5875.
 [^36]: CILIP Press Release. 2011. ‘Public libraries being failed by lack of leadership from Westminster’.
-[^37]: Voices of the Library. ‘Campaigns’: http://www.voicesforthelibrary.org.uk/wordpress/?page_id=265 Accessed 5.4.12.
-[^38]: Public Libraries and Museums Act 1964: http://www.legislation.gov.uk/ukpga/1964/75.
+[^37]: Voices of the Library. ‘Campaigns’: <http://www.voicesforthelibrary.org.uk/wordpress/?page_id=265> Accessed 5.4.12.
+[^38]: Public Libraries and Museums Act 1964: <http://www.legislation.gov.uk/ukpga/1964/75>.
 [^39]: Department for Culture, Media and Sport. 2010. *A local Inquiry into the public library service provided by Wirral Metropolitan Borough Council*: Led by Sue Charteris; cited in Cooper & Cooper 2011, p12.
-[^40]: The Telegraph. 3.4.12. ‘Judge rules against council plan to staff libraries with volunteers’: http://www.telegraph.co.uk/news/politics/9184218/Judge-rules-against-council-plan-to-staff-libraries-with-volunteers.html.
-[^41]: BBC News. 14.10.12. ‘Brent library campaigners lose court bid against closures’: http://www.bbc.co.uk/news/uk-england-london-15285836.
-[^42]: This is Gloucestershire. 16.11.11. ‘Victory for Gloucestershire library campaigners’: http://goo.gl/P5Hp3.
-[^43]: Committee for Culture, Media and Sport: http://goo.gl/VSlZo.
+[^40]: The Telegraph. 3.4.12. ‘Judge rules against council plan to staff libraries with volunteers’: <http://www.telegraph.co.uk/news/politics/9184218/Judge-rules-against-council-plan-to-staff-libraries-with-volunteers.html>.
+[^41]: BBC News. 14.10.12. ‘Brent library campaigners lose court bid against closures’: <http://www.bbc.co.uk/news/uk-england-london-15285836>.
+[^42]: This is Gloucestershire. 16.11.11. ‘Victory for Gloucestershire library campaigners’: <http://goo.gl/P5Hp3>.
+[^43]: Committee for Culture, Media and Sport: <http://goo.gl/VSlZo>.

@@ -100,7 +100,7 @@ We recognise that capital investment in modern, progressive libraries reverses a
 We establish a national policy framework that positions public libraries as essential, universally accessible community infrastructure capable of addressing key societal challenges, by implementing a coordinated financial strategy that ensures a consistent minimum level of investment across all of Scotland’s library services.
 
 > "Libraries are engines of empathy. They are free, safe, and warm. They are places of community and connection. In libraries, we find ourselves, and each other. We must protect them for ourselves and for future generations."
-> 
+>
 > — **Damian Barr**, FRSL, Author and Broadcaster[^7]
 
 <!-- PAGE: 7 -->
@@ -142,7 +142,7 @@ Establish a minimum universal standard for community library provision, as outli
 Foster cross-sectoral collaboration with the educational, health, and social sectors by embedding the multiple roles of public libraries in overarching policy goals and legislation.
 
 > "The first page that you turn of a book that grabs you is like a portal to the rest of the world. The doors of a library are the doorway to your imagination, to knowledge, to history, to the future. Everything’s in there."
-> 
+>
 > — **Sir Billy Connolly**, CBE[^14]
 
 <!-- PAGE: 11 -->
@@ -176,9 +176,9 @@ Libraries help to bridge a poverty-related digital divide, so it’s crucial the
 Tap into their potential to lay the groundwork for a more sustainable Scotland. This would involve initiatives to enhance capacity through funding, certification programmes and training, and empowering libraries to become hubs for sustainability. This can help support wider strategies, for example Net Zero Cities.
 
 > "We live in a digital age which is rife with misinformation and encourages a narrowing, not a broadening, of viewpoints. A library full of real, physical books, the contents of which cannot be manipulated or altered, is a fortress against this trend, and equally vital are the professional librarians who staff it and who uphold the basic principles of free thinking and free speech.
-> 
+>
 > A society that does not nurture, protect and properly resource its network of libraries is heading for trouble."
-> 
+>
 > — **James Robertson**, poet, novelist, short story writer, editor, library member[^16]
 
 <!-- PAGE: 15 -->

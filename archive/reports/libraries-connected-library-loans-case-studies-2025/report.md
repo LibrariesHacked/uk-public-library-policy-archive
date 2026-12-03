@@ -189,10 +189,10 @@ Norfolk has implemented Open+ self-service across almost all libraries, extendin
 - Under-5s session attendance up by more than 30%.
 - Increased issue of children’s picture books and early readers.
 
-> “The Zoom book club has changed my borrowing habits a fair bit. Yes, I do borrow more books and renew more books too. The book club reading list encourages me to try, and borrow, from new authors.”  
+> “The Zoom book club has changed my borrowing habits a fair bit. Yes, I do borrow more books and renew more books too. The book club reading list encourages me to try, and borrow, from new authors.”
 > — Vicky
 
-> “It’s about community connection and not feeling isolated, even if you started by not being a library user!”  
+> “It’s about community connection and not feeling isolated, even if you started by not being a library user!”
 > — Janaka, Reading Friends participant
 
 <!-- PAGE: 4 -->
@@ -226,7 +226,7 @@ Staffordshire leveraged KYN activities to connect attendees directly with librar
 
 The three targeted libraries saw substantial increases in visits, volunteer participation, and book issues, countering wider construction and footfall challenges. Volunteers and staff developed a clearer sense of shared purpose.
 
-> “We wanted to spend the least amount of money on activities as we wanted it to be sustainable.”  
+> “We wanted to spend the least amount of money on activities as we wanted it to be sustainable.”
 > — Kerry Hutchings, Library Development Manager, Staffordshire Libraries
 
 <!-- PAGE: 5 -->
@@ -254,7 +254,7 @@ Key elements of their approach include:
 
 Total library loans grew by 27% between 2019-20 and 2024-25, with adult loans rising 45% and children's loans rising 6%, demonstrating how an active outreach model can drive engagement even with a reduced physical footprint.
 
-> “The children who attended the event really enjoyed the experience and parents were overjoyed that the children got to experience this alongside their nursery session. We also had a child with additional needs who will be attending a mainstream school in September and the event provided him with opportunities to be with other children of his own age and also to be in a group event… which was an important part for his own school readiness.”  
+> “The children who attended the event really enjoyed the experience and parents were overjoyed that the children got to experience this alongside their nursery session. We also had a child with additional needs who will be attending a mainstream school in September and the event provided him with opportunities to be with other children of his own age and also to be in a group event… which was an important part for his own school readiness.”
 > — Nursery Manager
 
 <!-- PAGE: 6 -->

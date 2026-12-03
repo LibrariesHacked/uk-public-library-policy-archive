@@ -105,7 +105,6 @@ interaction, the ways in which we form and strengthen relationships, and experie
 
 ![The Experiential Community Model](assets/fig-page-8-7.jpg)
 
-
 Beyond early years policy however, the family is also an institution that is often assumed to be > “out of bounds” for direct state intervention. In what may often be described as the more individualistic society that we live in today, but certainly one in which state resources are more stretched, an > “enabling” approach has been described as one where instead of traditional > “top down” approaches to social needs, national and local government plays a more facilitative role, providing opportunities for people to take control over their wellbeing.1 changing family roles and structures The family itself is changing. The generation now becoming parents, otherwise known as the > “millennial” generation (those born from around 1982-2000), experience key differences in family structure and experience to the generation of parents before them. Young children are more likely than ever to have both parents in full time work, and there are some key differences in the divisions of caring responsibilities between mothers and fathers, and other family members too. Grandparents are also living longer and healthier and often take on caring responsibilities for grandchildren whilst the parents are in work. This generation of new parents are also digital natives, arguably often more attuned to the online world and the connections this provides than the physical structures and services in thelocal neighbourhood.
 
 ---
@@ -170,7 +169,6 @@ A primary focus of family learning activities is summary of case studies to ensu
 
 ![Defining Family Learning](assets/fig-page-13-9.jpg)
 
-
 ## 2. Defining Family Learning
 
  There have been several definitions set by academics, government departments and non-governmental organisations since the appearance of family learning on the policy agenda towards the end of the last century. Most definitions of family learning include a nod to the intergenerational nature and require that participants of all ages achieve learning outcomes of some description. The differences tend to come down to how tight the definition is both in terms of process and the learning outcomes. In terms of process, some government definitions such as that of Ofsted have required that by definition the activities must be planned, while others have been WHAT THEY much broader, to the extent of including any learning that takes place within any important kinship or friendship relationship. SAY ABOUT In terms of outcomes, some analysts have reviewed family learning when the skills that are learned relate to parenting or have implications for familial relations, whereas others encompass a range of learning outcomes as long as they stem US from a situation where the family wastogether.
@@ -193,7 +191,6 @@ How family learning has been defined… Buffton (1999) defined family learning i
 
 ![Family Learning by Topic, Structure and Audience](assets/fig-page-16-202.jpg)
 
-
 Topic Structure Audience In practice, the phrase > “family learning” has become shorthand for certain types of Family Literacy, Language and Numeracy (FLLN) planned activities or programmes, that are designed by those outside the family in order toencourage family learning within it. Improving the basic skills of Usually a planned Families literacy, language and programme of where both When we commenced this project, our initial working definition was > “activities numeracy. multiple weeks. adults and outside of a formal education setting, undertaken by members of two or more children have generations whohave afamily, guardianship or caring relationship.” low levels of skills This definition was useful because of its broad, encompassing nature which allowed attainment. interviewees and participants to identify existing activities which they perhaps had not considered to be family learning. However it is also important to differentiate Wider Family Learning (WFL) family learning interms of how activities are planned and delivered. Learning about topics other Either a planned or All families family learning delivery models than language, literacy or regular activity, or and wider numeracy. (e.g. languages, standalone activities/ kinship and sciences, history, geography, or community events or friendship Historically, the most common planned family learning activities have had basic learning about different festivals which relationships skills such as literacy and numeracy and these are still the most often encountered in formal literature.15 There are also a significant number of activities focused on a cultures and faiths) and > “wider encourage family beyond direct wider curriculum including digital skills, arts and crafts, cookery, music and dance. skills”: such as sports, arts and members to learn or caregiving. These are typically distinguished as Family Literacy, Language and Numeracy (FLLN) crafts, digital making and try something new. and Wider Family Learning (WFL)respectively.16 coding, music, gardening, and cooking.
 
 ---
@@ -207,7 +204,6 @@ Many Wider Family Learning activities may not be exclusively structured as famil
 <!-- PAGE: 18 -->
 
 ![Typology of Family Learning](assets/fig-page-18-1.jpg)
-
 
 typology of family learning Type Description Examples Objectives Adult learning which impacts on Formal educational or skills activities for adults, Classes run by/ in schools, colleges, The learning outcomes for the parent lead to wider family wellbeing not suitable for children, such as financial community facilities family wellbeing and resilience capability, IT, or specific parenting skills such as antenatal classes > “Family friendly” adult learning Skills development for parents, with provisions Classes run by/ in Schools, colleges, The parent gains independent benefit and is for their children in a crèche facility community facilities supported with parental duties while doing so. Leads to wider family wellbeing and resilience > “Family friendly” learning spaces Family groups use the same space or resources An open facility such as libraries, Adults and children have different learning to do separate activities, without involvement museums, sporting and leisure facilities outcomes, but may have improved relationships and from facilitators/ programmers communication with each other as a result Families learning together: Community activities which are aimed at adults Arts and craft classes with no minimum Specific learning objectives for the adult, and non- > “children welcome” or children, but which others could also partake age limit, or where adults are welcome to planned learning outcomes for younger family bring their children or grandchildren members Families learning together: Community activities which are aimed at A class designed to improve literacy, Specific learning objectives for children; may be new > “parents welcome” children, but which encourage adults to be language and numeracy amongst knowledge, skills or behaviours for parents; may present in the learning experience of the child children, with parents in attendance to encourage intra-generational learning ie. children to their can oversee and assist child’s learn from one another and parents to learn from learning one another Families learning together and Community activities targeted at, and with Workshops facilitating direct and targeted Encourage family members to interact with and learn from each other apportioned learning outcomes for, both adults skills improvement across generations from each other, both at the activity and beyond at and children home
 
@@ -305,7 +301,6 @@ However, there is clear potential to extend the provision of family learning bey
 
 ![Gamification and Interactive Learning in Libraries](assets/fig-page-30-6.jpg)
 
-
 opportunities for gamification In the case studies we reviewed we found three broad types of family learningactivity:
 
 * Facilitated workshops, led by a practitioner or subject expert;
@@ -365,7 +360,6 @@ they have the capacity. A worksheet or trial will be produced – either within 
 <!-- PAGE: 37 -->
 
 ![Six Steps for Family Learning Practitioners](assets/fig-page-37-212.jpg)
-
 
 More importantly,, family learning can be used to address digital divides – not only the divide between those who have access to digital technologies and the internet and those who don’t, but the divide between how people use technology. Studies have suggested that many people, particularly those on lower incomes, are not using the technology in their palms to expand their skills but as a form of entertainment or distraction. In their report on digital infrastructure for public libraries in England, BiblioCommons referred to another digital divide as being between those who can effectively use technologies and those who can’t. This divide wastypified as covering cognition, focus, social-capitaland participation. Put simply, some people are empowered by the wealth of information they have access to, connected to numerous people and confident to contribute to the digital space. Others, however, feel intimidated by the > “superabundance” of information available at the touch of a finger and are unable or insufficiently confident to contribute content.48 In this sense, learning which is integrated with the use of technology, can be responsive to how people are increasingly living their lives, enhance learning outcomes, and increase widerconfidence and social inclusion.
 
@@ -437,7 +431,6 @@ More importantly,, family learning can be used to address digital divides – no
 <!-- PAGE: 41 -->
 
 ![Common Vision and Partners](assets/fig-page-41-10.jpg)
-
 
 ## Acknowledgements
 

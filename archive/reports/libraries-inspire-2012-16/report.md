@@ -21,15 +21,14 @@ review_level: converted
 
 ## The Strategic Development Framework for Welsh Libraries 2012–16
 
-**CyMAL: Museums Archives and Libraries Wales**  
+**CyMAL: Museums Archives and Libraries Wales**
 **Welsh Government**
-
 
 <!-- PAGE: 2 -->
 
-© Crown Copyright November 2011  
-ISBN 978 0 7504 6749 0  
-WG13215  
+© Crown Copyright November 2011
+ISBN 978 0 7504 6749 0
+WG13215
 
 CyMAL: Museums Archives and Libraries Wales would like to thank the libraries, their parent bodies and the public for participating in creating a photo bank to provide photographs for this document. The participating libraries were The National Library of Wales, Glyndŵr University, Swansea Metropolitan University, Coleg Gwent, Yale College Wrexham, Bargoed, Treorchy, Maerdy, Swansea Central, Gowerton, Fairwater, Cathays, Llandudno, Ruabon, Cefn Mawr, Gwersyllt, Wrexham and Wrexham Mobile Library Service.
 
@@ -37,21 +36,20 @@ CyMAL: Museums Archives and Libraries Wales would like to thank the libraries, t
 
 Large print, Braille and alternate language versions of this document are available on request.
 
-**Contact details:**  
-Libraries Development Team  
-CyMAL: Museums Archives and Libraries Wales  
-Welsh Government  
-Rhodfa Padarn  
-Llanbadarn Fawr  
-Aberystwyth  
-SY23 3UR  
+**Contact details:**
+Libraries Development Team
+CyMAL: Museums Archives and Libraries Wales
+Welsh Government
+Rhodfa Padarn
+Llanbadarn Fawr
+Aberystwyth
+SY23 3UR
 
-- **E-mail**: cymal@wales.gsi.gov.uk  
-- **Telephone**: 0300 062 2112  
-- **Web address**: [www.wales.gov.uk/cymal](http://www.wales.gov.uk/cymal)  
+- **E-mail**: cymal@wales.gsi.gov.uk
+- **Telephone**: 0300 062 2112
+- **Web address**: [www.wales.gov.uk/cymal](http://www.wales.gov.uk/cymal)
 
 The paper is Revive Pure Silk 100% recycled and the inks use bases formulated from sustainable raw materials.
-
 
 <!-- PAGE: 3 -->
 
@@ -69,14 +67,12 @@ The paper is Revive Pure Silk 100% recycled and the inks use bases formulated fr
 - [9. Libraries Inspire Delivery Plan](#9-libraries-inspire-delivery-plan) (p. 47)
 - [Appendix: Bibliography](#appendix-bibliography) (p. 48)
 
-> “The library is fab and the staff are great and we get to do great things.”  
+> “The library is fab and the staff are great and we get to do great things.”
 > *(Blaenau Gwent library user, aged 11–15)*[^1]
-
 
 <!-- PAGE: 4 -->
 
 ![Library user engaged in reading](assets/figure-p04-1.jpeg)
-
 
 <!-- PAGE: 5 -->
 
@@ -90,14 +86,12 @@ Libraries Inspire supports effective and efficient service delivery at national,
 
 ![Huw Lewis AM, Minister for Housing, Regeneration and Heritage](assets/figure-p05-1.jpeg)
 
-**Huw Lewis AM**  
+**Huw Lewis AM**
 Minister for Housing, Regeneration and Heritage.
-
 
 <!-- PAGE: 6 -->
 
 ![Modern public library interior and study space](assets/figure-p06-1.jpeg)
-
 
 <!-- PAGE: 7 -->
 
@@ -123,7 +117,6 @@ This Framework sets out how libraries in Wales will deliver this vision over the
 
 No single library service can meet the complex and diverse needs of modern users alone. Partnership working across sectors – between public libraries, university libraries (WHELF), college libraries, the National Library of Wales, health libraries and regional consortia – is fundamental to the delivery of this framework.
 
-
 <!-- PAGE: 8 -->
 
 ![Student studying in Welsh university library](assets/figure-p08-1.jpeg)
@@ -137,7 +130,6 @@ The evaluation of *Libraries for Life* demonstrated that national investment yie
 ### 1.5 The Welsh language
 
 Libraries in Wales have a statutory and cultural duty to promote and facilitate the Welsh language. Libraries will ensure that Welsh language materials, digital resources and frontline services are available and actively promoted across all sectors, supporting the Welsh Government's vision of a truly bilingual Wales.
-
 
 <!-- PAGE: 9 -->
 
@@ -160,7 +152,6 @@ Libraries in Wales have a statutory and cultural duty to promote and facilitate 
 - **1.7.2 Resources for all**: Providing rich physical, digital and heritage collections across all sectors;
 - **1.7.3 Space for all**: Developing inspiring, colocated and accessible spaces;
 
-
 <!-- PAGE: 10 -->
 
 ![Children engaged in reading and learning](assets/figure-p10-1.jpeg)
@@ -170,16 +161,13 @@ Libraries in Wales have a statutory and cultural duty to promote and facilitate 
 - **1.7.6 Attracting the audience**: Proactive marketing, audience development and removing barriers to access;
 - **1.7.7 Delivering a quality service**: Implementing the Welsh Public Library Standards (WPLS) and continuous quality improvement.
 
-
 <!-- PAGE: 11 -->
 
 ![Welsh library architecture and study spaces](assets/figure-p11-1.jpeg)
 
-
 <!-- PAGE: 12 -->
 
 ![Community library interaction](assets/figure-p12-1.jpeg)
-
 
 <!-- PAGE: 13 -->
 
@@ -198,7 +186,6 @@ Public libraries will work with local authority partners, higher education insti
 - Community-supported and volunteer-supported library partnerships where appropriate;
 - Consortium procurement and shared technical platforms.
 
-
 <!-- PAGE: 14 -->
 
 ![Library user at self-service terminal](assets/figure-p14-1.jpeg)
@@ -213,7 +200,6 @@ Sustainability is a central policy objective for the Welsh Government. Libraries
 - Delivering digital and online services that reduce the need for physical journeys;
 - Disseminating environmental information and supporting community carbon-reduction initiatives.
 
-
 <!-- PAGE: 15 -->
 
 ### 2.3 Promoting well-being
@@ -225,7 +211,6 @@ The *Book Prescription Wales* scheme, operated by public libraries in partnershi
 ### 2.4 Collaboration across sectors
 
 Wales has led the UK in cross-sector library collaboration. The Wales Higher Education Libraries Forum (WHELF), the Society of Chief Librarians Wales (SCL Wales), the Welsh Government (CyMAL) and the National Library of Wales have established collaborative procurement for online reference resources, joint LMS initiatives and cross-sector reciprocal access schemes.
-
 
 <!-- PAGE: 16 -->
 
@@ -240,18 +225,15 @@ The library sector will:
 - Implement collaborative regional delivery mechanisms for specialist services, local studies and digital preservation;
 - Expand the Book Prescription Wales scheme and develop targeted health literacy partnerships with Local Health Boards.
 
-
 <!-- PAGE: 17 -->
 
 ![Academic and public library partnership](assets/figure-p17-1.jpeg)
 
 Collaborative arrangements between HE libraries (WHELF), public libraries and the National Library of Wales will continue to expand, ensuring seamless resource discovery and document delivery for all citizens across Wales.[^9]
 
-
 <!-- PAGE: 18 -->
 
 ![Library user accessing special collections](assets/figure-p18-1.jpeg)
-
 
 <!-- PAGE: 19 -->
 
@@ -269,7 +251,6 @@ The demand for digital resources is expanding rapidly. Libraries in Wales provid
 
 During the lifetime of this Framework, Welsh public libraries will introduce a national e-book and e-audiobook lending service, allowing registered members to borrow digital titles remotely across all devices free of charge.
 
-
 <!-- PAGE: 20 -->
 
 ![User accessing virtual library resources](assets/figure-p20-1.jpeg)
@@ -277,7 +258,6 @@ During the lifetime of this Framework, Welsh public libraries will introduce a n
 ### 3.3 The virtual world
 
 Libraries are actively embracing the virtual world, developing responsive mobile apps, social media channels and web portals that enable users to search catalogues, renew items, book computers and consult enquiry services 24 hours a day, 7 days a week.[^11]
-
 
 <!-- PAGE: 21 -->
 
@@ -287,7 +267,6 @@ Libraries are actively embracing the virtual world, developing responsive mobile
 
 Libraries across Wales hold irreplaceable collections relating to Welsh history, literature, music and community life. In partnership with the National Library of Wales and the *People’s Collection Wales* project, libraries will digitise local history photographs, oral histories, maps and manuscripts, making Wales' rich heritage freely accessible worldwide.[^12] [^13]
 
-
 <!-- PAGE: 22 -->
 
 ![Mobile learning and tablet access in library](assets/figure-p22-1.jpeg)
@@ -295,7 +274,6 @@ Libraries across Wales hold irreplaceable collections relating to Welsh history,
 ### 3.5 Embracing new technologies
 
 Libraries will explore new technologies, including Wi-Fi provision, mobile learning, self-service RFID kiosks and tablet lending, removing physical and technological barriers to service access.[^14]
-
 
 <!-- PAGE: 23 -->
 
@@ -310,11 +288,9 @@ The library sector will:
 - Partner with the National Library of Wales and People’s Collection Wales to digitise local heritage assets;
 - Expand 24/7 online catalogue access and mobile device compatibility across all Welsh library authorities.
 
-
 <!-- PAGE: 24 -->
 
 ![Modern library building and public entrance](assets/figure-p24-1.jpeg)
-
 
 <!-- PAGE: 25 -->
 
@@ -324,7 +300,7 @@ The library sector will:
 
 The physical space of the library has been transformed in recent years. Modern libraries are vibrant, welcoming and flexible spaces designed to accommodate quiet contemplation, collaborative group work, children's activities, digital learning, civic meetings and social connection.
 
-> “Walking through the library is like entering a haven of calm, tranquil décor, modern comfy seating and an abundance of resources.”  
+> “Walking through the library is like entering a haven of calm, tranquil décor, modern comfy seating and an abundance of resources.”
 > *(Rhondda Cynon Taf library user)*
 
 Capital investment through the Welsh Government’s Community Libraries Development Programme has demonstrated that modernizing library buildings produces dramatic and sustained increases in visits, issues and community participation.
@@ -332,7 +308,6 @@ Capital investment through the Welsh Government’s Community Libraries Developm
 ### 4.2 Colocation and community hubs
 
 Libraries are increasingly colocated with other public and community services – including council customer contact centres, health clinics, leisure centres, schools and adult education facilities. Colocation creates vibrant civic focal points, reduces overheads and enables seamless multi-agency service delivery.
-
 
 <!-- PAGE: 26 -->
 
@@ -343,7 +318,6 @@ Libraries are increasingly colocated with other public and community services �
 In a nation with dispersed rural communities and valleys, physical branches cannot reach every citizen. Mobile libraries, home library services and deposit collections in village halls, residential homes and day centres provide vital lifelines for housebound, disabled and rural residents.
 
 Mobile libraries in Wales will be modernized with satellite broadband connectivity, self-service equipment and flexible community programming, ensuring equitable access across all geographic areas.
-
 
 <!-- PAGE: 27 -->
 
@@ -360,11 +334,9 @@ The library sector will:
 - Modernize mobile library fleets, integrating satellite communications and mobile IT suites;
 - Develop flexible library spaces that adapt to community events, makerspaces and collaborative learning.
 
-
 <!-- PAGE: 28 -->
 
 ![Children enjoying storytelling in library](assets/figure-p28-1.jpeg)
-
 
 <!-- PAGE: 29 -->
 
@@ -380,7 +352,6 @@ The annual *Summer Reading Challenge* engages over 40,000 children across Wales,
 
 For adults with reading difficulties or learning English/Welsh as an additional language, libraries provide specialized *Quick Reads*, literacy packs and guided adult reading groups.
 
-
 <!-- PAGE: 30 -->
 
 ![Adult learner working with IT tutor](assets/figure-p30-1.jpeg)
@@ -391,20 +362,18 @@ In an era of information overload, the ability to find, evaluate and effectively
 
 The Welsh *Information Literacy Framework* provides a common structure for developing research and critical thinking skills from primary education through to lifelong learning.
 
-
 <!-- PAGE: 31 -->
 
 ![Assistive technology and digital access](assets/figure-p31-2.jpeg)
 
 ### 5.3 Digital inclusion
 
-> “Digital inclusion is about ensuring that people, both as citizens and consumers, benefit from the rapid pace of technological change.”  
+> “Digital inclusion is about ensuring that people, both as citizens and consumers, benefit from the rapid pace of technological change.”
 > *(Welsh Government Digital Inclusion Strategy)*
 
 Over 30% of Welsh households lack home internet access, with the highest rates of exclusion among elderly, low-income and disabled citizens. Public libraries are the primary provider of free public internet access and supported ICT learning in Wales.
 
 Libraries offer one-to-one digital support, computer classes and *IT Buddy* schemes, helping thousands of citizens apply for jobs online, claim public benefits, manage personal finances and connect with family.
-
 
 <!-- PAGE: 32 -->
 
@@ -423,16 +392,13 @@ The library sector will:
 - Promote the Welsh *Information Literacy Framework* across public, school and academic libraries;
 - Partner with Careers Wales and Jobcentre Plus to provide targeted employability support in local libraries.
 
-
 <!-- PAGE: 33 -->
 
 ![Welsh library vibrant learning environment](assets/figure-p33-1.jpeg)
 
-
 <!-- PAGE: 34 -->
 
 ![Library user supported by professional staff](assets/figure-p34-1.jpeg)
-
 
 <!-- PAGE: 35 -->
 
@@ -440,13 +406,12 @@ The library sector will:
 
 ### 6.1 Knowledgeable staff
 
-> “My local library has helped me on many occasions with research. The staff are always friendly, polite and extraordinarily well informed.”  
+> “My local library has helped me on many occasions with research. The staff are always friendly, polite and extraordinarily well informed.”
 > *(Cardiff library user)*
 
 Library staff are the public face of the service and its greatest asset. Mystery shopping evaluations conducted across Welsh libraries consistently report high levels of customer satisfaction with staff helpfulness, welcoming manner and professional competence.[^21]
 
 As the scope of library services expands to encompass digital coaching, health signposting, community engagement and event facilitation, staff require continuous professional development.
-
 
 <!-- PAGE: 36 -->
 
@@ -465,16 +430,13 @@ The library sector will:
 - Support leadership development through cross-sector mentoring and succession planning;
 - Promote volunteering opportunities in libraries that provide pathways to employment and skill development among users (e.g. IT Buddies).
 
-
 <!-- PAGE: 37 -->
 
 ![Library reading circle and discussion group](assets/figure-p37-1.jpeg)
 
-
 <!-- PAGE: 38 -->
 
 ![Students collaborating in academic library](assets/figure-p38-1.jpeg)
-
 
 <!-- PAGE: 39 -->
 
@@ -491,7 +453,6 @@ Libraries will implement targeted audience development strategies, focusing on u
 - Older people living in isolated rural communities;
 - Minority ethnic and migrant communities;
 - People with disabilities and learning difficulties.
-
 
 <!-- PAGE: 40 -->
 
@@ -510,16 +471,13 @@ The library sector will:
 - Review library opening hours and membership procedures to maximize accessibility;
 - Utilize social media and digital marketing to engage young adults and new audiences.
 
-
 <!-- PAGE: 41 -->
 
 ![Library exhibition and cultural event](assets/figure-p41-1.jpeg)
 
-
 <!-- PAGE: 42 -->
 
 ![Community members using library IT facilities](assets/figure-p42-1.jpeg)
-
 
 <!-- PAGE: 43 -->
 
@@ -532,7 +490,6 @@ Wales has an established statutory framework for assessing and improving public 
 The Welsh Public Library Standards (WPLS) provide an objective, transparent framework against which every local library authority is assessed annually.[^23]
 
 The third WPLS Framework (*Maintaining a Valued Service*, 2008–2011) drove significant improvements in book expenditure, opening hours, ICT provision and user satisfaction across Wales.[^24]
-
 
 <!-- PAGE: 44 -->
 
@@ -547,16 +504,13 @@ The library sector will:
 - Assist library authorities in utilizing customer surveys and performance data to drive continuous service improvement;
 - Update standards and indicators to reflect emerging digital services (e.g. e-book lending, Wi-Fi usage and digital engagement).
 
-
 <!-- PAGE: 45 -->
 
 ![Welsh National Library and regional collections](assets/figure-p45-1.jpeg)
 
-
 <!-- PAGE: 46 -->
 
 ![Library user in modern digital study suite](assets/figure-p46-1.jpeg)
-
 
 <!-- PAGE: 47 -->
 
@@ -575,9 +529,8 @@ Governance and implementation will be overseen by the Libraries Development Team
 
 Progress will be reported annually to the Minister for Housing, Regeneration and Heritage.
 
-> “The library has given me a new lease of life. It’s warm, friendly, full of books and wonderful people.”  
+> “The library has given me a new lease of life. It’s warm, friendly, full of books and wonderful people.”
 > *(Flintshire library user, aged 65+)*
-
 
 <!-- PAGE: 48 -->
 
@@ -599,7 +552,6 @@ Progress will be reported annually to the Minister for Housing, Regeneration and
 - Welsh Government, *Local, Regional, National: What services are best delivered where? (The Simpson Review)* (Cardiff: Welsh Government, 2011).
 - Welsh Government, *Programme for Government 2011–2016* (Cardiff: Welsh Government, 2011).
 - Welsh Government, *The National Literacy Programme* (Cardiff: Welsh Government, 2011).
-
 
 ---
 

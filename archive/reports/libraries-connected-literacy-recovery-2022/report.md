@@ -29,7 +29,7 @@ review_level: "converted"
 
 # Public Libraries and Literacy Recovery
 
-**National Literacy Trust**  
+**National Literacy Trust**
 **Libraries Connected**
 
 ---
@@ -48,7 +48,7 @@ The Government is committed to supporting our public libraries. Through our inve
 
 I commend the National Literacy Trust and Libraries Connected for producing this report. As we build back better from the pandemic, public libraries must continue to play a central role in helping every child and every community achieve their full potential.
 
-**Lord Parkinson of Whitley Bay**  
+**Lord Parkinson of Whitley Bay**
 Minister for the Arts, Department for Digital, Culture, Media and Sport
 
 ---
@@ -63,7 +63,7 @@ However, schools cannot do this work alone. Developing a love of reading require
 
 This report sets out clearly why libraries are such an essential partner in our national mission to level up education and ensure no child is left behind.
 
-**Robin Walker MP**  
+**Robin Walker MP**
 Minister of State for School Standards
 
 ---
@@ -269,11 +269,11 @@ The National Literacy Trust is an independent charity that transforms lives thro
 
 We run Literacy Hubs and campaigns in communities where low levels of literacy and social mobility are seriously impacting people’s lives. We support schools and early years settings to deliver outstanding literacy provision and we campaign to make literacy a priority for politicians, businesses and parents. Our research and analysis make us the leading authority on literacy and drive our interventions.
 
-**National Literacy Trust**  
-68 South Lambeth Road, London SW8 1RL  
-Telephone: 020 7587 1842  
-Email: [contact@literacytrust.org.uk](mailto:contact@literacytrust.org.uk)  
-Web: [literacytrust.org.uk](https://literacytrust.org.uk)  
+**National Literacy Trust**
+68 South Lambeth Road, London SW8 1RL
+Telephone: 020 7587 1842
+Email: [contact@literacytrust.org.uk](mailto:contact@literacytrust.org.uk)
+Web: [literacytrust.org.uk](https://literacytrust.org.uk)
 Registered charity no. 1116260
 
 ---
@@ -284,8 +284,8 @@ Libraries Connected is an independent charity that represents, supports and cham
 
 Our membership includes every library service in England, Wales and Northern Ireland. We develop national initiatives, share best practice, support workforce development, and advocate for sustainable investment in libraries.
 
-**Libraries Connected**  
-Web: [librariesconnected.org.uk](https://www.librariesconnected.org.uk)  
+**Libraries Connected**
+Web: [librariesconnected.org.uk](https://www.librariesconnected.org.uk)
 Registered charity no. 1176482
 
 ![National Literacy Trust and Libraries Connected logos](assets/fig-page-14-80.jpg)

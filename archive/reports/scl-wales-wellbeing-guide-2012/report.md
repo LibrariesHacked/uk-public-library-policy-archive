@@ -41,7 +41,7 @@ Society of Chief Librarians (Wales) / Welsh Government (Libraries Inspire)
 <!-- PAGE: 2 -->
 ![Libraries Inspire Welsh Government](assets/fig-page-2-Im0.jpg)
 
-Photographs © Welsh Government (Libraries Inspire)  
+Photographs © Welsh Government (Libraries Inspire)
 Design: www.greenergraphics.co.uk
 
 ---
@@ -100,8 +100,8 @@ Evidence shows that better informed people have a better prognosis and greater w
 
 As patron of ‘Wellbeing Wales’ and a lifelong advocate and user of public libraries, I wholeheartedly support the work being done in Wales, and commend this guide as a unique publication to stakeholders in health, social and community services, local government and to the library community throughout the world.
 
-**Professor Sir Mansel Aylward CB**  
-Chair, Public Health Wales  
+**Professor Sir Mansel Aylward CB**
+Chair, Public Health Wales
 Foreword to the Incomplete Guide to Wellbeing in Libraries
 
 ---
@@ -110,7 +110,6 @@ Foreword to the Incomplete Guide to Wellbeing in Libraries
 
 ![Free access for all](assets/fig-page-5-Im0.jpg)
 
-
 Free access For aLL
 
 ---
@@ -118,7 +117,6 @@ Free access For aLL
 <!-- PAGE: 6 -->
 
 ![Sustainable wellbeing](assets/fig-page-6-Fm1-Im0.jpg)
-
 
 sustainable wellbeing The goal of greater wellbeing is to make a healthier, fairer and happier future for everyone. In improving our own wellbeing, we shouldn’t harm our children’s chances of living in a happy, healthy and fair society too. Sustainable wellbeing is divided into the four key elements shown below. Only when all four are in balance will we achieve a degree of sustainable wellbeing. CyMAL, Museums Archives and Libraries Wales have funded this document which demonstrates how Welsh libraries are increasingly involved in activities that support all four elements that make up sustainable wellbeing. For more information on sustainable wellbeing visit www.wellbeingwales.org
 
@@ -326,7 +324,6 @@ Without the workshop I wouldn’t have a clue how to sort out my CV.
 
 ![Get reading get better](assets/fig-page-15-Im1.png)
 
-
 Get reading – Get Better Welsh libraries have been encouraging everyone to take a fresh look at their library as part of a national campaign to promote the benefits library usage can have on people’s health and wellbeing. From mood-boosting books and group activities to large print and audio books, libraries will be showing how they can have a positive impact on your life during the ‘Get Reading, Get Better, Get Libraries’ campaign. International rugby referee Nigel Owens launched the campaign at Pyle Life Centre in Bridgend on World Mental Health Awareness Day and he commented: Taking time out to relax is very important. Reading is a great way to find out more or to escape from reality and joining in group activities can help you share experiences and have some fun. A full programme of free events for all the family in libraries and local communities across the whole of Wales was organised
 
 * ranging from regular library events such
@@ -340,7 +337,6 @@ as author visits, baby bounce and rhyme sessions and reading groups through to y
 <!-- PAGE: 16 -->
 
 ![Wellbeing information](assets/fig-page-16-Im0.jpg)
-
 
 WeLLBeING INForMaTIoN
 
@@ -388,7 +384,6 @@ Bridgend Improving your skills Confidence. Independence. Inviting. Valued. Encou
 
 ![Bridgend library session](assets/fig-page-21-Im0.jpg)
 
-
 Bridgend Bibliotherapy partnerships Bridgend Library and Information Service has been working with partners in the health sector to highlight the role libraries and reading can play in wellbeing, from national programmes such as Book Prescription Wales, to local initiatives such as reading groups, baby bounce and rhyme sessions and Books on Wheels. Links have been made with local opticians, opthamologists and eye clinics to promote large print titles, audiobooks and audio downloads. The Sensory Impairment Unit within Social Services and the RNIB have helped to reach partially sighted and blind housebound people through the Booklink service, which is also running a pilot scheme to supply visually impaired housebound customers with USB speakers and monthly deliveries of downloaded audiobooks on USB. The library service has also made links with Education Programme for Patients (EPP), Mental Health Matters and the local health board’s psychology services. It is working with the public health team to disseminate information to local health practitioners and encourage them to support the bibliotherapy scheme. A bibliotherapy leaflet has been created with case studies and feedback from users about the impact these services have had on their lives. This leaflet is the link between all partner organisations and has been sent to all GPs, health care providers and carers’ groups within Bridgend. There is also a sister leaflet for members of the public. Book PrESCrIPTION
 
 **Impact:** Physical and Psychological ✓ | Economic and Material ✓ | Community and Social ✓ | Environmental ✓
@@ -407,7 +402,6 @@ caerphilly Wicked A report from the CIBER research team at University College Lo
 
 ![Caerphilly students](assets/fig-page-23-Im0.png)
 
-
 caerphilly Make Hay while the sun shines An excited group of readers left Caerphilly for the wilds of Hay-on-Wye. For months they had been preparing for their adventure by reading the works of several authors who would be appearing at the prestigious literary festival. This very popular annual event aims to bring together readers from all over the borough and gives them the opportunity to engage and interact with well-known authors and celebrities. At the same time, library staff were on hand to help and advise the group when needed. The library service organises the transport and co-ordinates the day, allowing the group to enjoy, for some of them, a completely new experience. The group consisted of members from several library book clubs, and their families, making this a truly intergenerational day out for all concerned. Drawn together by a love of reading, they were inspired by their day at Hay to broaden their reading choices when they returned home. All agreed that the 2012 event was the best yet and clamoured for something similar later in the year. What a wonderful idea. I wish we could do this all the time. Coming to the reading group has really brought me out of my shell. I’ve made some good friends and can’t wait until the next time. Mary Before I came along to the library I felt isolated at home but the reading group has given me a new lease of life and a circle of new friends who all enjoy the same things as me. Joan It makes a change from watching TV and it was good to see the authors who write the books we read in our reading club. Mike
 
 **Impact:** Physical and Psychological ✓ | Economic and Material ✓ | Community and Social ✓ | Environmental ✓
@@ -418,7 +412,6 @@ caerphilly Make Hay while the sun shines An excited group of readers left Caerph
 
 ![Cardiff breakfast club](assets/fig-page-24-Im0.jpg)
 
-
 cardiff Breakfast Club Libraries gave us power / Then work came and made us free / What price now for a shallow piece of dignity? 5 Manic Street Preachers Many hostel residents may be reluctant to come into a library, not realising that it is free to join and provide access to the internet amongst many other services. Cardiff Libraries have been trying to change the perceptions of homeless and other vulnerable people with their new Breakfast Club initiative. Cardiff Central Library’s Breakfast Club includes an early morning ‘Read Aloud’ session, where participants are invited to read from a short story, poem or newspaper article. The group members are encouraged to take turns reading aloud but there is absolutely no pressure for them to do this. They then share thoughts and ideas on what they’ve read in a relaxed, informal environment - tea and toast are provided, with bread courtesy of the local Greggs bakery. Cardiff Libraries have found that the Breakfast Club has resulted in increased engagement and social interaction along with improved knowledge and literacy. They have seen the participants grow in confidence as their reading skills have developed. The library has been contacted by the Salvation Army hostel in the city centre and invited to start holding a Breakfast Club there. The probation service has also shown an interest in working with the library to set up similar groups. Although this is still a fairly new initiative, Cardiff Libraries are hoping that in future they will be able to foster active citizenship and improve mental health and wellbeing. The library staff involved have developed a better understanding of those individuals in the community that they would normally only engage with on a superficial basis.
 
 **Impact:** Physical and Psychological ✓ | Economic and Material ✓ | Community and Social ✓
@@ -428,7 +421,6 @@ cardiff Breakfast Club Libraries gave us power / Then work came and made us free
 <!-- PAGE: 25 -->
 
 ![Cardiff reading group](assets/fig-page-25-Im0.png)
-
 
 cardiff Memories are made of this Recollections of childhood games, visits to the seaside and family relationships are just a few of the many personal memories shared during weekly reading sessions with patients suffering from dementia. The Neighbourhood Development Librarian linked to Cardiff Council’s Hub Project in the east of the city, has developed a close working partnership with local care homes, to provide library books for residents and monthly trips to the library for those who are still mobile, as well as the librarian-led reading and story sessions. Each session takes place in a different ward of the home and concentrates on a particular theme. Many of the stories are already familiar to residents and the regular breaks in the reading encourage conversation and the sharing of memories from their pasts. Is he coming next week? These stories are good. I always look forward to these sessions. Resident Reading aloud can improve the quality of life for patients with dementia. In a recent evaluation, The Reader Organisation found that during reading aloud sessions, people
 
@@ -442,7 +434,6 @@ became less agitated and their mood, concentration and social interaction all im
 
 ![Carmarthenshire summer surprise](assets/fig-page-26-Im0.jpg)
 
-
 An active mind is as important as an active body but one in four adults say that they haven’t read a book in at least a year. In order to broaden customers’ reading habits, stretch their minds and take them out of their comfort zones, people visiting Carmarthenshire Libraries were given a “Summer Surprise” - a gift-wrapped book with the challenge to read and review something completely different, with a prize for the best written review. The lucky winner, Mrs Eve Jones, said: I think whoever thought of this promotion is a genius! I came to the library for my boys to get a book but would never have thought of getting one for myself until I saw the beautifully wrapped gifts. As an adult I have hardly read, but this promotion has given me the gift of reading. …….. I can’t wait for my next Summer Surprise now! Thank you. The idea was extended to a seasonally- themed “Christmas Cracker” in December, with a children’s scheme being run alongside it. The younger readers particularly liked the idea of a surprise. Tempting readers of all ages to borrow a mystery book has been a big success. Parents and children have really taken to the idea of being exposed to new experiences, opening doors to new styles of writing and widening their horizons. The parents were asked to share the child’s reading material, especially when the children weren’t sure about the book they had unwrapped. Research shows that literacy has a significant relationship with a person’s happiness and success.7 Eve’s happiness will definitely increase as she enjoys her prize of a gift voucher for use at the Machynys Health Spa! carmarthenshire Summer Surprise!
 
 **Impact:** Physical and Psychological ✓ | Economic and Material ✓ | Community and Social ✓
@@ -453,7 +444,6 @@ An active mind is as important as an active body but one in four adults say that
 
 ![Carmarthenshire readers](assets/fig-page-27-Im0.jpg)
 
-
 exPoseD To NeW exPerIeNces
 
 ---
@@ -461,7 +451,6 @@ exPoseD To NeW exPerIeNces
 <!-- PAGE: 28 -->
 
 ![Conwy reading group](assets/fig-page-28-Fm0-Im0.jpg)
-
 
 conwy ‘reading is a life force’ Libraries are in a unique position to enable and empower individuals to explore opportunities for developing their reading experiences, not only by providing as wide a range as possible of books free of charge but also by bringing readers together whether in reading groups, author events or shared reading sessions. Such an event held with earlier in the year in Llandudno Library when Stephen May novelist, playwright and TV writer came along to talk about his books. His first novel TAG (Cinnamon Press, 2008) was one of ten books long-listed for Welsh Book of the Year and it went on to win the Media Wales Readers’ Prize – an award voted for by the general public, as the best book on the list. The emotive language used within the feedback received from this type of event clearly shows the importance reading plays in the lives of the individuals and its contribution to their health and wellbeing. Comments include: My main form of relaxation; my drug of choice Reading takes you to another place; I could not live without it Reading it keeps me structured when my mental health starts to decrease Reading is as necessary as breathing Reading takes me out of myself Reading helps me see the world through other’s eyes Reading makes me feel better when I’m down Reading allows me to escape…
 
@@ -474,7 +463,6 @@ The role libraries play in supporting, encouraging and acknowledging this is sig
 <!-- PAGE: 29 -->
 
 ![Conwy readers](assets/fig-page-29-Im0.png)
-
 
 conwy Talking without words ...for me and him, in our little world, pictures are fantastic Boardmaker user, Conwy In May 2012, Conwy was the first public library authority in Wales to provide access to Boardmaker software which can be used by parents, carers, teachers and support workers to communicate with anyone who has language difficulties. Boardmaker is computer software containing thousands of picture symbols that can be used with anyone who may need additional support with communication. The symbols available can be used to assist communication with:
 
@@ -507,7 +495,6 @@ Boardmaker Conwy is a partnership project between Conwy Library Service, Afasic 
 <!-- PAGE: 30 -->
 
 ![Denbighshire blogging session](assets/fig-page-30-Im0.jpg)
-
 
 BLoGGING aND sHarING
 
@@ -551,7 +538,6 @@ significant outcome of the sessions. The groups aim to improve access to self- h
 
 ![Gwynedd readers](assets/fig-page-33-Im0.jpg)
 
-
 Gwynedd Helping Hand Books A difficult problem or subject can often be introduced to young children through the medium of picture books. Gwynedd Library and Information Service maintains a special collection of books on all types of situations to be used by or with children. Among the specific themes of the books are disabilities, mental health, keeping healthy, personal safety, first experiences, family life, caring for oneself and others, growing up and bereavement. Recommended books available from the library on these themes are listed in two booklets, one for up to 8 years and the other for 8-13 years. The contents of the booklets are divided into simple everyday topics such as:
 
 * New baby in the family
@@ -576,7 +562,6 @@ The majority of the books in the under 8 collection are suitable for very young 
 
 ![Merthyr Tydfil community](assets/fig-page-34-Fm1-Im0.jpg)
 
-
 Merthyr Tydfil A day at the races Merthyr Libraries’ book groups are a sociable bunch. While they meet as three separate groups (Chapters, Chapter 2 and A Novel Idea), four times a year we organise an event, activity or outing for the 35 members. All three groups read a wide variety of books, and after the book group leader heard Felix Francis speaking animatedly about his own and his father Dick’s work at an event, an idea was formed for the next book group outing! Dick Francis, born in Wales, is widely acclaimed as one of the greatest thriller writers of all time. His books centre around the world of horse racing and with the Chepstow racetrack just on the doorstep, where better to bring the books to life? The group read ‘Even Money’ before attending a race meeting, and in discussions after the outing the group members all agreed that being at the races did make the book come to life for them. One member said: I’ve never been into racing and so have never been to the races. Reading the book and the descriptions was one thing but actually being in the environment Dick Francis was writing about was something else. When I went back to the book again, I had the sounds, smells and sights all adding something extra to my reading. The social impact of the activities undertaken by the book groups cannot be underestimated. One quote from a book group member highlights this: When I moved to the area I didn’t really know anyone, when I joined the library I saw a poster about Chapters and decided to come along. I had a great welcome from the whole group and have made new friends I may otherwise never have met. When we all get together for an evening out or to a quiz we have a great time and it’s widened my social circle immeasurably.
 
 **Impact:** Physical and Psychological ✓ | Economic and Material ✓ | Community and Social ✓
@@ -586,7 +571,6 @@ Merthyr Tydfil A day at the races Merthyr Libraries’ book groups are a sociabl
 <!-- PAGE: 35 -->
 
 ![Merthyr Tydfil reading](assets/fig-page-35-Im0.jpg)
-
 
 Merthyr Tydfil A day to remember Merthyr Tydfil is an area of high deprivation and sickness and disability levels are high. The Home Links service provided by the library service for housebound users is a lifeline. For some, it may be a precious link to the outside world and one of the few occasions they receive a visitor. Knowing how much the customers who visit the library enjoy a quick chat when they come in, the staff decided to extend this to their housebound customers by bringing them into the library building. They spoke to all the Home Links users to see if this was something they would like to do. Having received an overwhelmingly positive response, they hired a local community minibus and held 3 sessions throughout the day, picking up the users, bringing them to the library and dropping them home afterwards. A member of staff commented: We had tea, coffee, cakes and biscuits and long chats. A volunteer joined us and led discussions about ‘the old days.’ The tales were fascinating, stretching through many decades of local history. It was lovely to hear the human stories, the memories that touched individuals and left a lasting impression. We used photographs to stimulate discussion and memories and no one who joined us on the day wanted to leave! One very happy customer said: This day has been the highlight of my year, it was like coming alive again. I have so few visitors and I can’t get out, this day has been wonderful.
 
@@ -598,8 +582,7 @@ Merthyr Tydfil A day to remember Merthyr Tydfil is an area of high deprivation a
 
 ![Monmouthshire activity](assets/fig-page-36-Fm1-Im0.jpg)
 
-
-Monmouthshire MonmouthpediA Sustainable wellbeing covers not only the includes the economic, material, community and social side as well. MonmouthpediA is the first Wikipedia project to embrace a whole town. The idea was conceived by a Monmouth resident and the project aims to cover every single notable place, person, artefact, plant, animal and object in Monmouth in as many languages as possible. The project is jointly co-created and funded by Monmouthshire County Council (MCC) and Wikimedia UK. MCC has installed free town-wide Wi-Fi for the project, another first in Wales! MonmouthpediA uses QRpedia codes, a type of bar code that a smartphone can read through its camera. The code links to a Wikipedia article which is then displayed on the phone in your language. Articles have coordinates to allow a virtual tour of the town using Wikipedia Mobile apps. To access the articles people simply scan the QRpedia codes on the ceramic plaques attached to the outside of buildings or labels for items within the buildings – including books in Monmouth Library and places of interest within the Shire Hall The amount, detail and quality of the information that the community can create is staggering. Knowledge gives us context, it and allows us to appreciate our surroundings more. Monmouth may well be the first place in the world to offer its tourist information in over 250 languages. http://en.wikipedia.org/wiki/ Wikipedia:GLAM/MonmouthpediA
+Monmouthshire MonmouthpediA Sustainable wellbeing covers not only the includes the economic, material, community and social side as well. MonmouthpediA is the first Wikipedia project to embrace a whole town. The idea was conceived by a Monmouth resident and the project aims to cover every single notable place, person, artefact, plant, animal and object in Monmouth in as many languages as possible. The project is jointly co-created and funded by Monmouthshire County Council (MCC) and Wikimedia UK. MCC has installed free town-wide Wi-Fi for the project, another first in Wales! MonmouthpediA uses QRpedia codes, a type of bar code that a smartphone can read through its camera. The code links to a Wikipedia article which is then displayed on the phone in your language. Articles have coordinates to allow a virtual tour of the town using Wikipedia Mobile apps. To access the articles people simply scan the QRpedia codes on the ceramic plaques attached to the outside of buildings or labels for items within the buildings – including books in Monmouth Library and places of interest within the Shire Hall The amount, detail and quality of the information that the community can create is staggering. Knowledge gives us context, it and allows us to appreciate our surroundings more. Monmouth may well be the first place in the world to offer its tourist information in over 250 languages. <http://en.wikipedia.org/wiki/> Wikipedia:GLAM/MonmouthpediA
 
 **Impact:** Physical and Psychological ✓ | Economic and Material ✓ | Community and Social ✓ | Environmental ✓
 
@@ -637,7 +620,6 @@ MonmouthpediA and Chepstow. I am very interested in history but was unsure how t
 
 ![Neath Port Talbot session](assets/fig-page-38-Im0.jpg)
 
-
 Neath Port Talbot Cuppa with a copper ‘Cuppa with a Copper’ is an initiative which enables the people of Baglan to meet their and non-threatening environment – which happens to be their local library. They can have a cup of tea and a friendly chat with the officer about any issues, including things that may be worrying them. It is also a chance for the officer to help alleviate concerns about the policing of the area and inform people of the many ways they can contact the police. There is an opportunity to find out about Partners and Communities Together PACT meetings, including where and when they are held and what happens during these sessions. Younger members of the community are encouraged to get involved in Cuppa with a Copper, fostering a positive relationship with the police and giving them a voice within their community. This hopefully will give young people the confidence to speak to the police, should they have any worries or concerns such as bullying or peer pressure. Most estimates of the cost of crime quite rightly focus on the victims, yet there is an even larger cost in terms of its indirect non-victims. Increases in crime rates have a negative impact on the mental wellbeing of local residents.8 Being able to discuss worries in a neutral environment benefits both the individual and the local community.
 
 **Impact:** Physical and Psychological ✓ | Economic and Material ✓ | Community and Social ✓ | Environmental ✓
@@ -666,7 +648,6 @@ Newport Jobs Fair Bettws, built largely as a council estate in the 1960s, has an
 
 ![Newport community](assets/fig-page-41-Im0.png)
 
-
 Open your heart Open your home Foster Newport Book Break
 
 In common with other carers, foster carers are often time-pressured and can find it difficult to get the opportunity to meet and socialise with others. Realising this, Newport holds Book Break sessions for foster carers at the Central Library, as one of a number of groups being run throughout the city using the Reader Organisation’s ‘Get into Reading’ programme. The group is open to all foster carers in Newport and the library service has worked in partnership with Newport City Council’s fostering team to promote the scheme to carers. During the session attendees are invited to read aloud a short story or extract from a novel and to discuss the text in relation to their own experiences. The Book Break allows foster carers to meet people with similar experiences, to relax and to take a bit of time out for themselves. Through promoting a shared reading experience, ‘Get into Reading’ groups help those attending to become more confident, feel less isolated and explore their experiences through literature. Feedback from the group on the impact of the sessions is overwhelmingly positive: I just love the fact that I am, for once, doing something for myself which is different and gets me out of the house. I drop my carer’s role, just for an hour. It is so refreshing! I come out after an hour and I feel happier, I have a little smile on my face! It may sound silly, but I think of it as a bit of me time, shared with friendly people. And it really makes a difference to how I feel. The group is such a great idea, I’m so glad I plucked up the courage to go!
@@ -678,7 +659,6 @@ In common with other carers, foster carers are often time-pressured and can find
 <!-- PAGE: 42 -->
 
 ![Pembrokeshire mobile library](assets/fig-page-42-Im0.jpg)
-
 
 Pembrokeshire A girls’ night in It all started with somebody suggesting how nice it would be to have a beauty fair in the library - to get all the local businesses under one roof and say ‘Come on girls! Look at all the wonderful ways you can be pampered in Fishguard!’ And so ‘A girls’ night in’ was born. The fair took place on a July evening in Fishguard Library. Every available space between the book shelves was filled by stalls, ranging from colour therapy and nail treatments to fitness monitoring by the Leisure Centre; even the small art gallery became a haven of peace and tranquillity where Chinese massage could be enjoyed by the more adventurous visitor. The event aimed to bring together businesses and the community to enhance wellbeing, support the local economy and bring people together for an enjoyable, free evening whilst encouraging the locals to use their library. Over 70 people attended the event and although most were already members of the library, there were 4 new borrowers and 1 lapsed user reinstated her membership. I am very ill and usually I am in bed by now, but I made myself stay up so I could come to this and I am very glad I did.
 
@@ -693,7 +673,6 @@ It presents the library in an entirely different light. Much more inviting and I
 <!-- PAGE: 43 -->
 
 ![Powys library](assets/fig-page-43-Im0.png)
-
 
 Powys No-one could accuse library users in Powys of being couch potatoes! To encourage residents to exercise their bodies as well as their minds, everyone joining the library during Libraries Fortnight was given a voucher to use for a free racquet sport session at their local leisure centre. In Powys almost 50% of the population is overweight or obese, levels of potentially harmful alcohol consumption are increasing and while significant progress has been made in reducing the impact of tobacco on health, over 25% of the adult population smoke.9 Supporting the objectives set out in the Health, Social Care and Wellbeing Strategy, the aim of the activities during the Library Fortnight was to encourage people to learn something new and achieve a work-life balance. Powys Healthy minds, healthy bodies Older people need to keep learning to get the most out of life, whether it’s managing money, learning new technology or learning how to keep healthy. Rapid social and technological changes mean it’s all the more important that older people learn new skills. Learning is also great for keeping older minds active and for socialising.10 With this in mind, Powys Library Service started its ‘Healthy minds, healthy bodies’ campaign, which built on the good relationship with the local leisure centres and enabled the libraries to forge excellent links with the Exercise Referral team. As part of the campaign, groups visited their local library, where they were shown how to access the family history software (Ancestry.com) free of charge, and given a demonstration of e-readers and the new Welsh e-books service.
 
@@ -714,7 +693,6 @@ Councillor Robert Bevan, RCT Cabinet Member for Education, said: This is a good 
 <!-- PAGE: 45 -->
 
 ![Rhondda Cynon Taf reading group](assets/fig-page-45-Fm1-Im0.png)
-
 
 rhondda cynon Taf The Talking reading Group For a group of blind and partially sighted people the second Thursday of each month is special, because that’s when they meet at Rhydyfelin Library to listen to audio books. Each session starts with a cuppa and a friendly chat, followed by a discussion of the previous month’s book with everyone voicing their opinions – resulting in some very lively discussions! Each month they embark on a new book. The first chapter of the book is played so that everyone can get an idea of the story and gauge whether they like the reader’s style. If anyone doesn’t like the book or feels they can’t listen to it, they are free to choose another which they will listen to before the next meeting. The meetings end much as they started with animated discussion about anything else anyone has read that month and ideas are given for future book group ‘reads’. The Talking Reading group is important because it encourages its members to venture out of their houses into a friendly environment where they can meet new friends, socialise and learn about other groups and events that are taking place within the local area. The comments from the group speak for themselves: It’s great to get out to the library. I love a good read and being able to talk about what I have read and to get some new ideas really make me want to keep coming to the group. I like the relaxed atmosphere and the chance to have a coffee and a bit of a laugh! Large print and audio books are not the only resources available at the libraries for the visually impaired as another customers comments show: As a visually impaired customer, the library is a lifeline for using the internet to research my interests, watching rugby and football, increasing the size of fonts so that I can see text more clearly and connecting me with the relevant council departments that can help with my daily requirements
 
@@ -742,7 +720,6 @@ swansea A tea dance A tea dance in the library – well why not? Golden Years, a
 
 ![Torfaen reading circle](assets/fig-page-48-Im1.png)
 
-
 Torfaen Sharing Books with Under Fives If a parent or carer can spare 10 minutes a day to read with their child, it can make a huge difference to their development. 7 Realising that not everyone is confident enough to read with their children, Torfaen Libraries held two ‘Sharing Books with the Under 5s’ sessions as part of a programme of events for Adult Learners Week. The aim was to help under 5s develop a love of books and reading before school, and to encourage the parents and carers to share books with their children. These sessions were both fun and practical, offering advice and guidance on choosing and reading books with babies and toddlers. They emphasised that sharing books with under 5s is enjoyable for both child and carer alike! In addition, the benefits of shared reading were highlighted, such as developing a child’s language and listening skills, the positive impact on progress at school, and the comfort, stability and reassurance provided by reading a favourite story. The attendees said that they all felt more confident and enthusiastic about sharing books with their children after the sessions. As one parent said: The session showed me the importance of introducing children to the joy of books, no matter how young.
 
 **Impact:** Physical and Psychological ✓ | Economic and Material ✓ | Community and Social ✓
@@ -752,7 +729,6 @@ Torfaen Sharing Books with Under Fives If a parent or carer can spare 10 minutes
 <!-- PAGE: 49 -->
 
 ![Torfaen library service](assets/fig-page-49-Fm1-Im0.png)
-
 
 Torfaen Healthy, Wealthy & Wise Torfaen Libraries are well aware of the important part that libraries can play in empowering people to access and use health and wellbeing information. Each year the events staged by the four libraries in Torfaen to support Adult Learners Week attract large audiences, and so it was decided that this initiative would be an excellent opportunity to raise awareness of the library-based Macmillan Cancer Support Service and the Book Prescription Scheme that had recently been re-launched. As well as promoting these services, the Information Officer also wanted to establish links with local agencies that offer support to people with chronic illnesses and conditions other than cancer. As a result, the ‘Healthy, Wealthy & Wise’ event was born, with the ultimate aim of helping local residents to improve all aspects of their lives. From healthy living and exercise to financial advice and support for carers, the day ensured that more than 600 people from the borough were given information and guidance. The Welsh Ambulance Service and the Stroke Association offered stress and blood pressure tests, encouraging anyone with an abnormal reading to visit their GP. The event was positively received by residents and agencies alike. One satisfied customer who visited the Macmillan Cancer Support Service was referred to both Gwent Cancer Support and Pontypool Carers, making her visit far more valuable than she had anticipated!
 

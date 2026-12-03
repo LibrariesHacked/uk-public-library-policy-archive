@@ -375,7 +375,7 @@ The target will be the top quartile at the beginning of the three year planning 
 | b adult non-fiction | 57 additions per 1000 population |
 | c children’s materials | 69 additions per 1000 population |
 | d reference materials | 11 additions per 1000 population |
-| e large print books and books on tape† | |
+| e large print books and books on tape† | — |
 
 *‘Children’s materials’ includes books and other items aimed specifically at under 16 year-olds.*
 

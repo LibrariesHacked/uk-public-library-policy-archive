@@ -41,7 +41,7 @@ Department for Digital, Culture, Media & Sport
 
 You may re-use this information (excluding logos) free of charge in any format or medium, under the terms of the Open Government Licence.
 
-To view this licence, visit http://www.nationalarchives.gov.uk/doc/open-government-licence/ or e-mail: psi@nationalarchives.gov.uk.
+To view this licence, visit <http://www.nationalarchives.gov.uk/doc/open-government-licence/> or e-mail: psi@nationalarchives.gov.uk.
 
 Where we have identified any third party copyright information you will need to obtain permission from the copyright holders concerned.
 
@@ -65,7 +65,7 @@ During the period covered by this report, DCMS has worked with the Libraries Tas
 
 I am determined that, together with local authorities and the libraries sector, we will continue to support the delivery of strong and sustainable library services for local people.
 
-**Michael Ellis MP**  
+**Michael Ellis MP**
 Minister for Arts, Heritage and Tourism.
 
 <!-- PAGE: 4 -->
@@ -321,6 +321,6 @@ New Quick Reads lists were launched in February 2017 and 2018. These are books s
 
 <!-- PAGE: 17 -->
 
-4th Floor, 100 Parliament Street  
-London SW1A 2BQ  
+4th Floor, 100 Parliament Street
+London SW1A 2BQ
 www.gov.uk/dcms.

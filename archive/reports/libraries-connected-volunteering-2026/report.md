@@ -31,7 +31,7 @@ review_level: "converted"
 
 ## Insights from the Libraries Connected Surveys
 
-**Libraries Connected**  
+**Libraries Connected**
 *February 2026*
 
 <!-- PAGE: 2 -->
@@ -263,7 +263,7 @@ Alongside the volunteer survey, 67 public library authorities responded to the M
 
 Library authorities emphasized that volunteers enhance and extend library provision rather than replace paid staff:
 
-> "Volunteers add enormous value to our service. They allow us to run extensive Home Library delivery, host one-to-one digital sessions, and run weekend clubs that would simply not be viable otherwise. They bring enthusiasm, community intelligence, and life experience that enrich everything we do."  
+> "Volunteers add enormous value to our service. They allow us to run extensive Home Library delivery, host one-to-one digital sessions, and run weekend clubs that would simply not be viable otherwise. They bring enthusiasm, community intelligence, and life experience that enrich everything we do."
 > — *Head of Service, North West*
 
 <!-- PAGE: 21 -->
@@ -441,12 +441,12 @@ Libraries Connected is an independent charity that represents, supports and deve
 
 ### Contact Details
 
-**Libraries Connected**  
-3rd Floor, Islington Central Library  
-2 Fieldway Crescent, Highbury East  
-London N5 1PF  
+**Libraries Connected**
+3rd Floor, Islington Central Library
+2 Fieldway Crescent, Highbury East
+London N5 1PF
 
-* Email: `info@librariesconnected.org.uk`  
-* Website: `www.librariesconnected.org.uk`  
-* Charity Registration Number: 1176482  
-* Company Registration Number: 07559747  
+* Email: `info@librariesconnected.org.uk`
+* Website: `www.librariesconnected.org.uk`
+* Charity Registration Number: 1176482
+* Company Registration Number: 07559747

@@ -41,7 +41,7 @@ This policy statement, *Delivering Tomorrow’s Libraries*, sets out a vision an
 
 I look forward to working with library staff, Education and Library Boards, local communities, and our partner agencies to realise this vision and ensure our libraries remain dynamic centres of inspiration and opportunity for everyone in Northern Ireland.
 
-**Maria Eagle MP**  
+**Maria Eagle MP**
 *Minister with responsibility for the Department of Culture, Arts and Leisure*
 
 <!-- PAGE: 4 -->
@@ -80,7 +80,7 @@ I look forward to working with library staff, Education and Library Boards, loca
 
 ## 2. Libraries’ Role and Vision
 
-> “The public library, the local gateway to knowledge, provides a basic condition for lifelong learning, independent decision-making and cultural development of the individual and social groups.”  
+> “The public library, the local gateway to knowledge, provides a basic condition for lifelong learning, independent decision-making and cultural development of the individual and social groups.”
 > — *UNESCO Public Library Manifesto*[^1]
 
 **2.1** Public libraries occupy a unique position in civic life. They are open to all, regardless of age, background, or income. They offer a neutral, non-commercial space where individuals can learn, explore, and connect with their community.
@@ -297,15 +297,15 @@ The following standards and targets constitute the baseline quality framework fo
 
 ## Contact Details and Publication Information
 
-**Department of Culture, Arts and Leisure (DCAL)**  
-Libraries Branch  
-Interpoint, 20–24 York Street  
-Belfast BT15 1AQ  
+**Department of Culture, Arts and Leisure (DCAL)**
+Libraries Branch
+Interpoint, 20–24 York Street
+Belfast BT15 1AQ
 
-Telephone: 028 9055 1800  
-Website: <http://www.dcalni.gov.uk>  
+Telephone: 028 9055 1800
+Website: <http://www.dcalni.gov.uk>
 
-*Published by the Department of Culture, Arts and Leisure, July 2006.*  
+*Published by the Department of Culture, Arts and Leisure, July 2006.*
 *Photographs supplied by Belfast (BELB), North Eastern (NEELB), South Eastern (SEELB), Southern (SELB), and Western (WELB) Education and Library Boards.*
 
 ## Footnotes

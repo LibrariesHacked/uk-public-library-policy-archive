@@ -33,9 +33,8 @@ review_level: "converted"
 
 ### A report to the Publishers Licensing Society and the Society of Chief Librarians
 
-**Shared Intelligence**  
+**Shared Intelligence**
 **October 2015**
-
 
 <!-- PAGE: 2 -->
 
@@ -52,7 +51,6 @@ review_level: "converted"
 - **Annex – breakdown of usage by library authority** (page 46)
 
 *Cover images (clockwise from top left): Peckham Library by Ellen Forsyth on Flickr; Westminster Academy (author’s own); Idea Store by Museums Galleries and Archives Council; Stockholm Library (author’s own).*
-
 
 <!-- PAGE: 3 -->
 
@@ -447,9 +445,9 @@ Find the right website
 landing page for A2R. However, it is likely some users will remember part of the URL and simply
 search for it using Google or another search engine. If they do, they are likely to see two A2R
 websites listed:
--  (1) http://accesstoresearch.pls.org.uk/ - search activated site intended as landing page for in-
+-  (1) <http://accesstoresearch.pls.org.uk/> - search activated site intended as landing page for in-
 library users
--  (2) http://www.accesstoresearch.org.uk/ - a promotional microsite
+-  (2) <http://www.accesstoresearch.org.uk/> - a promotional microsite
 
 **4.8** The two websites are similar, but a crucial difference is that (1) has a prominent search bar which
 instigates searches via the A2R Summon discovery service (i.e. the underlying search directory for
@@ -464,7 +462,7 @@ be users and may be another point where A2R loses potential users.
 Use the Summon discovery service
 
 **4.9** Submitting a search term via the A2R landing page (1) takes the user away from the landing page to
-the A2R Summon search platform - http://pls.summon.serialssolutions.com/. Version of Summon
+the A2R Summon search platform - <http://pls.summon.serialssolutions.com/>. Version of Summon
 are used worldwide. It is a powerful discovery and search system optimised for searching academic
 journals. Besides basic searches, Summon also supports advanced searches (e.g. narrowing by date
 range, publication title, ISBN), and results filtering by publication date, language, and more detailed
@@ -825,7 +823,7 @@ Figure 4: Comparing the age range of public library users nationally, with that 
 0%
 16-24 25-44 45-64 65-74 75+
 Among library users nationally Among A2R respondents
-[^5] Based on DCMS Taking Part survey 2014-15 Q3 data https://www.gov.uk/government/publications/taking-
+[^5] Based on DCMS Taking Part survey 2014-15 Q3 data <https://www.gov.uk/government/publications/taking->
 part-201415-quarter-3-statistical-release
 
 ![Figure 4: Comparing age range of public library users nationally with A2R users](assets/figure-4-age-comparison.png)
@@ -1494,7 +1492,7 @@ the circumstances around high use ‘other IPs’.
 Recommendation: SCL and PLS should investigate further the possible reason for the large
 difference in visits to the landing page compared to the A2R Summon page.
 Recommendation: SCL and PLS should combine the two A2R websites in order to drive all traffic to
-the search enabled website http://accesstoresearch.pls.org.uk/
+the search enabled website <http://accesstoresearch.pls.org.uk/>
 Who What and Why?
 
 **7.6** A2R is being used by all kinds of people, although they tend to be existing public library users. It is
@@ -1649,7 +1647,7 @@ how many individuals are visiting repeatedly. However, for shared or public-acce
 computers it simply means the same computer was used. This is further obscured by the
 fact some public library computers are set-up to clear cookies and other user data from the
 browser every time someone new books a computer.
-[^8] http://www.subnet-calculator.com/cidr.php [Accessed 18 August 2015]
+[^8] <http://www.subnet-calculator.com/cidr.php> [Accessed 18 August 2015]
 [^9] CIBER Research Ltd, Access to Research Web Metrics, May 2014
 [^10] Sarah Faulder and Shinwha Cha, Access to Research: the experience of implementing a pilot in public
 libraries, Learned Publishing Vol.27 No.2, April 2014.

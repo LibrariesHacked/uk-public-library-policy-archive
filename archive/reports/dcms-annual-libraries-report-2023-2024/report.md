@@ -90,7 +90,7 @@ We consider a complaint in two stages. The first stage is a thorough analysis of
 
 The second stage follows careful consideration of any further representations from library users or other interested persons (which are new and/or additional, or bring up to date previous detail submitted in relation to the complaint) before a final ministerial decision letter is issued. All decision [letters are published on the libraries pages](https://www.gov.uk/government/collections/ministerial-letters-regarding-dcms-consideration-of-representations-about-local-library-services) on gov.uk.
 
-Over the period of this annual report, the previous Minister for Arts, Heritage and Libraries  issued a [“minded to”](https://www.gov.uk/government/publications/minded-to-letter-on-public-library-provision-in-calderdale) and [final decision](https://www.gov.uk/government/publications/final-decision-letter-on-public-library-provision-in-calderdale) letter on a formal complaint in respect of Calderdale Council.
+Over the period of this annual report, the previous Minister for Arts, Heritage and Libraries  issued a [“minded to”](https://www.gov.uk/government/publications/minded-to-letter-on-public-library-provision-in-calderdale) and [final decision](https://www.gov.uk/government/publications/final-decision-letter-on-public-library-provision-in-calderdale) letter on a formal complaint in respect of Calderdale Council.
 
 ### 2.4 Public Lending Right Scheme
 
@@ -123,8 +123,8 @@ DCMS has published [model byelaws](https://www.gov.uk/government/publications/lo
 
 During this year DCMS has worked with colleagues across government on a wide range of issues – examples are:
 
-* [Creative Industries Sector Vision](https://www.gov.uk/government/publications/creative-industries-sector-vision/creative-industries-sector-vision-a-joint-plan-to-drive-growth-build-talent-and-develop-skills): published in June 2023, this is  a joint plan to drive growth, build talent and develop skills to realise the growth potential in creative clusters, create opportunities for young people and others, and enrich lives and strengthen pride in place across the UK. The CISV references the work of the British Library’s [Business and IP Centre](https://www.bl.uk/business-and-ip-centre/national-network?gclid=CjwKCAjw9J2iBhBPEiwAErwpeamhldHw828M4c4hb626ZOgJ5hpxvJVfjeoKBv8GfH2GQjq4ZlUFpBoC94sQAvD_BwE) national network which provides entrepreneurs and businesses with business support and advice on IP and their [Get Ready for Business Growth](https://www.bl.uk/business-and-ip-centre/get-ready-for-business-growth) programme, which includes teaching businesses how to maximise their Intellectual Property.
-* With the Department for Environment, Food & Rural Affairs on its  ‘[Unleashing Rural Opportunity](https://www.gov.uk/government/publications/unleashing-rural-opportunity/unleashing-rural-opportunity)’ publication - this included an action for DCMS, Arts Council England and the Local Government Association to work with the libraries sector to identify and share best practice on rural libraries.
+* [Creative Industries Sector Vision](https://www.gov.uk/government/publications/creative-industries-sector-vision/creative-industries-sector-vision-a-joint-plan-to-drive-growth-build-talent-and-develop-skills): published in June 2023, this is  a joint plan to drive growth, build talent and develop skills to realise the growth potential in creative clusters, create opportunities for young people and others, and enrich lives and strengthen pride in place across the UK. The CISV references the work of the British Library’s [Business and IP Centre](https://www.bl.uk/business-and-ip-centre/national-network?gclid=CjwKCAjw9J2iBhBPEiwAErwpeamhldHw828M4c4hb626ZOgJ5hpxvJVfjeoKBv8GfH2GQjq4ZlUFpBoC94sQAvD_BwE) national network which provides entrepreneurs and businesses with business support and advice on IP and their [Get Ready for Business Growth](https://www.bl.uk/business-and-ip-centre/get-ready-for-business-growth) programme, which includes teaching businesses how to maximise their Intellectual Property.
+* With the Department for Environment, Food & Rural Affairs on its  ‘[Unleashing Rural Opportunity](https://www.gov.uk/government/publications/unleashing-rural-opportunity/unleashing-rural-opportunity)’ publication - this included an action for DCMS, Arts Council England and the Local Government Association to work with the libraries sector to identify and share best practice on rural libraries.
 * With the Department for Education in relation to its [Reading Framework](https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1178136/The_Reading_Framework_2023.pdf). This now references public libraries as an important resource for teachers, parents and children. DfE spoke on 10 November 2023 at the Association of Senior Children’s and Education Librarians Conference exploring how public libraries and schools library services can listen to the children and young people in their communities and put them at the heart of their service. The Head of DCMS Libraries Team was a member of the expert panel and answered questions raised by attendees.
 
 Libraries featured strongly on the government’s [Help for Households](https://helpforhouseholds.campaign.gov.uk/) map, highlighting free events taking place in public libraries. The website provided information on what support was available to help with the cost of living and save money.
@@ -213,7 +213,7 @@ Janet Sally Zmroczek. Former Head, European and Americas Collections, British Li
 
 New Year 2024
 
-Dr. Alasdair Bruce,  Boston Spa Renewed Programme Manager (British Library). For services to Libraries.
+Dr. Alasdair Bruce,  Boston Spa Renewed Programme Manager (British Library). For services to Libraries.
 
 Carol Stump former Chief Librarian Kirklees’ Council and former President, Libraries Connected. For services to Public Libraries.
 
@@ -305,7 +305,7 @@ This is achieved by:
 These include:
 
 * [Get Ready for Business Growth](https://www.bl.uk/bipc/) a BIPC national programme developing the sustainability of SMEs in the creative industries.
-* Support for The Reading Agency’s Summer Reading Challenge  cross-authority business model.
+* Support for The Reading Agency’s Summer Reading Challenge  cross-authority business model.
 * [Future Funding](https://www.librariesconnected.org.uk/page/future-funding-programme) – building local capacity to diversify income streams.
 * [Managing Safe and Inclusive Libraries](https://www.cilip.org.uk/general/custom.asp?page=safe-and-inclusive-guide) guidance and toolkit.
 * [Guidance on Seeking and Securing Developer Contributions for Library and Archive Provision in England](https://www.artscouncil.org.uk/research-and-data/guidance-seeking-and-securing-developer-contributions-library-and-archive-provision-england), supported in partnership with The National Archives.

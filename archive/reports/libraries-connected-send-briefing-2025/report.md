@@ -50,7 +50,7 @@ Many libraries use tailored resources to help engagement for children with SEND,
 
 ---
 
-Mailbox 1201, Maggie O'Neill Business and Training Centre, 433 Liverpool Road, Huyton, Liverpool L36 8HT  
+Mailbox 1201, Maggie O'Neill Business and Training Centre, 433 Liverpool Road, Huyton, Liverpool L36 8HT
 Company Registration Number: 07559747 | Registered Charity Number: 1176482.
 
 <!-- PAGE: 2 -->
@@ -73,14 +73,14 @@ There are also example of providing volunteering opportunities for young people,
 
 Libraries have also been developing their own staff and training around autism and neurodiversity awareness is commonplace and feedback has been positive about the opportunities it presents.
 
-> ‘I’d been struggling to find a suitable SEN School. The Library Advisor shared details of an organisation which she had learned about through neurodiversity training. Thanks to their help, my daughter has been offered a place in a school she loves’  
+> ‘I’d been struggling to find a suitable SEN School. The Library Advisor shared details of an organisation which she had learned about through neurodiversity training. Thanks to their help, my daughter has been offered a place in a school she loves’
 > — Attendee at the Knit and Natter Group in Kirkby Library.
 
 There is also growing awareness of the need for stock selection to be in different formats – audiobooks, eBooks, large print, older reader picture books, dyslexia friendly formats, and high interest, low ability titles for young people.
 
 ---
 
-Mailbox 1201, Maggie O'Neill Business and Training Centre, 433 Liverpool Road, Huyton, Liverpool L36 8HT  
+Mailbox 1201, Maggie O'Neill Business and Training Centre, 433 Liverpool Road, Huyton, Liverpool L36 8HT
 Company Registration Number: 07559747 | Registered Charity Number: 1176482.
 
 <!-- PAGE: 3 -->
@@ -111,5 +111,5 @@ For more information contact Emma Hoddinott, Director of Policy, External Relati
 
 ---
 
-Mailbox 1201, Maggie O'Neill Business and Training Centre, 433 Liverpool Road, Huyton, Liverpool L36 8HT  
+Mailbox 1201, Maggie O'Neill Business and Training Centre, 433 Liverpool Road, Huyton, Liverpool L36 8HT
 Company Registration Number: 07559747 | Registered Charity Number: 1176482.

@@ -62,7 +62,7 @@ Technologies and indeed user expectations are evolving constantly, even during t
 
 This report is an independent study by a small team within the British Library and reflects our provisional evaluation of these options for transformation, which vary in degrees of cost, complexity and feasibility. We are very grateful to all those who have offered their advice and expertise.
 
-**Roly Keating**  
+**Roly Keating**
 Chief Executive, British Library.
 
 <!-- PAGE: 4 -->
@@ -167,7 +167,6 @@ As a publicly funded asset, they are institutions that facilitate the universal 
 
 > “The [research] library of the future will be a mega library at different scales; it will aggregate vast amounts of data, text and media-rich content”, [but at the same time] “local collections and expertise will become increasingly valuable.”[^13]
 
-
 <!-- PAGE: 9 -->
 
 ## Section 2: Libraries in a Changing World
@@ -215,7 +214,6 @@ The shift towards on-demand digital content has been especially marked in televi
 As Dan Taylor-Watt notes, this dramatic growth demonstrates how quickly user behaviour can transform when content is made available through an intuitive, accessible and trusted digital platform.[^24]
 
 > The success of platforms such as BBC iPlayer, Netflix and Spotify underscores the importance of simple, friction-free access to content across all devices.
-
 
 <!-- PAGE: 11 -->
 
@@ -842,8 +840,6 @@ The Secretary of State for Digital, Culture, Media and Sport holds responsibilit
 
 Unlike Wales (see below), there are no set statutory standards for supervisory intervention in England. Public library budgets are allocated directly by local authorities from their general revenue funding. Strategic leadership for public libraries in England is split between DCMS, Arts Council England (as the national development agency), and Libraries Connected.
 
-
-
 <!-- PAGE: 37 -->
 
 ### IV.2 Scotland
@@ -902,8 +898,6 @@ Report compiled by:
 Published by the British Library on behalf of Arts Council England and Carnegie UK Trust, June 2019.
 
 <!-- PAGE: 39 -->
-
-
 
 ---
 

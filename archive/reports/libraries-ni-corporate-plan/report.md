@@ -22,11 +22,9 @@ review_level: converted
 
 **Northern Ireland Library Authority**
 
-
 <!-- PAGE: 2 -->
 
 ![Library user engaged in reading and study](assets/figure-p02-1.jpeg)
-
 
 <!-- PAGE: 3 -->
 
@@ -48,7 +46,6 @@ review_level: converted
 - [6. Measuring Outcomes and Performance](#6-measuring-outcomes-and-performance) (p. 33)
 - [Appendix 1: Alignment of Libraries NI Outcome Areas and Strategic Actions with the draft PfG Framework](#appendix-1) (p. 35)
 
-
 <!-- PAGE: 4 -->
 
 ## Foreword by Chairperson and Chief Executive
@@ -59,7 +56,6 @@ Libraries are welcoming, safe and trusted spaces in local communities, open to a
 
 Libraries NI continues to operate within a challenging financial environment. Over the past four years, we have had to absorb significant real-term budget reductions, necessitating difficult decisions regarding service delivery, staffing levels and opening hours. Despite these financial constraints, we have continued to provide high-quality services, innovate and demonstrate resilience, working collaboratively with partners across government, local authorities, community and voluntary sectors and the private sector.
 
-
 <!-- PAGE: 5 -->
 
 Libraries support the delivery of other services, providing local access points and helping customers to connect with information and support that contributes to social and economic wellbeing. This is facilitated by our dedicated and professional staff who are committed to providing help and support to assist people, no matter what their background or circumstances.
@@ -68,17 +64,15 @@ There are substantial financial and operational challenges ahead. To address the
 
 We look forward to working with our sponsor department, the Department for Communities, our Board Members, staff, partners and, above all, our customers to implement this Corporate Plan and to ensure that public libraries continue to connect people and enrich lives across Northern Ireland.
 
-**Professor Bernard Cullen**  
+**Professor Bernard Cullen**
 Chairperson, Libraries NI.
 
-**Jim O’Hagan**  
+**Jim O’Hagan**
 Chief Executive, Libraries NI.
-
 
 <!-- PAGE: 6 -->
 
 ![Children engaged in reading and library discovery](assets/figure-p06-1.jpeg)
-
 
 <!-- PAGE: 7 -->
 
@@ -99,7 +93,6 @@ Chief Executive, Libraries NI.
 
 - **Caring** – we care about our library users, the community, each other and what we do. We will provide a safe and welcoming environment where people can connect and explore. We will show respect for users of our service and for each other, will build trust and will strive to provide positive experiences for both external and internal customers.
 - **Accountable** – we take responsibility, as individuals and as an organisation, for effective stewardship of the resources allocated to us and for delivering on our commitments. We will act with honesty and integrity and maintain high standards of governance, responsible leadership and efficient operations.
-
 
 <!-- PAGE: 8 -->
 
@@ -125,11 +118,9 @@ The library network is crucial to the delivery of both an effective and comprehe
 - Social activities, such as ‘Knit and Natter’ and ‘Tea and Newspapers’, which promote community cohesion and combat isolation;
 - Study, meeting and shared social space.
 
-
 <!-- PAGE: 9 -->
 
 ![Public library community event and activities](assets/figure-p09-2.png)
-
 
 <!-- PAGE: 10 -->
 
@@ -144,7 +135,6 @@ The library network is crucial to the delivery of both an effective and comprehe
   - Securing appropriate investment in infrastructure and stock.
 - **2.3** Across the four years of the previous plan, service delivery was guided by key strategic themes including: Children and Young People's Services; Health and Wellbeing; Digital Inclusion; Information and Learning; Heritage; and Reading and Reader Development.
 
-
 <!-- PAGE: 11 -->
 
 - **2.4** Our work in support of these corporate goals and service priorities included:
@@ -155,7 +145,6 @@ The library network is crucial to the delivery of both an effective and comprehe
   - Delivering digital inclusion initiatives, including the *Go ON NI* digital skills training program, coding clubs and Maker Space activities across regional hubs;
   - Enhancing access to local history and heritage through digitisation and community outreach;
 
-
 <!-- PAGE: 12 -->
 
   - Providing access to health information and working with partners to deliver a range of health events and activities including Mindfulness and Healthy Eating sessions, adult health and teenage health fairs and the use of music as a tool to promote better mental health. *Take 5 Steps to Wellbeing* is an example of one successful initiative;
@@ -163,14 +152,12 @@ The library network is crucial to the delivery of both an effective and comprehe
   - Maintaining capital investment where possible, completing major library refurbishments and upgrades across Northern Ireland, including projects at Coleraine, Kilkeel and Lisburn Road;
   - Expanding digital collections, providing 24/7 remote access to eBooks, eAudiobooks, digital magazines and online databases;
 
-
 <!-- PAGE: 13 -->
 
   - Continuing to promote free downloadable eBooks and audiobooks, eMagazines and other online resources, many of which can be accessed by library users from their own homes;
   - Celebrating the 130th Anniversary of Belfast Central Library and the tenth anniversary of the formation of Libraries NI;
   - Launch of the Libraries NI Storytelling and Cultural Program, showcasing local writers and performers;
   - Responding flexibly and creatively to customer feedback to improve services and remove barriers to use across all communities in Northern Ireland.
-
 
 <!-- PAGE: 14 -->
 
@@ -185,7 +172,6 @@ The library network is crucial to the delivery of both an effective and comprehe
   - Customer satisfaction levels derived from the Continuous Household Survey and internal customer surveys;
   - Delivery against statutory Key Performance Indicators, agreed with DfC.
 
-
 <!-- PAGE: 15 -->
 
 ## 4. Looking Forward: The Strategic Planning Context
@@ -193,7 +179,6 @@ The library network is crucial to the delivery of both an effective and comprehe
 - **4.1** In developing this Corporate Plan 2020–2024 consideration has been given to external factors that influence, shape and impact on libraries, library use and the public sector landscape within which the library service is delivered in Northern Ireland. These factors include public policy, economic, social, cultural, demographic and technological trends.
 - **4.2** The return of the Northern Ireland Executive and the publication of *New Decade, New Approach* in January 2020 established an important political and strategic framework. This agreement reaffirmed commitment to public service transformation, regional economic growth, health and wellbeing, and educational attainment.
 - **4.3** Libraries NI is well placed to support the Executive's overarching Programme for Government priorities, specifically in fostering inclusive growth, building safe and connected communities, tackling educational underachievement, and improving physical and mental health.
-
 
 <!-- PAGE: 16 -->
 
@@ -203,9 +188,6 @@ The library network is crucial to the delivery of both an effective and comprehe
 - **4.7** Demographic change presents both opportunities and challenges for public libraries. Northern Ireland's population is ageing, with an increasing proportion of citizens aged 65 and over. At the same time, communities are becoming more ethnically and culturally diverse.
 - **4.8** Public libraries play a vital role in providing welcoming spaces for new arrivals, refugees and asylum seekers, offering language learning resources, free internet connectivity and access to public services.
 - **4.9** Child poverty and educational disadvantage remain entrenched in many areas of Northern Ireland. Libraries are uniquely placed to support early childhood development, reading for pleasure and family literacy, helping to break generational cycles of disadvantage.
-
-
-
 
 <!-- PAGE: 18 -->
 
@@ -219,9 +201,6 @@ The library network is crucial to the delivery of both an effective and comprehe
   - Access to free books, computers and internet remains essential;
   - Customers want modern, well-maintained buildings with extended opening hours and relevant book stock.
 
-
-
-
 <!-- PAGE: 20 -->
 
 ### Staff and Leadership
@@ -230,7 +209,6 @@ The library network is crucial to the delivery of both an effective and comprehe
 - **4.15** Frontline library staff possess deep knowledge of their local communities and have demonstrated outstanding flexibility, professionalism and dedication. However, continuous restructuring and staffing reductions have created significant workload pressures.
 - **4.16** Investing in staff development, leadership training, mental health and wellbeing, and equipping staff with modern digital skills is a core priority of this Corporate Plan.
 - **4.17** We will ensure our workforce is supported, valued and empowered to deliver vibrant, modern and citizen-focused services.
-
 
 <!-- PAGE: 21 -->
 
@@ -243,13 +221,11 @@ The library network is crucial to the delivery of both an effective and comprehe
   - **Outcome Area 3**: Effective Governance and Delivery.
 - **5.3** The relationship between these Outcome Areas, the Programme for Government framework and local Community Plans is illustrated in Figure 1 below.
 
-
 <!-- PAGE: 22 -->
 
 ![Figure 1: Alignment of Libraries NI Outcome Areas with PfG Framework and Community Plans](assets/figure-1-strategic-framework.jpg)
 
 *Figure 1: Strategic Planning Framework aligning Libraries NI Outcome Areas with PfG Outcomes and Community Plans.*
-
 
 <!-- PAGE: 23 -->
 
@@ -271,15 +247,9 @@ The library network is crucial to the delivery of both an effective and comprehe
 - **5.8** Libraries NI is well placed to promote health and wellbeing through the provision of health information, health literacy activities, social programmes and health-promoting activities, delivered in partnership with Health and Social Care Trusts, the Public Health Agency and community organisations.
 - **5.9** We will continue to support government initiatives such as *Take 5 Steps to Wellbeing* (Connect, Be Active, Take Notice, Keep Learning, Give), integrating these principles into library activities across Northern Ireland.
 
-
-
-
-
-
 <!-- PAGE: 26 -->
 
 ![Heritage resources and local studies in Libraries NI](assets/figure-p26-1.jpeg)
-
 
 <!-- PAGE: 27 -->
 
@@ -303,15 +273,9 @@ The library network is crucial to the delivery of both an effective and comprehe
 - **5.17** Digital inclusion remains a top priority. As more public and commercial services move online, it is essential that all citizens develop the skills necessary to access, <!-- PAGE: 29 --> evaluate and use information to improve digital literacy, taking account of the importance of online safety and privacy and enable them to make full use of the services and opportunities that exist.
 - **5.18** Libraries NI recognises the importance of reviewing and developing its programmes and services in this area as customer needs evolve and we will seek to grow, expand and innovate our digital offerings, supporting coding academies, virtual enquiry services and creative technologies for life.
 
-
-
-
-
-
 <!-- PAGE: 30 -->
 
 ![Public library modern interior and community space](assets/figure-p30-1.jpeg)
-
 
 <!-- PAGE: 31 -->
 
@@ -330,13 +294,11 @@ The library network is crucial to the delivery of both an effective and comprehe
 - **5.20** In a constrained fiscal environment, achieving value for money is paramount. We will continue to seek operational efficiencies through regional procurement, energy efficiency initiatives across our buildings, digital workflow automation and shared services.
 - **5.21** Our people are our most valuable asset. Delivering the strategic actions set out in this Corporate Plan depends entirely on the expertise, commitment and professionalism of our staff. We will invest in staff learning and development, leadership programmes and wellbeing initiatives over the next four years.
 
-
 <!-- PAGE: 32 -->
 
 - **5.22** Libraries NI is committed to ensuring the highest standards of governance and accountability, underpinned by openness and transparency, to ensure that stakeholders can have confidence in the organisation’s decision-making processes and actions and in the management of its activities. The public sector financial environment is likely to remain challenging across the lifetime of this plan, requiring disciplined prioritisation and clear focus on core statutory responsibilities.
 - **5.23** We will maintain constructive industrial relations through partnership working with trade unions and staff representatives.
 - **5.24** We will enhance our marketing and communication strategies, utilising digital channels, local press and community outreach to celebrate the positive impact of libraries and ensure all citizens are aware of the free services available to them across Northern Ireland.
-
 
 <!-- PAGE: 33 -->
 
@@ -351,9 +313,6 @@ The library network is crucial to the delivery of both an effective and comprehe
   - Regular reporting to the Board of Libraries NI and the Department for Communities through formal accountability meetings and the Annual Report and Accounts;
   - Ongoing user engagement, customer surveys and public consultation to assess customer satisfaction and outcome delivery throughout the year.
 
-
-
-
 <!-- PAGE: 35 -->
 
 ## Appendix 1: Alignment of Libraries NI Outcome Areas and Strategic Actions with the draft PfG Framework
@@ -362,20 +321,19 @@ The library network is crucial to the delivery of both an effective and comprehe
 
 *The table above maps the three Libraries NI Outcome Areas and Strategic Actions to the relevant draft Programme for Government outcomes, including educational achievement, healthcare, regional equality, and community cohesion.*
 
-
 <!-- PAGE: 36 -->
 
 ## Contact Information
 
-**Libraries NI Headquarters**  
-Lisburn City Library  
-23 Linenhall Street  
-Lisburn  
-Co. Antrim  
-BT28 1FJ  
+**Libraries NI Headquarters**
+Lisburn City Library
+23 Linenhall Street
+Lisburn
+Co. Antrim
+BT28 1FJ
 
-- **Telephone**: 0345 4504 580  
-- **Email**: enquiries@librariesni.org.uk  
-- **Website**: [www.librariesni.org.uk](https://www.librariesni.org.uk)  
+- **Telephone**: 0345 4504 580
+- **Email**: enquiries@librariesni.org.uk
+- **Website**: [www.librariesni.org.uk](https://www.librariesni.org.uk)
 
 Libraries NI is the operating name of the Northern Ireland Library Authority.

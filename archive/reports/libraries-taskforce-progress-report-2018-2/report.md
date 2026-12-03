@@ -27,7 +27,7 @@ review_level: "reviewed"
 
 # Libraries Taskforce: Six Month Progress Report (October 2018 to March 2019)
 
-**Eighth Progress Report to Ministers and the Local Government Association**  
+**Eighth Progress Report to Ministers and the Local Government Association**
 *2019-05-03*
 
 ---
@@ -216,7 +216,7 @@ These challenges will provide each successful applicant with free expert, neutra
 
 #### Regional Development Officer
 
-As part of the transition of responsibility of the delivery of the Libraries Taskforce governance role to ACE from DCMS, a new post has been created to improve the regional support available for all libraries. 
+As part of the transition of responsibility of the delivery of the Libraries Taskforce governance role to ACE from DCMS, a new post has been created to improve the regional support available for all libraries.
 This new Regional Development post will work with regional networks and organisations to enhance the resilience and capability of all libraries in England.
 
 #### Community Infrastructure Levy

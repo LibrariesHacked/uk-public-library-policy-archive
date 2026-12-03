@@ -92,7 +92,7 @@ The [Community and Engagement Survey](https://www.gov.uk/guidance/community-and-
 
 Quarterly engagement data for the first [three quarters](https://www.gov.uk/government/collections/participation-survey-statistical-releases) of the reporting period shows the following percentage of adults engaged with library services physically or digitally in the last 12 months:
 
-|  | Visited a public library building or mobile library in person at least once | Used public library services digitally or online in the last 12 months |
+| — | Visited a public library building or mobile library in person at least once | Used public library services digitally or online in the last 12 months |
 | :--- | :--- | :--- |
 | April to June 2025 | 26% | 16% |
 | July to September 2025 | 25% | 16% |
@@ -104,7 +104,7 @@ Note: Data until September 2025 was collected via the Participation Survey. All 
 
 The most popular physical activities in libraries are indicated in the table below:
 
-|  | Browsing, borrowing, and returning reading and media materials | Took a child to borrow, browse or return books | Used free Wi-Fi, computer or printing facilities | Used the library as a study space |
+| — | Browsing, borrowing, and returning reading and media materials | Took a child to borrow, browse or return books | Used free Wi-Fi, computer or printing facilities | Used the library as a study space |
 | :--- | :--- | :--- | :--- | :--- |
 | April to June 2025 | 58% | 28% | 24% | 24% |
 | July to September 2025 | 59% | 26% | 22% | 18% |

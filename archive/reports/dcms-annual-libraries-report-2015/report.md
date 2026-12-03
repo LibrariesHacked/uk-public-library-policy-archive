@@ -37,8 +37,8 @@ We can also provide documents to meet the specific requirements for people with 
 
 Please email enquiries@culture.gov.uk
 
-Department for Culture, Media & Sport  
-Printed in the UK on recycled paper  
+Department for Culture, Media & Sport
+Printed in the UK on recycled paper
 ©Crown copyright 2015
 
 You may re-use this information (excluding logos) free of charge in any format or medium, under the terms of the Open Government Licence v3.0.
@@ -346,6 +346,6 @@ The Reading Agency also engaged the library network in a variety of literature p
 
 <!-- PAGE: 18 -->
 
-4th Floor, 100 Parliament Street  
-London SW1A 2BQ  
+4th Floor, 100 Parliament Street
+London SW1A 2BQ
 [www.gov.uk/dcms](http://www.gov.uk/dcms)
