@@ -33,7 +33,7 @@ review_level: "converted"
 
 ![Library workers](assets/page-2-img-1.jpg)
 
-# WHO WE ARE AND WHAT WE DO
+## WHO WE ARE AND WHAT WE DO
 
 Libraries Connected is an independent charity that supports, promotes and represents public library services in England, Wales, Northern Ireland, and the Crown Dependencies. Our work builds on 20 years’ experience as the Society of Chief Librarians and today our audience extends beyond heads of public library services to all library workers. We generate income from membership subscriptions, commissioned services, events and grants, including from Arts Council England as we are the Sector Support Organisation (SSO) for public libraries.
 
@@ -47,13 +47,13 @@ We take a leading role in developing what libraries do and who they do it for. W
 
 ![Young readers in library](assets/page-3-img-1.jpg)
 
-# OUR VISION
+## OUR VISION
 
 Our vision is for an inclusive, modern, sustainable and high-quality public library service at the heart of every community. Modern public libraries should be the cornerstone of the community, delivering a diverse range of services meeting local needs around information, learning, literacy, employment and digital skills, health, culture and leisure.
 
 <!-- PAGE: 4 -->
 
-# OUR MODEL OF CHANGE 2023-2027
+## OUR MODEL OF CHANGE 2023-2027
 
 ## VISION
 
@@ -103,7 +103,7 @@ The purpose of Libraries Connected is to innovate, empower, connect, and influen
 
 <!-- PAGE: 5 -->
 
-# STRATEGY ACTION THEMES
+## STRATEGY ACTION THEMES
 
 Our 2023-2027 strategy has four core areas of action:
 
@@ -133,7 +133,7 @@ Our goal is to build strong, sustainable public libraries that have the politica
 
 <!-- PAGE: 6 -->
 
-# FIVE PRINCIPLES UNDERPIN ALL OUR WORK
+## FIVE PRINCIPLES UNDERPIN ALL OUR WORK
 
 Through everything we do we seek to:
 
@@ -168,7 +168,7 @@ Our focus here is two-fold: developing our own approach to equality, diversity a
 
 <!-- PAGE: 8 -->
 
-# HARNESS CONNECTION AND COLLABORATION
+## HARNESS CONNECTION AND COLLABORATION
 
 We want to inspire our members to deliver the very best service for the communities they serve. Central to this has been our development of the new accreditation scheme for English public libraries. Over the next four years we will support the roll-out of the scheme as a driver and measure of ambition and quality. We will also deliver a strategic Universal Library Offers programme of themed annual projects to build on the work of the successful Offers review. Our newly created Libraries Connected Awards is also structured around the Offers and is proving a simple but effective way to support a culture of ambition and pride in our sector. Our peer-to-peer networks, online forums, regional meetings and seminars are also important drivers of improvement. This will be underpinned by evidence-based advocacy, with a focus on developing influencing tools for use by heads of library services.
 
@@ -199,7 +199,7 @@ A key focus for our work in England will be development of our regional networks
 
 ![Children reading in library](assets/page-10-img-1.jpg)
 
-# OUR TRACK RECORD
+## OUR TRACK RECORD
 
 It is four years since Libraries Connected was established as an independent charity and Sector Support Organisation (SSO), with a core staff team and board of trustees.
 
@@ -234,7 +234,7 @@ Our ability to add value during the upheaval of the past two years, while maturi
 
 ![Library staff team](assets/page-12-img-1.jpg)
 
-# LEADERSHIP AND GOVERNANCE
+## LEADERSHIP AND GOVERNANCE
 
 Our Board has 13 members: nine heads of library service appointed from our membership and four external trustees. The member trustees are selected to represent a geographical spread and different types of library service, including urban and rural. Our external trustees bring in additional skills and different perspectives. The Board is supported by our Advisory Committee which represents the views of our members, ensuring their voice is at the heart of all our work.
 
@@ -252,7 +252,7 @@ We will diversify our financial base by developing new commercial offers in part
 
 <!-- PAGE: 14 -->
 
-# STRATEGY ACTION PLAN
+## STRATEGY ACTION PLAN
 
 ## DRIVE
 

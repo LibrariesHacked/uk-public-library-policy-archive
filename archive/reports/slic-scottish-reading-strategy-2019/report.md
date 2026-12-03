@@ -67,8 +67,6 @@ review_level: "converted"
 
 <!-- PAGE: 4 -->
 
-# SCOTTISH READING STRATEGY REPORT & RECOMMENDATIONS
-
 ## 1  The role of public libraries as a conduit to literacy
 
 Governments the world over are aware that their citizens must be literate to contribute to modern society. Libraries stimulate literacy because they not only provide free access to books and other literature, but also allow individuals to become familiar with the written word in a variety of formats and languages within a neutral, safe, word rich environment. Studies show that the act of reading improves cognition, reduces stress and increases wellbeing. However, the skill of reading requires practice and is not a natural instinct. The action of reading must be performed repeatedly in an individual’s first spoken language for them to become proficient, just like learning to swim or play a sport.
@@ -110,8 +108,6 @@ The main objectives include: examining documentation and practise of the SRS as 
 Key individuals from libraries and partnership organisations were interviewed by telephone or Skype to collect perceptions of the effectiveness of SRS as it currently stands and to gather examples of best practice. The main conclusions of this project were reached through comparative analysis of the interviews and relevant literature, such as strategy documents, policy documents, reports and online information about the reading landscape in Scotland, other parts of the UK and other countries. The data were analysed by comparison tables and thematic coding and it was quickly found that distinct patterns of success and concern emerged.
 
 <!-- PAGE: 6 -->
-
-# SCOTTISH READING STRATEGY REPORT & RECOMMENDATIONS
 
 ## 4  Effectiveness of SRS
 
@@ -159,8 +155,6 @@ The infrastructure for the delivery of SRS worked well at its outset, but change
 - **Monitoring and evaluation** - there is no formal method of measuring the success of the SRS outcomes. A shared evidence bank was never fully developed.
 
 <!-- PAGE: 8 -->
-
-# SCOTTISH READING STRATEGY REPORT & RECOMMENDATIONS
 
 ### 4.4  Additions
 
@@ -226,8 +220,6 @@ Any strategy that is designed to improve a public service has to be monitored an
 
 <!-- PAGE: 10 -->
 
-# SCOTTISH READING STRATEGY REPORT & RECOMMENDATIONS
-
 ## 4.6  Delivering a Public Library Reading and Literacy Strategy
 
 ### 4.6.1  Documentation
@@ -248,8 +240,6 @@ This is supplemented by further documents targeted at library practitioners: an 
 Documentation of a strategy is useless unless its goals and principles are communicated with the practitioners expected to implement them. A degree of facilitation is necessary to oversee the wider communication and ongoing development of a strategy. As the participants in this study have stated uncertainty about internal and external communication of the SRS and that libraries are lacking capacity in staffing, then a solution could be found by creating a role of facilitator. Collaborative groups of libraries have appointed a staff member to administer the smooth running of the group. For example, South West Regional Library Services (SWRLS) is a cross sector library and cultural organisation in the South West of England. Although it is governed by a board of trustees it also engages a director to facilitate internal and external communication, co-ordination and liaison, administer the website and oversee activities.[^9]
 
 <!-- PAGE: 11 -->
-
-# SCOTTISH READING STRATEGY REPORT & RECOMMENDATIONS
 
 ## 5  Future Shape of SRS
 
@@ -277,8 +267,6 @@ Looking deeper into the situation it is apparent that the breakdown of the syste
 *Figure 1: Information flows of SRS teams*
 
 <!-- PAGE: 12 -->
-
-# SCOTTISH READING STRATEGY REPORT & RECOMMENDATIONS
 
 The solution to this problem is to shorten the chain of communication by using an information hub – a central point of communication where knowledge can be gathered and shared. In order for a reading strategy to grow and develop this situation has to be resolved as a matter of priority and some suggestions are made below.
 
@@ -329,8 +317,6 @@ Further research is also needed to discover what is actually happening in librar
 
 <!-- PAGE: 14 -->
 
-# SCOTTISH READING STRATEGY REPORT & RECOMMENDATIONS
-
 ## 5.2  Recommendations summarised in order of priority
 
 - **1.** Adopt the revised vision, mission, aims and objectives of the draft framework for the reading strategy (Appendix 2)
@@ -352,8 +338,6 @@ In order to achieve the recommendations the following further work should be car
 *(This page is intentionally blank in the original document)*
 
 <!-- PAGE: 16 -->
-
-# SCOTTISH READING STRATEGY REPORT & RECOMMENDATIONS
 
 ## 6  Appendix 1
 
@@ -384,8 +368,6 @@ The next table compares the strategic aims, recommendations and outcomes of *Amb
 
 <!-- PAGE: 18 -->
 
-# SCOTTISH READING STRATEGY REPORT & RECOMMENDATIONS
-
 ### Mapping: Strategic Aims 2 & 3 (Digital Inclusion and Economic Wellbeing)
 
 | Strategic Aim Ambition & Opportunity | Recommendations Ambition & Opportunity | Aims SRS (from vision) | Outcomes Ambition & Opportunity | Outcomes and elements SRS | Government National Outcomes |
@@ -405,8 +387,6 @@ The next table compares the strategic aims, recommendations and outcomes of *Amb
 
 <!-- PAGE: 20 -->
 
-# SCOTTISH READING STRATEGY REPORT & RECOMMENDATIONS
-
 ### Mapping: Strategic Aim 5 (Culture and Creativity)
 
 | Strategic Aim Ambition & Opportunity | Recommendations Ambition & Opportunity | Aims SRS (from vision) | Outcomes Ambition & Opportunity | Outcomes and elements SRS | Government National Outcomes |
@@ -424,8 +404,6 @@ The next table compares the strategic aims, recommendations and outcomes of *Amb
 | — | Embed *How Good is Our Public Library Service?* quality framework across all authorities | — | — | Shared evidence bank and advocacy statements | • Our public services are high quality, continually improving, efficient and responsive to local people’s needs |
 
 <!-- PAGE: 22 -->
-
-# SCOTTISH READING STRATEGY REPORT & RECOMMENDATIONS
 
 ## 7  Appendix 2: Draft framework for delivery of the Scottish Reading Strategy
 
@@ -497,8 +475,6 @@ To give all individuals and communities in Scotland the power to enhance their l
 *Complying with Quality Indicators:* 2 - Readers Experience; 3 - Learning Culture; 4 - Individual and community engagement.
 
 <!-- PAGE: 24 -->
-
-# SCOTTISH READING STRATEGY REPORT & RECOMMENDATIONS
 
 #### Complying with national strategy aim 5
 

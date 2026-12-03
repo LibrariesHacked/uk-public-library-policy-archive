@@ -117,7 +117,7 @@ Buy-in at local authority level is essential to the success of the Framework Act
 
 <!-- PAGE: 6 -->
 
-# WORK PACKAGE 1: Building capacity to deliver transformation
+## WORK PACKAGE 1: Building capacity to deliver transformation
 
 | Feature | Detail |
 | :--- | :--- |
@@ -200,7 +200,7 @@ Buy-in at local authority level is essential to the success of the Framework Act
 
 <!-- PAGE: 16 -->
 
-# WORK PACKAGE 2: Books, Reading and Learning
+## WORK PACKAGE 2: Books, Reading and Learning
 
 | Feature | Detail |
 | :--- | :--- |
@@ -263,7 +263,7 @@ Buy-in at local authority level is essential to the success of the Framework Act
 
 <!-- PAGE: 24 -->
 
-# WORK PACKAGE 3: Digital Citizenship
+## WORK PACKAGE 3: Digital Citizenship
 
 | Feature | Detail |
 | :--- | :--- |
@@ -319,7 +319,7 @@ Buy-in at local authority level is essential to the success of the Framework Act
 
 <!-- PAGE: 30 -->
 
-# WORK PACKAGE 4: Community and civic values
+## WORK PACKAGE 4: Community and civic values
 
 | Feature | Detail |
 | :--- | :--- |
@@ -361,7 +361,7 @@ Buy-in at local authority level is essential to the success of the Framework Act
 
 <!-- PAGE: 35 -->
 
-# APPENDIX 1: Abbreviations used
+## APPENDIX 1: Abbreviations used
 
 | Abbreviation | Meaning |
 | :--- | :--- |

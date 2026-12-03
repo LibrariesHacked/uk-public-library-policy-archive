@@ -69,7 +69,7 @@ identifiers:
 
 <!-- PAGE: 3 -->
 
-# Use and Hire of Library Premises Policy
+## Use and Hire of Library Premises Policy
 
 ## **1.** Introduction
 

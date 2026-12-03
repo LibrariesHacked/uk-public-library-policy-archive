@@ -82,7 +82,7 @@ review_level: "converted"
 
 <!-- PAGE: 3 -->
 
-# Executive Summary
+## Executive Summary
 
 ## Context
 
@@ -216,7 +216,7 @@ strategies and communications plans
 
 <!-- PAGE: 8 -->
 
-# 1. Background
+## 1. Background
 
 ## 1.1 Project development
 
@@ -448,7 +448,7 @@ teaching and learning of basic ICT skills
 
 <!-- PAGE: 19 -->
 
-# 2. Logic Model
+## 2. Logic Model
 
 The following logic model was developed for the evaluation, after consultation with all partners (and based on the Local Government Group’s logic model, adopted and developed by the Reading Agency for the reading offer). Generic Library Offer Generic Information Offer Service
 
@@ -474,7 +474,7 @@ The elements of the logic model highlighted in yellow were those considered most
 
 <!-- PAGE: 21 -->
 
-# 3. The Websites
+## 3. The Websites
 
 A detailed review of each of the websites that hosted the online resources is provided at Appendix A. This review demonstrated that, while each pilot was contributing to this national initiative, many of the design and content decisions were taken at a local level. This is true even of some of the multi- authority consortia – for instance, Lincolnshire, Leicestershire and Nottinghamshire each developed their own website even though they were working together. The reasons for this local development are likely to include
 
@@ -492,7 +492,7 @@ websites or online resources The evaluation found that there are both strengths 
 
 <!-- PAGE: 22 -->
 
-# 4. User Surveys
+## 4. User Surveys
 
 ## 4.1 Methodology
 
@@ -622,7 +622,7 @@ As part of the public survey, we also wanted to investigate the extent to which 
 
 <!-- PAGE: 34 -->
 
-# 5. Staff
+## 5. Staff
 
 ## 5.1 Training
 
@@ -706,7 +706,7 @@ The main areas for improvement identified by staff mirror those of the public: r
 
 <!-- PAGE: 43 -->
 
-# 6. Partnerships
+## 6. Partnerships
 
 6 Partnerships
 
@@ -778,7 +778,7 @@ through website hits, page views etc.
 
 <!-- PAGE: 46 -->
 
-# 7. Case Studies
+## 7. Case Studies
 
 7 Case studies It was perhaps unsurprising that some customers preferred to use the resources unaided, given that many deal with quite sensitive subjects. However there were others happy to have their story told, although their real names have not been used. Trudy (Brighton & Hove) Trudy was visiting Jubilee Library to find books on green energy and being an ethical consumer. Trudy is in her mid 30s and, though she has a computer and internet access at home, she uses the library to do research as getting out of the house helps her focus and avoid distractions. She got talking to a member of staff and complained of her frustration with mainstream banks and the economy in general. She was finding the recent rises in fuel costs challenging and was interested in finding out if green energy could be a cheaper option. The member of staff showed Trudy the Money Matters Online pages and she was surprised to see the range of resources that could help her with her enquiry. These pages have a financial inclusion focus but the issues that affect financial inclusion are varied. Debt management and welfare benefit information is important, but not everything. Even those (like Trudy) who manage their mortgage and credit card payments well, gain from information about finding an appropriate bank account and managing their utility bills. They looked at the Savings, Money and Banking pages for information on ethical banking, and the Consumer Advice pages to find a variety of information on switching energy supplier and advice on what help is available to install green energy alternatives. While Trudy didn’t start the online process in the library, she was pleased that she would be able to re-find all the links at home easily from the library home page. She now knows how and where she can compare bank accounts to find one that’s ethical and plans to switch her energy supplier and add more insulation to her home. Trudy said: “It’s really useful having all this information in one place; I think I’ll be able to make real savings.” Justine (Brighton & Hove) Justine was visiting Jubilee Library to meet a friend. She works nearby and finds it easy to meet friends there as it is central and the café is nice. A member of staff was in the foyer launching the new Money Matters Online pages and
 
@@ -828,7 +828,7 @@ straightforward information enabling him to be self sufficient and not have to a
 
 <!-- PAGE: 51 -->
 
-# 8. Conclusions and Recommendations
+## 8. Conclusions and Recommendations
 
 8 Conclusions and recommendations This evaluation aimed to identify to what extent the projects piloting the National Information Offer demonstrated some of the outcomes of the logic model (section 2). As indicated in that section, the limited scope and timeframe of the study meant that some have proved easier to evidence in the limited time period than others. There is more work to be done on evaluating the impact of access to these resources on users, through a qualitative study of some user experiences, and on further developing the advocacy messages. It is important to remember that this pilot project was just that – a pilot. A major aim was that the initiatives supported would demonstrate how they could be scalable to national level to support the delivery of a public libraries’ National Information Offer. One of the key areas of learning has been around the nature of which elements of such an offer could indeed be national, and which are best provided locally. The following conclusions and recommendations are presented through the lens of that local / national debate.
 
@@ -1042,7 +1042,7 @@ strategies and communications plans
 
 ![Brighton & Hove website homepage screenshot](assets/fig-page-59-Im19.jpg)
 
-# Appendix A: The Websites
+## Appendix A: The Websites
 
 ### 1. Employment and Careers: Kensington and Chelsea Libraries (with Hammersmith & Fulham and Westminster) This provides a really strong example of an evident partnership between the library and another service – it is immediately clear that it is embedded within the library service from the menu on the left and the presentation of text within the first and third paragraph to link library services with job-seeking resources is extremely effective. The layout is also clear and very user-friendly with bold and non-bold text deployed to draw attention to different sections. The case study with picture is relatable and provides a good early hook for reading on further, and the placing of these case studies throughout the site is interesting and appealing. The main page offers clear headings in bold, with obvious hyperlinks underneath and short descriptions as to how each would appeal to a jobseeker. It would be useful for the text to make specific reference to the links on the right for further information, as these can get slightly lost due to the fact that there is enough content on the page to ensure scrolling down and therefore losing the links. At the bottom of the page is a great example of an inviting link
 
@@ -1230,7 +1230,7 @@ further explanations underneath
 
 <!-- PAGE: 76 -->
 
-# Appendix B: Training Materials and Methodologies
+## Appendix B: Training Materials and Methodologies
 
 ### 1. Employment and Careers: Kensington and Chelsea Libraries (with Hammersmith & Fulham and Westminster) As in Kent, training in Kensington and Chelsea was delayed by a restructure, as part of which everyone in the service was re-interviewed and either given new roles or made redundant. However, staff did benefit from a programme of staff training on the council’s website which encompassed using the new job- seekers section, and there were also regular reminders to use the toolkit. The training on using the job-seekers section will clearly have been of some benefit in supporting staff delivering this project. It explained the purpose of the website (“built for service-users looking for information and advice on a number of job and careers advice topics”) and provided a useful overview of the resources and links available. There were also three questions to test staff in using the various resources, covering:
 
@@ -1336,7 +1336,7 @@ The remainder of the document provides background to the National Information Of
 
 <!-- PAGE: 83 -->
 
-# Appendix C: Project Team and Pilot Leads
+## Appendix C: Project Team and Pilot Leads
 
 The evaluation team would like to thank the project team and pilot leads for their support of this research: Sally McMahon Head of Libraries & Information Services, Brighton & Hove Chris Fardon Relationship Manager, Arts Council England Eve Jarvis Project Manager, National Information Offer Susy Baker Project Officer - Financial Inclusion, Brighton & Hove Libraries Cecilia Bethencourt- Dunning Information Services Librarian, Kensington & Chelsea Christel Pobgee Information Services Manager, Kent Libraries & Archives Jonathan Platt Head of Libraries and Heritage Economy and Culture, Lincolnshire Jonathan Ebbs Service Development Manager, Manchester Library & Information Service Alan Medway Library Service Development Manager: Learning & Resources, Staffordshire Library & Information Service John Burton Quality and Standards Manager, Thurrock Rosalyn Jones Strategy and Development Manager (Libraries), Thurrock Kathryn HarrisonArea Manager, Library and Information Centres (Central Kirklees) Kevin John Librarian, Huddersfield Reference Library Alison Bramley Executive Officer, Society of Chief Librarians
 

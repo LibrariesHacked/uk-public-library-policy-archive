@@ -35,7 +35,7 @@ review_level: "converted"
 
 **Dr Dan Hull**
 
-# An analysis and summary of Delivering Tomorrow’s Libraries
+## An analysis and summary of Delivering Tomorrow’s Libraries
 
 **NIAR 623-11**
 
@@ -49,7 +49,7 @@ review_level: "converted"
 
 <!-- PAGE: 3 -->
 
-# Key issues for consideration
+## Key issues for consideration
 
 - Across the UK, the total number of book loans from libraries has fallen from around 650 million a year in the 1980s to fewer than half this number in the past four years, with an average annual decline of 3.4%.
 - A recently published survey of public library authorities in England, Wales and Northern Ireland by the Chartered Institute of Library and Information Professionals (CILIP) has concluded that over 2,000 staff posts have been removed and 3,000 opening hours a week cut from public library services in the financial year 2011/12.
@@ -69,7 +69,7 @@ review_level: "converted"
 
 <!-- PAGE: 5 -->
 
-# Executive Summary
+## Executive Summary
 
 This paper presents a summary and brief analysis of the Northern Ireland public libraries policy framework, *Delivering Tomorrow’s Libraries*.
 
@@ -129,7 +129,7 @@ Comparisons with other jurisdictions reveal significant pressure on resources el
 
 <!-- PAGE: 9 -->
 
-# 1 Context: Overall use of libraries
+## 1 Context: Overall use of libraries
 
 Across the UK, the total number of book loans from libraries has fallen steadily from around 650 million a year in the 1980s to fewer than half this number in the past four years, with an average annual decline of 3.4%[^2].
 
@@ -149,7 +149,7 @@ Northern Ireland spends below the UK average on its library provision, and has a
 
 <!-- PAGE: 10 -->
 
-# 2 Libraries NI
+## 2 Libraries NI
 
 ## 2.1  Overview and functions
 
@@ -204,7 +204,7 @@ Section 2 empowers Libraries NI to make charges for services, provide ancillary 
 
 <!-- PAGE: 12 -->
 
-# 3 Delivering Tomorrow’s Libraries
+## 3 Delivering Tomorrow’s Libraries
 
 *Delivering Tomorrow’s Libraries* was published by DCAL in 2006[^15]. It represents the only policy framework produced specifically for the development of public libraries in Northern Ireland. A vision is outlined:
 
@@ -249,7 +249,7 @@ The framework highlights the need for continuous innovation in service delivery,
 - Facilitate unified procurement of book stock, digital resources and IT infrastructure;
 - Allow consistent staff development, training and flexible deployment across Northern Ireland.
 
-# 4 Library standards
+## 4 Library standards
 
 ## 4.1  Summary of public library standards
 
@@ -276,7 +276,7 @@ Table 4 summarises the ten standards and outlines available evidence on performa
 
 <!-- PAGE: 15 -->
 
-# 5 Recent developments
+## 5 Recent developments
 
 ## 5.1  Strategic review of libraries
 
@@ -315,7 +315,7 @@ The Northern Ireland Executive’s *Programme for Government 2011–2015*[^27] a
 - Providing digital access and assisted digital training;
 - Delivering energy efficiency and sustainability improvements across public sector estates.
 
-# 6 Other jurisdictions
+## 6 Other jurisdictions
 
 ## 6.1  Recent developments
 
@@ -352,7 +352,7 @@ For Northern Ireland, the single-authority structure under Libraries NI provides
 
 <!-- PAGE: 21 -->
 
-# Annex 1: Summary of Public Library Standards
+## Annex 1: Summary of Public Library Standards
 
 ### Delivering Tomorrow’s Libraries: Summary of Public Library Standards
 

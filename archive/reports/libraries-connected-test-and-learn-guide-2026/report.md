@@ -46,7 +46,7 @@ review_level: "converted"
 
 ![Graphic illustration](assets/page-4-img-1.png)
 
-# Contents
+## Contents
 
 - **Executive summary** (p. 4)
   - Purpose of this guide
@@ -88,7 +88,7 @@ review_level: "converted"
 
 <!-- PAGE: 6 -->
 
-# Executive summary
+## Executive summary
 
 ## Purpose of this guide
 
@@ -137,7 +137,7 @@ This guide shows how any library service can apply these lessons, offering a ste
 
 <!-- PAGE: 8 -->
 
-# Introduction
+## Introduction
 
 Skilled and committed library teams are essential to the role public libraries play in their communities, and staying responsive amid rapid technological and social change depends on continued learning and development. Staff support digital inclusion, explore new technologies with users and strengthen community connections. To ensure services can continue to meet these needs into the future, staff need ongoing opportunities to develop their skills and capabilities.
 
@@ -151,7 +151,7 @@ The guide outlines the workforce development benefits of Test and Learn, provide
 
 <!-- PAGE: 9 -->
 
-# The workforce development challenge
+## The workforce development challenge
 
 Public libraries operate in an environment of increasing societal need, growing digital complexity, and persistent resourcing pressures. Within this environment, workforce development is both essential and increasingly difficult to deliver. The evidence points to three interlinked challenges: limited learning opportunities, resource and capacity constraints, and gaps in digital confidence and skills.
 
@@ -229,7 +229,7 @@ Test and Learn directly supports this aim by building staff capability and confi
 
 <!-- PAGE: 14 -->
 
-# What is Test and Learn?
+## What is Test and Learn?
 
 Test and Learn is a design-led approach that supports learning through practical experimentation. Used across sectors including technology, product development and project management (Public Digital, 2024), it involves testing small-scale changes with users before deciding whether to adopt them more widely.
 
@@ -247,7 +247,7 @@ Test and Learn is:
 
 <!-- PAGE: 15 -->
 
-# Why Test and Learn works within public libraries
+## Why Test and Learn works within public libraries
 
 Public libraries operate within a societal, technological, and political landscape where change is constant and accelerating. To thrive, services must adapt to complexity, navigate persistent funding constraints, and develop collaborative leadership approaches that empower staff at all levels to lead and respond to emerging community needs.
 
@@ -263,7 +263,7 @@ Test and Learn harnesses this appetite for practical learning by providing a str
 
 <!-- PAGE: 16 -->
 
-# What our baseline survey told us
+## What our baseline survey told us
 
 At the start of the project, we surveyed the 25 library staff involved to understand their attitudes, confidence, and readiness to engage with Test and Learn, as well as their familiarity with digital media literacy and AI. We repeated the survey at the end of the project, when 24 staff were still involved (23 responses received). The initial survey revealed:
 
@@ -320,7 +320,7 @@ Through these sessions, Richard discovered that users were eager to explore AI w
 
 <!-- PAGE: 20 -->
 
-# Workforce development benefits
+## Workforce development benefits
 
 The findings from Innovating in Trusted Spaces show that Test and Learn benefits both library staff and organisations. Staff developed new skills and confidence through hands-on experimentation, while leaders gained a practical, low-risk method for driving improvement and strengthening collaborative cultures.
 
@@ -365,7 +365,7 @@ Staff comfort with innovation and experimentation grew significantly across all 
 
 <!-- PAGE: 23 -->
 
-# Benefits for library leaders and organisations
+## Benefits for library leaders and organisations
 
 > “It is a very different way of learning… it’s flexible and creative and great to work with other people and change your views throughout the process.”
 > — Frontline staff.
@@ -384,7 +384,7 @@ For library leaders, Test and Learn provides a practical approach to workforce d
 
 <!-- PAGE: 24 -->
 
-# How Test and Learn unfolded
+## How Test and Learn unfolded
 
 Test and Learn followed a clear cycle that was applied consistently across both sprints:
 
@@ -422,7 +422,7 @@ Charlotte joined the project feeling concerned about collecting data within a sh
 
 <!-- PAGE: 27 -->
 
-# Lessons learned about staff development
+## Lessons learned about staff development
 
 The project provided valuable insights into what supports staff learning:
 
@@ -436,7 +436,7 @@ The project provided valuable insights into what supports staff learning:
 
 <!-- PAGE: 28 -->
 
-# What worked well
+## What worked well
 
 Several aspects of how we applied Test and Learn worked well:
 
@@ -469,7 +469,7 @@ The project also highlighted several challenges:
 
 <!-- PAGE: 30 -->
 
-# Bringing Test and Learn into your workforce development plan
+## Bringing Test and Learn into your workforce development plan
 
 Embedding Test and Learn within your workforce development plan provides a practical, flexible way for staff to build skills and confidence while responding to real service priorities. This approach works best when it is anchored in your strategic objectives and aligned with the Universal Library Offers (ULOs).
 
@@ -495,7 +495,7 @@ Key principles for implementation:
 
 <!-- PAGE: 32 -->
 
-# Where Test and Learn can add value
+## Where Test and Learn can add value
 
 Staff identified several areas where Test and Learn could add value across the library service, including:
 
@@ -521,7 +521,7 @@ Louise’s experience demonstrated that engaging with workforce learning directl
 
 <!-- PAGE: 34 -->
 
-# Test and Learn template
+## Test and Learn template
 
 ### What would you like to explore through this Test and Learn cycle?
 
@@ -627,7 +627,7 @@ A clear, manageable question to guide your first cycle:
 
 ![Libraries Connected logo](assets/page-38-img-3.png)
 
-# About our organisations
+## About our organisations
 
 **Libraries Connected** is an independent charity that supports, promotes and represents public libraries across England, Wales, Northern Ireland and the Crown Dependencies. It provides practical support, training and advice to library services, leads national programmes and raises the profile of libraries through strategic partnerships.
 
@@ -643,7 +643,7 @@ A clear, manageable question to guide your first cycle:
 
 ![Inspire Culture Learning Libraries logo](assets/page-39-img-3.png)
 
-# Our partner library services
+## Our partner library services
 
 Our partner library services serve a combined population of 1.2 million people, spanning a diverse demographic and geographic range:
 
@@ -699,7 +699,7 @@ Scott, R. (2026). *Test and Learn: A practical approach to workforce development
 
 <!-- PAGE: 42 -->
 
-# About Libraries Connected
+## About Libraries Connected
 
 We are an independent charity that supports, promotes and represents public libraries. Our work is driven and led by our membership, which includes almost every library service in England, Wales, Northern Ireland and the Crown Dependencies.
 

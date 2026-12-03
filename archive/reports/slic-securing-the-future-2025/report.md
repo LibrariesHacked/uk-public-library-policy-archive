@@ -35,7 +35,7 @@ review_level: "converted"
 
 <!-- PAGE: 3 -->
 
-# Scotland’s Libraries
+## Scotland’s Libraries
 
 Libraries are essential public infrastructure: they are the heart of our communities. Providing free access to books, information and technology. They are a place to meet, socialise, study and work. Libraries create a safe, warm space where people can explore new ideas.
 

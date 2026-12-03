@@ -521,7 +521,7 @@ The British Library has welcomed the opportunity to work with Arts Council Engla
 
 <!-- PAGE: 25 -->
 
-# Appendix: Supporting Data and Research
+## Appendix: Supporting Data and Research
 
 ## Contents
 

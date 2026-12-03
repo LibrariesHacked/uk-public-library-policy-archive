@@ -18,7 +18,7 @@ review_level: "converted"
 
 ![Development of the Public Library Universal Learning Offer](assets/cover.jpg)
 
-# Development of the Public Library Universal Learning Offer
+## Development of the Public Library Universal Learning Offer
 
 ## Society of Chief Librarians
 

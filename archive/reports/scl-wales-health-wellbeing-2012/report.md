@@ -18,7 +18,7 @@ review_level: "converted"
 
 ![Public Libraries in Wales: Health, Wellbeing and Social Benefits](assets/cover.jpg)
 
-# Public Libraries in Wales: Health, Wellbeing and Social Benefits
+## Public Libraries in Wales: Health, Wellbeing and Social Benefits
 
 ### A perspective by the Society of Chief Librarians in Wales
 

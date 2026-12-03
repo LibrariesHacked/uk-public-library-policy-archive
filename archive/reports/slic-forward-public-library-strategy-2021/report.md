@@ -16,6 +16,9 @@ review_level: converted
 
 ![Forward: Scotland's Public Library Strategy 2021–2025 cover](assets/cover.jpg)
 
+# Forward: Scotland's Public Library Strategy 2021–2025
+
+
 Forward
 Scotland’s Public Library Strategy
 2021-2025 <!-- PAGE: 2 -->

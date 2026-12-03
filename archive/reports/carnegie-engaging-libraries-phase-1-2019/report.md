@@ -45,7 +45,7 @@ Rachel Heydecker, Policy and Development Officer, Carnegie UK Trust.
 
 <!-- PAGE: 3 -->
 
-# Contents
+## Contents
 
 - **Foreword** (p. 2)
 - **Executive Summary** (p. 3)
@@ -298,7 +298,7 @@ Engaging Libraries has contributed to the ongoing journey to change the outdated
 
 <!-- PAGE: 31 -->
 
-# Appendix 1: Public Library Strategies Across the UK and Ireland
+## Appendix 1: Public Library Strategies Across the UK and Ireland
 
 | Theme | England (*Libraries Deliver 2016–2021*) | Wales (*Connected and Ambitious Libraries 2017–2020*) | Northern Ireland (*Libraries NI Corporate Plan 2016–2020*) | Ireland (*Our Public Libraries 2022*) | Scotland (*Ambition and Opportunity 2015–2020*) |
 | :--- | :--- | :--- | :--- | :--- | :--- |

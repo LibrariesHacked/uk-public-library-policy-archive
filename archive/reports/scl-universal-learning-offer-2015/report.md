@@ -17,7 +17,7 @@ review_level: "converted"
 
 ![The Universal Learning Offer](assets/cover.jpg)
 
-# The Universal Learning Offer
+## The Universal Learning Offer
 
 <!-- PAGE: 2 -->
 

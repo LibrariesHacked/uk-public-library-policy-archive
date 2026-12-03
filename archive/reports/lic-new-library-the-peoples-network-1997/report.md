@@ -161,7 +161,7 @@ Hear it again.
 
 ---
 
-# Chairman's note to the report
+## Chairman's note to the report
 
 This report was commissioned from the Library and Information Commission by the Department for Culture, Media and Sport.
 
@@ -175,7 +175,7 @@ We must all thank the Poet Laureate, Ted Hughes CBE, for augmenting this report 
 
 ---
 
-# Contents
+## Contents
 
 | Public Library Statistics | Hear It Again - Ted Hughes | Chairman's note to the report |
 | --- | --- | --- |
@@ -197,7 +197,7 @@ Home
 
 ---
 
-# Introduction
+## Introduction
 
 The biggest changes in public libraries over the coming years will arise from the development of information technology (IT). These revolutionary changes will bring about previously undreamed of increases in the quality and quantity of detailed informatio information and knowledge readily and speedily available to the public. It is not possible to predict exactly the technology that will make this information accessible, but the government does predict that, whatever the technology, there will be a central role for public libraries.
 Department of National Heritage, * Reading the Future * (1997)
@@ -233,7 +233,7 @@ This development of an information society and the introduction of the UK Public
 
 ---
 
-# 1 Access to knowledge, imagination & learning
+## 1 Access to knowledge, imagination & learning
 
 ## Introduction
 
@@ -695,7 +695,7 @@ Lonsdale, Ray, and Wheatley, Alan (1992). 'The provision of computer material an
 
 ---
 
-# 2 Listening to the people
+## 2 Listening to the people
 
 ## Introduction
 
@@ -915,7 +915,7 @@ and at the same time be able to find out how to write a CV and practise for an i
 
 ---
 
-# 3 Skills for the new librarian
+## 3 Skills for the new librarian
 
 ## Introduction
 
@@ -1133,7 +1133,7 @@ Thorhauge, Jens, Larsen, Gitte, Thun, Hans-Peter, and Albrechtsen, Hanne (1997).
 
 ---
 
-# 4 The network infrastructure
+## 4 The network infrastructure
 
 ## Introduction
 
@@ -1578,7 +1578,7 @@ CIPFA (1995). * Public Library Statistics: Actuals 1993-4*. London: CIPFA.
 
 ---
 
-# 5 Investment & income
+## 5 Investment & income
 
 ## Introduction
 
@@ -1896,7 +1896,7 @@ These are discussed further below.
 
 ---
 
-# 6 Copyright & licensing issues
+## 6 Copyright & licensing issues
 
 ## Introduction
 
@@ -2090,7 +2090,7 @@ provided that certain conditions are complied with. These conditions are, broadl
 
 ---
 
-# 7 Performance evaluation
+## 7 Performance evaluation
 
 ## Introduction
 
@@ -2164,7 +2164,7 @@ McClure, C. R., and Lopata, C. I. (1996). * Assessing the Academic Networked Env
 
 ---
 
-# 8 Implementation - creating the momentum
+## 8 Implementation - creating the momentum
 
 **8.1** The proposals contained in this report pave the way for the complete transformation of public libraries in the UK. Libraries can now assume a central role, delivering access to information and communication technologies vital to national success. The networking of public libraries will place them in the forefront of the drive to create an educated, informed and ICT-literate society.
 
@@ -2286,7 +2286,7 @@ For government * - to take a lead in developing and delivering an integrated nat
 
 ---
 
-# 9 A summary of recommendations & costs
+## 9 A summary of recommendations & costs
 
 ## Summary of recommendations
 
@@ -2388,7 +2388,7 @@ For government * - to take a lead in developing and delivering an integrated nat
 
 ---
 
-# Addendum
+## Addendum
 
 ## Note of Clarification
 
@@ -2407,7 +2407,7 @@ November 1997
 
 ---
 
-# 1 Appendix An international perspective
+## 1 Appendix An international perspective
 
 ## Introduction
 
@@ -2738,7 +2738,7 @@ United States Advisory Council on the National Information Structure (1996). * K
 
 ---
 
-# 2 Appendix Qualitative research on library users
+## 2 Appendix Qualitative research on library users
 
 ## Aims of this study
 
@@ -2800,7 +2800,7 @@ United States Advisory Council on the National Information Structure (1996). * K
 
 **A2.10** Given this view, for some people the concept of the introduction of IT seemed unrealistic, and the funding of it became a major issue for them.
 
-# Methodology
+## Methodology
 
 **A2.11** The research programme was in two stages. In Stage 1, concepts were developed by consolidating existing thinking and carrying out a combination of in-depth interviews and brainstorming among key individuals, as well as paying a visit to a leading-edge library. A workshop was held among futurists and technologists, and included individuals whose specialisms were in the fields of education and language as well as advanced services in IT. In addition, twenty experts were consulted representing LIC members, librarians, education, small businesses (including Business in the Community), local government, technologists and futurists.
 
@@ -2812,7 +2812,7 @@ United States Advisory Council on the National Information Structure (1996). * K
 
 ---
 
-# 3 Appendix Acknowledgements
+## 3 Appendix Acknowledgements
 
 ## Members of the working group
 
@@ -2912,7 +2912,7 @@ Finally, I come to John Dolan, the project leader. John was seconded from the Ce
 
 ---
 
-# 4 Appendix Terms of reference: Library and Information Commission Working Group on Information Technology
+## 4 Appendix Terms of reference: Library and Information Commission Working Group on Information Technology
 
 The overall aim of the Working Group will be to report to Government on the steps which need to be taken for public libraries in the United Kingdom to respond effectively to the challenge of the new information and communications technology. The Group should report by the end of July 1997, although their work may continue beyond this date, A critical success factor for the Working Group will be establishing a practical method of ensuring quick and effective communication and negotiation with local authorities. The Group should address:
 
@@ -2940,7 +2940,7 @@ Because of the range and diversity of the issues and interests involved, the Wor
 
 ---
 
-# 5 Appendix Glossary
+## 5 Appendix Glossary
 
 The definitions of networking terms included below are not intended to be technically rigorous but will serve to provide the necessary understanding for the purposes of this report. Terms in * italics* have a glossary entry of their own.
 

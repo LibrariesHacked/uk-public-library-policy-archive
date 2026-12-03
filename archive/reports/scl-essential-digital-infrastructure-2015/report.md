@@ -50,31 +50,31 @@ inclusion, health, education, and economic participation.
 <!-- PAGE: 4 -->
 
 ### Contents
-# Overview
+## Overview
 ## 1 Executive Summary 6
 ## 2 Background 18
-# Findings
+## Findings
 ## 3 Library Users: Digital disruption has changed both what 27
 users can find at libraries and what they need from
 libraries
 ## 4 Managers: Stagnant IT stifles response & raises costs 52
 ## 5 Partners: Fragmented IT stifles mutual support 66
 ## 6 IT Ecosystem: An ineffective ecosystem 77
-# Recommendations: Strategies
+## Recommendations: Strategies
 ## 7 Users: The affordances of the social web are key to 81
 making libraries relevant and visible online
 ## 8 Managers: Enabling best practices with IT 199
 ## 9 Partners: A standards-based platform enables shared 106
 content, programming and metrics
 ## 10 IT Ecosystem: From monoliths to modules 110
-# Recommendations: Tactics
+## Recommendations: Tactics
 ## 11 Software design principles 119
 ## 12 Architecture and components 125
 ## 13 Project and Ecosystem leadership 132
-# Conclusion <!-- PAGE: 5 --> ## 14 Costs and benefits of going forward 138
+## Conclusion <!-- PAGE: 5 --> ## 14 Costs and benefits of going forward 138
 ## 15 Costs of standing still 144
 Appendices 147
-# Appendices
+## Appendices
 for Overview
 ### I Past library reports
 ### II Stakeholders consulted
@@ -815,7 +815,7 @@ they once had, decisions -- and investments -- must be made now.
 
 <!-- PAGE: 28 -->
 
-# Findings <!-- PAGE: 29 --> # Findings
+## Findings <!-- PAGE: 29 --> # Findings
 ## 3 Library Users - Digital disruption
 
 has changed both what users can
@@ -1439,7 +1439,7 @@ do so.
 
 <!-- PAGE: 55 -->
 
-# Findings
+## Findings
 ## 4 Library Managers
 Stagnant IT stifles response &
 raises costs
@@ -1874,7 +1874,7 @@ education sectors.
 
 <!-- PAGE: 70 -->
 
-# Findings
+## Findings
 ## 5 Library Partners
 Fragmented IT stifles mutual
 support
@@ -2192,7 +2192,7 @@ below.
 
 <!-- PAGE: 81 -->
 
-# Findings
+## Findings
 ## 6 Library IT
 An ineffective ecosystem
 The development of a robust IT infrastructure is blocked
@@ -2276,7 +2276,7 @@ through specialisation and collaboration.
 
 <!-- PAGE: 84 -->
 
-# Recommendations: Strategies <!-- PAGE: 85 --> # Recommendations: Strategies
+## Recommendations: Strategies <!-- PAGE: 85 --> # Recommendations: Strategies
 ## 7 Library Users
 The affordances of the social web
 are key to making libraries
@@ -3000,7 +3000,7 @@ collaboration with publishers.
 
 <!-- PAGE: 110 -->
 
-# Recommendations: Strategies
+## Recommendations: Strategies
 ## 9 Library Partners
 A standards-based platform
 enables shared content,
@@ -3097,7 +3097,7 @@ necessary for success.
 
 <!-- PAGE: 114 -->
 
-# Recommendations: Strategies
+## Recommendations: Strategies
 ## 10 IT Ecosystem
 From monoliths to modules
 ### Libraries will need to respond to the challenges listed
@@ -3346,7 +3346,7 @@ time.
 
 <!-- PAGE: 122 -->
 
-# Recommendations: Tactics <!-- PAGE: 123 --> # Recommendations: Tactics
+## Recommendations: Tactics <!-- PAGE: 123 --> # Recommendations: Tactics
 ## 11 Software design principles
 ### In order to add visibility, usability, and value to the
 library’s offerings, and create an agile and sustainable
@@ -3513,7 +3513,7 @@ across the web
 
 <!-- PAGE: 129 -->
 
-# Recommendations: Tactics
+## Recommendations: Tactics
 ## 12 Architecture and
 components
 ### 12.1 Overview of a modular platform architecture
@@ -3752,7 +3752,7 @@ partners, and the general public.
 
 <!-- PAGE: 136 -->
 
-# Recommendations: Tactics
+## Recommendations: Tactics
 ## 13 Project and Ecosystem
 ### Leadership
 to complete the project and to
@@ -3920,7 +3920,7 @@ such a partner is presented in Appendix IX.
 
 <!-- PAGE: 141 -->
 
-# Conclusion <!-- PAGE: 142 --> # Conclusion
+## Conclusion <!-- PAGE: 142 --> # Conclusion
 ## 14 Costs and benefits of going
 forward
 ### 14.1 Costs
@@ -4147,7 +4147,7 @@ and opportunities.
 
 <!-- PAGE: 148 -->
 
-# Conclusion
+## Conclusion
 ## 15 Costs of standing still
 Our field research, evaluation of past reports and technical analysis
 indicates that the causes of decline in public library usage over the last
@@ -4188,7 +4188,7 @@ our experience in North America, is unprecedented.
 
 <!-- PAGE: 150 -->
 
-# Appendices
+## Appendices
 
 ## Footnotes
 

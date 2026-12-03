@@ -25,7 +25,13 @@ review_level: "reviewed"
 
 <!-- PAGE: 1 -->
 
-# 1 Introduction
+# Building the New Library Network
+
+## A Report to Government
+
+**Library and Information Commission**
+
+## 1 Introduction
 
 ## Building the New Library Network
 
@@ -69,7 +75,7 @@ It is our collective view that the recommendations set out here must be approach
 
 <!-- PAGE: 3 -->
 
-# 2 Summary of recommendations on content, training and infrastructure
+## 2 Summary of recommendations on content, training and infrastructure
 
 ## Creating content
 
@@ -300,7 +306,7 @@ in additional funding is likely to be required over the next three years to deli
 
 <!-- PAGE: 9 -->
 
-# PART 1: CREATING CONTENT FOR THE NETWORK
+## PART 1: CREATING CONTENT FOR THE NETWORK
 
 <!-- PAGE: 10 -->
 
@@ -375,7 +381,7 @@ in additional funding is likely to be required over the next three years to deli
 
 <!-- PAGE: 12 -->
 
-# 3 Introduction to Part 1
+## 3 Introduction to Part 1
 
 It is the content delivered through the New Library Network that will indicate to both stakeholders and users how the public library has been repositioned for the information age. Moreover, it is through the delivery of relevant and accessible resources for lifelong learning that the library will play its part in wider government strategies to equip the UK as an information society. The range and quality of the content to be delivered will determine the success of the parallel investment in staff training - from the New Opportunities Fund and from other sources - in the New Library Network.
 
@@ -431,7 +437,7 @@ need to be taken into account.
 
 <!-- PAGE: 15 -->
 
-# 4 Eligibility criteria
+## 4 Eligibility criteria
 
 The availability of £50 million to support the creation of information content for the New Library Network is likely to attract a large number of applications. The purpose of this chapter is to define the criteria that the New Opportunities Fund should use to determine which applications are eligible for support. The main criterion is whether or not the proposed content is educational in nature, and to determine this we describe what is meant by the phrase 'lifelong learning and education in its broadest sense'. We then go on to define the types of organisation that are eligible for awards and to discuss associated technical criteria, including the need to conform to technical standards and to ensure that intellectual property rights are dealt with satisfactorily.
 
@@ -577,7 +583,7 @@ through the scheme will not contravene the principle either of public benefit as
 
 <!-- PAGE: 22 -->
 
-# 5 Priorities for funding
+## 5 Priorities for funding
 
 Having established which applications are eligible for funding, the New Opportunities Fund (or the body to which it delegates the work) will have to choose between competing applications. This chapter recommends the priorities that should inform its choices.
 
@@ -777,7 +783,7 @@ commercial alternative, but private sector partnership should be encouraged as l
 
 <!-- PAGE: 32 -->
 
-# 6 Administering the awards
+## 6 Administering the awards
 
 Distributing the £50 million allocated for content creation will be a major task. The New Opportunities Fund needs to ensure that the money is allocated to the applications that are most likely to result in the creation of high-quality content that is relevant to the users of the New Library Network and the National Grid for Learning. The arrangements for administering the awards will therefore be critical to the success of the initiative.
 
@@ -985,7 +991,7 @@ During 2000 a further 50 per cent of the resources should be committed, with the
 
 <!-- PAGE: 44 -->
 
-# 7 Delivering the content to users
+## 7 Delivering the content to users
 
 In addition to choosing between eligible applications and awarding and administering grants, the New Opportunities Fund will need to ensure that all content created under the content creation strand will be reliably and consistently delivered through the New Library Network. This chapter describes the issues that need to be addressed, and recommends an approach to harmonising delivery provision.
 
@@ -1065,7 +1071,7 @@ content delivery, specifying minimum acceptable requirements on each of the issu
 
 <!-- PAGE: 47 -->
 
-# PART 2: TRAINING
+## PART 2: TRAINING
 
 <!-- PAGE: 48 -->
 
@@ -1163,7 +1169,7 @@ content delivery, specifying minimum acceptable requirements on each of the issu
 
 <!-- PAGE: 51 -->
 
-# 8 Introduction to Part 2
+## 8 Introduction to Part 2
 
 The Library and Information Commission's report New Library: The People's Network sets out a vision of the future. It describes a public library service which plays an integral part in the intellectual life of the community, and emphasises the importance of public library staff both in bringing about the new forms of service and in delivering them. In this section we outline the steps that will  be needed to equip the staff working in public libraries with the skills and abilities that they will need in the library service of the future.
 
@@ -1201,7 +1207,7 @@ including arrangements for the monitoring and assessment of training standards a
 
 <!-- PAGE: 54 -->
 
-# 9 The present position
+## 9 The present position
 
 We were required by our terms of reference to undertake an analysis of the need for training in information and communication technology. Given the time constraints, it was not possible to carry out a full needs analysis, but the British Educational Communications and Technology agency (BECTa) carried out an indicative survey on our behalf, the results of which are summarised below. The full report of the study is included as Appendix 9. We thought it important also to review the current pattern of provision of training, and in this we were greatly helped by representatives of library authorities and others who presented evidence at a number of witness sessions. By comparing these two brief surveys it has been possible to identify the gaps which we feel the training supported by the New Opportunities Fund should seek to fill.
 
@@ -1365,7 +1371,7 @@ The overall picture that emerges is that there is a general increase in the amou
 
 <!-- PAGE: 61 -->
 
-# 10 The funding model
+## 10 The funding model
 
 Before considering the various issues concerned with the award of funds under this initiative, we feel that it will be useful to describe the overall approach that we have adopted.
 
@@ -1437,7 +1443,7 @@ Fund should use the prior approval of test and training centres that is built in
 
 <!-- PAGE: 66 -->
 
-# 11 Advanced training
+## 11 Advanced training
 
 Public libraries do not provide a single, homogeneous, basic service: they also offer a combination of specialist services, each designed to meet a different set of community needs. It is therefore important that the basic training described in the next chapter is a pathway to equip key library staff to develop the skills they require to deliver the type of library service envisaged in New Library: the People’s Network, including a range of advanced and specialist requirements. The training initiative should also recognise that the existing level of competence in information and communication technology and its use varies significantly from authority to authority. In some, many if not all of the staff have already attained a level of competence broadly equivalent to the basic standard specified in the next chapter. In such cases it is legitimate for the public library authority to invest the training resources in the development of more advanced skills among the staff. Even in the most poorly provided authority a number of staff will exceed the basic level of competence and, while the bulk of the resources should be used to raise the general level to that of basic competence, there will be value in providing advanced training for those who can best exploit it. It would not be appropriate for the New Opportunities Fund or its agent to be too prescriptive at this stage. Needs and requirements will differ, and, to maximise the benefit from the initiative, it is important that public library authorities are able to design a programme of advanced training that will best meet their needs. When applying for funds under this initiative, each public library authority should specify in its training plan the range and nature of the advanced training that is required. This will be determined by the type of services provided by the library and by its training needs analysis. On the basis of these it should set out a detailed plan for the advanced training, identifying the goals, the standards to be attained, and the providers to be used. To provide some guidance both to the New Opportunities Fund and to public library authorities, we indicate below the type and range of advanced training that we have in mind.
 
@@ -1589,11 +1595,11 @@ Running throughout the provision of advanced training is the need to build in qu
 
 To provide guidance both for the board of the New Opportunities Fund and for public library authorities, we have prepared the following example of the way in which a public library might, in its overall application to the Fund, specify its requirement for an advanced training course in the design of screen-based information.
 
-# 1 The need
+## 1 The need
 
 The development plan for Midshires Public Library, approved by the council on 30 March 1999, sets out an ambitious programme to develop a range of digital information content that can be used within the county and by others as part of the emerging New Library Network. Part of this digital content creation programme will, we hope, be supported by the New Opportunities Fund through its approval of our application under the content creation initiative. This will, however, be supplemented by additional content creation activity directed towards the needs of the local business community and supported by the Midshires Chamber of Commerce. Our plans are to begin this content creation work in the summer of 1 999, so that material will become available when we roll out the full network in the first quarter of 2000. In developing our proposals, we have identified a particular need for skills in the design of information that will be presented on screens, as distinct from information printed on paper. We are conscious that the skills required and the design parameters are different, and this view has been confirmed by the Information Design Association, from which we have sought expert advice. The lack of such skills has been confirmed by a training needs analysis undertaken earlier this year, the results of which are appended. We wish to train three staff so that they have this particular set of advanced skills. It would not, however, be cost-effective to commission special training for such a small group, so we have approached our three neighbouring counties, and together we can assemble a group of ten staff who need such training.
 
-# 2 Aims and objectives
+## 2 Aims and objectives
 
 The overall aim of the training is to develop a high  level of skill in the design of screen-based information. Within this broad aim, we have identified three specific objectives:
 
@@ -1605,7 +1611,7 @@ environments; <!-- PAGE: 74 --> - to develop the practical skills needed to deve
 
 materials for use in a public library context. The training therefore includes both the development of an understanding of underlying principles and the practical application of those principles in a public library context.
 
-# 3 Delivery
+## 3 Delivery
 
 The training will be delivered through a four-day training course supplemented by an extended period of two months during which the course presenters will act as mentors and advisers to help overcome problems that arise. The outline course content is as follows:
 
@@ -1627,7 +1633,7 @@ Advanced planning and overall design Practical sessions Review and feedback
 
 Structuring the content Laying out the screens Practical sessions Review and feedback
 
-# 4 Outcomes
+## 4 Outcomes
 
 By the end of the course the participants should:
 
@@ -1649,11 +1655,11 @@ the most of the use of images and colour; <!-- PAGE: 75 --> - feel sufficiently 
 
 substantive digital information design project.
 
-# 5 The providers
+## 5 The providers
 
 The course will be provided by the Information Design Department which is part of the School of Design at Midshires University. The department offers a range of full-time and part-time courses leading to BA and MA qualifications in information design. In recent years the department has become acknowledged as one of the leading institutions in the field of digital information design, and it has strong links with industry through its consultancy and research programme. The department has recently been awarded a major Economic and Social Research Council grant for research into the underlying principles of electronic information design and its impact on information users.
 
-# 6 Quality assurance
+## 6 Quality assurance
 
 Midshires University is fully accredited by the Higher and Further Education Funding Council for England, and the department received an 'excellent' rating in the last teaching-quality exercise. The training course will be adapted from a more generally available course which is in turn approved by the Information Design Association under its continuing professional development scheme. The adaptation mainly concerns work to ensure that the course is made relevant to the public library context.
 
@@ -1669,7 +1675,7 @@ applications that advanced training will be of an assured quality (section 11.5)
 
 <!-- PAGE: 76 -->
 
-# 12 Basic competences
+## 12 Basic competences
 
 The basic training provides a foundation that will enable all staff to support people's use of the new public library service. In Chapter 8 of this report we identified four principal roles and functions that all public library staff must be able to fulfil. They must be able:
 
@@ -1927,7 +1933,7 @@ information and communication technology, we recommend that all public library s
 
 <!-- PAGE: 84 -->
 
-# 13 School librarians and school library
+## 13 School librarians and school library
 
 services The diversity of staffing in school libraries and resource centres has led to a number of discussions about the appropriate route for training in information and communication technology for school library staff. Staff working in school libraries come to do so through a variety of routes. Some are appointed from the teaching force of the school, as holders of posts of additional responsibility. Some are appointed as information professionals with qualifications as chartered librarians or with equivalent information experience. Some are appointed with a mainly administrative or other background, without a qualification in teaching or librarianship. Still others are appointed with a dual-qualification as both teacher and librarian. Just as the New Opportunities Fund training strand applies to all public library staff, so too should it apply to all staff - professional, managerial and support - who are active in the operation of the school library or resource centre.
 
@@ -2011,7 +2017,7 @@ devolved and education-authority-run services and to make a block request to the
 
 <!-- PAGE: 88 -->
 
-# 14 Administering the awards
+## 14 Administering the awards
 
 Distributing £20 million to over 200 public library authorities in order to meet a wide range of training needs will be a complex task. To do so while meeting assured quality expectations and to a timetable that will, to a great extent, be determined by the roll-out of the New Library Network will not be easy. In this chapter we try to identify the tasks that will need to be undertaken.
 
@@ -2157,7 +2163,7 @@ developments in the provision of training (section 14.5). 3  New Opportunities F
 
 <!-- PAGE: 96 -->
 
-# PART 3: NETWORK INFRASTRUCTURE
+## PART 3: NETWORK INFRASTRUCTURE
 
 <!-- PAGE: 97 -->
 
@@ -2200,7 +2206,7 @@ developments in the provision of training (section 14.5). 3  New Opportunities F
 
 <!-- PAGE: 98 -->
 
-# 15 Introduction to Part 3
+## 15 Introduction to Part 3
 
 The government has committed itself to 'ensuring that, where practicable, all public libraries should be connected to the National Grid for Learning - and trained to use it - by 2002'.4 At a minimum, this means providing Internet connections to about 4,000 public libraries in the UK. This part of the report considers the networking approach that might be adopted to deliver the content and services that New Library Network will provide, with a view to estimating the costs of implementing the Network. It is important to recognise that we are not proposing a specific networking model. For the purposes of producing cost estimates and so that the funding requirements can be assessed, we have presented options that meet the end-user requirements implied by the New Library Network vision, but it will be for the private sector to develop the actual networking approach to be used when it bids to supply New Library Network services (probably to groups of local authorities). The New Library Network will build on and greatly enhance the existing provision of ICT and electronic services in public libraries in the UK. At present, the level of provision varies greatly between library authorities: 5
 
@@ -2246,7 +2252,7 @@ For these roles to be fulfilled effectively, the Network may need to be integrat
 
 <!-- PAGE: 100 -->
 
-# 16 Network options
+## 16 Network options
 
 Our remit is to define New Library Network services specified in terms of end-user requirements. Options have been generated and evaluated to identify:
 
@@ -2712,7 +2718,7 @@ The service specification presented in Appendix 12 offers purchasing authorities
 
 <!-- PAGE: 113 -->
 
-# 17 Funding options and financial assessment
+## 17 Funding options and financial assessment
 
 Over the medium term (at least) the New Library Network will operate alongside the existing largely paper-based library service. It will therefore be necessary to find funding largely additional to that already provided to libraries, in order to meet the costs of the Network. These costs will comprise both initial capital costs and operating costs. This chapter assesses:
 
@@ -3060,7 +3066,7 @@ In addition, the dual provision of paper-based and electronic information servic
 
 <!-- PAGE: 126 -->
 
-# 18 Implementation aspects
+## 18 Implementation aspects
 
 To implement the New Library Network, the following issues need to be resolved:
 
@@ -3233,7 +3239,7 @@ There are a number of functions which we have suggested would be provided most e
 
 <!-- PAGE: 133 -->
 
-# 19 A national agency
+## 19 A national agency
 
 Each of the three main parts of this report has identified the need for a national agency to carry forward the work of implementing the New Library Network. The aim of this chapter is to bring these recommendations together, to identify the functions that such an agency should fulfil.
 

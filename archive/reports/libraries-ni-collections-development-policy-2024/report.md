@@ -80,7 +80,7 @@ review_level: "converted"
 
 <!-- PAGE: 3 -->
 
-# Libraries NI
+## Libraries NI
 ## Collections Development Policy
 
 ### 1. Introduction

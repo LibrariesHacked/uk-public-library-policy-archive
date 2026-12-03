@@ -41,7 +41,7 @@ review_level: "converted"
 
 <!-- PAGE: 2 -->
 
-# Welsh Public Library Standards Sixth Framework analysis
+## Welsh Public Library Standards Sixth Framework analysis
 
 **Pete Dalton and Sarah McNicol**
 
@@ -63,25 +63,25 @@ Table of contents
 List of tables ........................................................................................................................... 5
 List of figures.......................................................................................................................... 7
 Glossary ................................................................................................................................. 8
-# 1. Introduction ............................................................................................................... 9
+- 1. Introduction (p. 9)
 ## 1.1. Aims of the research .............................................................................................. 10
 ## 1.2. Research questions ............................................................................................... 10
-# 2. Methodology ............................................................................................................ 12
+- 2. Methodology (p. 12)
 ## 2.1. Approach ............................................................................................................... 12
 ### 2.1.1. Data sources .................................................................................................. 12
 ### 2.1.2. Data consolidation .......................................................................................... 12
 ### 2.1.3. Quantitative analysis ...................................................................................... 12
 ### 2.1.4. Qualitative analysis ......................................................................................... 13
 ### 2.1.5. Additional data sources .................................................................................. 14
-# 3. Changes to Core Entitlements ................................................................................ 15
-# 4. Barriers and enablers to meeting Core Entitlements ............................................... 19
+- 3. Changes to Core Entitlements (p. 15)
+- 4. Barriers and enablers to meeting Core Entitlements (p. 19)
 ## 4.1. Staffing .................................................................................................................. 19
 ### 4.1.1. Qualified staff.................................................................................................. 20
 ### 4.1.2. Volunteers ...................................................................................................... 22
 ## 4.2. Service points and opening hours ......................................................................... 22
 ## 4.3. Financial resources................................................................................................ 23
 ## 4.4. Summary ............................................................................................................... 25
-# 5. Changes in the results of the WPLS Quality Indicators ........................................... 27
+- 5. Changes in the results of the WPLS Quality Indicators (p. 27)
 ## 5.1. QI 3: Support for individual development ............................................................... 27
 ## 5.2. QI 4: Support for health and wellbeing................................................................... 28
 ## 5.3. QI 6: User attendance at library events ................................................................. 28
@@ -96,7 +96,7 @@ Glossary .......................................................................
 
 ## 5.10. QI 16: Opening hours ......................................................................................... 33
 ## 5.11. Summary ............................................................................................................ 33
-# 6. Contribution of Welsh Public Libraries to the Wellbeing of Future Generations
+## 6. Contribution of Welsh Public Libraries to the Wellbeing of Future Generations
 (Wales) Act 2015 ..................................................................................................... 34
 ## 6.1. The Wellbeing of Future Generations Act overview ............................................... 34
 ## 6.2. Contribution to the Seven National Goals .............................................................. 35
@@ -115,29 +115,29 @@ Glossary .......................................................................
 Welsh conversation groups ........................................................................................... 42
 ### 6.3.5. Reducing digital poverty and inequality through device lending and access to
 technology .................................................................................................................... 42
-# 7. Changes in stock expenditure ................................................................................. 44
+- 7. Changes in stock expenditure (p. 44)
 ## 7.1. Summary ............................................................................................................... 47
-# 8. Welsh language resources spend ........................................................................... 49
+- 8. Welsh language resources spend (p. 49)
 ## 8.1. Summary ............................................................................................................... 51
-# 9. Changes in the resource allocation of spend on e-resources .................................. 52
-# 10. Changes in library service loans ............................................................................. 54
+- 9. Changes in the resource allocation of spend on e-resources (p. 52)
+- 10. Changes in library service loans (p. 54)
 ## 10.1. Adult book issues ............................................................................................... 56
 ## 10.2. Children’s book issues ....................................................................................... 57
 ## 10.3. Audio Visual (AV) issues .................................................................................... 58
 ## 10.4. Welsh language issues ...................................................................................... 59
 ## 10.5. E-issues ............................................................................................................. 60
 ## 10.6. Summary ............................................................................................................ 62
-# 11. Changes in opening hours ...................................................................................... 64.
+## 11. Changes in opening hours ...................................................................................... 64.
 
 <!-- PAGE: 5 -->
 
 ## 11.1. Summary ............................................................................................................ 66
-# 12. Changes in service points ....................................................................................... 67
-# 13. Changes in digital engagement ............................................................................... 69
+- 12. Changes in service points (p. 67)
+- 13. Changes in digital engagement (p. 69)
 ## 13.1. Online access .................................................................................................... 69
 ## 13.2. Website visits ..................................................................................................... 70
 ## 13.3. Summary ............................................................................................................ 72
-# 14. Changes in services targeted at disadvantaged or minority groups and individuals 74
+## 14. Changes in services targeted at disadvantaged or minority groups and individuals 74
 ## 14.1. Supporting wellbeing and reducing social isolation ........................................... 75
 ### 14.1.1. Illustrative example: the value of the Home Delivery Service ..................... 75
 ### 14.1.2. Illustrative example: supporting social inclusion amongst young adults ...... 76
@@ -177,7 +177,7 @@ employability through Makerspaces ..............................................
 through arts based activities ......................................................................................... 81
 ### 14.6.3. Illustrative example: engaging children and strengthening school
 partnerships through library visits ................................................................................. 81
-# 15. Impact of the coronavirus (COVID-19) pandemic .................................................... 82
+- 15. Impact of the coronavirus (COVID-19) pandemic (p. 82)
 ## 15.1. Usage patterns ................................................................................................... 82
 ### 15.1.1. Illustrative example: the value of the home library service .......................... 83
 ### 15.1.2. Illustrative example: reducing isolation through digital inclusion and
@@ -197,11 +197,11 @@ residents  .....................................................................
 ### 15.5.2. Illustrative example: library staff supporting community wellbeing and
 connection  .................................................................................................................... 88
 ## 15.6. Summary ............................................................................................................ 89
-# 16. Conclusions ............................................................................................................. 90
-# Annex A: Changes in Core Entitlement and Quality Indicator data ...................................... 93
-# Annex B: Classification of local authorities .......................................................................... 95
-# Annex C: Summary of statistical analysis ............................................................................ 96
-# Annex D: Sixth framework Core Entitlements .................................................................... 100.
+- 16. Conclusions (p. 90)
+- Annex A: Changes in Core Entitlement and Quality Indicator data (p. 93)
+- Annex B: Classification of local authorities (p. 95)
+- Annex C: Summary of statistical analysis (p. 96)
+## Annex D: Sixth framework Core Entitlements .................................................................... 100.
 
 <!-- PAGE: 7 -->
 
@@ -314,7 +314,7 @@ local authority library services.
 
 <!-- PAGE: 11 -->
 
-# 1. Introduction
+## 1. Introduction
 Public libraries in Wales play an important role in supporting literacy, education, digital
 inclusion, community participation, and wellbeing. Under the provisions of the Public
 Libraries and Museums Act 1964, local authorities are required to provide a comprehensive
@@ -403,7 +403,7 @@ pandemic on Welsh Library services?
 
 <!-- PAGE: 14 -->
 
-# 2. Methodology
+## 2. Methodology
 The following outlines the approach taken to data analysis.
 ## 2.1. Approach
 The research took a desk-based analytical approach designed to make full and appropriate
@@ -515,7 +515,7 @@ helpful in providing a wider context to the trends observed in Wales.
 
 <!-- PAGE: 17 -->
 
-# 3. Changes to Core Entitlements
+## 3. Changes to Core Entitlements
 The research sought to answer the question ‘To what extent have the results of the WPLS
 Core Entitlements changed over the Sixth Framework period?’
 Core Entitlements enable the public to know what they can expect from their public library
@@ -616,7 +616,7 @@ end of one strategy and the introduction of the next.
 
 <!-- PAGE: 21 -->
 
-# 4. Barriers and enablers to meeting Core Entitlements
+## 4. Barriers and enablers to meeting Core Entitlements
 The research sought to answer the question ‘What barriers and enablers affected library
 services’ ability to meet the WPLS Core Entitlements?’
 Whilst local factors may have an impact on the ability of individual authorities to meet the
@@ -835,7 +835,7 @@ Source: CILIPS, nd, CIPFA 2020, CIPFA 2022, CIPFA 2023a and CIPFA 2023b.
 
 <!-- PAGE: 29 -->
 
-# 5. Changes in the results of the WPLS Quality Indicators
+## 5. Changes in the results of the WPLS Quality Indicators
 The research sought to answer the question: ‘To what extent have the results of the WPLS
 Quality Indicators changed over the Sixth Framework period?’
 There are two types of Quality Indicators (QIs) within the Sixth Framework, those provided
@@ -1205,7 +1205,7 @@ QI 7 and QI 16.
 
 <!-- PAGE: 36 -->
 
-# 6. Contribution of Welsh Public Libraries to the Wellbeing of
+## 6. Contribution of Welsh Public Libraries to the Wellbeing of
 Future Generations (Wales) Act 2015
 The research sought to answer the question ‘How have Welsh Public Libraries contributed
 to goals of the Welsh Government’s Wellbeing of Future Generations Act?’ Whilst the Welsh
@@ -1564,7 +1564,7 @@ to technology and supporting individuals to participate more fully in digital li
 
 <!-- PAGE: 46 -->
 
-# 7. Changes in stock expenditure
+## 7. Changes in stock expenditure
 The research sought to answer the question ‘To what extent has the stock expenditure in
 library services changed over the Framework period?’
 Stock expenditure data are captured via QI 9 and QI 14. During the Addendum period, the
@@ -1703,7 +1703,7 @@ Source: SLIC 2025.
 
 <!-- PAGE: 51 -->
 
-# 8. Welsh language resources spend
+## 8. Welsh language resources spend
 The research sought to answer the question ‘To what extent has the spend on Welsh
 language resources changed over the Sixth Framework period?’
 During the addendum period, the target for QI 10 was adjusted and was measured only as a
@@ -1792,7 +1792,7 @@ with inflation in the majority of authorities.
 
 <!-- PAGE: 54 -->
 
-# 9. Changes in the resource allocation of spend on e-
+## 9. Changes in the resource allocation of spend on e-
 resources
 The research sought to answer the question: ‘To what extent have there been changes in
 the resource allocation being spent on e-resources?’
@@ -1845,7 +1845,7 @@ Source: CIPFA 2020.
 
 <!-- PAGE: 56 -->
 
-# 10. Changes in library service loans
+## 10. Changes in library service loans
 The research sought to answer the question ‘To what extent have there been changes in
 library service issues during the WPLS Sixth Framework period?’
 Issues (or loans) data are captured via QI 8 and QI 10. Taking all types of issues (print and
@@ -2136,7 +2136,7 @@ Source: DCMS 2025 and CILIPS nd.
 
 <!-- PAGE: 66 -->
 
-# 11. Changes in opening hours
+## 11. Changes in opening hours
 The research sought to answer the question ‘Have opening hours of library services
 changed over the Sixth Framework period?’
 Fig 11.1 shows changes in opening hours per capita nationally over the Sixth Framework
@@ -2161,7 +2161,7 @@ In 15 services, the total number of opening hours decreased between 2017 to 2018
 2024 to 2025. However, 6 saw opening hours increase, with the remaining service <!-- PAGE: 67 --> experiencing no change. The median percentage change in opening hours across the
 Framework was -10.5%.
 As shown in Table 11.1, the median staffed opening hours per capita declined pre-COVID-
-# 19. When data collection resumed, the median per capita staffed opening hours was close
+## 19. When data collection resumed, the median per capita staffed opening hours was close
 to the pre-pandemic figure, but this began to decrease again and by 2024 to 2025, the
 median was slightly below the target for this QI. The range and interquartile range for per
 capita staffed opening hours both reduced towards the end of the Framework period,
@@ -2238,7 +2238,7 @@ Source: ACE 2025.
 
 <!-- PAGE: 69 -->
 
-# 12. Changes in service points
+## 12. Changes in service points
 The research sought to answer the question ‘What changes in service points have
 happened over the Sixth Framework period?’
 Between 2018 to 2019 and 2024 to 2025, data reported as part of the WPLS contextual
@@ -2285,7 +2285,7 @@ Source: ACE 2025, SLIC 2025 and ONS 2024.
 
 <!-- PAGE: 71 -->
 
-# 13. Changes in digital engagement
+## 13. Changes in digital engagement
 The research sought to answer the question ‘To what extent have there been changes in
 digital engagement over the Sixth Framework period?’
 The ways in which digital engagement has changed over the Sixth Framework period,
@@ -2408,7 +2408,7 @@ Source: CIPFA 2020, CIPFA 2022 and CIPFA 2023b.
 
 <!-- PAGE: 76 -->
 
-# 14. Changes in services targeted at disadvantaged or minority
+## 14. Changes in services targeted at disadvantaged or minority
 groups and individuals
 The research sought to answer the question ‘Have there been changes in services/activities
 targeting disadvantaged or minority groups or individuals?’
@@ -2724,7 +2724,7 @@ children continue to come back year on year with their families and eventually o
 
 <!-- PAGE: 84 -->
 
-# 15. Impact of the coronavirus (COVID-19) pandemic
+## 15. Impact of the coronavirus (COVID-19) pandemic
 The research sought to answer the question ‘What can the WPLS Sixth Framework data tell
 us about the impact of the COVID-19 pandemic on Welsh library services?’
 The COVID-19 pandemic had a significant impact on the operation of Welsh public library
@@ -3017,7 +3017,7 @@ continued to struggle to recover long after restrictions were lifted.
 
 <!-- PAGE: 92 -->
 
-# 16. Conclusions
+## 16. Conclusions
 This study examined trends in Welsh public library provision during the WPLS Sixth
 Framework period (2017 to 2025). Drawing on both quantitative and qualitative evidence,
 the analysis provides insight into how library services evolved during a period marked by
@@ -3100,7 +3100,7 @@ Entitlements and Quality Indictor targets.
 
 <!-- PAGE: 95 -->
 
-# Annex A: Changes in Core Entitlement and Quality Indicator
+## Annex A: Changes in Core Entitlement and Quality Indicator
 data
 Note: data reported for all CEs and QIs were affected to some extent by the COVID-19
 pandemic in 2019 to 2020, 2020 to 2021 and 2021 to 2022.
@@ -3175,7 +3175,7 @@ Quality Indicator 16: Not collected in 2020 to 2021 or 2021 to 2022. In 2023 to 
 
 <!-- PAGE: 97 -->
 
-# Annex B: Classification of local authorities
+## Annex B: Classification of local authorities
 The 2021 Rural Urban Classification (RUC) is a standardised method for classifying
 geographies as rural or urban developed in collaboration with ONS Geography, DEFRA and
 Welsh Government. The following list indicates whether Welsh local authorities are
@@ -3207,7 +3207,7 @@ Wrexham.
 
 <!-- PAGE: 98 -->
 
-# Annex C: Summary of statistical analysis
+## Annex C: Summary of statistical analysis
 ### Table C.1: Total staff and opening hours
 2017
 to
@@ -3669,7 +3669,7 @@ Source: WPLSQI 13 and WPLSQI 16
 
 <!-- PAGE: 102 -->
 
-# Annex D: Sixth framework Core Entitlements
+## Annex D: Sixth framework Core Entitlements
 Core Entitlement 1: Free & Open to All
 Sixth Framework: Libraries in Wales will be free to join, and open to all.
 Addendum: No change

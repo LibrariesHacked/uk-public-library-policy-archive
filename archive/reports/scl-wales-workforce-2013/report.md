@@ -184,7 +184,7 @@ We recommend the following:
 
 <!-- PAGE: 8 -->
 
-# Full Report
+## Full Report
 
 ## 1. Introduction
 

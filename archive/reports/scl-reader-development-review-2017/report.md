@@ -25,7 +25,7 @@ review_level: "converted"
 
 <!-- PAGE: 2 -->
 
-# Contents
+## Contents
 
 - **1. Executive Summary** (page 4)
 - **2. Introduction** (page 6)
@@ -89,7 +89,7 @@ review_level: "converted"
 
 <!-- PAGE: 4 -->
 
-# 1. Executive Summary
+## 1. Executive Summary
 
 Reader development is a high priority for most public library services. The research has shown a wealth of established current practice, mature partnerships and examples of great expertise in reading development within the public library sector which may not be fully appreciated at local or national level. However, in parallel with this impressive track record and body of existing practice there is a lack of current training, especially external training. Less than half (45%) of all library services responding to the survey had any form of training and 77% wanted more training.
 
@@ -139,7 +139,7 @@ More work may need to be done understand exactly what type of training would be 
 
 <!-- PAGE: 6 -->
 
-# 2. Introduction
+## 2. Introduction
 
 ## 2.1 Background and objectives
 
@@ -220,7 +220,7 @@ A case study template was drafted and a call for case studies was circulated via
 
 <!-- PAGE: 9 -->
 
-# 3. Main findings
+## 3. Main findings
 
 ## 3.1 Findings from the reader development roundtable
 
@@ -665,7 +665,7 @@ The full case studies are available in Appendix 2.
 
 <!-- PAGE: 28 -->
 
-# 4. Conclusions and recommendations
+## 4. Conclusions and recommendations
 
 - Reader development is considered to be a core element of public library services and as such it is a mature area of activity with a wealth of existing practice.
 - All of the public library services who responded to the survey reported undertaking a minimum of 3 specified reader development activities with at least one specific audience. The average number of activities undertaken was 11 and the average number of specific audiences engaged was 7.
@@ -705,7 +705,7 @@ Certain priority areas may be more suited to case-study and information sharing 
 
 <!-- PAGE: 30 -->
 
-# Appendix 1: Online survey
+## Appendix 1: Online survey
 
 **Questions for SurveyMonkey Reading Promotion survey**
 
@@ -833,7 +833,7 @@ Certain priority areas may be more suited to case-study and information sharing 
 
 <!-- PAGE: 34 -->
 
-# Appendix 2: Case studies
+## Appendix 2: Case studies
 
 ## Case study 1: Kirklees Libraries “Beyond Words”
 
