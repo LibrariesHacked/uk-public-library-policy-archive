@@ -32,7 +32,7 @@ Every 6 months we publish a progress report on GOV.UK. Each report sets out in d
 
 ---
 
-### Action Plan Matrix: Advocacy and Narrative
+## Action Plan Matrix: Advocacy and Narrative
 
 | What the Taskforce is going to do | Goals in 2018 | Goals in 2019 and 2020 | Outcomes by 2021 (drawn from Ambition) |
 | :--- | :--- | :--- | :--- |

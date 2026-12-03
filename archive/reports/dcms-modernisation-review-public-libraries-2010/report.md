@@ -592,7 +592,7 @@ Further consideration of the statistics is set out in chapter 6, but Government 
 
 To improve intelligence on the market demand for library services we included some questions about library use and non-use in an Omnibus survey to find out more about the activities being undertaken in libraries and explore where non library users might have an interest in library services[^21].
 
-#### Libraries Omnibus Findings
+### Libraries Omnibus Findings
 
 In December 2009, DCMS commissioned Ipsos MORI to carry out research into public library usage involving face-to-face surveys with a representative sample of 5000 people aged 15+ in England. Through DCMS Taking Part surveys and CIPFA, we have knowledge about the number of public library users and of visits made, but have been lacking data regarding other aspects of library usage. The survey was designed with two main aims:
 

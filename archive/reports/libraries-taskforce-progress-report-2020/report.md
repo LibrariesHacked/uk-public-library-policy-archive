@@ -427,7 +427,7 @@ Minutes of all Taskforce meetings are published on GOV.UK - links to those which
 
 ## 5. Annex A: Information on the taskforce
 
-#### Background and structure
+### Background and structure
 
 Information on the background and structure of the Taskforce is set out on [GOV.UK](https://www.gov.uk/government/groups/libraries-taskforce). Our [Terms of Reference](https://www.gov.uk/government/publications/leadership-for-libraries-taskforce-terms-of-reference/libraries-taskforce-terms-of-reference-june-2017) were last reviewed in February 2019.
 The Taskforce reports to the DCMS Libraries Minister, and to the LGA Culture, Sport and Tourism Board. Helen Whateley MP served as minister with responsibility for libraries (in her capacity as Minister for Arts, Heritage and Tourism) from September 2019 to 13 February 2020, when Caroline Dineage MP succeeded her (in her capacity as Minister of State for Digital and Culture). Both have been strong supporters of public libraries.
@@ -459,7 +459,7 @@ In addition, DCMS has retained 2 posts to support library policy and advocacy wo
 
 ## 6. Annex B: Libraries Deliver: Ambition for public libraries in England 2016 to 2021
 
-#### Developing a vision for public libraries in England
+### Developing a vision for public libraries in England
 
 In November 2015, DCMS asked the Libraries Taskforce to develop a vision for the next 5 years, providing a framework to stimulate and inform discussion about library services at local and national levels. To develop the document, we drew on the knowledge of Taskforce members, information gained from visits to libraries, meetings with library staff and stakeholders, and previous reports such as the [Independent Library Report for England](https://www.gov.uk/government/publications/independent-library-report-for-england) and [Envisioning the Library of the Future](https://www.artscouncil.org.uk/sector-resilience/envisioning-library-future#section-1).  We also [consulted widely](https://www.gov.uk/government/consultations/libraries-deliver-ambition-for-public-libraries-in-england-2016-2021) through an online questionnaire and a wide range of events run throughout England.
 

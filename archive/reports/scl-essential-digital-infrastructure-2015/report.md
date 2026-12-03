@@ -22,12 +22,14 @@ topics:
 
 <!-- PAGE: 1 -->
 
+![Cover: Essential Digital Infrastructure for Public Libraries in England](assets/cover.jpg)
+
 Essential Digital Infrastructure
 for Public Libraries in England
 A plan for moving forward.
 “My dear, here we must run as fast as we can, just to stay in place.
 And if you wish to go anywhere you must run twice as fast as that.”
-### Commissioned by
+## Commissioned by
 The Society of Chief Librarians
 in collaboration with
 The Reading Agency
@@ -1807,7 +1809,7 @@ many other user-facing organisations (like leisure centres,
 cinemas or high street retailers) in exploiting the [digital] tools
 now available to generate visibility, attract new users and
 maintain relationships with the public” (2013, 16)
-#### 4.2.2 Unable to make themselves usable
+### 4.2.2 Unable to make themselves usable
 The LMS is still the base for the public library’s current digital
 presence. An online catalogue was added on top of this inventory <!-- PAGE: 66 --> system by vendors in the 1990s, enabling users to place requests for
 books from home. Over 70% of library pageviews are now in this

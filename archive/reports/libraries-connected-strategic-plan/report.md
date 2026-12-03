@@ -23,7 +23,7 @@ topics:
 
 # Strategic Plan 2023–2027
 
-### Libraries Connected
+## Libraries Connected
 
 <!-- PAGE: 2 -->
 

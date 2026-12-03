@@ -364,7 +364,7 @@ By the time we next report we’ll aim, amongst other things, to have;
 
 ## 6. Annex A: Information on the Taskforce
 
-#### Background and structure
+### Background and structure
 
 Information on the background and structure of the Taskforce is set out on [GOV.UK](https://www.gov.uk/government/groups/libraries-taskforce). Our [Terms of Reference](https://www.gov.uk/government/publications/leadership-for-libraries-taskforce-terms-of-reference/libraries-taskforce-terms-of-reference-june-2017) were last reviewed in February 2019.
 
@@ -415,7 +415,7 @@ Since the transition to ACE in December 2018, the dedicated Taskforce team in AC
 
 ## 7. Annex B: Libraries Deliver: Ambition for public libraries in England 2016 to 2021
 
-#### Developing a vision for public libraries in England
+### Developing a vision for public libraries in England
 
 In November 2015, DCMS asked the Libraries Taskforce to develop a vision for the next 5 years, providing a framework to stimulate and inform discussion about library services at local and national levels. To develop the document, we drew on the knowledge of Taskforce members, information gained from visits to libraries, meetings with library staff and stakeholders, and previous reports such as the [Independent Library Report for England](https://www.gov.uk/government/publications/independent-library-report-for-england) and [Envisioning the Library of the Future](http://www.artscouncil.org.uk/sector-resilience/envisioning-library-future). We also [consulted widely](https://www.gov.uk/government/consultations/libraries-deliver-ambition-for-public-libraries-in-england-2016-2021) through an online questionnaire and wide range of events run throughout England.
 

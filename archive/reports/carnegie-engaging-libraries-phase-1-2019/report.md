@@ -38,7 +38,7 @@ topics:
 
 <!-- PAGE: 2 -->
 
-### Acknowledgements
+## Acknowledgements
 
 I would like to thank Jenny Peachey, Senior Policy and Development Officer at the Carnegie UK Trust and Douglas White, Head of Advocacy at the Carnegie UK Trust who read and commented on drafts of this report; Greer Roberts, Funding and Direct Activities Lead, Public Engagement Team at the Wellcome Trust for her insightful comments and Andy Wright, Carnegie Associate and Libraries Manager, Wakefield for his support throughout the Engaging Libraries programme.
 

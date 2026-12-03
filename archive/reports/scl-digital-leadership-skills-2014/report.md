@@ -34,7 +34,7 @@ topics:
 
 # Digital Leadership Skills: Overview Report
 
-### The Society of Chief Librarians
+## The Society of Chief Librarians
 
 **A report by Shared Intelligence**
 

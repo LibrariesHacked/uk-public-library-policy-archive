@@ -47,21 +47,26 @@ A research and scoping report by **Common Vision (CoVi)** for the **Society of C
 
 ## Contents
 
- AboutCommonVision(CoVi)www.covi.org.uk Common Vision (CoVi)is an independent, not-for-profit think tank launched in 2014.We look at issues which require long-term, intergenerational solutions and which reach Foreword by Neil MacInnes 2 beyond conventional partisan debates or sector-driven interests. We use creative and Executive Summary 4 crowdsourced methods to promote civic engagement and policy understanding beyond
+- Foreword by Neil MacInnes (p. 2)
+- Executive Summary (p. 4)
+- 1. Introduction (p. 10)
+- 2. Defining family learning (p. 22)
+- 3. The impact of family learning (p. 34)
+- 4. Family learning in libraries (p. 41)
+- 5. Designing family learning for the next generation (p. 51)
+- 6. Summary and six steps for family learning practitioners (p. 61)
 
-**1.** Introduction 10
+> ### About Common Vision (CoVi)
+>
+> `www.covi.org.uk`
+>
+> Common Vision (CoVi) is an independent, not-for-profit think tank launched in 2014. We look at issues which require long-term, intergenerational solutions and which reach beyond conventional partisan debates or sector-driven interests. We use creative and crowdsourced methods to promote civic engagement and policy understanding beyond a politically active minority, and help build a vision of society based on the common good.
 
-a politically active minority, and help build a vision of society based on the common good. 2. Defining family learning 22
-
-**3.** The impact of family learning 34
-
-AbouttheSocietyofChiefLibrarianswww.goscl.com
-
-**4.** Family learning in libraries 41
-
-The SocietyofChief Librarians(SCL) leadsandmanagespubliclibrariesinEngland,Wales and Northern Ireland. It is made up of the head of service of every authority and takes a 5. Designing family learning for the next generation 51 leading role in the development of public libraries through sharing best practice,
-
-**6.** Summary and six steps for family learning practitioners 61
+> ### About the Society of Chief Librarians
+>
+> `www.goscl.com`
+>
+> The Society of Chief Librarians (SCL) leads and manages public libraries in England, Wales and Northern Ireland. It is made up of the head of service of every authority and takes a leading role in the development of public libraries through sharing best practice,
 
 advocating for continuous improvement on behalf of local people and leading the References 72 debateonthefutureofthepubliclibraryservice. Acknowledgements 78 AboutArtsCouncilEnglandwww.artscouncil.org.uk Arts Council Englandchampions, developsand invests inartistic andcultural experiences that enrich people’s lives. It supports a range of activities across the arts, museums and libraries – from theatre to digital art, reading to dance, music to literature, and crafts to collections. Between 2015 and 2018, it plans to invest £1.1 billion of public money from government and an estimated £700 million from the National Lottery to help create theseexperiencesforasmanypeopleaspossibleacrossthecountry.
 

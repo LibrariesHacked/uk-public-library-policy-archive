@@ -19,6 +19,8 @@ topics:
 - buildings-and-sustainability
 ---
 <!-- PAGE: 1 -->
+
+![Cover: Library Closures (House of Commons Culture, Media and Sport Committee)](assets/cover.jpg)
 House of Commons
 Culture, Media and Sport Committee
 

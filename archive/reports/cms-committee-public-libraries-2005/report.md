@@ -20,6 +20,8 @@ topics:
 ---
 
 <!-- PAGE: 1 -->
+
+![Cover: Public Libraries (House of Commons Culture, Media and Sport Committee)](assets/cover.jpg)
 House of Commons
 Culture, Media and Sport Committee
 

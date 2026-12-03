@@ -1816,7 +1816,7 @@ Although it may feel like a long way off, going-live as a new delivery model is 
 
 ## 15. Annex: background to Optimo partnership members
 
-#### Explore York Libraries & Archives Mutual Limited (previously York City Council Library & Archive Service)
+### Explore York Libraries & Archives Mutual Limited (previously York City Council Library & Archive Service)
 
 Explore established in May 2014 as a mutual benefit society with charitable status. The company is made up of the libraries and archives services which were previously part of City of York Council. It is owned by its community members and staff, and is managed by a Chief Executive Officer (CEO) and representative board. Explore has a contract with City of York Council for five years. Staff who were previously employed by the council have transferred across to the new independent organisation, which is committed to improving the City Archive as well as keeping all York’s 14 libraries, two reading cafes and the mobile library open, with paid staff in every one.
 

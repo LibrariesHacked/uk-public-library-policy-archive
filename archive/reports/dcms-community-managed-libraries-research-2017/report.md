@@ -941,7 +941,7 @@ As part of the research, libraries responding to the online baseline survey were
 
 CLs responding to the online baseline survey were also asked for consent to be contacted regarding collecting more detailed financial information. A small sample of the CLs who gave consent provided additional financial information for (up to) the previous 3 years, or from the first full financial year of trading, to assess their financial sustainability over the longer-term (see section 12.2 and 12.3). The small sample analysed included CSL, CML and IL model types. The analysis was performed by assessing CL performance and sustainability through comparison of a number of financial indicators. The financial indicators and results of the analysis are provided in the following sections.
 
-#### The analysis cannot be considered representative of the CL sector as a whole due to the small sample size. However, it can be taken as indicative of the types of financial issues faced by the sector.
+### The analysis cannot be considered representative of the CL sector as a whole due to the small sample size. However, it can be taken as indicative of the types of financial issues faced by the sector.
 
 ### 12.1 Online baseline survey: income and expenditure analysis
 
@@ -1294,7 +1294,7 @@ Literacytrust.org.uk. (2017). [Literacy Hubs](http://www.literacytrust.org.uk/co
 
 ## 15. Annex 1: list of core, enhanced and income generating library services
 
-#### Core library services offered
+### Core library services offered
 
 * book loans
 * newspapers/magazines available in library

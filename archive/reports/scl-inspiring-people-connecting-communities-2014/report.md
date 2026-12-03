@@ -32,7 +32,7 @@ topics:
 
 # Public Libraries in 2014/15: Inspiring People, Connecting Communities
 
-### A Policy Briefing
+## A Policy Briefing
 
 <!-- PAGE: 2 -->
 

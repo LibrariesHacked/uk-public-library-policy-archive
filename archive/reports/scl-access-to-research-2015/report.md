@@ -34,7 +34,7 @@ topics:
 
 # Access to Research: Final Report
 
-### A report to the Publishers Licensing Society and the Society of Chief Librarians
+## A report to the Publishers Licensing Society and the Society of Chief Librarians
 
 **Shared Intelligence**
 **October 2015**

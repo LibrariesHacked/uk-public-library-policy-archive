@@ -23,7 +23,7 @@ topics:
 
 # Libraries NI Corporate Plan 2020–2024
 
-### Connecting People, Enriching Lives
+## Connecting People, Enriching Lives
 
 **Northern Ireland Library Authority**
 

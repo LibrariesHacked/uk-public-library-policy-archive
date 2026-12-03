@@ -169,7 +169,7 @@ Libraries provide access to a wide range of services including supporting govern
 
 [SCL’s Universal Offers](http://goscl.com/universal-offers/) have been a driver for significant innovation. Increasingly they provide a framework for partnership development at a national level, which is delivering tangible benefits to library services within local communities. SCL secured £300,000 per annum for the next 2 years from Arts Council England to enable them to build on and embed the Universal Offers across the library network as well as develop a new cultural offer.
 
-#### Business and economic growth
+### Business and economic growth
 
 The highly successful [Business & Intellectual Property (IP) Centre](http://www.bl.uk/business-and-ip-centre) (B&IPC) in the British Library celebrated its 10th anniversary in March 2016. The British Library has further developed plans to expand on its 8 existing B&IPCs to other city libraries by the end of the decade. These centres currently provide support to business owners, entrepreneurs and inventors with free access to a comprehensive collection of databases and publications, as well as the option to attend practical workshops, one-to-one advice sessions and talks. They transform city libraries into engines of innovation, economic growth and social enterprise.
 

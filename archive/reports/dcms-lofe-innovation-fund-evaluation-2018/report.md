@@ -1926,7 +1926,7 @@ Each recommended approach outlines the main considerations in terms of:
 * potential challenges and mitigation strategies
 * the potential for sustainability, replicability and scalability
 
-#### Funder aim: Improve the confidence of library staff in working with service users whose behaviours may challenge
+### Funder aim: Improve the confidence of library staff in working with service users whose behaviours may challenge
 
 Leads to: improved perceptions of libraries; transformed library services; increased service use
 Target group: library staff
@@ -2140,7 +2140,7 @@ Project leads expressed that the LOFE fund had provided them with a rare opportu
 
 Across all projects, the most common areas where funding was felt to have made the most difference included:
 
-#### Investment in equipment and resources
+### Investment in equipment and resources
 
 Many libraries invested in equipment and resources that they would otherwise have been unable to afford and for which funding was unavailable elsewhere. This was felt to have had a particular impact in areas experiencing deprivation, where libraries were reported to be reliant on limited collections of books and outdated technology. These purchases were also viewed as an investment that would benefit library users and community groups for years to come, while some libraries have started to explore the creation of monetised loan schemes to help fund future library activities.
 
@@ -2313,7 +2313,7 @@ Table 4: list of funded projects
 
 This section contains a detailed methodological description of each evaluation activity, as well as brief reflections on the methodology.
 
-#### Baseline interviews
+### Baseline interviews
 
 Traverse conducted baseline interviews with project leads in each of the 30 projects, using a semi-structured topic guide to ensure that priority questions were consistently covered. The focus of these interviews was to:
 

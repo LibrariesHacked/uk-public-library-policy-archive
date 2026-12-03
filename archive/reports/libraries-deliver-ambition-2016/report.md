@@ -1473,7 +1473,7 @@ government.
 
 ## 12. Annex 4: Role and remit of Taskforce member organisations
 
-#### Chair and Chief Executive
+### Chair and Chief Executive
 
 Dr Paul Blantern is the Chair of the Taskforce as well as being the Chief Executive of Northamptonshire County Council where he is responsible for a wide portfolio of customer facing services including libraries.
 

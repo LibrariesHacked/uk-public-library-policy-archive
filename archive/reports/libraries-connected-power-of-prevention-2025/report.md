@@ -35,7 +35,7 @@ topics:
 
 # The power of prevention: the economic and wellbeing impact of library activities for mental health and older adults
 
-### A Report by Shared Intelligence and Moresight
+## A Report by Shared Intelligence and Moresight
 **November 2025**
 
 **Shared Intelligence | Moresight | Libraries Connected**

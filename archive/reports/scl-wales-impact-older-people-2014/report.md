@@ -35,7 +35,7 @@ topics:
 
 # Impact of Public Libraries on the Lives of Older People
 
-### A perspective by the Society of Chief Librarians (Wales)
+## A perspective by the Society of Chief Librarians (Wales)
 
 **Karen Eynon**
 Development Officer for SCL Wales

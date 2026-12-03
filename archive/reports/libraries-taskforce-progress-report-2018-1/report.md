@@ -316,7 +316,7 @@ By the time we next report (at the end of March 2019), we’ll aim, amongst othe
 
 ## 6. Annex A: Information on the Taskforce
 
-#### Background and structure
+### Background and structure
 
 Information on the background and structure of the Taskforce is set out in our [GOV.UK web pages](https://www.gov.uk/government/groups/libraries-taskforce). Our [Terms of Reference](https://www.gov.uk/government/publications/leadership-for-libraries-taskforce-terms-of-reference/libraries-taskforce-terms-of-reference-june-2017) were last updated in February 2018.
 
@@ -371,7 +371,7 @@ The Taskforce is very grateful to all secondees for their insights and assistanc
 
 ## 7. Annex B: Libraries Deliver: Ambition for public libraries in England 2016 to 2021
 
-#### Developing a vision for public libraries in England
+### Developing a vision for public libraries in England
 
 In November 2015, DCMS asked the Libraries Taskforce to develop a vision for the next 5 years, providing a framework to stimulate and inform discussion about library services at local and national levels. To develop the document, we drew on the knowledge of Taskforce members, information gained from visits to libraries, meetings with library staff and stakeholders, and previous reports such as the [Independent Library Report for England](https://www.gov.uk/government/publications/independent-library-report-for-england) and [Envisioning the library of the future](http://www.artscouncil.org.uk/sector-resilience/envisioning-library-future). As well as [consulting widely](https://www.gov.uk/government/consultations/libraries-deliver-ambition-for-public-libraries-in-england-2016-2021) through an online questionnaire and wide range of events run throughout England.
 
@@ -429,7 +429,7 @@ The Taskforce team and chair have met with and/or requested meetings with variou
 * UK Visa and Immigration
 * Westminster City Council
 
-#### Visits
+### Visits
 
 The Libraries Minister and Taskforce team have visited a range of local authorities and libraries to get a better understanding of the different models and services they provide to their communities. These have included discussions with the library workforce and users, as well as meetings with senior councillors and local authority chief executives and directors, to:
 
