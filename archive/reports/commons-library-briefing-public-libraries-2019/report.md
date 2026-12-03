@@ -1,14 +1,18 @@
 ---
 id: commons-library-briefing-public-libraries-2019
-title: "Public Libraries"
-subtitle: "House of Commons Library Briefing Paper Number 5875"
+title: Public Libraries
+subtitle: House of Commons Library Briefing Paper Number 5875
 year: 2019
-publisher: "House of Commons Library"
-country: "United Kingdom"
-language: "en"
-document_type: "research"
-review_level: "converted"
-cover_image: "assets/cover.jpg"
+publisher: House of Commons Library
+country: United Kingdom
+language: en
+document_type: briefing
+review_level: converted
+cover_image: assets/cover.jpg
+topics:
+- closures-and-statutory-duty
+- community-managed-libraries
+- reading-and-literacy
 ---
 
 <!-- PAGE: 1 -->

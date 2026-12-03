@@ -1,15 +1,17 @@
 ---
 id: dcal-delivering-tomorrows-libraries-standards-2014-2019
-title: "Delivering Tomorrow's Libraries: Public Library Standards, 2014–19"
-subtitle: "Statutory standards for public library services in Northern Ireland"
-author: "Department of Culture, Arts and Leisure"
-publisher: "Department of Culture, Arts and Leisure"
-date: "2014-04-01"
+title: 'Delivering Tomorrow''s Libraries: Public Library Standards, 2014–19'
+subtitle: Statutory standards for public library services in Northern Ireland
+author: Department of Culture, Arts and Leisure
+publisher: Department of Culture, Arts and Leisure
+date: '2014-04-01'
 year: 2014
-country: "Northern Ireland"
-document_type: "standards"
-review_level: "converted"
-source_url: "https://www.communities-ni.gov.uk/sites/default/files/publications/dcal/delivering-tomorrows-libraries-public-library-standards-2014-19_0.pdf"
+country: Northern Ireland
+document_type: standards
+review_level: converted
+source_url: https://www.communities-ni.gov.uk/sites/default/files/publications/dcal/delivering-tomorrows-libraries-public-library-standards-2014-19_0.pdf
+topics:
+- digital-inclusion
 ---
 
 <!-- PAGE: 1 -->

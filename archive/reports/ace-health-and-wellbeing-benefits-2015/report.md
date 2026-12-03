@@ -1,30 +1,34 @@
 ---
 id: ace-health-and-wellbeing-benefits-2015
-title: "The Health and Wellbeing Benefits of Public Libraries"
-subtitle: "Full report"
+title: The Health and Wellbeing Benefits of Public Libraries
+subtitle: Full report
 creators:
-  - "Daniel Fujiwara"
-  - "Ricky Lawton"
-  - "Susana Mourato"
-  - "Simetrica"
-  - "Arts Council England"
-publisher: "Arts Council England"
-publication_date: "2015-03-01"
+- Daniel Fujiwara
+- Ricky Lawton
+- Susana Mourato
+- Simetrica
+- Arts Council England
+publisher: Arts Council England
+publication_date: '2015-03-01'
 year: 2015
-publication_place: "London"
-country: "England"
-language: "en"
-document_type: "research-report"
+publication_place: London
+country: England
+language: en
+document_type: research
 pages: 45
 identifier: null
 isbn: null
 issn: null
 series: null
 edition: null
-source_url: "https://www.artscouncil.org.uk/sites/default/files/download-file/The%20health%20and%20wellbeing%20benefits%20of%20public%20libraries.pdf"
-source_pdf: "source/the-health-and-wellbeing-benefits-of-public-libraries-2015.pdf"
-rights: "Copyright © Arts Council England 2015."
-review_level: "converted"
+source_url: https://www.artscouncil.org.uk/sites/default/files/download-file/The%20health%20and%20wellbeing%20benefits%20of%20public%20libraries.pdf
+source_pdf: source/the-health-and-wellbeing-benefits-of-public-libraries-2015.pdf
+rights: Copyright © Arts Council England 2015.
+review_level: converted
+topics:
+- health-and-wellbeing
+- economic-impact-and-enterprise
+- reading-and-literacy
 ---
 
 <!-- PAGE: 1 -->

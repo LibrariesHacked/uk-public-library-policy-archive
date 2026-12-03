@@ -1,11 +1,17 @@
 ---
 id: libraries-deliver-ambition-2016
-title: "Libraries Deliver: Ambition for Public Libraries in England 2016 to 2021"
+title: 'Libraries Deliver: Ambition for Public Libraries in England 2016 to 2021'
 subtitle: null
-publisher: "Libraries Taskforce"
+publisher: Libraries Taskforce
 year: 2016
-source_url: "https://www.gov.uk/government/publications/libraries-deliver-ambition-for-public-libraries-in-england-2016-to-2021"
+source_url: https://www.gov.uk/government/publications/libraries-deliver-ambition-for-public-libraries-in-england-2016-to-2021
 review_level: reviewed
+document_type: strategy
+topics:
+- reading-and-literacy
+- workforce-and-leadership
+- funding-and-governance
+- culture-and-creativity
 ---
 
 <!-- PAGE: 1 -->

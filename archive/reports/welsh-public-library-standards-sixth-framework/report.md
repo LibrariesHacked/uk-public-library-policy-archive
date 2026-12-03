@@ -1,15 +1,19 @@
 ---
 id: welsh-public-library-standards-sixth-framework
-title: "Connected and Ambitious Libraries: The Sixth Quality Framework of Welsh Public Library Standards 2017–2020"
-subtitle: "The Sixth Quality Framework of Welsh Public Library Standards"
+title: 'Connected and Ambitious Libraries: The Sixth Quality Framework of Welsh Public
+  Library Standards 2017–2020'
+subtitle: The Sixth Quality Framework of Welsh Public Library Standards
 year: 2017
 date: 2017-03-31
-publisher: "Welsh Government"
+publisher: Welsh Government
 country: Wales
 document_type: standards
 pages: 28
-source_url: "http://gov.wales/docs/drah/publications/170331-connected-and-ambitious-libraries-en.pdf"
+source_url: http://gov.wales/docs/drah/publications/170331-connected-and-ambitious-libraries-en.pdf
 review_level: converted
+topics:
+- funding-and-governance
+- health-and-wellbeing
 ---
 
 <!-- PAGE: 1 -->

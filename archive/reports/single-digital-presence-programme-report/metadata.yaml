@@ -10,7 +10,7 @@ year: 2026
 publication_place: London
 country: England
 language: en
-document_type: report
+document_type: research
 pages: 70
 identifier: null
 isbn: null
@@ -22,3 +22,6 @@ source_pdf: source/single-digital-presence-programme-report.pdf
 rights: Copyright © The British Library Board 2026. Published on behalf of Arts Council
   England.
 review_level: converted
+topics:
+- single-digital-presence
+- funding-and-governance

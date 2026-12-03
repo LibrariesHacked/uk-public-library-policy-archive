@@ -1,11 +1,17 @@
 ---
 id: independent-library-report-for-england-2014
-title: "Independent Library Report for England"
+title: Independent Library Report for England
 subtitle: null
-publisher: "Department for Culture, Media & Sport"
+publisher: Department for Culture, Media & Sport
 year: 2014
-source_url: "https://www.gov.uk/government/publications/independent-library-report-for-england"
+source_url: https://www.gov.uk/government/publications/independent-library-report-for-england
 review_level: reviewed
+document_type: independent-review
+topics:
+- digital-inclusion
+- workforce-and-leadership
+- community-managed-libraries
+- single-digital-presence
 ---
 
 <!-- PAGE: 1 -->

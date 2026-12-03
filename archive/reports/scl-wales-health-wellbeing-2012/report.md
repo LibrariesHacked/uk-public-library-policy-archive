@@ -1,15 +1,20 @@
 ---
 id: scl-wales-health-wellbeing-2012
-title: "Public Libraries in Wales: Health, Wellbeing and Social Benefits"
-subtitle: "A perspective by the Society of Chief Librarians in Wales"
+title: 'Public Libraries in Wales: Health, Wellbeing and Social Benefits'
+subtitle: A perspective by the Society of Chief Librarians in Wales
 creators:
-  - "Karen Eynon"
-  - "Society of Chief Librarians (Wales)"
+- Karen Eynon
+- Society of Chief Librarians (Wales)
 year: 2012
-publication_date: "2012-06-01"
-publisher: "Society of Chief Librarians (Wales)"
-document_type: "research-report"
-review_level: "converted"
+publication_date: '2012-06-01'
+publisher: Society of Chief Librarians (Wales)
+document_type: research
+review_level: converted
+topics:
+- health-and-wellbeing
+- reading-and-literacy
+- children-and-young-people
+- inclusion-and-equality
 ---
 
 # Public Libraries in Wales: Health, Wellbeing and Social Benefits

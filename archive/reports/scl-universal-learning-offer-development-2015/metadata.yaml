@@ -10,7 +10,7 @@ year: 2015
 publication_place: London
 country: England
 language: en
-document_type: research-report
+document_type: research
 pages: 6
 identifier: null
 isbn: null
@@ -21,3 +21,5 @@ source_url: http://www.goscl.com/wp-content/uploads/15-06-23-RedQuadrant-report-
 source_pdf: source/scl-universal-learning-offer-development-2015.pdf
 rights: Copyright © RedQuadrant and Society of Chief Librarians 2015.
 review_level: converted
+topics:
+- children-and-young-people

@@ -1,23 +1,27 @@
 ---
 id: dcms-annual-libraries-report-2024-2025
-title: "Annual Libraries Report 2024 to 2025"
-subtitle: "Annual Report to Parliament on Public Libraries Activities from April 2024 to March 2025"
+title: Annual Libraries Report 2024 to 2025
+subtitle: Annual Report to Parliament on Public Libraries Activities from April 2024
+  to March 2025
 creators:
-  - "Department for Culture, Media and Sport"
-publisher: "Department for Culture, Media and Sport"
-publication_date: "2025-07-16"
+- Department for Culture, Media and Sport
+publisher: Department for Culture, Media and Sport
+publication_date: '2025-07-16'
 year: 2025
-publication_place: "London"
-country: "England"
-language: "en"
-document_type: "annual-report"
+publication_place: London
+country: England
+language: en
+document_type: annual-report
 pages: 18
-identifier: "E03135513"
-isbn: "978-1-5286-5777-8"
-source_url: "https://www.gov.uk/government/publications/annual-report-to-parliament-on-public-libraries-activities-from-april-2024-to-march-2025"
-source_pdf: "source/Annual_Libraries_Report_2024_to_2025-1-accessible__1_.pdf"
-pdf_sha256: "df5e18b465f3ea1ef0cce25222538cc895b6c8f1667e3f1aaaf99d21d3ffc0c8"
-review_level: "reviewed"
+identifier: E03135513
+isbn: 978-1-5286-5777-8
+source_url: https://www.gov.uk/government/publications/annual-report-to-parliament-on-public-libraries-activities-from-april-2024-to-march-2025
+source_pdf: source/Annual_Libraries_Report_2024_to_2025-1-accessible__1_.pdf
+pdf_sha256: df5e18b465f3ea1ef0cce25222538cc895b6c8f1667e3f1aaaf99d21d3ffc0c8
+review_level: reviewed
+topics:
+- funding-and-governance
+- closures-and-statutory-duty
 ---
 
 <!-- PAGE: 1 -->

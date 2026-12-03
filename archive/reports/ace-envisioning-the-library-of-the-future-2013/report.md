@@ -1,24 +1,29 @@
 ---
 id: ace-envisioning-the-library-of-the-future-2013
-title: "Envisioning the library of the future"
-subtitle: "Phases 1 and 2: full report"
+title: Envisioning the library of the future
+subtitle: 'Phases 1 and 2: full report'
 creators:
-  - "Ipsos MORI"
-  - "Shared Intelligence"
-publisher: "Arts Council England"
-publication_date: "2013-05"
+- Ipsos MORI
+- Shared Intelligence
+publisher: Arts Council England
+publication_date: 2013-05
 year: 2013
-publication_place: "London"
-country: "England"
-language: "en"
-document_type: "research-report"
+publication_place: London
+country: England
+language: en
+document_type: research
 pages: 46
 identifier: null
 isbn: null
-source_url: "https://webarchive.nationalarchives.gov.uk/ukgwa/20150807152303/http://www.artscouncil.org.uk/what-we-do/supporting-libraries/other-links/library-of-the-future/"
-source_pdf: "source/Envisioning_the_library_of_the_future_phases_1_and_2_full_report.pdf"
-pdf_sha256: "686d7fb36ba5e02d9936ff1faa22fdac1406d038fd1d299ebcf2e44881344fa6"
-review_level: "reviewed"
+source_url: https://webarchive.nationalarchives.gov.uk/ukgwa/20150807152303/http://www.artscouncil.org.uk/what-we-do/supporting-libraries/other-links/library-of-the-future/
+source_pdf: source/Envisioning_the_library_of_the_future_phases_1_and_2_full_report.pdf
+pdf_sha256: 686d7fb36ba5e02d9936ff1faa22fdac1406d038fd1d299ebcf2e44881344fa6
+review_level: reviewed
+topics:
+- funding-and-governance
+- reading-and-literacy
+- children-and-young-people
+- workforce-and-leadership
 ---
 
 <!-- PAGE: 1 -->

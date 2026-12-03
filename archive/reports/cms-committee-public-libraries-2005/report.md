@@ -1,16 +1,22 @@
 ---
 id: cms-committee-public-libraries-2005
-title: "Public Libraries"
-subtitle: "Third Report of Session 2004–05, Volume I: Report, together with formal minutes"
+title: Public Libraries
+subtitle: 'Third Report of Session 2004–05, Volume I: Report, together with formal
+  minutes'
 creators:
-  - "House of Commons Culture, Media and Sport Committee"
-publisher: "House of Commons Culture, Media and Sport Committee"
-publication_date: "2005-03-10"
+- House of Commons Culture, Media and Sport Committee
+publisher: House of Commons Culture, Media and Sport Committee
+publication_date: '2005-03-10'
 year: 2005
-document_type: "select-committee-report"
+document_type: briefing
 pages: 62
-identifier: "HC 81-I"
-review_level: "converted"
+identifier: HC 81-I
+review_level: converted
+topics:
+- funding-and-governance
+- children-and-young-people
+- digital-inclusion
+- inclusion-and-equality
 ---
 
 <!-- PAGE: 1 -->

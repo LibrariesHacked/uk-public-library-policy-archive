@@ -1,15 +1,21 @@
 ---
 id: single-digital-presence-scoping-report
-title: "Digital Transformation for UK Public Libraries: Five Approaches to a ‘Single Digital Presence’"
-subtitle: "A report by the British Library for Arts Council England and Carnegie UK Trust"
+title: 'Digital Transformation for UK Public Libraries: Five Approaches to a ‘Single
+  Digital Presence’'
+subtitle: A report by the British Library for Arts Council England and Carnegie UK
+  Trust
 year: 2019
 date: 2019-06-01
-publisher: "The British Library"
-country: "United Kingdom"
-document_type: report
+publisher: The British Library
+country: United Kingdom
+document_type: research
 pages: 39
-source_url: "https://www.carnegieuktrust.org.uk/publications/digital-transformation-for-uk-public-libraries-five-approaches-to-a-single-digital-presence/"
+source_url: https://www.carnegieuktrust.org.uk/publications/digital-transformation-for-uk-public-libraries-five-approaches-to-a-single-digital-presence/
 review_level: converted
+topics:
+- single-digital-presence
+- economic-impact-and-enterprise
+- funding-and-governance
 ---
 
 <!-- PAGE: 1 -->

@@ -1,15 +1,20 @@
 ---
 id: slic-forward-public-library-strategy-2021
-title: "Forward: Scotland's Public Library Strategy 2021–2025"
-subtitle: "Inspiring individuals and communities to reach their full potential through innovation and investment in Scotland's public libraries"
+title: 'Forward: Scotland''s Public Library Strategy 2021–2025'
+subtitle: Inspiring individuals and communities to reach their full potential through
+  innovation and investment in Scotland's public libraries
 year: 2021
 date: 2021-06-23
-publisher: "Scottish Library and Information Council"
+publisher: Scottish Library and Information Council
 country: Scotland
 document_type: strategy
 pages: 35
-source_url: "https://scottishlibraries.org/wp-content/uploads/2024/10/slic-public-library-strategydigital_final.pdf"
+source_url: https://scottishlibraries.org/wp-content/uploads/2024/10/slic-public-library-strategydigital_final.pdf
 review_level: converted
+topics:
+- health-and-wellbeing
+- economic-impact-and-enterprise
+- reading-and-literacy
 ---
 
 <!-- PAGE: 1 -->

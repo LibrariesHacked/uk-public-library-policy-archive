@@ -1,15 +1,20 @@
 ---
 id: libraries-ni-corporate-plan
-title: "Libraries NI Corporate Plan 2020–2024"
-subtitle: "Connecting People, Enriching Lives"
+title: Libraries NI Corporate Plan 2020–2024
+subtitle: Connecting People, Enriching Lives
 year: 2020
 date: 2020-04-01
-publisher: "Libraries NI"
+publisher: Libraries NI
 country: Northern Ireland
 document_type: strategy
 pages: 36
-source_url: "https://www.librariesni.org.uk/about-us/corporate-documents-and-information/plans-and-reports/corporate-plans/"
+source_url: https://www.librariesni.org.uk/about-us/corporate-documents-and-information/plans-and-reports/corporate-plans/
 review_level: converted
+topics:
+- health-and-wellbeing
+- funding-and-governance
+- workforce-and-leadership
+- children-and-young-people
 ---
 
 <!-- PAGE: 1 -->

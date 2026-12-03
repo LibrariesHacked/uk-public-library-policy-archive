@@ -10,7 +10,7 @@ year: 2011
 publication_place: London
 country: England
 language: en
-document_type: research-report
+document_type: research
 pages: 36
 identifier: null
 isbn: null
@@ -21,3 +21,6 @@ source_url: https://webarchive.nationalarchives.gov.uk/ukgwa/20240321144749/http
 source_pdf: source/future-libraries-change-options-and-how-to-get-there.pdf
 rights: Open Government Licence v3.0 / Crown Copyright & Local Government Group 2011.
 review_level: converted
+topics:
+- funding-and-governance
+- workforce-and-leadership

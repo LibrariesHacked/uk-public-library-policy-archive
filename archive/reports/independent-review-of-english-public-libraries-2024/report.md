@@ -1,11 +1,16 @@
 ---
 id: independent-review-of-english-public-libraries-2024
-title: "An Independent Review of English Public Libraries"
+title: An Independent Review of English Public Libraries
 subtitle: null
-publisher: "Department for Culture, Media and Sport"
+publisher: Department for Culture, Media and Sport
 year: 2024
-source_url: "https://www.gov.uk/government/publications/an-independent-review-of-english-public-libraries-report-and-government-reponse"
+source_url: https://www.gov.uk/government/publications/an-independent-review-of-english-public-libraries-report-and-government-reponse
 review_level: reviewed
+document_type: independent-review
+topics:
+- health-and-wellbeing
+- funding-and-governance
+- digital-inclusion
 ---
 
 <!-- PAGE: 1 -->

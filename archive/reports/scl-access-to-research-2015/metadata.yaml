@@ -11,7 +11,7 @@ year: 2015
 publication_place: London
 country: England
 language: en
-document_type: evaluation-report
+document_type: research
 pages: 48
 identifier: null
 isbn: null
@@ -22,3 +22,6 @@ source_url: http://goscl.com/wp-content/uploads/Access-to-Research-final-report-
 source_pdf: source/scl-access-to-research-2015.pdf
 rights: Copyright © Publishers Licensing Society and Society of Chief Librarians.
 review_level: converted
+topics:
+- workforce-and-leadership
+- economic-impact-and-enterprise

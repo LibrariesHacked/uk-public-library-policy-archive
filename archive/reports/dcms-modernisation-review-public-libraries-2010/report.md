@@ -1,23 +1,28 @@
 ---
 id: dcms-modernisation-review-public-libraries-2010
-title: "The Modernisation Review of Public Libraries"
-subtitle: "A Policy Statement"
+title: The Modernisation Review of Public Libraries
+subtitle: A Policy Statement
 creators:
-  - "Department for Culture, Media and Sport"
-publisher: "Department for Culture, Media and Sport"
-publication_date: "2010-03-22"
+- Department for Culture, Media and Sport
+publisher: Department for Culture, Media and Sport
+publication_date: '2010-03-22'
 year: 2010
-publication_place: "London"
-country: "England"
-language: "en"
-document_type: "policy-paper"
+publication_place: London
+country: England
+language: en
+document_type: policy-paper
 pages: 64
-identifier: "Cm 7821"
-isbn: "9780101782128"
-source_url: "https://www.gov.uk/government/publications/the-modernisation-review-of-public-libraries-a-policy-statement"
-source_pdf: "source/7821.pdf"
-pdf_sha256: "9f0db206496a2a69eb4a5b9843cae717cee334ba6c3f166e444020e2bb4e25d0"
-review_level: "reviewed"
+identifier: Cm 7821
+isbn: '9780101782128'
+source_url: https://www.gov.uk/government/publications/the-modernisation-review-of-public-libraries-a-policy-statement
+source_pdf: source/7821.pdf
+pdf_sha256: 9f0db206496a2a69eb4a5b9843cae717cee334ba6c3f166e444020e2bb4e25d0
+review_level: reviewed
+topics:
+- funding-and-governance
+- single-digital-presence
+- workforce-and-leadership
+- reading-and-literacy
 ---
 
 <!-- PAGE: 1 -->

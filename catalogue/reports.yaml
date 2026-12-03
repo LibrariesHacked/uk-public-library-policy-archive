@@ -14,6 +14,11 @@ reports:
     Commission Working Group on Information Technology, chaired by Matthew Evans,
     for DCMS. Set out the blueprint for connecting all UK public libraries to high-speed
     ICT and the internet, leading to £100m in lottery funding for The People's Network.
+  topics:
+  - funding-and-governance
+  - digital-inclusion
+  - economic-impact-and-enterprise
+  - children-and-young-people
 - id: lic-building-the-new-library-network-1998
   title: Building the New Library Network
   subtitle: A Report to Government
@@ -29,6 +34,11 @@ reports:
     People''s Network (1997), produced by the Library and Information Commission for
     DCMS and the New Opportunities Fund, establishing detailed frameworks for digital
     content creation (£50m), ICT librarian training (£20m), and network infrastructure.'
+  topics:
+  - funding-and-governance
+  - digital-inclusion
+  - culture-and-creativity
+  - children-and-young-people
 - id: dcms-libraries-for-all-1999
   title: 'Libraries for All: Social Inclusion in Public Libraries'
   subtitle: Policy Guidance for Local Authorities in England
@@ -42,6 +52,10 @@ reports:
   fictional_sample: false
   notes: DCMS policy guidance (PP 267, October 1999) setting out a six-point strategic
     framework for tackling social exclusion through public libraries in England.
+  topics:
+  - inclusion-and-equality
+  - digital-inclusion
+  - buildings-and-sustainability
 - id: dcms-public-library-standards-2001
   title: Comprehensive, Efficient and Modern Public Libraries – Standards and Assessment
   subtitle: null
@@ -55,6 +69,9 @@ reports:
   fictional_sample: false
   notes: First national Public Library Standards (PLS 1–19) and assessment framework
     for English library authorities under the 1964 Act and Best Value regime.
+  topics:
+  - closures-and-statutory-duty
+  - buildings-and-sustainability
 - id: audit-commission-building-better-library-services-2002
   title: Building Better Library Services
   subtitle: Learning from Audit, Inspection and Research
@@ -64,10 +81,14 @@ reports:
   publication_date: '2002-05-01'
   year: 2002
   country: England
-  document_type: research-report
+  document_type: research
   pages: 58
   path: archive/reports/audit-commission-building-better-library-services-2002
   source_url: https://webarchive.nationalarchives.gov.uk/ukgwa/20150325222141/http://archive.audit-commission.gov.uk/auditcommission/SiteCollectionDocuments/AuditCommissionReports/NationalStudies/ACKLibraries.pdf
+  topics:
+  - funding-and-governance
+  - buildings-and-sustainability
+  - reading-and-literacy
 - id: dcms-framework-for-the-future-2003
   title: Framework for the Future
   subtitle: Libraries, Learning and Information in the Next Decade
@@ -82,6 +103,9 @@ reports:
   notes: Landmark 10-year national public library strategy for England published by
     DCMS in February 2003. Source PDFs preserved from The National Archives UK Government
     Web Archive.
+  topics:
+  - reading-and-literacy
+  - digital-inclusion
 - id: framework-for-the-future-action-plan
   title: 'Framework for the Future: Action Plan 2003–06'
   subtitle: null
@@ -91,10 +115,15 @@ reports:
   creators:
   - 'Resource: The Council for Museums, Archives and Libraries'
   country: England
-  document_type: action-plan
+  document_type: policy-paper
   pages: 36
   source_url: https://webarchive.nationalarchives.gov.uk/ukgwa/20040104234631/http://www.resource.gov.uk/documents/fff_ap2003.pdf
   path: archive/reports/framework-for-the-future-action-plan
+  topics:
+  - workforce-and-leadership
+  - economic-impact-and-enterprise
+  - reading-and-literacy
+  - funding-and-governance
 - id: dcal-delivering-tomorrows-libraries
   title: Delivering Tomorrow's Libraries
   subtitle: Principles and priorities for the development of public libraries in Northern
@@ -109,6 +138,11 @@ reports:
   pages: 24
   path: archive/reports/dcal-delivering-tomorrows-libraries
   source_url: https://webarchive.proni.gov.uk/20151003232911/http://www.dcalni.gov.uk/delivering_tomorrow_s_libraries.pdf
+  topics:
+  - buildings-and-sustainability
+  - funding-and-governance
+  - digital-inclusion
+  - inclusion-and-equality
 - id: dcms-public-library-service-standards-2008
   title: Public Library Service Standards
   subtitle: null
@@ -122,6 +156,9 @@ reports:
   fictional_sample: false
   notes: Third revised edition (April 2008, published June 2008) of the DCMS Public
     Library Service Standards (PLSS 1–10) for local library authorities in England.
+  topics:
+  - buildings-and-sustainability
+  - mobile-and-rural-services
 - id: mla-controversial-material-guidance-2008
   title: Guidance on the Management of Controversial Material in Public Libraries
   subtitle: National Policy Guidance for Public Library Authorities in England
@@ -135,6 +172,9 @@ reports:
   pages: 42
   path: archive/reports/mla-controversial-material-guidance-2008
   source_url: https://nag.org.uk/wp-content/uploads/2019/03/MLA-guidance-on-the-management-of-controversial-material-in-public-libraries.pdf
+  topics:
+  - culture-and-creativity
+  - inclusion-and-equality
 - id: dcms-wirral-public-library-inquiry-2009
   title: A Local Inquiry into the Public Library Service Provided by Wirral Metropolitan
     Borough Council
@@ -150,6 +190,11 @@ reports:
   notes: Statutory local inquiry under the Public Libraries and Museums Act 1964 led
     by Sue Charteris into Wirral Metropolitan Borough Council's proposals to close
     11 branch libraries.
+  topics:
+  - closures-and-statutory-duty
+  - children-and-young-people
+  - workforce-and-leadership
+  - funding-and-governance
 - id: dcms-modernisation-review-public-libraries-2010
   title: The Modernisation Review of Public Libraries
   subtitle: A Policy Statement
@@ -163,6 +208,11 @@ reports:
   fictional_sample: false
   notes: Command Paper (Cm 7821) setting out the Government's policy statement following
     the Modernisation Review of Public Libraries in England.
+  topics:
+  - funding-and-governance
+  - single-digital-presence
+  - workforce-and-leadership
+  - reading-and-literacy
 - id: future-libraries-programme-2011
   title: 'Future Libraries: Change, Options and How to Get There'
   subtitle: Learning from the Future Libraries Programme Phase 1
@@ -173,10 +223,13 @@ reports:
   publication_date: '2011-08-01'
   year: 2011
   country: England
-  document_type: research-report
+  document_type: research
   pages: 36
   path: archive/reports/future-libraries-programme-2011
   source_url: https://webarchive.nationalarchives.gov.uk/ukgwa/20240321144749/https://www.local.gov.uk/sites/default/files/documents/view-document-f68.pdf
+  topics:
+  - funding-and-governance
+  - workforce-and-leadership
 - id: libraries-inspire-2012-16
   title: 'Libraries Inspire: The Strategic Development Framework for Welsh Libraries
     2012–16'
@@ -193,6 +246,11 @@ reports:
   isbn: 978-0-7504-6749-0
   source_url: https://webarchive.nationalarchives.gov.uk/ukgwa/20140405121327mp_/http://wales.gov.uk/docs/drah/publications/111104librariesinspireen.pdf
   path: archive/reports/libraries-inspire-2012-16
+  topics:
+  - reading-and-literacy
+  - health-and-wellbeing
+  - culture-and-creativity
+  - workforce-and-leadership
 - id: high-court-gloucestershire-somerset-libraries-judgment-2011
   title: R (Green) v Gloucestershire County Council & R (Rowe and Hird) v Somerset
     County Council
@@ -204,10 +262,13 @@ reports:
   publication_date: '2011-11-16'
   year: 2011
   country: England
-  document_type: judgment
+  document_type: legal-and-statutory
   pages: 41
   path: archive/reports/high-court-gloucestershire-somerset-libraries-judgment-2011
   source_url: https://caselaw.nationalarchives.gov.uk/ewhc/admin/2011/2687
+  topics:
+  - closures-and-statutory-duty
+  - inclusion-and-equality
 - id: carnegie-a-new-chapter-2012
   title: 'A New Chapter: Public library services in the 21st century'
   subtitle: null
@@ -218,17 +279,19 @@ reports:
   - Liz Macdonald
   - Carnegie UK Trust
   country: United Kingdom
-  document_type: research-report
+  document_type: research
   pages: 72
   source_url: https://carnegieuk.org/wp-content/uploads/2024/11/A-new-chapter.pdf
   path: archive/reports/carnegie-a-new-chapter-2012
+  topics:
+  - funding-and-governance
 - id: ace-envisioning-the-library-of-the-future-2013
   title: Envisioning the library of the future
   subtitle: 'Phases 1 and 2: full report'
   year: 2013
   publisher: Arts Council England
   country: England
-  document_type: research-report
+  document_type: research
   pages: 46
   path: archive/reports/ace-envisioning-the-library-of-the-future-2013
   review_level: reviewed
@@ -236,6 +299,11 @@ reports:
   notes: Independent research report by Ipsos MORI and Shared Intelligence for Arts
     Council England's Envisioning the library of the future programme (Phases 1 and
     2).
+  topics:
+  - funding-and-governance
+  - reading-and-literacy
+  - children-and-young-people
+  - workforce-and-leadership
 - id: ace-the-library-of-the-future-2013
   title: The library of the future
   subtitle: A response to Envisioning the library of the future by Arts Council England
@@ -251,6 +319,8 @@ reports:
   notes: Arts Council England response by Chief Executive Alan Davey to the Envisioning
     the library of the future research programme, setting out four priorities for
     a 21st century public library service.
+  topics:
+  - culture-and-creativity
 - id: dcal-delivering-tomorrows-libraries-standards-2014-2019
   title: 'Delivering Tomorrow''s Libraries: Public Library Standards, 2014–19'
   subtitle: Statutory standards for public library services in Northern Ireland
@@ -264,6 +334,8 @@ reports:
   pages: 4
   path: archive/reports/dcal-delivering-tomorrows-libraries-standards-2014-2019
   source_url: https://www.communities-ni.gov.uk/sites/default/files/publications/dcal/delivering-tomorrows-libraries-public-library-standards-2014-19_0.pdf
+  topics:
+  - digital-inclusion
 - id: expert-review-public-libraries-wales-2014
   title: Expert Review of Public Libraries in Wales 2014
   subtitle: An Independent Review of the Public Library Service in Wales and Recommendations
@@ -279,6 +351,9 @@ reports:
   notes: Major independent review commissioned by the Welsh Government to examine
     public library services across Wales, local authority statutory obligations, regional
     collaboration models, and strategic options for future delivery.
+  topics:
+  - closures-and-statutory-duty
+  - funding-and-governance
 - id: independent-library-report-for-england-2014
   title: Independent Library Report for England
   subtitle: null
@@ -293,6 +368,11 @@ reports:
   notes: Independent review chaired by William Sieghart examining public library services
     in England, recommending a national digital network, Wi-Fi roll-out, and the creation
     of the Libraries Taskforce.
+  topics:
+  - digital-inclusion
+  - workforce-and-leadership
+  - community-managed-libraries
+  - single-digital-presence
 - id: welsh-public-library-standards-fifth-framework
   title: 'Libraries Making a Difference: The Fifth Quality Framework of Welsh Public
     Library Standards 2014–2017'
@@ -308,6 +388,11 @@ reports:
   notes: Official Welsh Public Library Standards Fifth Quality Framework (2014-2017),
     establishing core entitlements, performance quality indicators, and outcome measurement
     for public library authorities across Wales.
+  topics:
+  - funding-and-governance
+  - workforce-and-leadership
+  - closures-and-statutory-duty
+  - health-and-wellbeing
 - id: ace-bop-economic-review-2014
   title: Evidence Review of the Economic Contribution of Libraries
   subtitle: Final Report
@@ -318,10 +403,15 @@ reports:
   - BOP Consulting
   - Arts Council England
   country: England
-  document_type: research-report
+  document_type: research
   pages: 64
   source_url: https://www.artscouncil.org.uk/sites/default/files/download-file/Evidence_review_economic_contribution_libraries_2014.pdf
   path: archive/reports/ace-bop-economic-review-2014
+  topics:
+  - economic-impact-and-enterprise
+  - health-and-wellbeing
+  - digital-inclusion
+  - children-and-young-people
 - id: carnegie-speaking-volumes-2014
   title: 'Speaking Volumes: The Impact of Public Libraries on Wellbeing'
   subtitle: null
@@ -331,10 +421,15 @@ reports:
   creators:
   - Carnegie UK Trust
   country: United Kingdom
-  document_type: briefing-paper
+  document_type: briefing
   pages: 2
   source_url: https://carnegieuk.org/publications/speaking-volumes-leaflet/
   path: archive/reports/carnegie-speaking-volumes-2014
+  topics:
+  - health-and-wellbeing
+  - economic-impact-and-enterprise
+  - culture-and-creativity
+  - mobile-and-rural-services
 - id: ace-health-and-wellbeing-benefits-2015
   title: The Health and Wellbeing Benefits of Public Libraries
   subtitle: Full report
@@ -348,10 +443,14 @@ reports:
   - Simetrica
   - Arts Council England
   country: England
-  document_type: research-report
+  document_type: research
   pages: 45
   source_url: https://www.artscouncil.org.uk/sites/default/files/download-file/The%20health%20and%20wellbeing%20benefits%20of%20public%20libraries.pdf
   path: archive/reports/ace-health-and-wellbeing-benefits-2015
+  topics:
+  - health-and-wellbeing
+  - economic-impact-and-enterprise
+  - reading-and-literacy
 - id: ambition-and-opportunity-2015
   title: 'Ambition & Opportunity: A Strategy for Public Libraries in Scotland 2015–2020'
   subtitle: A Strategy for Public Libraries in Scotland 2015–2020
@@ -367,6 +466,11 @@ reports:
   pages: 48
   source_url: https://scottishlibraries.org/media/1133/ambition-opportunity-scotlands-national-public-library-strategy.pdf
   path: archive/reports/ambition-and-opportunity-2015
+  topics:
+  - health-and-wellbeing
+  - economic-impact-and-enterprise
+  - reading-and-literacy
+  - culture-and-creativity
 - id: dcms-annual-libraries-report-2015
   title: Annual Report to Parliament on Public Library Activities During 2015
   subtitle: Report under the Public Libraries and Museums Act 1964 for 2015
@@ -382,6 +486,11 @@ reports:
     Libraries and Museums Act 1964 covering superintendence, inquiry letters (Newcastle,
     Sheffield, Lincolnshire, Harrow, Southampton), Sieghart report response, creation
     of the Leadership for Libraries Taskforce, and Wi-Fi roll-out.
+  topics:
+  - reading-and-literacy
+  - digital-inclusion
+  - workforce-and-leadership
+  - community-managed-libraries
 - id: libraries-taskforce-progress-report-2015-1
   title: 'Leadership for Libraries Taskforce: Six Month Progress Report (April to
     September 2015)'
@@ -389,7 +498,7 @@ reports:
   year: 2015
   publisher: Leadership for Libraries Taskforce
   country: England
-  document_type: governance
+  document_type: research
   pages: 1
   path: archive/reports/libraries-taskforce-progress-report-2015-1
   review_level: reviewed
@@ -397,13 +506,18 @@ reports:
   notes: First six-month progress report of the Leadership for Libraries Taskforce
     covering April to September 2015, accompanied by the Government response by Culture
     Minister Ed Vaizey agreeing to publish a joint vision document by summer 2016.
+  topics:
+  - workforce-and-leadership
+  - health-and-wellbeing
+  - economic-impact-and-enterprise
+  - reading-and-literacy
 - id: libraries-taskforce-terms-of-reference-2015
   title: 'Libraries Taskforce: Terms of Reference'
   subtitle: null
   year: 2015
   publisher: Libraries Taskforce
   country: England
-  document_type: governance
+  document_type: research
   pages: 1
   path: archive/reports/libraries-taskforce-terms-of-reference-2015
   review_level: reviewed
@@ -411,6 +525,10 @@ reports:
   notes: Founding governance charter, roles, remits of member bodies, and operational
     ways of working of the Leadership for Libraries Taskforce established in March
     2015.
+  topics:
+  - health-and-wellbeing
+  - funding-and-governance
+  - workforce-and-leadership
 - id: scl-universal-offers
   title: The Universal Offers for Public Libraries
   subtitle: The foundation for a successful and comprehensive library service
@@ -424,6 +542,11 @@ reports:
   pages: 7
   path: archive/reports/scl-universal-offers
   source_url: http://goscl.com/wp-content/uploads/UniversalOfferBooklet.pdf
+  topics:
+  - reading-and-literacy
+  - children-and-young-people
+  - health-and-wellbeing
+  - workforce-and-leadership
 - id: dcms-libraries-as-a-statutory-service-2016
   title: Libraries as a Statutory Service
   subtitle: Guidance for Local Authorities on Providing a Comprehensive and Efficient
@@ -440,6 +563,10 @@ reports:
     governing public library services under the Public Libraries and Museums Act 1964,
     ministerial superintendence duties, handling of representations, and learning
     from the Wirral inquiry.
+  topics:
+  - closures-and-statutory-duty
+  - inclusion-and-equality
+  - funding-and-governance
 - id: libraries-deliver-ambition-2016
   title: 'Libraries Deliver: Ambition for Public Libraries in England 2016 to 2021'
   subtitle: null
@@ -454,13 +581,18 @@ reports:
   notes: Joint national strategy and vision for public library services in England
     from 2016 to 2021, produced by the Leadership for Libraries Taskforce and endorsed
     by DCMS and LGA.
+  topics:
+  - reading-and-literacy
+  - workforce-and-leadership
+  - funding-and-governance
+  - culture-and-creativity
 - id: libraries-taskforce-ambition-action-plan-2016
   title: 'Libraries Deliver: Ambition Action Plan'
   subtitle: Action Plan to 2021 and Challenge to Central and Local Government
   year: 2016
   publisher: Libraries Taskforce
   country: England
-  document_type: action-plan
+  document_type: policy-paper
   pages: 9
   path: archive/reports/libraries-taskforce-ambition-action-plan-2016
   review_level: reviewed
@@ -468,6 +600,9 @@ reports:
   notes: 'Official action plan and monitoring framework (Annex 2 to Libraries Deliver:
     Ambition for Public Libraries in England 2016 to 2021) outlining national actions,
     deadlines, lead bodies, and challenges to central and local government.'
+  topics:
+  - funding-and-governance
+  - workforce-and-leadership
 - id: libraries-taskforce-community-libraries-toolkit-2016
   title: 'Community Managed Libraries: Good Practice Toolkit'
   subtitle: null
@@ -482,6 +617,11 @@ reports:
   notes: Comprehensive national good practice guidance and operational toolkit produced
     by the Libraries Taskforce for councils and community groups considering, setting
     up, or operating community managed and supported libraries.
+  topics:
+  - community-managed-libraries
+  - funding-and-governance
+  - workforce-and-leadership
+  - economic-impact-and-enterprise
 - id: libraries-taskforce-progress-report-2015-2
   title: 'Leadership for Libraries Taskforce: Six Month Progress Report (October 2015
     to March 2016)'
@@ -489,13 +629,18 @@ reports:
   year: 2016
   publisher: Libraries Taskforce
   country: England
-  document_type: governance
+  document_type: research
   pages: 1
   path: archive/reports/libraries-taskforce-progress-report-2015-2
   review_level: reviewed
   fictional_sample: false
   notes: Second six-month progress report of the Leadership for Libraries Taskforce
     covering October 2015 to March 2016.
+  topics:
+  - workforce-and-leadership
+  - economic-impact-and-enterprise
+  - health-and-wellbeing
+  - funding-and-governance
 - id: libraries-taskforce-progress-report-2016-1
   title: 'Leadership for Libraries Taskforce: Six Month Progress Report (April to
     September 2016)'
@@ -503,7 +648,7 @@ reports:
   year: 2016
   publisher: Libraries Taskforce
   country: England
-  document_type: governance
+  document_type: research
   pages: 1
   path: archive/reports/libraries-taskforce-progress-report-2016-1
   review_level: reviewed
@@ -511,6 +656,10 @@ reports:
   notes: 'Third six-month progress report of the Leadership for Libraries Taskforce
     covering April to September 2016, leading up to the publication of Libraries Deliver:
     Ambition for Public Libraries in England 2016 to 2021.'
+  topics:
+  - workforce-and-leadership
+  - funding-and-governance
+  - reading-and-literacy
 - id: carnegie-shining-a-light-policy-report-2017
   title: 'Shining a Light: The future of public libraries across the UK and Ireland'
   subtitle: Policy Report
@@ -525,6 +674,10 @@ reports:
   pages: 23
   path: archive/reports/carnegie-shining-a-light-policy-report-2017
   source_url: https://carnegieuk.org/wp-content/uploads/2024/10/Policy-Report-Shining-a-Light-2.pdf
+  topics:
+  - health-and-wellbeing
+  - workforce-and-leadership
+  - economic-impact-and-enterprise
 - id: dcms-annual-libraries-report-2016
   title: Annual Report to Parliament on Public Library Activities During 2016
   subtitle: Report under the Public Libraries and Museums Act 1964 for 2016
@@ -540,6 +693,11 @@ reports:
     Libraries and Museums Act 1964 covering superintendence, inquiry letters (Harrow,
     Lambeth, Lancashire), wifi rollout to 99.3% of libraries, Libraries Deliver: Ambition,
     and sector partner reports.'
+  topics:
+  - digital-inclusion
+  - reading-and-literacy
+  - workforce-and-leadership
+  - health-and-wellbeing
 - id: dcms-community-managed-libraries-research-2017
   title: Research and Analysis to Explore the Service Effectiveness and Sustainability
     of Community Managed Libraries in England
@@ -556,6 +714,9 @@ reports:
   notes: Major research and analysis report commissioned by DCMS and the Libraries
     Taskforce to examine the effectiveness, governance models, service quality, and
     financial sustainability of community managed libraries across England.
+  topics:
+  - community-managed-libraries
+  - funding-and-governance
 - id: libraries-taskforce-adm-toolkit-2017
   title: 'Libraries: Alternative Delivery Models Toolkit'
   subtitle: Toolkit and Case Studies for Library Service Delivery Models
@@ -570,6 +731,10 @@ reports:
   notes: Practical guidance, stages, legal forms, and case studies for local authorities
     and library services investigating or establishing alternative delivery models
     (public service mutuals, trusts, joint ventures).
+  topics:
+  - funding-and-governance
+  - economic-impact-and-enterprise
+  - community-managed-libraries
 - id: libraries-taskforce-outcomes-progress-indicators-2017
   title: Proposed Progress Indicators for the 7 Outcomes Libraries Deliver
   subtitle: Outcomes Progress Indicators for Libraries in England
@@ -584,6 +749,11 @@ reports:
   notes: 'Baseline indicators and measurement methodology published by the Libraries
     Taskforce to track progress across the 7 Outcomes identified in Libraries Deliver:
     Ambition.'
+  topics:
+  - reading-and-literacy
+  - culture-and-creativity
+  - economic-impact-and-enterprise
+  - health-and-wellbeing
 - id: libraries-taskforce-planning-toolkit-2017
   title: 'Libraries Shaping the Future: Good Practice Toolkit'
   subtitle: Guidance for Library Services and Local Authorities
@@ -597,13 +767,18 @@ reports:
   fictional_sample: false
   notes: Strategic planning, evidence base, delivery models, and service transformation
     toolkit produced by the Libraries Taskforce in partnership with the LGA.
+  topics:
+  - health-and-wellbeing
+  - reading-and-literacy
+  - economic-impact-and-enterprise
+  - funding-and-governance
 - id: libraries-taskforce-progress-report-2016-2
   title: 'Libraries Taskforce: Six Month Progress Report (October 2016 to March 2017)'
   subtitle: Fourth Progress Report to Ministers and the Local Government Association
   year: 2017
   publisher: Libraries Taskforce
   country: England
-  document_type: governance
+  document_type: research
   pages: 1
   path: archive/reports/libraries-taskforce-progress-report-2016-2
   review_level: reviewed
@@ -611,19 +786,25 @@ reports:
   notes: Fourth six-month progress report of the Libraries Taskforce covering October
     2016 to March 2017, detailing the launch and early implementation of the Ambition
     Action Plan.
+  topics:
+  - workforce-and-leadership
+  - funding-and-governance
 - id: libraries-taskforce-progress-report-2017-1
   title: 'Libraries Taskforce: Six Month Progress Report (April to September 2017)'
   subtitle: Fifth Progress Report to Ministers and the Local Government Association
   year: 2017
   publisher: Libraries Taskforce
   country: England
-  document_type: governance
+  document_type: research
   pages: 1
   path: archive/reports/libraries-taskforce-progress-report-2017-1
   review_level: reviewed
   fictional_sample: false
   notes: Fifth six-month progress report of the Libraries Taskforce covering April
     to September 2017, tracking deliverables across public library priority areas.
+  topics:
+  - funding-and-governance
+  - workforce-and-leadership
 - id: welsh-public-library-standards-sixth-framework
   title: 'Connected and Ambitious Libraries: The Sixth Quality Framework of Welsh
     Public Library Standards 2017–2020'
@@ -638,6 +819,9 @@ reports:
   pages: 28
   path: archive/reports/welsh-public-library-standards-sixth-framework
   source_url: http://gov.wales/docs/drah/publications/170331-connected-and-ambitious-libraries-en.pdf
+  topics:
+  - funding-and-governance
+  - health-and-wellbeing
 - id: dcms-annual-libraries-report-2017-2018
   title: Annual Report to Parliament on Public Libraries Activities from January 2017
     to March 2018
@@ -654,6 +838,11 @@ reports:
     Libraries and Museums Act 1964 covering superintendence, inquiry letters (Lancashire,
     Swindon, Darlington, Northamptonshire), Digital Economy Act PLR remote e-lending
     extension, and partner reports.
+  topics:
+  - single-digital-presence
+  - closures-and-statutory-duty
+  - children-and-young-people
+  - culture-and-creativity
 - id: dcms-lofe-innovation-fund-evaluation-2018
   title: 'Evaluation of the Libraries: Opportunities for Everyone Innovation Fund'
   subtitle: Final Evaluation Report on the £4 Million Fund Supporting Public Library
@@ -661,7 +850,7 @@ reports:
   year: 2018
   publisher: Department for Culture, Media and Sport
   country: England
-  document_type: evaluation
+  document_type: research
   pages: 1
   path: archive/reports/dcms-lofe-innovation-fund-evaluation-2018
   review_level: reviewed
@@ -669,6 +858,11 @@ reports:
   notes: 'Comprehensive evaluation of the £4 million Libraries: Opportunities for
     Everyone (LOFE) innovation fund, assessing outcomes across disadvantaged communities,
     digital skills, cultural engagement, and health and wellbeing.'
+  topics:
+  - inclusion-and-equality
+  - culture-and-creativity
+  - health-and-wellbeing
+  - digital-inclusion
 - id: libraries-taskforce-action-plan-to-march-2020
   title: 'Libraries Taskforce: Action Plan to March 2020'
   subtitle: 'Updated Action Plan for Libraries Deliver: Ambition for Public Libraries
@@ -679,43 +873,53 @@ reports:
   publication_date: '2018-03-01'
   year: 2018
   country: England
-  document_type: action-plan
+  document_type: policy-paper
   pages: 4
   path: archive/reports/libraries-taskforce-action-plan-to-march-2020
   source_url: https://assets.publishing.service.gov.uk/media/5a9ec3a6e5274a7bd3416fde/Libraries_Taskforce_-_Action_Plan_to_March_2020.pdf
+  topics:
+  - workforce-and-leadership
+  - funding-and-governance
 - id: libraries-taskforce-progress-report-2017-2
   title: 'Libraries Taskforce: Six Month Progress Report (October 2017 to March 2018)'
   subtitle: Sixth Progress Report to Ministers and the Local Government Association
   year: 2018
   publisher: Libraries Taskforce
   country: England
-  document_type: governance
+  document_type: research
   pages: 1
   path: archive/reports/libraries-taskforce-progress-report-2017-2
   review_level: reviewed
   fictional_sample: false
   notes: Sixth six-month progress report of the Libraries Taskforce covering October
     2017 to March 2018, reporting on action plan delivery and transition planning.
+  topics:
+  - funding-and-governance
+  - economic-impact-and-enterprise
 - id: libraries-taskforce-progress-report-2018-1
   title: 'Libraries Taskforce: Six Month Progress Report (April to September 2018)'
   subtitle: Seventh Progress Report to Ministers and the Local Government Association
   year: 2018
   publisher: Libraries Taskforce
   country: England
-  document_type: governance
+  document_type: research
   pages: 1
   path: archive/reports/libraries-taskforce-progress-report-2018-1
   review_level: reviewed
   fictional_sample: false
   notes: Seventh six-month progress report of the Libraries Taskforce covering April
     to September 2018, monitoring ongoing progress across core ambition priorities.
+  topics:
+  - health-and-wellbeing
+  - inclusion-and-equality
+  - funding-and-governance
 - id: libraries-taskforce-research-programme-2018
   title: 'Libraries Taskforce: Research Programme'
   subtitle: Future Research Priorities for Public Libraries in England
   year: 2018
   publisher: Libraries Taskforce
   country: England
-  document_type: research-report
+  document_type: research
   pages: 1
   path: archive/reports/libraries-taskforce-research-programme-2018
   review_level: reviewed
@@ -723,6 +927,11 @@ reports:
   notes: Research prioritisation and strategic research programme published by the
     Libraries Taskforce, mapping research priorities across library impact and service
     delivery models with accompanying research datasets.
+  topics:
+  - health-and-wellbeing
+  - economic-impact-and-enterprise
+  - community-managed-libraries
+  - culture-and-creativity
 - id: dcms-annual-libraries-report-2018-2019
   title: Annual Library Report from April 2018 to March 2019
   subtitle: Report Pursuant to Section 17 of the Public Libraries and Museums Act
@@ -739,6 +948,10 @@ reports:
     Libraries and Museums Act 1964 covering superintendence, inquiry decisions (Darlington
     and Northamptonshire), LOFE evaluation, PLR remote e-lending, and Taskforce transition
     to ACE.
+  topics:
+  - single-digital-presence
+  - economic-impact-and-enterprise
+  - closures-and-statutory-duty
 - id: dcms-barnet-library-inquiry-decision-2019
   title: Final decision letter on public library provision in Barnet
   subtitle: Letter from Minister for Arts, Heritage and Tourism stating the Secretary
@@ -747,7 +960,7 @@ reports:
   year: 2019
   publisher: Department for Digital, Culture, Media and Sport
   country: England
-  document_type: correspondence
+  document_type: legal-and-statutory
   pages: 14
   path: archive/reports/dcms-barnet-library-inquiry-decision-2019
   review_level: reviewed
@@ -756,13 +969,18 @@ reports:
     of State's decision not to direct a local inquiry under Section 10(1)(a) of the
     Public Libraries and Museums Act 1964 following Barnet Council's library changes,
     restructuring, and introduction of self-service technology enabled opening.
+  topics:
+  - closures-and-statutory-duty
+  - culture-and-creativity
+  - inclusion-and-equality
+  - children-and-young-people
 - id: libraries-taskforce-progress-report-2018-2
   title: 'Libraries Taskforce: Six Month Progress Report (October 2018 to March 2019)'
   subtitle: Eighth Progress Report to Ministers and the Local Government Association
   year: 2019
   publisher: Libraries Taskforce
   country: England
-  document_type: governance
+  document_type: research
   pages: 1
   path: archive/reports/libraries-taskforce-progress-report-2018-2
   review_level: reviewed
@@ -770,19 +988,28 @@ reports:
   notes: Eighth six-month progress report of the Libraries Taskforce covering October
     2018 to March 2019, highlighting the transition of core activities to permanent
     sector leadership bodies.
+  topics:
+  - health-and-wellbeing
+  - reading-and-literacy
+  - workforce-and-leadership
+  - economic-impact-and-enterprise
 - id: libraries-taskforce-progress-report-2019-1
   title: 'Libraries Taskforce: Six Month Progress Report (April to September 2019)'
   subtitle: Ninth Progress Report to Ministers and the Local Government Association
   year: 2019
   publisher: Libraries Taskforce
   country: England
-  document_type: governance
+  document_type: research
   pages: 1
   path: archive/reports/libraries-taskforce-progress-report-2019-1
   review_level: reviewed
   fictional_sample: false
   notes: Ninth six-month progress report of the Libraries Taskforce covering April
     to September 2019, preceding the final wind-up report of March 2020.
+  topics:
+  - reading-and-literacy
+  - economic-impact-and-enterprise
+  - funding-and-governance
 - id: single-digital-presence-scoping-report
   title: 'Digital Transformation for UK Public Libraries: Five Approaches to a ‘Single
     Digital Presence’'
@@ -798,10 +1025,14 @@ reports:
   publication_date: '2019-06-01'
   year: 2019
   country: United Kingdom
-  document_type: report
+  document_type: research
   pages: 39
   source_url: https://www.carnegieuktrust.org.uk/publications/digital-transformation-for-uk-public-libraries-five-approaches-to-a-single-digital-presence/
   path: archive/reports/single-digital-presence-scoping-report
+  topics:
+  - single-digital-presence
+  - economic-impact-and-enterprise
+  - funding-and-governance
 - id: bipc-national-network-impact-report
   title: 'Democratising Entrepreneurship: Libraries as Engines of Economic Growth'
   subtitle: A Three-Year Economic Impact Analysis, January 2016 – December 2018
@@ -812,10 +1043,12 @@ reports:
   publication_date: '2019-06-01'
   year: 2019
   country: United Kingdom
-  document_type: impact-report
+  document_type: research
   pages: 1
   path: archive/reports/bipc-national-network-impact-report
   source_url: https://www.local.gov.uk/sites/default/files/documents/Democratising%20entrepreneurship%20-%20libraries%20as%20engines%20of%20economic%20growth%20-%20Libraries%20Advocacy%20webinar%20Economic%20Renewal%20-%2011%20January%20202%20-%20Michelle%20Alford%204%20-%20BIPC%20Network%20Infographic%202019.pdf
+  topics:
+  - economic-impact-and-enterprise
 - id: slic-libraries-on-the-move-2019
   title: 'Libraries on the Move: The Impact of Mobile Library Services in Scotland'
   subtitle: Research Report Commissioned by the Scottish Library and Information Council
@@ -830,6 +1063,11 @@ reports:
   notes: Landmark national research report commissioned by SLIC and undertaken by
     Dr Alyson Tyler on the use, social impact, vehicle fleets, and community value
     of mobile library services in Scotland.
+  topics:
+  - mobile-and-rural-services
+  - health-and-wellbeing
+  - reading-and-literacy
+  - children-and-young-people
 - id: commons-library-briefing-public-libraries-2019
   title: Public Libraries
   subtitle: House of Commons Library Briefing Paper Number 5875
@@ -840,7 +1078,7 @@ reports:
   publication_date: '2019-06-20'
   year: 2019
   country: United Kingdom
-  document_type: research
+  document_type: briefing
   pages: 21
   path: archive/reports/commons-library-briefing-public-libraries-2019
   source_url: https://defenddigitalme.org/wp-content/uploads/2019/11/SN05875.pdf
@@ -850,6 +1088,10 @@ reports:
     providing parliamentary research on statutory duties under the Public Libraries
     and Museums Act 1964, the Sieghart Review, the Libraries Taskforce, library closures,
     and a 14-year statistical time series (2004/05 to 2017/18) for Great Britain.
+  topics:
+  - closures-and-statutory-duty
+  - community-managed-libraries
+  - reading-and-literacy
 - id: carnegie-making-a-difference-2020
   title: 'Making a Difference: Libraries, Lockdown and Looking Ahead'
   subtitle: null
@@ -860,10 +1102,14 @@ reports:
   publication_date: '2020-10-13'
   year: 2020
   country: United Kingdom
-  document_type: research-report
+  document_type: research
   pages: 54
   path: archive/reports/carnegie-making-a-difference-2020
   source_url: https://www.carnegieuktrust.org.uk/publications/making-a-difference-libraries-lockdown-and-looking-ahead/
+  topics:
+  - health-and-wellbeing
+  - single-digital-presence
+  - workforce-and-leadership
 - id: dcms-annual-libraries-report-2019-2020
   title: Annual Libraries Report 2019 to 2020
   subtitle: Report Pursuant to Section 17 of the Public Libraries and Museums Act
@@ -880,6 +1126,11 @@ reports:
     Libraries and Museums Act 1964 covering superintendence, COVID-19 pandemic initial
     response, Cultural Investment Fund, PLR remote ebook inclusion, and Taskforce
     conclusion.
+  topics:
+  - health-and-wellbeing
+  - reading-and-literacy
+  - culture-and-creativity
+  - closures-and-statutory-duty
 - id: dcms-lambeth-library-inquiry-decision-2020
   title: Final decision letter on public library provision in Lambeth
   subtitle: Letter from Minister of State for Digital and Culture stating the Secretary
@@ -888,7 +1139,7 @@ reports:
   year: 2020
   publisher: Department for Digital, Culture, Media and Sport
   country: England
-  document_type: correspondence
+  document_type: legal-and-statutory
   pages: 4
   path: archive/reports/dcms-lambeth-library-inquiry-decision-2020
   review_level: reviewed
@@ -898,6 +1149,8 @@ reports:
     Public Libraries and Museums Act 1964 following Lambeth Council's library changes,
     retaining 10 static libraries and introducing self-service opening at three neighbourhood
     branches.
+  topics:
+  - closures-and-statutory-duty
 - id: dcms-swindon-library-inquiry-decision-2020
   title: Final decision letter on public library provision in Swindon
   subtitle: Letter from Minister of State for Digital and Culture stating the Secretary
@@ -906,7 +1159,7 @@ reports:
   year: 2020
   publisher: Department for Digital, Culture, Media and Sport
   country: England
-  document_type: correspondence
+  document_type: legal-and-statutory
   pages: 3
   path: archive/reports/dcms-swindon-library-inquiry-decision-2020
   review_level: reviewed
@@ -916,6 +1169,9 @@ reports:
     Public Libraries and Museums Act 1964 following Swindon Borough Council's revised
     library service model of five core static libraries, extended access hours, and
     outreach.
+  topics:
+  - closures-and-statutory-duty
+  - mobile-and-rural-services
 - id: libraries-connected-covid-19-response-report
   title: 'Libraries in Lockdown: Connecting Communities in Crisis'
   subtitle: A report on public library services during the COVID-19 pandemic
@@ -929,10 +1185,15 @@ reports:
   publication_date: '2020-10-12'
   year: 2020
   country: England
-  document_type: research-report
+  document_type: research
   pages: 57
   path: archive/reports/libraries-connected-covid-19-response-report
   source_url: https://www.librariesconnected.org.uk/resource/libraries-lockdown-connecting-communities-crisis
+  topics:
+  - health-and-wellbeing
+  - workforce-and-leadership
+  - funding-and-governance
+  - mobile-and-rural-services
 - id: libraries-connected-pandemic-services-2020
   title: 'Libraries in the Pandemic: Evolving Services to Meet Local Need'
   subtitle: null
@@ -942,10 +1203,15 @@ reports:
   creators:
   - Libraries Connected
   country: England
-  document_type: briefing-paper
+  document_type: briefing
   pages: 12
   source_url: https://www.librariesconnected.org.uk/sites/default/files/2025-02/Libraries%20in%20the%20pandemic.pdf
   path: archive/reports/libraries-connected-pandemic-services-2020
+  topics:
+  - health-and-wellbeing
+  - reading-and-literacy
+  - children-and-young-people
+  - workforce-and-leadership
 - id: libraries-ni-corporate-plan
   title: Libraries NI Corporate Plan 2020–2024
   subtitle: Connecting People, Enriching Lives
@@ -959,6 +1225,11 @@ reports:
   pages: 36
   source_url: https://www.librariesni.org.uk/about-us/corporate-documents-and-information/plans-and-reports/corporate-plans/
   path: archive/reports/libraries-ni-corporate-plan
+  topics:
+  - health-and-wellbeing
+  - funding-and-governance
+  - workforce-and-leadership
+  - children-and-young-people
 - id: libraries-taskforce-progress-report-2020
   title: 'Libraries Taskforce: Six Month Progress Report (October 2019 to March 2020)'
   subtitle: Eighth and Final Progress Report to Ministers and the Local Government
@@ -966,7 +1237,7 @@ reports:
   year: 2020
   publisher: Libraries Taskforce
   country: England
-  document_type: governance
+  document_type: research
   pages: 1
   path: archive/reports/libraries-taskforce-progress-report-2020
   review_level: reviewed
@@ -974,6 +1245,11 @@ reports:
   notes: Eighth and final six-month progress report of the Libraries Taskforce covering
     October 2019 to March 2020, recording the formal cessation of the Taskforce on
     31 March 2020 and handover of coordination to Arts Council England.
+  topics:
+  - reading-and-literacy
+  - funding-and-governance
+  - economic-impact-and-enterprise
+  - health-and-wellbeing
 - id: dcms-annual-libraries-report-2020-2021
   title: Annual Libraries Report 2020 to 2021
   subtitle: Report Pursuant to Section 17 of the Public Libraries and Museums Act
@@ -990,6 +1266,10 @@ reports:
     Libraries and Museums Act 1964 covering superintendence, the Public Library Services
     Working Group during COVID-19, inquiry decisions (Swindon and Lambeth), PLR, and
     sector partner activities.
+  topics:
+  - health-and-wellbeing
+  - closures-and-statutory-duty
+  - reading-and-literacy
 - id: dcms-bedford-library-inquiry-decision-2021
   title: Final decision letter on public library provision in Bedford
   subtitle: Letter from Minister of State for Digital and Culture stating the Secretary
@@ -998,7 +1278,7 @@ reports:
   year: 2021
   publisher: Department for Digital, Culture, Media and Sport
   country: England
-  document_type: correspondence
+  document_type: legal-and-statutory
   pages: 4
   path: archive/reports/dcms-bedford-library-inquiry-decision-2021
   review_level: reviewed
@@ -1007,6 +1287,8 @@ reports:
     of State's decision not to direct a local inquiry under Section 10(1)(a) of the
     Public Libraries and Museums Act 1964 following Bedford Council's changes and
     introduction of Library Plus unstaffed extended access technology.
+  topics:
+  - closures-and-statutory-duty
 - id: slic-forward-public-library-strategy-2021
   title: 'Forward: Scotland''s Public Library Strategy 2021–2025'
   subtitle: Inspiring individuals and communities to reach their full potential through
@@ -1022,6 +1304,10 @@ reports:
   pages: 35
   source_url: https://scottishlibraries.org/wp-content/uploads/2024/10/slic-public-library-strategydigital_final.pdf
   path: archive/reports/slic-forward-public-library-strategy-2021
+  topics:
+  - health-and-wellbeing
+  - economic-impact-and-enterprise
+  - reading-and-literacy
 - id: dcms-annual-libraries-report-2021-2022
   title: Annual Libraries Report 2021 to 2022
   subtitle: Annual Report to Parliament on Public Libraries Activities from April
@@ -1038,6 +1324,10 @@ reports:
     Libraries and Museums Act 1964 covering superintendence, pandemic service restoration,
     PLR expansion to Northern Ireland, Libraries Improvement Fund, and sector partner
     reports.
+  topics:
+  - health-and-wellbeing
+  - reading-and-literacy
+  - closures-and-statutory-duty
 - id: libraries-connected-strategic-plan
   title: Libraries Connected Strategic Plan 2023–2027
   subtitle: Strategic Plan 2023–2027
@@ -1051,6 +1341,11 @@ reports:
   pages: 16
   source_url: https://www.librariesconnected.org.uk/resources/libraries-connected-strategic-plan-2023-2027
   path: archive/reports/libraries-connected-strategic-plan
+  topics:
+  - funding-and-governance
+  - inclusion-and-equality
+  - workforce-and-leadership
+  - health-and-wellbeing
 - id: libraries-ni-digital-inclusion-policy-2022
   title: Digital Inclusion Policy
   subtitle: null
@@ -1060,10 +1355,13 @@ reports:
   creators:
   - Libraries NI
   country: Northern Ireland
-  document_type: policy
+  document_type: policy-paper
   pages: 4
   source_url: https://www.librariesni.org.uk/about-us/corporate-documents-and-information/policies-and-procedures/
   path: archive/reports/libraries-ni-digital-inclusion-policy-2022
+  topics:
+  - digital-inclusion
+  - inclusion-and-equality
 - id: slic-how-good-is-our-public-library-service
   title: How Good is Our Public Library Service? A Public Library Quality Framework
     for Scotland
@@ -1080,6 +1378,10 @@ reports:
   pages: 30
   source_url: https://scottishlibraries.org/wp-content/uploads/2024/11/How-good-is-our-public-library-service.pdf
   path: archive/reports/slic-how-good-is-our-public-library-service
+  topics:
+  - funding-and-governance
+  - reading-and-literacy
+  - health-and-wellbeing
 - id: bipc-national-network-impact-report-later-edition
   title: 'Democratising Entrepreneurship 2.0: Libraries as engines of economic recovery
     and growth'
@@ -1090,11 +1392,14 @@ reports:
   publication_date: '2023-07-01'
   year: 2023
   country: United Kingdom
-  document_type: impact-report
+  document_type: research
   pages: 32
   path: archive/reports/bipc-national-network-impact-report-later-edition
   source_url: https://www.bl.uk/business/bl-bipc-democratising-entrepreneurship-2023.pdf
   identifier: 10.23636/wbk4-7b32
+  topics:
+  - economic-impact-and-enterprise
+  - inclusion-and-equality
 - id: dcms-annual-libraries-report-2022-2023
   title: Annual Libraries Report 2022 to 2023
   subtitle: Annual Report to Parliament on Public Libraries Activities from April
@@ -1110,6 +1415,8 @@ reports:
   notes: Annual report presented to Parliament pursuant to Section 17 of the Public
     Libraries and Museums Act 1964 covering superintendence, local authority engagements,
     PLR, the Sanderson Review, and sector partner reports.
+  topics:
+  - closures-and-statutory-duty
 - id: dcms-calderdale-library-inquiry-decision-2023
   title: Final decision letter on public library provision in Calderdale
   subtitle: Letter from Minister for Arts and Heritage stating the Secretary of State's
@@ -1117,7 +1424,7 @@ reports:
   year: 2023
   publisher: Department for Culture, Media and Sport
   country: England
-  document_type: correspondence
+  document_type: legal-and-statutory
   pages: 3
   path: archive/reports/dcms-calderdale-library-inquiry-decision-2023
   review_level: reviewed
@@ -1126,6 +1433,9 @@ reports:
     the Secretary of State's decision not to direct a local inquiry under Section
     10(1)(a) of the Public Libraries and Museums Act 1964 following library changes
     agreed by Calderdale Council.
+  topics:
+  - closures-and-statutory-duty
+  - culture-and-creativity
 - id: libraries-connected-ready-to-learn-2023
   title: 'Ready to Learn: How Public Libraries Help Children and Families Prepare
     for School'
@@ -1137,10 +1447,14 @@ reports:
   publication_date: '2023-05-01'
   year: 2023
   country: England
-  document_type: briefing-paper
+  document_type: briefing
   pages: 9
   path: archive/reports/libraries-connected-ready-to-learn-2023
   source_url: https://www.librariesconnected.org.uk/resources/ready-learn-how-public-libraries-help-children-and-families-prepare-school
+  topics:
+  - children-and-young-people
+  - reading-and-literacy
+  - health-and-wellbeing
 - id: libraries-connected-libraries-for-living-better-2023
   title: Libraries for Living, and for Living Better
   subtitle: The Value and Impact of Public Libraries in the East of England
@@ -1159,10 +1473,15 @@ reports:
   - Health Economics Consulting
   - Libraries Connected East
   country: England
-  document_type: research-report
+  document_type: research
   pages: 118
   source_url: https://www.librariesconnected.org.uk/sites/default/files/2024-10/Libraries%20for%20Living%2C%20and%20for%20Living%20Better.pdf
   path: archive/reports/libraries-connected-libraries-for-living-better-2023
+  topics:
+  - health-and-wellbeing
+  - economic-impact-and-enterprise
+  - reading-and-literacy
+  - children-and-young-people
 - id: dcms-annual-libraries-report-2023-2024
   title: Annual Libraries Report 2023 to 2024
   subtitle: Annual Report to Parliament on Public Libraries Activities from April
@@ -1178,6 +1497,11 @@ reports:
   notes: Annual report presented to Parliament pursuant to Section 17 of the Public
     Libraries and Museums Act 1964 covering superintendence, local authority engagements,
     PLR, sector partner reports, and capital investment.
+  topics:
+  - funding-and-governance
+  - workforce-and-leadership
+  - economic-impact-and-enterprise
+  - culture-and-creativity
 - id: independent-review-of-english-public-libraries-2024
   title: An Independent Review of English Public Libraries
   subtitle: null
@@ -1192,6 +1516,10 @@ reports:
   notes: Independent review led by Baroness Elizabeth Sanderson examining challenges
     facing public libraries in England and setting out recommendations for national
     data infrastructure, branding, and ministerial coordination.
+  topics:
+  - health-and-wellbeing
+  - funding-and-governance
+  - digital-inclusion
 - id: libraries-ni-collections-development-policy-2024
   title: Collections Development Policy
   subtitle: null
@@ -1201,10 +1529,12 @@ reports:
   creators:
   - Libraries NI
   country: Northern Ireland
-  document_type: policy
+  document_type: policy-paper
   pages: 7
   source_url: https://www.librariesni.org.uk/about-us/corporate-documents-and-information/policies-and-procedures/
   path: archive/reports/libraries-ni-collections-development-policy-2024
+  topics:
+  - culture-and-creativity
 - id: libraries-ni-opening-hours-policy-2024
   title: Opening Hours Policy
   subtitle: null
@@ -1214,10 +1544,12 @@ reports:
   creators:
   - Libraries NI
   country: Northern Ireland
-  document_type: policy
+  document_type: policy-paper
   pages: 4
   source_url: https://www.librariesni.org.uk/about-us/corporate-documents-and-information/policies-and-procedures/
   path: archive/reports/libraries-ni-opening-hours-policy-2024
+  topics:
+  - buildings-and-sustainability
 - id: libraries-ni-safe-and-welcoming-libraries-policy-2024
   title: Safe and Welcoming Libraries Policy
   subtitle: null
@@ -1227,10 +1559,13 @@ reports:
   creators:
   - Libraries NI
   country: Northern Ireland
-  document_type: policy
+  document_type: policy-paper
   pages: 5
   source_url: https://www.librariesni.org.uk/media/qxnb2iqu/safe-and-welcoming-libraries-policy-v3-december-2024.pdf
   path: archive/reports/libraries-ni-safe-and-welcoming-libraries-policy-2024
+  topics:
+  - buildings-and-sustainability
+  - health-and-wellbeing
 - id: libraries-ni-reading-strategy-2024-2027
   title: Reading and Reader Development Strategy 2024–2027
   subtitle: null
@@ -1244,6 +1579,8 @@ reports:
   pages: 5
   path: archive/reports/libraries-ni-reading-strategy-2024-2027
   source_url: https://www.librariesni.org.uk/about-us/corporate-documents-and-information/policies-and-procedures/
+  topics:
+  - reading-and-literacy
 - id: slic-mobile-libraries-in-scotland-2024
   title: Mobile Libraries in Scotland 2024 Report
   subtitle: An Update to Libraries on the Move (2019) on Current Mobile Library Provision,
@@ -1259,6 +1596,9 @@ reports:
   notes: Major national research report updating Libraries on the Move (2019), detailing
     post-pandemic public mobile library services, ageing vehicle fleets, green/electric
     transition challenges, and strategic fit across Scotland.
+  topics:
+  - mobile-and-rural-services
+  - health-and-wellbeing
 - id: libraries-connected-service-redesign-legal-considerations-2024
   title: 'Library Service Redesign: Legal Considerations'
   subtitle: Briefing guidance for local library authorities in England
@@ -1274,6 +1614,9 @@ reports:
     duties under the Public Libraries and Museums Act 1964, Section 149 Equality Act
     2010 PSED, consultation standards, local inquiries, and judicial review precedent
     (Wirral, Gloucestershire, Somerset, Brent, Lincolnshire).
+  topics:
+  - closures-and-statutory-duty
+  - inclusion-and-equality
 - id: dcms-annual-libraries-report-2024-2025
   title: Annual Libraries Report 2024 to 2025
   subtitle: Annual Report to Parliament on Public Libraries Activities from April
@@ -1289,6 +1632,9 @@ reports:
   notes: Annual report presented to Parliament pursuant to Section 17 of the Public
     Libraries and Museums Act 1964 covering superintendence, local authority engagements,
     library usage statistics, byelaws, and the Libraries Improvement Fund.
+  topics:
+  - funding-and-governance
+  - closures-and-statutory-duty
 - id: libraries-connected-library-loans-review-2025
   title: 'Library Loans Review: Trends in Public Library Borrowing'
   subtitle: Report for Libraries Connected
@@ -1299,10 +1645,15 @@ reports:
   publication_date: '2025-10-17'
   year: 2025
   country: United Kingdom
-  document_type: research-report
+  document_type: research
   pages: 49
   path: archive/reports/libraries-connected-library-loans-review-2025
   source_url: https://www.librariesconnected.org.uk/resources/library-loans-review
+  topics:
+  - reading-and-literacy
+  - children-and-young-people
+  - funding-and-governance
+  - health-and-wellbeing
 - id: libraries-connected-power-of-prevention-2025
   title: 'The Power of Prevention: The Economic and Wellbeing Impact of Library Activities
     for Mental Health and Older Adults'
@@ -1315,10 +1666,14 @@ reports:
   publication_date: '2025-11-01'
   year: 2025
   country: England
-  document_type: research-report
+  document_type: research
   pages: 31
   path: archive/reports/libraries-connected-power-of-prevention-2025
   source_url: https://www.librariesconnected.org.uk/resources/power-prevention-economic-and-wellbeing-impact-library-activities-mental-health-and-older
+  topics:
+  - health-and-wellbeing
+  - economic-impact-and-enterprise
+  - funding-and-governance
 - id: libraries-connected-universal-library-offers-refresh
   title: Universal Library Offers
   subtitle: A national strategic framework for public libraries in England and Wales
@@ -1332,6 +1687,10 @@ reports:
   pages: 4
   path: archive/reports/libraries-connected-universal-library-offers-refresh
   source_url: https://www.librariesconnected.org.uk/sites/default/files/2026-03/ULO%20Infographics%202025%20-%20branded.pdf
+  topics:
+  - reading-and-literacy
+  - health-and-wellbeing
+  - culture-and-creativity
 - id: libraries-ni-corporate-plan-2025-2030
   title: Libraries NI Corporate Plan 2025–2030
   subtitle: Delivering for People, Delivering for Communities
@@ -1345,6 +1704,11 @@ reports:
   pages: 56
   path: archive/reports/libraries-ni-corporate-plan-2025-2030
   source_url: https://www.librariesni.org.uk/media/evwjzeuy/libraries-ni-corporate-plan-2025-2030.pdf
+  topics:
+  - health-and-wellbeing
+  - reading-and-literacy
+  - funding-and-governance
+  - children-and-young-people
 - id: welsh-public-library-standards-seventh-framework
   title: Public Libraries Supporting Sustainable and Connected Communities
   subtitle: The Seventh Quality Framework of Welsh Public Library Standards (2025
@@ -1359,6 +1723,11 @@ reports:
   pages: 24
   path: archive/reports/welsh-public-library-standards-seventh-framework
   source_url: https://www.gov.wales/sites/default/files/publications/2025-04/public-libraries-supporting-sustainable-and-connected-communities-the-seventh-quality-framework-of-welsh-public-libraries-standards-2025-to-2028.pdf
+  topics:
+  - health-and-wellbeing
+  - funding-and-governance
+  - community-managed-libraries
+  - reading-and-literacy
 - id: slic-securing-the-future-2025
   title: Securing the Future of Scotland’s Libraries
   subtitle: null
@@ -1372,6 +1741,11 @@ reports:
   pages: 16
   source_url: https://scottishlibraries.org/wp-content/uploads/2025/11/140825-SLIC-Vision-PRINT-FILE.pdf
   path: archive/reports/slic-securing-the-future-2025
+  topics:
+  - funding-and-governance
+  - health-and-wellbeing
+  - economic-impact-and-enterprise
+  - culture-and-creativity
 - id: libraries-ni-use-and-hire-premises-policy-2025
   title: Use and Hire of Library Premises Policy
   subtitle: Policy POL049 (Version 5)
@@ -1386,6 +1760,8 @@ reports:
   path: archive/reports/libraries-ni-use-and-hire-premises-policy-2025
   source_url: https://www.librariesni.org.uk/media/sbfbd1hm/use-and-hire-of-library-premises-policy-v5-december-2025.pdf
   review_level: converted
+  topics:
+  - buildings-and-sustainability
 - id: libraries-connected-self-access-guidance-2025
   title: 'Self Access Libraries: Guidance Note'
   subtitle: National Guidance for Public Library Services in England, Wales and Northern
@@ -1404,6 +1780,11 @@ reports:
     technology, risk assessment, safeguarding, equalities, and evaluation for Self
     Access / Open+ libraries, with detailed case studies from Libraries NI, Leicestershire,
     and Sutton.
+  topics:
+  - buildings-and-sustainability
+  - funding-and-governance
+  - inclusion-and-equality
+  - health-and-wellbeing
 - id: libraries-connected-creating-safer-libraries-guidance-2025
   title: 'Creating Safer Libraries: Guidance Note'
   subtitle: National Guidance on Incident Management, Staff Safety and Trauma-Informed
@@ -1422,6 +1803,9 @@ reports:
     building design, byelaws under section 19 of the Public Libraries and Museums
     Act 1964, de-escalation, and post-incident trauma support, developed with contributions
     from Somerset Libraries and others.
+  topics:
+  - economic-impact-and-enterprise
+  - health-and-wellbeing
 - id: dcms-annual-libraries-report-2025-2026
   title: Annual Libraries Report 2025 to 2026
   subtitle: Annual Report to Parliament on Public Libraries Activities from April
@@ -1437,6 +1821,10 @@ reports:
   notes: Annual report presented to Parliament pursuant to Section 17 of the Public
     Libraries and Museums Act 1964 covering superintendence, library participation
     survey statistics, formal complaints, byelaws, and the Libraries Improvement Fund.
+  topics:
+  - funding-and-governance
+  - closures-and-statutory-duty
+  - reading-and-literacy
 - id: libraries-connected-poverty-proofing-2026
   title: 'Poverty Proofing® Libraries: Findings and Framework'
   subtitle: In partnership with Libraries Connected, thanks to funding from Arts Council
@@ -1452,6 +1840,11 @@ reports:
   pages: 37
   path: archive/reports/libraries-connected-poverty-proofing-2026
   source_url: https://www.librariesconnected.org.uk/resources
+  topics:
+  - inclusion-and-equality
+  - children-and-young-people
+  - funding-and-governance
+  - mobile-and-rural-services
 - id: libraries-connected-volunteering-2026
   title: 'Volunteering in Public Libraries: Insights from the Libraries Connected
     Surveys'
@@ -1462,10 +1855,15 @@ reports:
   publication_date: '2026-02-16'
   year: 2026
   country: England
-  document_type: research-report
+  document_type: research
   pages: 36
   path: archive/reports/libraries-connected-volunteering-2026
   source_url: https://www.librariesconnected.org.uk/resources
+  topics:
+  - community-managed-libraries
+  - inclusion-and-equality
+  - health-and-wellbeing
+  - reading-and-literacy
 - id: libraries-ni-community-information-policy-2026
   title: Community Information Policy
   subtitle: null
@@ -1475,10 +1873,13 @@ reports:
   creators:
   - Libraries NI
   country: Northern Ireland
-  document_type: policy
+  document_type: policy-paper
   pages: 5
   source_url: https://www.librariesni.org.uk/media/1wxoqcv2/community-information-policy-v5-january-2026.pdf
   path: archive/reports/libraries-ni-community-information-policy-2026
+  topics:
+  - inclusion-and-equality
+  - closures-and-statutory-duty
 - id: sample-report-001
   title: Demonstration Public Library Review
   subtitle: Statutory Provision, Community Access, and Digital Infrastructure in Fictional
@@ -1506,6 +1907,11 @@ reports:
   pages: 23
   path: archive/reports/slic-fast-forward-public-library-strategy-2026
   source_url: https://scottishlibraries.org/wp-content/uploads/2025/10/221025-SLIC-Fast-Forward-public-library-strategy-digital.pdf
+  topics:
+  - health-and-wellbeing
+  - reading-and-literacy
+  - digital-inclusion
+  - children-and-young-people
 - id: libraries-connected-alliance-statement-2025
   title: 'Libraries through Life for the Future: A New Libraries Alliance'
   subtitle: Joint statement on the 175th anniversary of the Public Library Act 1850
@@ -1516,10 +1922,13 @@ reports:
   publication_date: '2025-10-01'
   year: 2025
   country: United Kingdom
-  document_type: policy-statement
+  document_type: policy-paper
   pages: 2
   path: archive/reports/libraries-connected-alliance-statement-2025
   source_url: https://www.librariesconnected.org.uk/sites/default/files/2025-10/Alliance%20Statement%20-%20FINAL.pdf
+  topics:
+  - reading-and-literacy
+  - funding-and-governance
 - id: libraries-connected-pride-in-place-briefing-2026
   title: 'Briefing: Pride in Place Strategy and Funding'
   subtitle: Implications and opportunities for public libraries under the UK Government's
@@ -1534,6 +1943,8 @@ reports:
   pages: 2
   path: archive/reports/libraries-connected-pride-in-place-briefing-2026
   source_url: https://www.librariesconnected.org.uk/sites/default/files/2026-01/Libraries%20Connected%20Briefing%20on%20Pride%20in%20Place%20Strategy%20and%20Funding.pdf
+  topics:
+  - funding-and-governance
 - id: somerset-library-service-vision-strategic-direction-2017
   title: Vision, Strategic Direction and Outcomes Framework 2017–2021
   subtitle: Somerset County Council Library Service Strategy and Commissioned Outcomes
@@ -1548,6 +1959,11 @@ reports:
   pages: 35
   path: archive/reports/somerset-library-service-vision-strategic-direction-2017
   source_url: https://somersetlibraries.co.uk/wp-content/uploads/2018/10/Libraries-Service-vision-and-strategic-outcomes-framework-Nov-2017-1.pdf
+  topics:
+  - health-and-wellbeing
+  - children-and-young-people
+  - economic-impact-and-enterprise
+  - inclusion-and-equality
 - id: gloucestershire-library-strategy-2023-2028
   title: Gloucestershire Libraries Strategy 2023–2028
   subtitle: Strategy for library service provision across Gloucestershire based on
@@ -1562,6 +1978,11 @@ reports:
   pages: 27
   path: archive/reports/gloucestershire-library-strategy-2023-2028
   source_url: https://gloslibraries.uk/sites/gloslibraries.uk/files/2024-08/gloucestershire-library-strategy-2023-2028.pdf
+  topics:
+  - buildings-and-sustainability
+  - culture-and-creativity
+  - inclusion-and-equality
+  - reading-and-literacy
 - id: libraries-connected-ebook-lending-report-2025
   title: 'Ebook Lending in Public Libraries: Project Summary Report'
   subtitle: Project summary report on public library digital lending models, publisher
@@ -1572,10 +1993,13 @@ reports:
   publication_date: '2025-02-01'
   year: 2025
   country: England
-  document_type: research-report
+  document_type: research
   pages: 34
   path: archive/reports/libraries-connected-ebook-lending-report-2025
   source_url: https://www.librariesconnected.org.uk/sites/default/files/2025-02/Libraries%20Connected%20-%20ebook%20lending%20in%20public%20libraries%20-%20project%20summary%20report.pdf
+  topics:
+  - single-digital-presence
+  - reading-and-literacy
 - id: libraries-connected-prison-libraries-briefing-2026
   title: Briefing on Prison Libraries
   subtitle: Overview of statutory framework, funding models, literacy levels, and
@@ -1591,6 +2015,9 @@ reports:
   pages: 5
   path: archive/reports/libraries-connected-prison-libraries-briefing-2026
   source_url: https://www.librariesconnected.org.uk/sites/default/files/2026-01/Libraries%20Connected%20Briefing%20on%20Prison%20Libraries.pdf
+  topics:
+  - reading-and-literacy
+  - funding-and-governance
 - id: joint-briefing-libraries-in-primary-schools-2025
   title: 'Briefing: Libraries in Primary Schools'
   subtitle: Joint briefing from the School Library Association (SLA), Libraries Rising,
@@ -1608,6 +2035,9 @@ reports:
   pages: 7
   path: archive/reports/joint-briefing-libraries-in-primary-schools-2025
   source_url: https://www.librariesconnected.org.uk/sites/default/files/2026-01/Joint%20Briefing%20on%20Libraries%20for%20Primary%20Schools.pdf
+  topics:
+  - children-and-young-people
+  - reading-and-literacy
 - id: libraries-connected-creative-industries-briefing-2024
   title: Public Libraries and the Creative Industries
   subtitle: Briefing note on how public libraries support, nurture, and widen access
@@ -1622,12 +2052,16 @@ reports:
   pages: 10
   path: archive/reports/libraries-connected-creative-industries-briefing-2024
   source_url: https://www.librariesconnected.org.uk/sites/default/files/2024-10/Libraries%20and%20creative%20industries.pdf
+  topics:
+  - culture-and-creativity
+  - economic-impact-and-enterprise
+  - children-and-young-people
 - id: libraries-connected-send-briefing-2025
   title: Supporting Children with Special Educational Needs and Disabilities (SEND)
   subtitle: Libraries Connected Briefing
   year: 2025
   publisher: Libraries Connected
-  country: UK
+  country: United Kingdom
   document_type: briefing
   pages: 3
   path: archive/reports/libraries-connected-send-briefing-2025
@@ -1635,6 +2069,8 @@ reports:
   notes: Briefing paper outlining how public libraries provide vital community support
     for children with special educational needs and disabilities (SEND) through inclusive
     spaces, tailored collections, and sensory programming.
+  topics:
+  - children-and-young-people
 - id: libraries-connected-south-east-social-value-2025
   title: The Power of Prevention
   subtitle: The economic and wellbeing impact of library activities for mental health
@@ -1642,13 +2078,16 @@ reports:
   year: 2025
   publisher: Libraries Connected
   country: England
-  document_type: research-report
+  document_type: research
   pages: 4
   path: archive/reports/libraries-connected-south-east-social-value-2025
   review_level: converted
   notes: Summary research report by Libraries Connected South East and Shared Intelligence
     applying HM Treasury Green Book standards to quantify the economic, health, and
     wellbeing impact of arts sessions for over-65s, volunteering, and loneliness reduction.
+  topics:
+  - health-and-wellbeing
+  - economic-impact-and-enterprise
 - id: libraries-connected-strategic-plan-2023-2027
   title: Strategic Plan 2023–2027
   subtitle: null
@@ -1662,6 +2101,11 @@ reports:
   notes: Four-year strategic plan for Libraries Connected setting out its vision,
     model of change, four action themes (Drive, Grow, Connect, Engage), five core
     principles, track record, and delivery action plan.
+  topics:
+  - inclusion-and-equality
+  - funding-and-governance
+  - workforce-and-leadership
+  - buildings-and-sustainability
 - id: libraries-connected-test-and-learn-guide-2026
   title: 'Test and Learn: A practical approach to workforce development in public
     libraries'
@@ -1677,13 +2121,16 @@ reports:
     drawing on the 'Innovating in Trusted Spaces' project across Newcastle, Northumberland,
     Nottingham City, and Inspire (Nottinghamshire) to embed experimentation, digital
     media literacy, and AI capability in public library teams.
+  topics:
+  - workforce-and-leadership
+  - reading-and-literacy
 - id: carnegie-engaging-libraries-phase-1-2019
   title: 'Engaging Libraries: Learning from Phase 1'
   subtitle: null
   year: 2019
   publisher: Carnegie UK Trust
   country: United Kingdom
-  document_type: research-report
+  document_type: research
   pages: 32
   path: archive/reports/carnegie-engaging-libraries-phase-1-2019
   review_level: converted
@@ -1691,13 +2138,16 @@ reports:
     programme (2017–2018), delivered by Carnegie UK Trust in partnership with the
     Wellcome Trust to pilot innovative public health and wellbeing engagement across
     16 UK and Irish public library services.
+  topics:
+  - health-and-wellbeing
+  - children-and-young-people
 - id: carnegie-engaging-libraries-phase-2-2022
   title: 'Engaging Libraries Phase 2: Findings in Brief'
   subtitle: null
   year: 2022
   publisher: Carnegie UK
   country: United Kingdom
-  document_type: research-report
+  document_type: research
   pages: 28
   path: archive/reports/carnegie-engaging-libraries-phase-2-2022
   review_level: converted
@@ -1705,6 +2155,10 @@ reports:
     Libraries (2019–2021), funded by Carnegie UK, Wellcome and the Wolfson Foundation,
     supporting 14 public engagement projects across 16 UK public library services
     in partnership with higher education researchers.
+  topics:
+  - health-and-wellbeing
+  - culture-and-creativity
+  - workforce-and-leadership
 - id: cms-committee-public-libraries-2005
   title: Public Libraries
   subtitle: 'Third Report of Session 2004–05, Volume I: Report, together with formal
@@ -1712,13 +2166,18 @@ reports:
   year: 2005
   publisher: House of Commons Culture, Media and Sport Committee
   country: England
-  document_type: select-committee-report
+  document_type: briefing
   pages: 62
   path: archive/reports/cms-committee-public-libraries-2005
   review_level: converted
   notes: House of Commons Culture, Media and Sport Committee third report of session
     2004–05 (HC 81-I) investigating public library policy, funding, standards, the
     People's Network, school library services, and statutory oversight in England.
+  topics:
+  - funding-and-governance
+  - children-and-young-people
+  - digital-inclusion
+  - inclusion-and-equality
 - id: cms-committee-library-closures-2012
   title: Library Closures
   subtitle: 'Third Report of Session 2012–13, Volume I: Report, together with formal
@@ -1726,7 +2185,7 @@ reports:
   year: 2012
   publisher: The Stationery Office Limited
   country: England
-  document_type: select-committee-report
+  document_type: briefing
   pages: 137
   path: archive/reports/cms-committee-library-closures-2012
   review_level: converted
@@ -1734,6 +2193,11 @@ reports:
     (HC 587) into post-2010 library closures, the statutory duty under the 1964 Act,
     the Wirral Inquiry and Charteris Report, community libraries and volunteers, and
     digital e-lending.
+  topics:
+  - closures-and-statutory-duty
+  - funding-and-governance
+  - community-managed-libraries
+  - buildings-and-sustainability
 - id: scl-inspiring-people-connecting-communities-2014
   title: 'Public Libraries in 2014/15: Inspiring People, Connecting Communities'
   subtitle: A Policy Briefing
@@ -1747,32 +2211,44 @@ reports:
   notes: National policy briefing by the Society of Chief Librarians setting out the
     initial four Universal Offers (Reading, Information, Digital, Health) and national
     statistics on public library reach and impact.
+  topics:
+  - reading-and-literacy
+  - health-and-wellbeing
 - id: scl-digital-leadership-skills-2014
   title: 'Digital Leadership Skills: Overview Report'
   subtitle: A report by Shared Intelligence for the Society of Chief Librarians
   year: 2014
   publisher: Society of Chief Librarians
   country: England
-  document_type: research-report
+  document_type: research
   pages: 17
   path: archive/reports/scl-digital-leadership-skills-2014
   review_level: converted
   notes: Foundational research report by Shared Intelligence for the Society of Chief
     Librarians evaluating digital leadership competencies, horizon scanning, LMS renewal,
     public Wi-Fi, and e-lending.
+  topics:
+  - digital-inclusion
+  - workforce-and-leadership
+  - single-digital-presence
 - id: scl-wales-impact-older-people-2014
   title: The Impact of Public Libraries on the Lives of Older People
   subtitle: A perspective by the Society of Chief Librarians (Wales)
   year: 2014
   publisher: Society of Chief Librarians Wales
   country: Wales
-  document_type: policy-report
+  document_type: policy-paper
   pages: 31
   path: archive/reports/scl-wales-impact-older-people-2014
   review_level: converted
   notes: Evidence report by Karen Eynon for SCL Wales analyzing the lifelong learning,
     digital inclusion, social isolation, and health and wellbeing impacts of Welsh
     public libraries on older adults.
+  topics:
+  - inclusion-and-equality
+  - health-and-wellbeing
+  - digital-inclusion
+  - mobile-and-rural-services
 - id: scl-access-to-research-2015
   title: 'Access to Research: Final Report'
   subtitle: A report to the Publishers Licensing Society and the Society of Chief
@@ -1780,7 +2256,7 @@ reports:
   year: 2015
   publisher: Publishers Licensing Society and Society of Chief Librarians
   country: England
-  document_type: evaluation-report
+  document_type: research
   pages: 48
   path: archive/reports/scl-access-to-research-2015
   review_level: converted
@@ -1788,6 +2264,9 @@ reports:
     the two-year national trial of Access to Research (A2R), which opened walk-in
     access to over 10 million academic articles in UK public libraries following the
     Finch Report.
+  topics:
+  - workforce-and-leadership
+  - economic-impact-and-enterprise
 - id: scl-essential-digital-infrastructure-2015
   title: 'Essential Digital Infrastructure for Public Libraries in England: A plan
     for moving forward'
@@ -1795,7 +2274,7 @@ reports:
   publisher: Society of Chief Librarians and Arts Council England
   year: 2015
   country: England
-  document_type: feasibility-study
+  document_type: research
   pages: 150
   path: archive/reports/scl-essential-digital-infrastructure-2015
   review_level: converted
@@ -1803,6 +2282,11 @@ reports:
     Chief Librarians and Arts Council England recommending a standards-based, modular
     digital platform (Single Digital Presence) for public libraries in England following
     the Sieghart Review.
+  topics:
+  - single-digital-presence
+  - reading-and-literacy
+  - digital-inclusion
+  - funding-and-governance
 - id: scl-universal-learning-offer-2015
   title: The Universal Learning Offer
   subtitle: null
@@ -1817,58 +2301,78 @@ reports:
     Offer) developed by the Society of Chief Librarians (SCL) in partnership with
     ASCEL and supported by Arts Council England, launched in October 2015 alongside
     Code Green and FutureLearn MOOC pilot projects.
+  topics:
+  - children-and-young-people
+  - economic-impact-and-enterprise
 - id: scl-universal-learning-offer-development-2015
   title: Development of the Public Library Universal Learning Offer
   subtitle: Executive summary of report
   publisher: Society of Chief Librarians
   year: 2015
   country: England
-  document_type: research-report
+  document_type: research
   pages: 6
   path: archive/reports/scl-universal-learning-offer-development-2015
   review_level: converted
   notes: Executive summary of the consultancy report prepared by RedQuadrant for the
     Society of Chief Librarians establishing the evidence base, baseline definitions,
     and stretch pilots (Code Green, MOOCs) for the fifth Universal Offer.
+  topics:
+  - children-and-young-people
 - id: scl-wales-health-wellbeing-2012
   title: 'Public Libraries in Wales: Health, Wellbeing and Social Benefits'
   subtitle: A perspective by the Society of Chief Librarians in Wales
   publisher: Society of Chief Librarians (Wales)
   year: 2012
   country: Wales
-  document_type: research-report
+  document_type: research
   pages: 49
   path: archive/reports/scl-wales-health-wellbeing-2012
   review_level: converted
   notes: Comprehensive research report prepared by Karen Eynon for the Society of
     Chief Librarians (Wales) examining the health, wellbeing, and social benefits
     delivered by public library services across all 22 Welsh local authorities.
+  topics:
+  - health-and-wellbeing
+  - reading-and-literacy
+  - children-and-young-people
+  - inclusion-and-equality
 - id: scl-wales-digital-divide-2010
   title: 'Addressing the Digital Divide: Public Libraries in Wales'
   subtitle: A report by the Society of Chief Librarians (Wales)
   publisher: Society of Chief Librarians (Wales)
   year: 2010
   country: Wales
-  document_type: policy-report
+  document_type: policy-paper
   pages: 26
   path: archive/reports/scl-wales-digital-divide-2010
   review_level: converted
   notes: Report by the Society of Chief Librarians (Wales) demonstrating the critical
     role of public libraries in tackling digital exclusion across Wales, submitted
     to the Welsh Assembly Government.
+  topics:
+  - digital-inclusion
+  - inclusion-and-equality
+  - reading-and-literacy
+  - workforce-and-leadership
 - id: scl-wales-workforce-2013
   title: 'Public Libraries in Wales: Workforce'
   subtitle: Prepared by Karen Eynon on behalf of the Society of Chief Librarians (Wales)
   publisher: Society of Chief Librarians (Wales)
   year: 2013
   country: Wales
-  document_type: research-report
+  document_type: research
   pages: 45
   path: archive/reports/scl-wales-workforce-2013
   review_level: converted
   notes: Comprehensive research report prepared by Karen Eynon for the Society of
     Chief Librarians (Wales) examining the skills, leadership, challenges, and training
     requirements of the public library workforce across Wales.
+  topics:
+  - workforce-and-leadership
+  - inclusion-and-equality
+  - reading-and-literacy
+  - health-and-wellbeing
 - id: scl-national-information-offer-evaluation-2012
   title: 'National Information Offer: Evaluation Report'
   subtitle: A pilot project developed in partnership by the Society of Chief Librarians
@@ -1876,13 +2380,16 @@ reports:
   publisher: Society of Chief Librarians
   year: 2012
   country: England
-  document_type: evaluation-report
+  document_type: research
   pages: 83
   path: archive/reports/scl-national-information-offer-evaluation-2012
   review_level: converted
   notes: Independent evaluation report by Sarah Wilkie and Russell Pask evaluating
     the pilot phase of the National Information Offer across pilot library authorities,
     commissioned by SCL and Arts Council England.
+  topics:
+  - workforce-and-leadership
+  - economic-impact-and-enterprise
 - id: scl-wales-wellbeing-guide-2012
   title: The Incomplete Guide to Wellbeing in Libraries
   subtitle: A showcase of public library health and wellbeing services across Wales
@@ -1896,13 +2403,17 @@ reports:
   notes: Showcase of public library health and wellbeing services across all 22 Welsh
     local authorities, produced by SCL Wales in partnership with Welsh Government
     (Libraries Inspire), with a foreword by Professor Sir Mansel Aylward CB.
+  topics:
+  - health-and-wellbeing
+  - children-and-young-people
+  - reading-and-literacy
 - id: scl-wales-importance-reading-2011
   title: The Importance of Reading
   subtitle: Public Libraries Wales
   publisher: Society of Chief Librarians (Wales)
   year: 2011
   country: Wales
-  document_type: policy-report
+  document_type: policy-paper
   pages: 28
   path: archive/reports/scl-wales-importance-reading-2011
   review_level: converted
@@ -1910,6 +2421,11 @@ reports:
     the vital role of public libraries in supporting reading, literacy, education,
     and wellbeing across Wales, with extensive customer testimonies from across Welsh
     local authorities.
+  topics:
+  - reading-and-literacy
+  - health-and-wellbeing
+  - children-and-young-people
+  - digital-inclusion
 - id: scl-wales-brighter-bolder-better-2009
   title: 'Brighter, Bolder, Better: Breathing New Life into Welsh Library Services'
   subtitle: Impact of the Welsh Assembly Government's Community Learning Libraries
@@ -1917,7 +2433,7 @@ reports:
   publisher: Society of Chief Librarians (Wales)
   year: 2009
   country: Wales
-  document_type: research-report
+  document_type: research
   pages: 42
   path: archive/reports/scl-wales-brighter-bolder-better-2009
   review_level: converted
@@ -1926,13 +2442,18 @@ reports:
     Assembly Government's Community Learning Libraries capital investment grants across
     seven local authorities (Tredegar, Nelson, Abertridwr, Colwyn Bay, Abergele, Mold,
     Treorchy, Gorseinon).
+  topics:
+  - buildings-and-sustainability
+  - children-and-young-people
+  - inclusion-and-equality
+  - reading-and-literacy
 - id: scl-wales-child-poverty-2013
   title: Public Libraries & Reducing Child Poverty in Wales
   subtitle: A report by the Society of Chief Librarians (Wales)
   year: 2013
   publisher: Society of Chief Librarians (Wales)
   country: Wales
-  document_type: research-report
+  document_type: research
   pages: 104
   path: archive/reports/scl-wales-child-poverty-2013
   review_level: converted
@@ -1940,6 +2461,11 @@ reports:
     Chief Librarians (Wales) examining the role and contribution of Welsh public libraries
     in tackling child poverty across all three objectives of the Welsh Government
     Child Poverty Strategy.
+  topics:
+  - children-and-young-people
+  - inclusion-and-equality
+  - economic-impact-and-enterprise
+  - reading-and-literacy
 - id: scl-ascel-childrens-promise-2014
   title: Children and Young People's Promise in Public Libraries
   subtitle: How the Children's Promise links to the Universal Offers
@@ -1947,20 +2473,24 @@ reports:
   publisher: Association of Senior Children's and Education Librarians and Society
     of Chief Librarians
   country: United Kingdom
-  document_type: policy-report
+  document_type: policy-paper
   pages: 6
   path: archive/reports/scl-ascel-childrens-promise-2014
   review_level: converted
   notes: National standard and policy framework agreed between ASCEL and the Society
     of Chief Librarians setting out expectations and recommendations for library provision
     for children and young people across the Universal Offers.
+  topics:
+  - children-and-young-people
+  - reading-and-literacy
+  - health-and-wellbeing
 - id: libraries-connected-literacy-recovery-2022
   title: Public Libraries and Literacy Recovery
   subtitle: Supporting reading and literacy throughout life
   year: 2022
   publisher: National Literacy Trust and Libraries Connected
   country: England
-  document_type: policy-report
+  document_type: policy-paper
   pages: 14
   path: archive/reports/libraries-connected-literacy-recovery-2022
   review_level: converted
@@ -1968,6 +2498,11 @@ reports:
     with ministerial forewords by Lord Parkinson and Robin Walker MP, demonstrating
     the role of public libraries in post-pandemic literacy recovery and levelling
     up disadvantaged communities.
+  topics:
+  - reading-and-literacy
+  - health-and-wellbeing
+  - children-and-young-people
+  - inclusion-and-equality
 - id: scl-universal-culture-offer-2017
   title: Public Libraries Universal Culture Offer
   subtitle: Research and consultation report prepared on behalf of the Society of
@@ -1975,26 +2510,32 @@ reports:
   year: 2017
   publisher: Society of Chief Librarians
   country: England
-  document_type: research-report
+  document_type: research
   pages: 51
   path: archive/reports/scl-universal-culture-offer-2017
   review_level: converted
   notes: Definitive research and consultation report prepared by MetaValue on behalf
     of SCL establishing the sixth Universal Offer focused on culture, creative commissioning,
     and partnership working across English public libraries.
+  topics:
+  - culture-and-creativity
+  - children-and-young-people
+  - funding-and-governance
 - id: scl-experiential-library-family-learning-2017
   title: The Experiential Library
   subtitle: The future of family learning
   year: 2017
   publisher: Common Vision and Society of Chief Librarians
   country: England
-  document_type: research-report
+  document_type: research
   pages: 41
   path: archive/reports/scl-experiential-library-family-learning-2017
   review_level: converted
   notes: Research report prepared by think tank Common Vision (CoVi) for the Society
     of Chief Librarians and Arts Council England exploring the future of intergenerational
     family learning in public libraries across the Universal Offers.
+  topics:
+  - children-and-young-people
 - id: scl-reader-development-review-2017
   title: Review of Reader Development Activities in Libraries and Training Needs
   subtitle: Report on current practice, national survey findings, workforce training
@@ -2002,7 +2543,7 @@ reports:
   year: 2017
   publisher: Society of Chief Librarians
   country: England
-  document_type: research-report
+  document_type: research
   pages: 63
   path: archive/reports/scl-reader-development-review-2017
   review_level: converted
@@ -2010,13 +2551,18 @@ reports:
     practice, workforce training needs, national survey data, volunteer engagement,
     and 22 in-depth case studies (including Somerset Libraries BBC Radio book group
     and Yeovil Literary Festival) across English public libraries.
+  topics:
+  - reading-and-literacy
+  - community-managed-libraries
+  - workforce-and-leadership
+  - mobile-and-rural-services
 - id: dfc-public-libraries-policy-consultation-2026
   title: Consultation on a Public Libraries Policy for Northern Ireland
   subtitle: Consultation Background
   year: 2026
   publisher: Department for Communities
   country: Northern Ireland
-  document_type: consultation
+  document_type: policy-paper
   pages: 14
   path: archive/reports/dfc-public-libraries-policy-consultation-2026
   review_level: converted
@@ -2024,13 +2570,17 @@ reports:
     out the strategic vision, opportunities, challenges, funding trends, and a 16-point
     draft policy aims matrix for public library services delivered by Libraries NI
     under the Heritage, Culture and Creativity Programme.
+  topics:
+  - culture-and-creativity
+  - funding-and-governance
+  - children-and-young-people
 - id: libraries-connected-library-loans-case-studies-2025
   title: 'Library Loans Review: Case Studies'
   subtitle: Report for Libraries Connected
   year: 2025
   publisher: Libraries Connected
   country: United Kingdom
-  document_type: case-study
+  document_type: research
   pages: 7
   path: archive/reports/libraries-connected-library-loans-case-studies-2025
   review_level: converted
@@ -2038,6 +2588,11 @@ reports:
     by Libraries Connected, presenting 7 detailed local authority case studies (Wiltshire,
     Gloucestershire, Norfolk, Staffordshire, St Helens, Lewisham, Doncaster) examining
     strategies, investments, and community outreach driving book loan growth.
+  topics:
+  - reading-and-literacy
+  - mobile-and-rural-services
+  - funding-and-governance
+  - children-and-young-people
 - id: libraries-connected-primary-schools-joint-briefing-2025
   title: 'Briefing: Libraries in Primary Schools'
   subtitle: Joint briefing from the School Library Association (SLA), Libraries Rising,
@@ -2053,6 +2608,10 @@ reports:
     Libraries Connected, and CILIP welcoming the Chancellor's commitment to fund a
     library in every primary school in England and setting out core principles for
     School Library Services (SLS) and public library partnerships.
+  topics:
+  - children-and-young-people
+  - reading-and-literacy
+  - workforce-and-leadership
 - id: lga-delivering-local-solutions-councillors-guide-2017
   title: 'Delivering Local Solutions for Public Library Services: A Guide for Councillors'
   subtitle: Guidance on planning, funding, alternative delivery models, and scrutinising
@@ -2069,6 +2628,11 @@ reports:
     Taskforce, setting out statutory duties under the 1964 Act, evidence-based service
     design, co-location, alternative delivery models, community-managed libraries,
     and overview and scrutiny.
+  topics:
+  - funding-and-governance
+  - community-managed-libraries
+  - health-and-wellbeing
+  - economic-impact-and-enterprise
 - id: libraries-connected-peer-mentoring-evaluation-2026
   title: 'Libraries Connected Peer Mentoring Scheme 2025: Evaluation Report'
   subtitle: Independent evaluation of the peer mentoring programme for public library
@@ -2076,7 +2640,7 @@ reports:
   year: 2026
   publisher: Libraries Connected
   country: England
-  document_type: evaluation
+  document_type: research
   pages: 15
   path: archive/reports/libraries-connected-peer-mentoring-evaluation-2026
   review_level: converted
@@ -2084,6 +2648,8 @@ reports:
     evaluating the 2025 peer mentoring programme for public library Heads of Service
     and Emerging Leaders, covering scheme background, matching, demographic profile,
     leadership confidence, and lessons learned.
+  topics:
+  - workforce-and-leadership
 - id: libraries-connected-apprenticeships-survey-2026
   title: Insights from the Apprenticeships in Public Libraries Survey
   subtitle: Research report examining apprenticeship uptake, standards, benefits,
@@ -2091,7 +2657,7 @@ reports:
   year: 2026
   publisher: Libraries Connected
   country: England
-  document_type: research-report
+  document_type: research
   pages: 28
   path: archive/reports/libraries-connected-apprenticeships-survey-2026
   review_level: converted
@@ -2099,6 +2665,10 @@ reports:
     uptake, completion and employment outcomes, standards used (including LIAS Assistant
     standard), workforce benefits, operational and financial barriers, and strategic
     recommendations across public library authorities in England and Wales.
+  topics:
+  - workforce-and-leadership
+  - funding-and-governance
+  - economic-impact-and-enterprise
 - id: audit-scotland-culture-and-leisure-spotlight-2025
   title: 'Local Government Performance: Spotlight on Culture and Leisure Services'
   subtitle: Overview of local authority funding, ALEO trust governance, service delivery,
@@ -2107,7 +2677,7 @@ reports:
   year: 2025
   publisher: Audit Scotland
   country: Scotland
-  document_type: audit-report
+  document_type: independent-review
   pages: 24
   path: archive/reports/audit-scotland-culture-and-leisure-spotlight-2025
   review_level: converted
@@ -2117,6 +2687,11 @@ reports:
     equality impact assessments, community consultations, library closures and judicial
     reviews, and performance trends under the Local Government Benchmarking Framework
     (LGBF).
+  topics:
+  - funding-and-governance
+  - inclusion-and-equality
+  - health-and-wellbeing
+  - closures-and-statutory-duty
 - id: slic-scottish-reading-strategy-2019
   title: 'Scottish Reading Strategy: Report and Recommendations - Evidence Base'
   subtitle: 'Evidence Base: Report and Recommendations'
@@ -2131,6 +2706,11 @@ reports:
   notes: Independent evidence base, evaluation report, and strategic recommendations
     by Dr Marianne Bamkin for the Scottish Library and Information Council (SLIC)
     on refreshing the Scottish Reading Strategy for Public Libraries.
+  topics:
+  - reading-and-literacy
+  - health-and-wellbeing
+  - culture-and-creativity
+  - inclusion-and-equality
 - id: ni-assembly-delivering-tomorrows-libraries-analysis-2012
   title: An analysis and summary of Delivering Tomorrow’s Libraries
   subtitle: Research Paper NIAR 623-11 / Paper 171/12
@@ -2147,6 +2727,10 @@ reports:
     and Leisure, providing a critical analysis and summary of the Delivering Tomorrow’s
     Libraries policy framework, Libraries NI restructuring, standards, budgets, and
     closures.
+  topics:
+  - funding-and-governance
+  - closures-and-statutory-duty
+  - buildings-and-sustainability
 - id: welsh-government-wpls-sixth-framework-analysis-2026
   title: Welsh Public Library Standards Sixth Framework analysis
   subtitle: Government Social Research Report 89/2026
@@ -2163,6 +2747,11 @@ reports:
     assessing the performance of all 22 Welsh public library authorities across the
     entire duration of the Sixth Quality Framework of Welsh Public Library Standards
     (2017 to 2024/2025).
+  topics:
+  - inclusion-and-equality
+  - health-and-wellbeing
+  - children-and-young-people
+  - workforce-and-leadership
 - id: single-digital-presence-programme-report
   title: 'LibraryOn Programme Evaluation: Shaping the Single Digital Presence for
     Libraries'
@@ -2170,7 +2759,7 @@ reports:
   year: 2026
   publisher: The British Library
   country: England
-  document_type: report
+  document_type: research
   pages: 70
   path: archive/reports/single-digital-presence-programme-report
   review_level: converted
@@ -2180,3 +2769,6 @@ reports:
     of the £3.4m capital grant programme creating the national library finder, public
     platform, digital grants across 90 authorities, and evaluating the long-term infrastructure
     and LMS interoperability needed for a UK public library single digital presence.
+  topics:
+  - single-digital-presence
+  - funding-and-governance

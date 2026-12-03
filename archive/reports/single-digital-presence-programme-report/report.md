@@ -1,15 +1,18 @@
 ---
 id: single-digital-presence-programme-report
-title: "LibraryOn Programme Evaluation: Shaping the Single Digital Presence for Libraries"
-subtitle: "Shaping the Single Digital Presence for Libraries"
+title: 'LibraryOn Programme Evaluation: Shaping the Single Digital Presence for Libraries'
+subtitle: Shaping the Single Digital Presence for Libraries
 creators:
-  - "The British Library"
-  - "Arts Council England"
+- The British Library
+- Arts Council England
 year: 2026
-publication_date: "2026-11-01"
-publisher: "The British Library"
-document_type: "report"
-review_level: "converted"
+publication_date: '2026-11-01'
+publisher: The British Library
+document_type: research
+review_level: converted
+topics:
+- single-digital-presence
+- funding-and-governance
 ---
 
 <!-- PAGE: 1 -->

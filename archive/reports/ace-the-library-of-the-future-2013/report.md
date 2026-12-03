@@ -1,24 +1,27 @@
 ---
 id: ace-the-library-of-the-future-2013
-title: "The library of the future"
-subtitle: "A response to Envisioning the library of the future by Arts Council England Chief Executive Alan Davey"
+title: The library of the future
+subtitle: A response to Envisioning the library of the future by Arts Council England
+  Chief Executive Alan Davey
 creators:
-  - "Arts Council England"
-  - "Alan Davey"
-publisher: "Arts Council England"
-publication_date: "2013-05"
+- Arts Council England
+- Alan Davey
+publisher: Arts Council England
+publication_date: 2013-05
 year: 2013
-publication_place: "London"
-country: "England"
-language: "en"
-document_type: "strategy"
+publication_place: London
+country: England
+language: en
+document_type: strategy
 pages: 12
 identifier: null
-isbn: "978-0-7287-1534-9"
-source_url: "https://webarchive.nationalarchives.gov.uk/ukgwa/20150807152303/http://www.artscouncil.org.uk/what-we-do/supporting-libraries/other-links/library-of-the-future/"
-source_pdf: "source/The_library_of_the_future_May_2013.pdf"
-pdf_sha256: "da5f4ffe3dfb77d64e7de5d7d7af501205b53d3a8a33f192d844b2216055488f"
-review_level: "reviewed"
+isbn: 978-0-7287-1534-9
+source_url: https://webarchive.nationalarchives.gov.uk/ukgwa/20150807152303/http://www.artscouncil.org.uk/what-we-do/supporting-libraries/other-links/library-of-the-future/
+source_pdf: source/The_library_of_the_future_May_2013.pdf
+pdf_sha256: da5f4ffe3dfb77d64e7de5d7d7af501205b53d3a8a33f192d844b2216055488f
+review_level: reviewed
+topics:
+- culture-and-creativity
 ---
 
 <!-- PAGE: 1 -->

@@ -1,19 +1,24 @@
 ---
 id: libraries-connected-library-loans-case-studies-2025
-title: "Library Loans Review: Case Studies"
-subtitle: "Report for Libraries Connected"
+title: 'Library Loans Review: Case Studies'
+subtitle: Report for Libraries Connected
 author:
-  - "Independent Mind"
-  - "Libraries Connected Universal Reading Offer Group"
-publisher: "Libraries Connected"
-date: "2025-12-01"
+- Independent Mind
+- Libraries Connected Universal Reading Offer Group
+publisher: Libraries Connected
+date: '2025-12-01'
 year: 2025
-country: "United Kingdom"
-language: "en"
-document_type: "case-study"
+country: United Kingdom
+language: en
+document_type: research
 pages: 7
-review_level: "converted"
-source_url: "https://www.librariesconnected.org.uk/resources/library-loans-review"
+review_level: converted
+source_url: https://www.librariesconnected.org.uk/resources/library-loans-review
+topics:
+- reading-and-literacy
+- mobile-and-rural-services
+- funding-and-governance
+- children-and-young-people
 ---
 
 <!-- PAGE: 1 -->

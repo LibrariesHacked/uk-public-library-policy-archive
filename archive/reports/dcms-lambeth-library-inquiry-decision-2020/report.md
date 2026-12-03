@@ -1,26 +1,29 @@
 ---
 id: dcms-lambeth-library-inquiry-decision-2020
-title: "Final decision letter on public library provision in Lambeth"
-subtitle: "Letter from Minister of State for Digital and Culture stating the Secretary of State's decision not to hold a local inquiry into Lambeth Council's library provision"
+title: Final decision letter on public library provision in Lambeth
+subtitle: Letter from Minister of State for Digital and Culture stating the Secretary
+  of State's decision not to hold a local inquiry into Lambeth Council's library provision
 creators:
-  - "![Caroline Dinenage MP Signature](assets/signature-caroline-dinenage.jpg)
+- '![Caroline Dinenage MP Signature](assets/signature-caroline-dinenage.jpg)
 
-Caroline Dinenage MP"
-  - "Department for Digital, Culture, Media and Sport"
-publisher: "Department for Digital, Culture, Media and Sport"
-publication_date: "2020-06-03"
+  Caroline Dinenage MP'
+- Department for Digital, Culture, Media and Sport
+publisher: Department for Digital, Culture, Media and Sport
+publication_date: '2020-06-03'
 year: 2020
-publication_place: "London"
-country: "England"
-language: "en"
-document_type: "correspondence"
+publication_place: London
+country: England
+language: en
+document_type: legal-and-statutory
 pages: 4
-identifier: "INT2020/08482/DC"
+identifier: INT2020/08482/DC
 isbn: null
-source_url: "https://www.gov.uk/government/publications/final-decision-letter-on-public-library-provision-in-lambeth"
-source_pdf: "source/Letter_to_Jack_Hopkins_Leader_of_Lambeth_Council_V2.pdf"
-pdf_sha256: "acabea5eda30d892520d291e82aadb6e7ac6d2c3c012901af7320760ab2ff437"
-review_level: "reviewed"
+source_url: https://www.gov.uk/government/publications/final-decision-letter-on-public-library-provision-in-lambeth
+source_pdf: source/Letter_to_Jack_Hopkins_Leader_of_Lambeth_Council_V2.pdf
+pdf_sha256: acabea5eda30d892520d291e82aadb6e7ac6d2c3c012901af7320760ab2ff437
+review_level: reviewed
+topics:
+- closures-and-statutory-duty
 ---
 
 <!-- PAGE: 1 -->

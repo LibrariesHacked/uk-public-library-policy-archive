@@ -10,7 +10,7 @@ year: 2014
 publication_place: Aberystwyth
 country: Wales
 language: en
-document_type: policy-report
+document_type: policy-paper
 pages: 31
 identifier: null
 isbn: null
@@ -21,3 +21,8 @@ source_url: http://goscl.com/wp-content/uploads/SCLWImpactofPublicLibrariesonthe
 source_pdf: source/scl-wales-impact-older-people-2014.pdf
 rights: Copyright © Society of Chief Librarians (Wales).
 review_level: converted
+topics:
+- inclusion-and-equality
+- health-and-wellbeing
+- digital-inclusion
+- mobile-and-rural-services

@@ -1,17 +1,21 @@
 ---
 id: dfc-public-libraries-policy-consultation-2026
-title: "Consultation on a Public Libraries Policy for Northern Ireland"
-subtitle: "Consultation Background"
-author: "Department for Communities (Northern Ireland)"
-publisher: "Department for Communities"
-date: "2026-10-15"
+title: Consultation on a Public Libraries Policy for Northern Ireland
+subtitle: Consultation Background
+author: Department for Communities (Northern Ireland)
+publisher: Department for Communities
+date: '2026-10-15'
 year: 2026
-country: "Northern Ireland"
-language: "en"
-document_type: "consultation"
+country: Northern Ireland
+language: en
+document_type: policy-paper
 pages: 14
-review_level: "converted"
-source_url: "https://www.communities-ni.gov.uk/consultations/consultation-public-libraries-policy-northern-ireland"
+review_level: converted
+source_url: https://www.communities-ni.gov.uk/consultations/consultation-public-libraries-policy-northern-ireland
+topics:
+- culture-and-creativity
+- funding-and-governance
+- children-and-young-people
 ---
 
 <!-- PAGE: 1 -->

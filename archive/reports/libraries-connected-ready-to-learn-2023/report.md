@@ -1,14 +1,19 @@
 ---
 id: libraries-connected-ready-to-learn-2023
-title: "Ready to Learn: How Public Libraries Help Children and Families Prepare for School"
-subtitle: "Briefing Note and Survation Teacher Poll"
+title: 'Ready to Learn: How Public Libraries Help Children and Families Prepare for
+  School'
+subtitle: Briefing Note and Survation Teacher Poll
 year: 2023
-publisher: "Libraries Connected"
-country: "England"
-language: "en"
-document_type: "briefing"
-review_level: "converted"
-cover_image: "assets/cover.jpg"
+publisher: Libraries Connected
+country: England
+language: en
+document_type: briefing
+review_level: converted
+cover_image: assets/cover.jpg
+topics:
+- children-and-young-people
+- reading-and-literacy
+- health-and-wellbeing
 ---
 
 <!-- PAGE: 1 -->

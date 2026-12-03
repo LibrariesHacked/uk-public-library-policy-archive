@@ -1,15 +1,19 @@
 ---
 id: carnegie-shining-a-light-policy-report-2017
-title: "Shining a Light: The future of public libraries across the UK and Ireland"
-subtitle: "Policy Report"
-author: "Dr Jenny Peachey"
-publisher: "Carnegie UK Trust"
-date: "2017-04-01"
+title: 'Shining a Light: The future of public libraries across the UK and Ireland'
+subtitle: Policy Report
+author: Dr Jenny Peachey
+publisher: Carnegie UK Trust
+date: '2017-04-01'
 year: 2017
-country: "United Kingdom"
-document_type: "policy-paper"
-review_level: "converted"
-source_url: "https://carnegieuk.org/wp-content/uploads/2024/10/Policy-Report-Shining-a-Light-2.pdf"
+country: United Kingdom
+document_type: policy-paper
+review_level: converted
+source_url: https://carnegieuk.org/wp-content/uploads/2024/10/Policy-Report-Shining-a-Light-2.pdf
+topics:
+- health-and-wellbeing
+- workforce-and-leadership
+- economic-impact-and-enterprise
 ---
 
 <!-- PAGE: 1 -->

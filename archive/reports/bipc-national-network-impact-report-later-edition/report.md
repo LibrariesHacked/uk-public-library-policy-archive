@@ -1,16 +1,20 @@
 ---
 id: bipc-national-network-impact-report-later-edition
-title: "Democratising Entrepreneurship 2.0: Libraries as engines of economic recovery and growth"
-subtitle: "A three-year economic impact analysis (April 2020 – March 2023)"
-author: "British Library Business & IP Centre"
-publisher: "British Library"
-date: "2023-07-01"
+title: 'Democratising Entrepreneurship 2.0: Libraries as engines of economic recovery
+  and growth'
+subtitle: A three-year economic impact analysis (April 2020 – March 2023)
+author: British Library Business & IP Centre
+publisher: British Library
+date: '2023-07-01'
 year: 2023
-country: "United Kingdom"
-document_type: "impact-report"
-review_level: "converted"
-source_url: "https://www.bl.uk/business/bl-bipc-democratising-entrepreneurship-2023.pdf"
-doi: "10.23636/wbk4-7b32"
+country: United Kingdom
+document_type: research
+review_level: converted
+source_url: https://www.bl.uk/business/bl-bipc-democratising-entrepreneurship-2023.pdf
+doi: 10.23636/wbk4-7b32
+topics:
+- economic-impact-and-enterprise
+- inclusion-and-equality
 ---
 
 <!-- PAGE: 1 -->

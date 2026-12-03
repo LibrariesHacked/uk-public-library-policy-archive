@@ -1,7 +1,8 @@
 ---
 id: libraries-connected-peer-mentoring-evaluation-2026
 title: 'Libraries Connected Peer Mentoring Scheme 2025: Evaluation Report'
-subtitle: Independent evaluation of the peer mentoring programme for public library Heads of Service and Emerging Leaders
+subtitle: Independent evaluation of the peer mentoring programme for public library
+  Heads of Service and Emerging Leaders
 creators:
 - Kevin Bolton
 - Libraries Connected
@@ -9,8 +10,10 @@ publisher: Libraries Connected
 publication_date: '2026-03-01'
 year: 2026
 pages: 15
-document_type: evaluation
+document_type: research
 review_level: converted
+topics:
+- workforce-and-leadership
 ---
 
 <!-- PAGE: 1 -->

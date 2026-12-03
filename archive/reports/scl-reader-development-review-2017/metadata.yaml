@@ -10,7 +10,7 @@ year: 2017
 publication_place: London
 country: England
 language: en
-document_type: research-report
+document_type: research
 pages: 63
 identifier: null
 isbn: null
@@ -21,3 +21,8 @@ source_url: https://www.librariesconnected.org.uk/sites/default/files/Review%20o
 source_pdf: source/scl-reader-development-review-2017.pdf
 rights: Copyright © Society of Chief Librarians 2017.
 review_level: converted
+topics:
+- reading-and-literacy
+- community-managed-libraries
+- workforce-and-leadership
+- mobile-and-rural-services

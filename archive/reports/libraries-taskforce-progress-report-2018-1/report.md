@@ -1,26 +1,30 @@
 ---
 id: libraries-taskforce-progress-report-2018-1
-title: "Libraries Taskforce: Six Month Progress Report (April to September 2018)"
-subtitle: "Seventh Progress Report to Ministers and the Local Government Association"
+title: 'Libraries Taskforce: Six Month Progress Report (April to September 2018)'
+subtitle: Seventh Progress Report to Ministers and the Local Government Association
 creators:
-  - "Libraries Taskforce"
-publisher: "Libraries Taskforce"
-publication_date: "2018-10-10"
+- Libraries Taskforce
+publisher: Libraries Taskforce
+publication_date: '2018-10-10'
 year: 2018
-publication_place: "London"
-country: "England"
-language: "en"
-document_type: "governance"
+publication_place: London
+country: England
+language: en
+document_type: research
 pages: 1
 identifier: null
 isbn: null
 issn: null
-series: "Libraries Taskforce Six Month Progress Reports"
+series: Libraries Taskforce Six Month Progress Reports
 edition: null
-source_url: "https://www.gov.uk/government/publications/libraries-taskforce-six-month-progress-report-april-to-september-2018/six-month-progress-report-april-to-september-2018"
-source_pdf: "source/report.html"
-rights: "Crown Copyright. Licensed under the Open Government Licence v3.0 (OGL-UK-3.0)."
-review_level: "reviewed"
+source_url: https://www.gov.uk/government/publications/libraries-taskforce-six-month-progress-report-april-to-september-2018/six-month-progress-report-april-to-september-2018
+source_pdf: source/report.html
+rights: Crown Copyright. Licensed under the Open Government Licence v3.0 (OGL-UK-3.0).
+review_level: reviewed
+topics:
+- health-and-wellbeing
+- inclusion-and-equality
+- funding-and-governance
 ---
 
 <!-- PAGE: 1 -->

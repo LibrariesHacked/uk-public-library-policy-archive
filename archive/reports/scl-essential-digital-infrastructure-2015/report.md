@@ -1,16 +1,21 @@
 ---
 id: scl-essential-digital-infrastructure-2015
-title: "Essential Digital Infrastructure for Public Libraries in England"
-subtitle: "A plan for moving forward"
+title: Essential Digital Infrastructure for Public Libraries in England
+subtitle: A plan for moving forward
 creators:
-  - "BiblioCommons"
-  - "Society of Chief Librarians"
-  - "Arts Council England"
+- BiblioCommons
+- Society of Chief Librarians
+- Arts Council England
 year: 2015
-publication_date: "2015-11-24"
-publisher: "Society of Chief Librarians and Arts Council England"
-document_type: "feasibility-study"
-review_level: "converted"
+publication_date: '2015-11-24'
+publisher: Society of Chief Librarians and Arts Council England
+document_type: research
+review_level: converted
+topics:
+- single-digital-presence
+- reading-and-literacy
+- digital-inclusion
+- funding-and-governance
 ---
 
 # Essential Digital Infrastructure for Public Libraries in England: A plan for moving forward

@@ -1,23 +1,29 @@
 ---
 id: dcms-annual-libraries-report-2023-2024
-title: "Annual Libraries Report 2023 to 2024"
-subtitle: "Annual Report to Parliament on Public Libraries Activities from April 2023 to March 2024"
+title: Annual Libraries Report 2023 to 2024
+subtitle: Annual Report to Parliament on Public Libraries Activities from April 2023
+  to March 2024
 creators:
- - "Department for Culture, Media and Sport"
-publisher: "Department for Culture, Media and Sport"
-publication_date: "2024-09-11"
+- Department for Culture, Media and Sport
+publisher: Department for Culture, Media and Sport
+publication_date: '2024-09-11'
 year: 2024
-publication_place: "London"
-country: "England"
-language: "en"
-document_type: "annual-report"
+publication_place: London
+country: England
+language: en
+document_type: annual-report
 pages: 26
 identifier: null
-isbn: "978-1-5286-4963-6"
-source_url: "https://www.gov.uk/government/publications/annual-report-to-parliament-on-public-libraries-activities-from-april-2023-to-march-2024"
-source_pdf: "source/Annual_Libraries_Report_2023-2024_-_accessible_.pdf"
-pdf_sha256: "2c0c8728228f72ad9ca25e22e3e4c73074b32018aad92bcf1b9d83d1bc76a807"
-review_level: "reviewed"
+isbn: 978-1-5286-4963-6
+source_url: https://www.gov.uk/government/publications/annual-report-to-parliament-on-public-libraries-activities-from-april-2023-to-march-2024
+source_pdf: source/Annual_Libraries_Report_2023-2024_-_accessible_.pdf
+pdf_sha256: 2c0c8728228f72ad9ca25e22e3e4c73074b32018aad92bcf1b9d83d1bc76a807
+review_level: reviewed
+topics:
+- funding-and-governance
+- workforce-and-leadership
+- economic-impact-and-enterprise
+- culture-and-creativity
 ---
 
 <!-- PAGE: 1 -->

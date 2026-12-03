@@ -1,23 +1,28 @@
 ---
 id: libraries-taskforce-outcomes-progress-indicators-2017
-title: "Proposed Progress Indicators for the 7 Outcomes Libraries Deliver"
-subtitle: "Outcomes Progress Indicators for Libraries in England"
+title: Proposed Progress Indicators for the 7 Outcomes Libraries Deliver
+subtitle: Outcomes Progress Indicators for Libraries in England
 creators:
-- "Libraries Taskforce"
-publisher: "Libraries Taskforce"
-publication_date: "2017-08-25"
+- Libraries Taskforce
+publisher: Libraries Taskforce
+publication_date: '2017-08-25'
 year: 2017
-publication_place: "London"
-country: "England"
-language: "en"
-document_type: "guidance"
+publication_place: London
+country: England
+language: en
+document_type: guidance
 pages: 1
 identifier: null
 isbn: null
-source_url: "https://www.gov.uk/government/publications/outcomes-progress-indicators-for-libraries-in-england/proposed-progress-indicators-for-the-7-outcomes-libraries-deliver"
-source_pdf: "source/proposed-progress-indicators-for-the-7-outcomes-libraries-deliver.html"
-pdf_sha256: "7a6085838c1d4816b0011f9811ec3382c9769d76ea3b7fe044803889d0f3e3ac"
-review_level: "reviewed"
+source_url: https://www.gov.uk/government/publications/outcomes-progress-indicators-for-libraries-in-england/proposed-progress-indicators-for-the-7-outcomes-libraries-deliver
+source_pdf: source/proposed-progress-indicators-for-the-7-outcomes-libraries-deliver.html
+pdf_sha256: 7a6085838c1d4816b0011f9811ec3382c9769d76ea3b7fe044803889d0f3e3ac
+review_level: reviewed
+topics:
+- reading-and-literacy
+- culture-and-creativity
+- economic-impact-and-enterprise
+- health-and-wellbeing
 ---
 
 <!-- PAGE: 1 -->

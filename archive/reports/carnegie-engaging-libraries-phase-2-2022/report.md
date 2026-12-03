@@ -1,20 +1,24 @@
 ---
 id: carnegie-engaging-libraries-phase-2-2022
-title: "Engaging Libraries Phase 2: Findings in Brief"
+title: 'Engaging Libraries Phase 2: Findings in Brief'
 subtitle: null
 creators:
-  - "Marge Ainsley"
-publisher: "Carnegie UK"
-publication_date: "2022-03-30"
+- Marge Ainsley
+publisher: Carnegie UK
+publication_date: '2022-03-30'
 year: 2022
-country: "United Kingdom"
-document_type: "research-report"
+country: United Kingdom
+document_type: research
 pages: 28
-isbn: "978-1-912908-83-7"
-source_url: "https://carnegieuk.org/wp-content/uploads/2024/10/EL-Summary-Report-FINAL-2.pdf"
-source_pdf: "source/carnegie-engaging-libraries-phase-2-2022.pdf"
-rights: "Creative Commons Attribution-ShareAlike 3.0 Unported License."
-review_level: "converted"
+isbn: 978-1-912908-83-7
+source_url: https://carnegieuk.org/wp-content/uploads/2024/10/EL-Summary-Report-FINAL-2.pdf
+source_pdf: source/carnegie-engaging-libraries-phase-2-2022.pdf
+rights: Creative Commons Attribution-ShareAlike 3.0 Unported License.
+review_level: converted
+topics:
+- health-and-wellbeing
+- culture-and-creativity
+- workforce-and-leadership
 ---
 
 <!-- PAGE: 1 -->

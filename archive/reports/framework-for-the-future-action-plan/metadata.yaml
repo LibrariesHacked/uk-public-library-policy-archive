@@ -9,7 +9,7 @@ year: 2003
 publication_place: London
 country: England
 language: en
-document_type: action-plan
+document_type: policy-paper
 pages: 36
 identifier: null
 isbn: null
@@ -20,3 +20,8 @@ source_url: https://webarchive.nationalarchives.gov.uk/ukgwa/20040104234631/http
 source_pdf: source/framework-for-the-future-action-plan.pdf
 rights: Open Government Licence v3.0 / Crown Copyright & Resource 2003.
 review_level: converted
+topics:
+- workforce-and-leadership
+- economic-impact-and-enterprise
+- reading-and-literacy
+- funding-and-governance

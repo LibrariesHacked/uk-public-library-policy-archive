@@ -10,7 +10,7 @@ year: 2014
 publication_place: London
 country: England
 language: en
-document_type: research-report
+document_type: research
 pages: 17
 identifier: null
 isbn: null
@@ -21,3 +21,7 @@ source_url: http://goscl.com/wp-content/uploads/Digital-leadership-research-Over
 source_pdf: source/scl-digital-leadership-skills-2014.pdf
 rights: Copyright © Society of Chief Librarians and Shared Intelligence.
 review_level: converted
+topics:
+- digital-inclusion
+- workforce-and-leadership
+- single-digital-presence

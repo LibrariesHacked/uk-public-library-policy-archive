@@ -1,26 +1,29 @@
 ---
 id: dcms-bedford-library-inquiry-decision-2021
-title: "Final decision letter on public library provision in Bedford"
-subtitle: "Letter from Minister of State for Digital and Culture stating the Secretary of State's decision not to hold a local inquiry into Bedford Council's library provision"
+title: Final decision letter on public library provision in Bedford
+subtitle: Letter from Minister of State for Digital and Culture stating the Secretary
+  of State's decision not to hold a local inquiry into Bedford Council's library provision
 creators:
-  - "![Caroline Dinenage MP Signature](assets/signature-caroline-dinenage.jpg)
+- '![Caroline Dinenage MP Signature](assets/signature-caroline-dinenage.jpg)
 
-Caroline Dinenage MP"
-  - "Department for Digital, Culture, Media and Sport"
-publisher: "Department for Digital, Culture, Media and Sport"
-publication_date: "2021-01-21"
+  Caroline Dinenage MP'
+- Department for Digital, Culture, Media and Sport
+publisher: Department for Digital, Culture, Media and Sport
+publication_date: '2021-01-21'
 year: 2021
-publication_place: "London"
-country: "England"
-language: "en"
-document_type: "correspondence"
+publication_place: London
+country: England
+language: en
+document_type: legal-and-statutory
 pages: 4
-identifier: "INT2021/01473/DC"
+identifier: INT2021/01473/DC
 isbn: null
-source_url: "https://www.gov.uk/government/publications/final-decision-letter-on-public-library-provision-in-bedford"
-source_pdf: "source/Letter_to_Councillor_Dave_Hodgson__Mayor_of_Bedford_Council__accessible_.pdf"
-pdf_sha256: "e17b2d4a7804a8de639d5671efa589ef68fbde2efdb0abb0ae969e8be16c80fc"
-review_level: "reviewed"
+source_url: https://www.gov.uk/government/publications/final-decision-letter-on-public-library-provision-in-bedford
+source_pdf: source/Letter_to_Councillor_Dave_Hodgson__Mayor_of_Bedford_Council__accessible_.pdf
+pdf_sha256: e17b2d4a7804a8de639d5671efa589ef68fbde2efdb0abb0ae969e8be16c80fc
+review_level: reviewed
+topics:
+- closures-and-statutory-duty
 ---
 
 <!-- PAGE: 1 -->

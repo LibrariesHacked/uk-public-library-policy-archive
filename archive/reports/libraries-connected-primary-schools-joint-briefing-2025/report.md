@@ -1,21 +1,26 @@
 ---
 id: libraries-connected-primary-schools-joint-briefing-2025
-title: "Briefing: Libraries in Primary Schools"
-subtitle: "Joint briefing from the School Library Association (SLA), Libraries Rising, Libraries Connected, and CILIP"
+title: 'Briefing: Libraries in Primary Schools'
+subtitle: Joint briefing from the School Library Association (SLA), Libraries Rising,
+  Libraries Connected, and CILIP
 author:
-  - "School Library Association (SLA)"
-  - "Libraries Rising"
-  - "Libraries Connected"
-  - "Chartered Institute of Library and Information Professionals (CILIP)"
-publisher: "Libraries Connected"
-date: "2025-12-01"
+- School Library Association (SLA)
+- Libraries Rising
+- Libraries Connected
+- Chartered Institute of Library and Information Professionals (CILIP)
+publisher: Libraries Connected
+date: '2025-12-01'
 year: 2025
-country: "England"
-language: "en"
-document_type: "briefing"
+country: England
+language: en
+document_type: briefing
 pages: 7
-review_level: "converted"
-source_url: "https://www.librariesconnected.org.uk/resources"
+review_level: converted
+source_url: https://www.librariesconnected.org.uk/resources
+topics:
+- children-and-young-people
+- reading-and-literacy
+- workforce-and-leadership
 ---
 
 <!-- PAGE: 1 -->

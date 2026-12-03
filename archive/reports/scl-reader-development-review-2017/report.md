@@ -1,15 +1,20 @@
 ---
 id: scl-reader-development-review-2017
-title: "Review of Reader Development Activities in Libraries and Training Needs"
-author: "Society of Chief Librarians"
-publisher: "Society of Chief Librarians"
-date: "2017-02"
+title: Review of Reader Development Activities in Libraries and Training Needs
+author: Society of Chief Librarians
+publisher: Society of Chief Librarians
+date: 2017-02
 year: 2017
-country: "England"
-language: "en"
-document_type: "research-report"
+country: England
+language: en
+document_type: research
 pages: 63
-review_level: "converted"
+review_level: converted
+topics:
+- reading-and-literacy
+- community-managed-libraries
+- workforce-and-leadership
+- mobile-and-rural-services
 ---
 
 <!-- PAGE: 1 -->

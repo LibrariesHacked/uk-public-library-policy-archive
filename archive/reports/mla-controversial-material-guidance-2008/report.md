@@ -1,28 +1,26 @@
 ---
 id: mla-controversial-material-guidance-2008
-title: "Guidance on the Management of Controversial Material in Public Libraries"
-subtitle: "National Policy Guidance for Public Library Authorities in England"
-author: "Museums, Libraries and Archives Council"
-publisher: "Museums, Libraries and Archives Council"
+title: Guidance on the Management of Controversial Material in Public Libraries
+subtitle: National Policy Guidance for Public Library Authorities in England
+author: Museums, Libraries and Archives Council
+publisher: Museums, Libraries and Archives Council
 year: 2008
-date: "2008-07-28"
-country: "GB-ENG"
-language: "en"
-review_level: "converted"
+date: '2008-07-28'
+country: GB-ENG
+language: en
+review_level: converted
 coverage:
-  geography: "England"
-  temporal: "2008"
+  geography: England
+  temporal: '2008'
 topics:
-  - "collection-development"
-  - "intellectual-freedom"
-  - "censorship"
-  - "legislation"
-  - "public-libraries"
+- culture-and-creativity
+- inclusion-and-equality
 sectors:
-  - "public-libraries"
-source_url: "https://nag.org.uk/wp-content/uploads/2019/03/MLA-guidance-on-the-management-of-controversial-material-in-public-libraries.pdf"
+- public-libraries
+source_url: https://nag.org.uk/wp-content/uploads/2019/03/MLA-guidance-on-the-management-of-controversial-material-in-public-libraries.pdf
 identifiers:
-  publication_code: "MLAPOL0409"
+  publication_code: MLAPOL0409
+document_type: guidance
 ---
 
 <!-- PAGE: 1 -->

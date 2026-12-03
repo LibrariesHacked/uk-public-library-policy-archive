@@ -1,15 +1,20 @@
 ---
 id: libraries-connected-covid-19-response-report
-title: "Libraries in Lockdown: Connecting Communities in Crisis"
-subtitle: "A report on public library services during the COVID-19 pandemic"
-author: "Libraries Connected"
-publisher: "Libraries Connected"
-date: "2020-10-12"
+title: 'Libraries in Lockdown: Connecting Communities in Crisis'
+subtitle: A report on public library services during the COVID-19 pandemic
+author: Libraries Connected
+publisher: Libraries Connected
+date: '2020-10-12'
 year: 2020
-country: "England"
-document_type: "research-report"
-review_level: "converted"
-source_url: "https://www.librariesconnected.org.uk/resource/libraries-lockdown-connecting-communities-crisis"
+country: England
+document_type: research
+review_level: converted
+source_url: https://www.librariesconnected.org.uk/resource/libraries-lockdown-connecting-communities-crisis
+topics:
+- health-and-wellbeing
+- workforce-and-leadership
+- funding-and-governance
+- mobile-and-rural-services
 ---
 
 <!-- PAGE: 1 -->

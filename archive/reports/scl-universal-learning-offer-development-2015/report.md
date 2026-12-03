@@ -1,15 +1,17 @@
 ---
 id: scl-universal-learning-offer-development-2015
-title: "Development of the Public Library Universal Learning Offer"
-subtitle: "Executive summary of report"
+title: Development of the Public Library Universal Learning Offer
+subtitle: Executive summary of report
 creators:
-  - "RedQuadrant"
-  - "Society of Chief Librarians"
+- RedQuadrant
+- Society of Chief Librarians
 year: 2015
-publication_date: "2015-06-23"
-publisher: "Society of Chief Librarians"
-document_type: "research-report"
-review_level: "converted"
+publication_date: '2015-06-23'
+publisher: Society of Chief Librarians
+document_type: research
+review_level: converted
+topics:
+- children-and-young-people
 ---
 
 # Development of the Public Library Universal Learning Offer

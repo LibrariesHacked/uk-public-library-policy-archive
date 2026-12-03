@@ -1,14 +1,18 @@
 ---
 id: libraries-connected-creating-safer-libraries-guidance-2025
-title: "Creating Safer Libraries: Guidance Note"
-subtitle: "National Guidance on Incident Management, Staff Safety and Trauma-Informed Approaches"
+title: 'Creating Safer Libraries: Guidance Note'
+subtitle: National Guidance on Incident Management, Staff Safety and Trauma-Informed
+  Approaches
 year: 2025
-publisher: "Libraries Connected"
-country: "United Kingdom"
-language: "en"
-document_type: "guidance"
-review_level: "converted"
-cover_image: "assets/cover.jpg"
+publisher: Libraries Connected
+country: United Kingdom
+language: en
+document_type: guidance
+review_level: converted
+cover_image: assets/cover.jpg
+topics:
+- economic-impact-and-enterprise
+- health-and-wellbeing
 ---
 
 <!-- PAGE: 1 -->

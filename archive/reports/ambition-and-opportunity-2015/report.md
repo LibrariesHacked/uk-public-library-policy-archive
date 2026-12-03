@@ -1,15 +1,20 @@
 ---
 id: ambition-and-opportunity-2015
-title: "Ambition & Opportunity: A Strategy for Public Libraries in Scotland 2015–2020"
-subtitle: "A Strategy for Public Libraries in Scotland 2015–2020"
+title: 'Ambition & Opportunity: A Strategy for Public Libraries in Scotland 2015–2020'
+subtitle: A Strategy for Public Libraries in Scotland 2015–2020
 year: 2015
 date: 2015-06-01
-publisher: "Scottish Library and Information Council"
+publisher: Scottish Library and Information Council
 country: Scotland
 document_type: strategy
 pages: 48
-source_url: "https://scottishlibraries.org/media/1133/ambition-opportunity-scotlands-national-public-library-strategy.pdf"
+source_url: https://scottishlibraries.org/media/1133/ambition-opportunity-scotlands-national-public-library-strategy.pdf
 review_level: converted
+topics:
+- health-and-wellbeing
+- economic-impact-and-enterprise
+- reading-and-literacy
+- culture-and-creativity
 ---
 
 <!-- PAGE: 1 -->

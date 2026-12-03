@@ -10,7 +10,7 @@ year: 2018
 publication_place: London
 country: England
 language: en
-document_type: action-plan
+document_type: policy-paper
 pages: 4
 identifier: null
 isbn: null
@@ -21,3 +21,6 @@ source_url: https://assets.publishing.service.gov.uk/media/5a9ec3a6e5274a7bd3416
 source_pdf: source/Libraries_Taskforce_-_Action_Plan_to_March_2020.pdf
 rights: Crown Copyright. Licensed under the Open Government Licence v3.0 (OGL-UK-3.0).
 review_level: converted
+topics:
+- workforce-and-leadership
+- funding-and-governance

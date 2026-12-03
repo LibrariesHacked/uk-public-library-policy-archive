@@ -1,16 +1,22 @@
 ---
 id: cms-committee-library-closures-2012
-title: "Library Closures"
-subtitle: "Third Report of Session 2012–13, Volume I: Report, together with formal minutes, oral and written evidence"
+title: Library Closures
+subtitle: 'Third Report of Session 2012–13, Volume I: Report, together with formal
+  minutes, oral and written evidence'
 creators:
-  - "House of Commons Culture, Media and Sport Committee"
-publisher: "The Stationery Office Limited"
-publication_date: "2012-11-06"
+- House of Commons Culture, Media and Sport Committee
+publisher: The Stationery Office Limited
+publication_date: '2012-11-06'
 year: 2012
-document_type: "select-committee-report"
+document_type: briefing
 pages: 137
-identifier: "HC 587"
-review_level: "converted"
+identifier: HC 587
+review_level: converted
+topics:
+- closures-and-statutory-duty
+- funding-and-governance
+- community-managed-libraries
+- buildings-and-sustainability
 ---
 <!-- PAGE: 1 -->
 House of Commons

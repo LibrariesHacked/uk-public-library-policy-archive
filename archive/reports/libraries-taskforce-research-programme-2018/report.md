@@ -1,23 +1,28 @@
 ---
 id: libraries-taskforce-research-programme-2018
-title: "Libraries Taskforce: Research Programme"
-subtitle: "Future Research Priorities for Public Libraries in England"
+title: 'Libraries Taskforce: Research Programme'
+subtitle: Future Research Priorities for Public Libraries in England
 creators:
-- "Libraries Taskforce"
-publisher: "Libraries Taskforce"
-publication_date: "2018-04-12"
+- Libraries Taskforce
+publisher: Libraries Taskforce
+publication_date: '2018-04-12'
 year: 2018
-publication_place: "London"
-country: "England"
-language: "en"
-document_type: "research-report"
+publication_place: London
+country: England
+language: en
+document_type: research
 pages: 1
 identifier: null
 isbn: null
-source_url: "https://www.gov.uk/government/publications/libraries-taskforce-research-programme/libraries-taskforce-future-research-priorities"
-source_pdf: "source/libraries-taskforce-future-research-priorities.html"
-pdf_sha256: "a921746783c9ffb3750a387f37e26a6b4575aeb947f162eff41be1b6b20cc552"
-review_level: "reviewed"
+source_url: https://www.gov.uk/government/publications/libraries-taskforce-research-programme/libraries-taskforce-future-research-priorities
+source_pdf: source/libraries-taskforce-future-research-priorities.html
+pdf_sha256: a921746783c9ffb3750a387f37e26a6b4575aeb947f162eff41be1b6b20cc552
+review_level: reviewed
+topics:
+- health-and-wellbeing
+- economic-impact-and-enterprise
+- community-managed-libraries
+- culture-and-creativity
 ---
 
 <!-- PAGE: 1 -->

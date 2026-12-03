@@ -1,17 +1,23 @@
 ---
 id: lga-delivering-local-solutions-councillors-guide-2017
-title: "Delivering Local Solutions for Public Library Services: A Guide for Councillors"
-subtitle: "Guidance on planning, funding, alternative delivery models, and scrutinising public library services"
-author: "Local Government Association"
-publisher: "Local Government Association"
-date: "2017-08-01"
+title: 'Delivering Local Solutions for Public Library Services: A Guide for Councillors'
+subtitle: Guidance on planning, funding, alternative delivery models, and scrutinising
+  public library services
+author: Local Government Association
+publisher: Local Government Association
+date: '2017-08-01'
 year: 2017
-country: "England"
-language: "en"
-document_type: "guidance"
+country: England
+language: en
+document_type: guidance
 pages: 48
-review_level: "converted"
-source_url: "https://www.local.gov.uk/publications/delivering-local-solutions-public-library-services"
+review_level: converted
+source_url: https://www.local.gov.uk/publications/delivering-local-solutions-public-library-services
+topics:
+- funding-and-governance
+- community-managed-libraries
+- health-and-wellbeing
+- economic-impact-and-enterprise
 ---
 
 <!-- PAGE: 1 -->

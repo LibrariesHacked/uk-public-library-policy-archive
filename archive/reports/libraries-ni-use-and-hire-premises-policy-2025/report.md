@@ -1,29 +1,26 @@
 ---
 id: libraries-ni-use-and-hire-premises-policy-2025
-title: "Use and Hire of Library Premises Policy"
-subtitle: "Policy POL049 (Version 5)"
-author: "Libraries NI"
-publisher: "Libraries NI"
+title: Use and Hire of Library Premises Policy
+subtitle: Policy POL049 (Version 5)
+author: Libraries NI
+publisher: Libraries NI
 year: 2025
-date: "2025-12-11"
-country: "GB-NIR"
-language: "en"
-review_level: "converted"
+date: '2025-12-11'
+country: GB-NIR
+language: en
+review_level: converted
 coverage:
-  geography: "Northern Ireland"
-  temporal: "2025-2028"
+  geography: Northern Ireland
+  temporal: 2025-2028
 topics:
-  - "public-libraries"
-  - "premises"
-  - "community-spaces"
-  - "policy"
-  - "governance"
+- buildings-and-sustainability
 sectors:
-  - "public-libraries"
-source_url: "https://www.librariesni.org.uk/media/sbfbd1hm/use-and-hire-of-library-premises-policy-v5-december-2025.pdf"
+- public-libraries
+source_url: https://www.librariesni.org.uk/media/sbfbd1hm/use-and-hire-of-library-premises-policy-v5-december-2025.pdf
 identifiers:
-  policy_number: "POL049"
-  version: "Version 5"
+  policy_number: POL049
+  version: Version 5
+document_type: policy-paper
 ---
 
 <!-- PAGE: 1 -->

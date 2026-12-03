@@ -1,23 +1,27 @@
 ---
 id: libraries-taskforce-terms-of-reference-2015
-title: "Libraries Taskforce: Terms of Reference"
+title: 'Libraries Taskforce: Terms of Reference'
 subtitle: null
 creators:
-- "Libraries Taskforce"
-publisher: "Libraries Taskforce"
-publication_date: "2015-03-27"
+- Libraries Taskforce
+publisher: Libraries Taskforce
+publication_date: '2015-03-27'
 year: 2015
-publication_place: "London"
-country: "England"
-language: "en"
-document_type: "governance"
+publication_place: London
+country: England
+language: en
+document_type: research
 pages: 1
 identifier: null
 isbn: null
-source_url: "https://www.gov.uk/government/publications/leadership-for-libraries-taskforce-terms-of-reference/libraries-taskforce-terms-of-reference-june-2017"
-source_pdf: "source/libraries-taskforce-terms-of-reference.html"
-pdf_sha256: "dc75bef37ddeaff8798933d4f3e01f653b953e318d4fc4c558da2719407d6840"
-review_level: "reviewed"
+source_url: https://www.gov.uk/government/publications/leadership-for-libraries-taskforce-terms-of-reference/libraries-taskforce-terms-of-reference-june-2017
+source_pdf: source/libraries-taskforce-terms-of-reference.html
+pdf_sha256: dc75bef37ddeaff8798933d4f3e01f653b953e318d4fc4c558da2719407d6840
+review_level: reviewed
+topics:
+- health-and-wellbeing
+- funding-and-governance
+- workforce-and-leadership
 ---
 
 <!-- PAGE: 1 -->

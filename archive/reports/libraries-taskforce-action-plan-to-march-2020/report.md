@@ -1,15 +1,19 @@
 ---
 id: libraries-taskforce-action-plan-to-march-2020
-title: "Libraries Taskforce: Action Plan to March 2020"
-subtitle: "Updated Action Plan for Libraries Deliver: Ambition for Public Libraries in England 2016-2021"
-author: "Libraries Taskforce"
-publisher: "Libraries Taskforce"
-date: "2018-03-01"
+title: 'Libraries Taskforce: Action Plan to March 2020'
+subtitle: 'Updated Action Plan for Libraries Deliver: Ambition for Public Libraries
+  in England 2016-2021'
+author: Libraries Taskforce
+publisher: Libraries Taskforce
+date: '2018-03-01'
 year: 2018
-country: "England"
-document_type: "action-plan"
-review_level: "converted"
-source_url: "https://assets.publishing.service.gov.uk/media/5a9ec3a6e5274a7bd3416fde/Libraries_Taskforce_-_Action_Plan_to_March_2020.pdf"
+country: England
+document_type: policy-paper
+review_level: converted
+source_url: https://assets.publishing.service.gov.uk/media/5a9ec3a6e5274a7bd3416fde/Libraries_Taskforce_-_Action_Plan_to_March_2020.pdf
+topics:
+- workforce-and-leadership
+- funding-and-governance
 ---
 
 <!-- PAGE: 1 -->

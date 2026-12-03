@@ -1,15 +1,20 @@
 ---
 id: slic-how-good-is-our-public-library-service
-title: "How Good is Our Public Library Service? A Public Library Quality Framework for Scotland"
-subtitle: "A public library quality framework for Scotland (Third Edition: 2022)"
+title: How Good is Our Public Library Service? A Public Library Quality Framework
+  for Scotland
+subtitle: 'A public library quality framework for Scotland (Third Edition: 2022)'
 year: 2022
 date: 2022-11-01
-publisher: "Scottish Library and Information Council"
+publisher: Scottish Library and Information Council
 country: Scotland
 document_type: standards
 pages: 30
-source_url: "https://scottishlibraries.org/wp-content/uploads/2024/11/How-good-is-our-public-library-service.pdf"
+source_url: https://scottishlibraries.org/wp-content/uploads/2024/11/How-good-is-our-public-library-service.pdf
 review_level: converted
+topics:
+- funding-and-governance
+- reading-and-literacy
+- health-and-wellbeing
 ---
 
 <!-- PAGE: 1 -->

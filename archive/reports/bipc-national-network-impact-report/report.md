@@ -1,27 +1,24 @@
 ---
 id: bipc-national-network-impact-report
-title: "Democratising Entrepreneurship: Libraries as Engines of Economic Growth"
-subtitle: "A Three-Year Economic Impact Analysis, January 2016 – December 2018"
-author: "British Library Business & IP Centre and ERS Research & Consultancy"
-publisher: "British Library"
+title: 'Democratising Entrepreneurship: Libraries as Engines of Economic Growth'
+subtitle: A Three-Year Economic Impact Analysis, January 2016 – December 2018
+author: British Library Business & IP Centre and ERS Research & Consultancy
+publisher: British Library
 year: 2019
-date: "2019-06-01"
-country: "GB"
-language: "en"
-review_level: "converted"
+date: '2019-06-01'
+country: GB
+language: en
+review_level: converted
 coverage:
-  geography: "United Kingdom"
-  temporal: "2016-2018"
+  geography: United Kingdom
+  temporal: 2016-2018
 topics:
-  - "business-support"
-  - "economy"
-  - "entrepreneurship"
-  - "impact"
-  - "economic-evaluation"
+- economic-impact-and-enterprise
 sectors:
-  - "public-libraries"
-  - "national-libraries"
-source_url: "https://www.local.gov.uk/sites/default/files/documents/Democratising%20entrepreneurship%20-%20libraries%20as%20engines%20of%20economic%20growth%20-%20Libraries%20Advocacy%20webinar%20Economic%20Renewal%20-%2011%20January%20202%20-%20Michelle%20Alford%204%20-%20BIPC%20Network%20Infographic%202019.pdf"
+- public-libraries
+- national-libraries
+source_url: https://www.local.gov.uk/sites/default/files/documents/Democratising%20entrepreneurship%20-%20libraries%20as%20engines%20of%20economic%20growth%20-%20Libraries%20Advocacy%20webinar%20Economic%20Renewal%20-%2011%20January%20202%20-%20Michelle%20Alford%204%20-%20BIPC%20Network%20Infographic%202019.pdf
+document_type: research
 ---
 
 <!-- PAGE: 1 -->

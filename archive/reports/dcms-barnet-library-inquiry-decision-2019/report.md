@@ -1,24 +1,30 @@
 ---
 id: dcms-barnet-library-inquiry-decision-2019
-title: "Final decision letter on public library provision in Barnet"
-subtitle: "Letter from Minister for Arts, Heritage and Tourism stating the Secretary of State's decision not to hold a local inquiry into Barnet Council's library provision"
+title: Final decision letter on public library provision in Barnet
+subtitle: Letter from Minister for Arts, Heritage and Tourism stating the Secretary
+  of State's decision not to hold a local inquiry into Barnet Council's library provision
 creators:
-  - "Michael Ellis MP"
-  - "Department for Digital, Culture, Media and Sport"
-publisher: "Department for Digital, Culture, Media and Sport"
-publication_date: "2019-04-10"
+- Michael Ellis MP
+- Department for Digital, Culture, Media and Sport
+publisher: Department for Digital, Culture, Media and Sport
+publication_date: '2019-04-10'
 year: 2019
-publication_place: "London"
-country: "England"
-language: "en"
-document_type: "correspondence"
+publication_place: London
+country: England
+language: en
+document_type: legal-and-statutory
 pages: 14
-identifier: "TO2019/03450/DC"
+identifier: TO2019/03450/DC
 isbn: null
-source_url: "https://www.gov.uk/government/publications/final-decision-letter-on-public-library-provision-in-barnet"
-source_pdf: "source/Letter_to_Richard_Cornelius_Leader_of_Barnet_Council_V2.pdf"
-pdf_sha256: "45616be238fcda9d655414f21cc09e0a57908c1d75a62a594406462b92273b3b"
-review_level: "reviewed"
+source_url: https://www.gov.uk/government/publications/final-decision-letter-on-public-library-provision-in-barnet
+source_pdf: source/Letter_to_Richard_Cornelius_Leader_of_Barnet_Council_V2.pdf
+pdf_sha256: 45616be238fcda9d655414f21cc09e0a57908c1d75a62a594406462b92273b3b
+review_level: reviewed
+topics:
+- closures-and-statutory-duty
+- culture-and-creativity
+- inclusion-and-equality
+- children-and-young-people
 ---
 
 <!-- PAGE: 1 -->

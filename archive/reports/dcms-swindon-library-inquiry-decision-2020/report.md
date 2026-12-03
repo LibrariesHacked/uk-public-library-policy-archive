@@ -1,26 +1,31 @@
 ---
 id: dcms-swindon-library-inquiry-decision-2020
-title: "Final decision letter on public library provision in Swindon"
-subtitle: "Letter from Minister of State for Digital and Culture stating the Secretary of State's decision not to hold a local inquiry into Swindon Borough Council's library provision"
+title: Final decision letter on public library provision in Swindon
+subtitle: Letter from Minister of State for Digital and Culture stating the Secretary
+  of State's decision not to hold a local inquiry into Swindon Borough Council's library
+  provision
 creators:
-  - "![Caroline Dinenage MP Signature](assets/signature-caroline-dinenage.jpg)
+- '![Caroline Dinenage MP Signature](assets/signature-caroline-dinenage.jpg)
 
-Caroline Dinenage MP"
-  - "Department for Digital, Culture, Media and Sport"
-publisher: "Department for Digital, Culture, Media and Sport"
-publication_date: "2020-06-04"
+  Caroline Dinenage MP'
+- Department for Digital, Culture, Media and Sport
+publisher: Department for Digital, Culture, Media and Sport
+publication_date: '2020-06-04'
 year: 2020
-publication_place: "London"
-country: "England"
-language: "en"
-document_type: "correspondence"
+publication_place: London
+country: England
+language: en
+document_type: legal-and-statutory
 pages: 3
-identifier: "INT2020/08480/DC"
+identifier: INT2020/08480/DC
 isbn: null
-source_url: "https://www.gov.uk/government/publications/final-decision-letter-on-public-library-provision-in-swindon"
-source_pdf: "source/Letter_to_David_Renard_Leader_of_Swindon_Borough_Council_V2.pdf"
-pdf_sha256: "d8dd3fc9d8c32591c1dddde96d55ddca456f531ac4903df47aefeaad85864a96"
-review_level: "reviewed"
+source_url: https://www.gov.uk/government/publications/final-decision-letter-on-public-library-provision-in-swindon
+source_pdf: source/Letter_to_David_Renard_Leader_of_Swindon_Borough_Council_V2.pdf
+pdf_sha256: d8dd3fc9d8c32591c1dddde96d55ddca456f531ac4903df47aefeaad85864a96
+review_level: reviewed
+topics:
+- closures-and-statutory-duty
+- mobile-and-rural-services
 ---
 
 <!-- PAGE: 1 -->

@@ -1,23 +1,29 @@
 ---
 id: dcms-wirral-public-library-inquiry-2009
-title: "A Local Inquiry into the Public Library Service Provided by Wirral Metropolitan Borough Council"
-subtitle: "Led by Sue Charteris"
+title: A Local Inquiry into the Public Library Service Provided by Wirral Metropolitan
+  Borough Council
+subtitle: Led by Sue Charteris
 creators:
-  - "Sue Charteris"
-publisher: "Department for Culture, Media and Sport"
-publication_date: "2009-09"
+- Sue Charteris
+publisher: Department for Culture, Media and Sport
+publication_date: 2009-09
 year: 2009
-publication_place: "London"
-country: "England"
-language: "en"
-document_type: "independent-review"
+publication_place: London
+country: England
+language: en
+document_type: independent-review
 pages: 78
-identifier: "PP1169"
+identifier: PP1169
 isbn: null
-source_url: "https://www.gov.uk/government/publications/a-local-inquiry-into-the-public-library-service-provided-by-wirral-metropolitan-borough-council"
-source_pdf: "source/wirral_local_inquiry.pdf"
-pdf_sha256: "7700ac25f13c45ca5946c1114ddc8e2f6b2d4ae070014560d1f5992b48b384be"
-review_level: "reviewed"
+source_url: https://www.gov.uk/government/publications/a-local-inquiry-into-the-public-library-service-provided-by-wirral-metropolitan-borough-council
+source_pdf: source/wirral_local_inquiry.pdf
+pdf_sha256: 7700ac25f13c45ca5946c1114ddc8e2f6b2d4ae070014560d1f5992b48b384be
+review_level: reviewed
+topics:
+- closures-and-statutory-duty
+- children-and-young-people
+- workforce-and-leadership
+- funding-and-governance
 ---
 
 <!-- PAGE: 1 -->

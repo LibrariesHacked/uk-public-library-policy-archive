@@ -1,24 +1,27 @@
 ---
 id: dcms-public-library-standards-2001
-title: "Comprehensive, Efficient and Modern Public Libraries – Standards and Assessment"
+title: Comprehensive, Efficient and Modern Public Libraries – Standards and Assessment
 subtitle: null
 creators:
-  - "Department for Culture, Media and Sport"
-  - "Chris Smith"
-publisher: "Department for Culture, Media and Sport"
-publication_date: "2001-02"
+- Department for Culture, Media and Sport
+- Chris Smith
+publisher: Department for Culture, Media and Sport
+publication_date: 2001-02
 year: 2001
-publication_place: "London"
-country: "England"
-language: "en"
-document_type: "standards"
+publication_place: London
+country: England
+language: en
+document_type: standards
 pages: 17
 identifier: null
 isbn: null
-source_url: "https://webarchive.nationalarchives.gov.uk/ukgwa/20100512150324/http://www.culture.gov.uk/reference_library/publications/3662.aspx"
-source_pdf: "source/libraries_archives_for_all_assessment.pdf"
-pdf_sha256: "5dac54b5eec024a24aa56e939faf45416f8e1f7b65702605c70bb050e91781c7"
-review_level: "reviewed"
+source_url: https://webarchive.nationalarchives.gov.uk/ukgwa/20100512150324/http://www.culture.gov.uk/reference_library/publications/3662.aspx
+source_pdf: source/libraries_archives_for_all_assessment.pdf
+pdf_sha256: 5dac54b5eec024a24aa56e939faf45416f8e1f7b65702605c70bb050e91781c7
+review_level: reviewed
+topics:
+- closures-and-statutory-duty
+- buildings-and-sustainability
 ---
 
 <!-- PAGE: 1 -->

@@ -1,11 +1,15 @@
 ---
 id: dcms-framework-for-the-future-2003
-title: "Framework for the Future"
-subtitle: "Libraries, Learning and Information in the Next Decade"
-publisher: "Department for Culture, Media and Sport"
+title: Framework for the Future
+subtitle: Libraries, Learning and Information in the Next Decade
+publisher: Department for Culture, Media and Sport
 year: 2003
-source_url: "https://webarchive.nationalarchives.gov.uk/ukgwa/20100512150324/http://www.culture.gov.uk/reference_library/publications/4505.aspx"
+source_url: https://webarchive.nationalarchives.gov.uk/ukgwa/20100512150324/http://www.culture.gov.uk/reference_library/publications/4505.aspx
 review_level: reviewed
+document_type: strategy
+topics:
+- reading-and-literacy
+- digital-inclusion
 ---
 
 <!-- PAGE: 1 -->

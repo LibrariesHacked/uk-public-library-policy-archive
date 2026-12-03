@@ -1,15 +1,20 @@
 ---
 id: slic-fast-forward-public-library-strategy-2026
-title: "Fast Forward: Scotland’s Public Library Strategy Refresh 2026"
-subtitle: "Public Library Strategy Refresh 2026"
-author: "Scottish Library and Information Council"
-publisher: "Scottish Library and Information Council"
-date: "2025-10-22"
+title: 'Fast Forward: Scotland’s Public Library Strategy Refresh 2026'
+subtitle: Public Library Strategy Refresh 2026
+author: Scottish Library and Information Council
+publisher: Scottish Library and Information Council
+date: '2025-10-22'
 year: 2026
-country: "Scotland"
-document_type: "strategy"
-review_level: "converted"
-source_url: "https://scottishlibraries.org/wp-content/uploads/2025/10/221025-SLIC-Fast-Forward-public-library-strategy-digital.pdf"
+country: Scotland
+document_type: strategy
+review_level: converted
+source_url: https://scottishlibraries.org/wp-content/uploads/2025/10/221025-SLIC-Fast-Forward-public-library-strategy-digital.pdf
+topics:
+- health-and-wellbeing
+- reading-and-literacy
+- digital-inclusion
+- children-and-young-people
 ---
 
 <!-- PAGE: 1 -->

@@ -1,23 +1,28 @@
 ---
 id: libraries-taskforce-community-libraries-toolkit-2016
-title: "Community Managed Libraries: Good Practice Toolkit"
+title: 'Community Managed Libraries: Good Practice Toolkit'
 subtitle: null
 creators:
-- "Libraries Taskforce"
-publisher: "Libraries Taskforce"
-publication_date: "2016-03-23"
+- Libraries Taskforce
+publisher: Libraries Taskforce
+publication_date: '2016-03-23'
 year: 2016
-publication_place: "London"
-country: "England"
-language: "en"
-document_type: "guidance"
+publication_place: London
+country: England
+language: en
+document_type: guidance
 pages: 1
 identifier: null
 isbn: null
-source_url: "https://www.gov.uk/government/publications/community-libraries-good-practice-toolkit/community-libraries-good-practice-toolkit"
-source_pdf: "source/community-libraries-good-practice-toolkit.html"
-pdf_sha256: "0ceb674e7946f2cafc4d6820e4f594997704756ae4ab392c9fac374a953b2054"
-review_level: "reviewed"
+source_url: https://www.gov.uk/government/publications/community-libraries-good-practice-toolkit/community-libraries-good-practice-toolkit
+source_pdf: source/community-libraries-good-practice-toolkit.html
+pdf_sha256: 0ceb674e7946f2cafc4d6820e4f594997704756ae4ab392c9fac374a953b2054
+review_level: reviewed
+topics:
+- community-managed-libraries
+- funding-and-governance
+- workforce-and-leadership
+- economic-impact-and-enterprise
 ---
 
 <!-- PAGE: 1 -->

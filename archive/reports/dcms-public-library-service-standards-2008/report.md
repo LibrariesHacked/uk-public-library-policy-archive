@@ -1,24 +1,27 @@
 ---
 id: dcms-public-library-service-standards-2008
-title: "Public Library Service Standards"
+title: Public Library Service Standards
 subtitle: null
 creators:
-  - "Department for Culture, Media and Sport"
-publisher: "Department for Culture, Media and Sport"
-publication_date: "2008-06"
+- Department for Culture, Media and Sport
+publisher: Department for Culture, Media and Sport
+publication_date: 2008-06
 year: 2008
-publication_place: "London"
-country: "England"
-language: "en"
-document_type: "standards"
+publication_place: London
+country: England
+language: en
+document_type: standards
 pages: 10
 identifier: null
 isbn: null
-edition: "3rd revised edition (April 2008)"
-source_url: "https://webarchive.nationalarchives.gov.uk/ukgwa/20100512150324/http://www.culture.gov.uk/reference_library/publications/3662.aspx"
-source_pdf: "source/PulbicLibraryServicesApril08.pdf"
-pdf_sha256: "2d07b9bc3c5b513a8bddb48e9c4059f4e7d25420683883981b94a7f11e78980b"
-review_level: "reviewed"
+edition: 3rd revised edition (April 2008)
+source_url: https://webarchive.nationalarchives.gov.uk/ukgwa/20100512150324/http://www.culture.gov.uk/reference_library/publications/3662.aspx
+source_pdf: source/PulbicLibraryServicesApril08.pdf
+pdf_sha256: 2d07b9bc3c5b513a8bddb48e9c4059f4e7d25420683883981b94a7f11e78980b
+review_level: reviewed
+topics:
+- buildings-and-sustainability
+- mobile-and-rural-services
 ---
 
 <!-- PAGE: 1 -->

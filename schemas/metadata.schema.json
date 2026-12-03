@@ -90,7 +90,45 @@
     },
     "document_type": {
       "type": ["string", "null"],
-      "description": "Functional category of the policy document (e.g., policy-paper, strategy, standards, independent-review, consultation, action-plan, impact-report, guidance, research-report)."
+      "enum": [
+        "strategy",
+        "policy-paper",
+        "independent-review",
+        "standards",
+        "annual-report",
+        "research",
+        "guidance",
+        "briefing",
+        "legal-and-statutory",
+        null
+      ],
+      "description": "Normalized functional category of the policy document."
+    },
+    "topics": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 4,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": [
+          "digital-inclusion",
+          "single-digital-presence",
+          "reading-and-literacy",
+          "health-and-wellbeing",
+          "economic-impact-and-enterprise",
+          "community-managed-libraries",
+          "closures-and-statutory-duty",
+          "funding-and-governance",
+          "workforce-and-leadership",
+          "children-and-young-people",
+          "culture-and-creativity",
+          "inclusion-and-equality",
+          "mobile-and-rural-services",
+          "buildings-and-sustainability"
+        ]
+      },
+      "description": "Controlled thematic policy tags (1-4 per report)."
     },
     "pages": {
       "type": ["integer", "null"],

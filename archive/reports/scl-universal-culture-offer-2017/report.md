@@ -1,27 +1,32 @@
 ---
 id: scl-universal-culture-offer-2017
-title: "Public Libraries Universal Culture Offer"
-subtitle: "Research and consultation report prepared on behalf of the Society of Chief Librarians"
+title: Public Libraries Universal Culture Offer
+subtitle: Research and consultation report prepared on behalf of the Society of Chief
+  Librarians
 creators:
-  - "MetaValue"
-  - "Society of Chief Librarians"
-publisher: "Society of Chief Librarians"
-publication_date: "2017-03-28"
+- MetaValue
+- Society of Chief Librarians
+publisher: Society of Chief Librarians
+publication_date: '2017-03-28'
 year: 2017
-publication_place: "London"
-country: "England"
-language: "en"
-document_type: "research-report"
+publication_place: London
+country: England
+language: en
+document_type: research
 pages: 51
 identifier: null
 isbn: null
 issn: null
 series: null
-edition: "Version 4.0"
-source_url: "https://www.librariesconnected.org.uk/sites/default/files/Public%20Libraries%20Universal%20Culture%20Offer%20report.pdf"
-source_pdf: "source/scl-universal-culture-offer-2017.pdf"
-rights: "Copyright © Society of Chief Librarians 2017."
-review_level: "converted"
+edition: Version 4.0
+source_url: https://www.librariesconnected.org.uk/sites/default/files/Public%20Libraries%20Universal%20Culture%20Offer%20report.pdf
+source_pdf: source/scl-universal-culture-offer-2017.pdf
+rights: Copyright © Society of Chief Librarians 2017.
+review_level: converted
+topics:
+- culture-and-creativity
+- children-and-young-people
+- funding-and-governance
 ---
 
 <!-- PAGE: 1 -->

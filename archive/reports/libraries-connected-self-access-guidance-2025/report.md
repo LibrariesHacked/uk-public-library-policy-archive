@@ -1,14 +1,20 @@
 ---
 id: libraries-connected-self-access-guidance-2025
-title: "Self Access Libraries: Guidance Note"
-subtitle: "National Guidance for Public Library Services in England, Wales and Northern Ireland"
+title: 'Self Access Libraries: Guidance Note'
+subtitle: National Guidance for Public Library Services in England, Wales and Northern
+  Ireland
 year: 2025
-publisher: "Libraries Connected"
-country: "United Kingdom"
-language: "en"
-document_type: "guidance"
-review_level: "converted"
-cover_image: "assets/cover.jpg"
+publisher: Libraries Connected
+country: United Kingdom
+language: en
+document_type: guidance
+review_level: converted
+cover_image: assets/cover.jpg
+topics:
+- buildings-and-sustainability
+- funding-and-governance
+- inclusion-and-equality
+- health-and-wellbeing
 ---
 
 <!-- PAGE: 1 -->

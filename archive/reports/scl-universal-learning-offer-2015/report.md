@@ -1,14 +1,17 @@
 ---
 id: scl-universal-learning-offer-2015
-title: "The Universal Learning Offer"
+title: The Universal Learning Offer
 creators:
-  - "Society of Chief Librarians"
-  - "Association of Senior Children's and Education Librarians"
+- Society of Chief Librarians
+- Association of Senior Children's and Education Librarians
 year: 2015
-publication_date: "2015-10-01"
-publisher: "Society of Chief Librarians"
-document_type: "strategy"
-review_level: "converted"
+publication_date: '2015-10-01'
+publisher: Society of Chief Librarians
+document_type: strategy
+review_level: converted
+topics:
+- children-and-young-people
+- economic-impact-and-enterprise
 ---
 
 # The Universal Learning Offer

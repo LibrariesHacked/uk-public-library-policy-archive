@@ -1,27 +1,30 @@
 ---
 id: future-libraries-programme-2011
-title: "Future Libraries: Change, Options and How to Get There"
-subtitle: "Learning from the Future Libraries Programme Phase 1"
+title: 'Future Libraries: Change, Options and How to Get There'
+subtitle: Learning from the Future Libraries Programme Phase 1
 creators:
-  - "Local Government Group"
-  - "Museums, Libraries and Archives Council"
-publisher: "Local Government Group and Museums, Libraries and Archives Council"
-publication_date: "2011-08-01"
+- Local Government Group
+- Museums, Libraries and Archives Council
+publisher: Local Government Group and Museums, Libraries and Archives Council
+publication_date: '2011-08-01'
 year: 2011
-publication_place: "London"
-country: "England"
-language: "en"
-document_type: "research-report"
+publication_place: London
+country: England
+language: en
+document_type: research
 pages: 36
 identifier: null
 isbn: null
 issn: null
 series: null
 edition: null
-source_url: "https://webarchive.nationalarchives.gov.uk/ukgwa/20240321144749/https://www.local.gov.uk/sites/default/files/documents/view-document-f68.pdf"
-source_pdf: "source/future-libraries-change-options-and-how-to-get-there.pdf"
-rights: "Open Government Licence v3.0 / Crown Copyright & Local Government Group 2011."
-review_level: "converted"
+source_url: https://webarchive.nationalarchives.gov.uk/ukgwa/20240321144749/https://www.local.gov.uk/sites/default/files/documents/view-document-f68.pdf
+source_pdf: source/future-libraries-change-options-and-how-to-get-there.pdf
+rights: Open Government Licence v3.0 / Crown Copyright & Local Government Group 2011.
+review_level: converted
+topics:
+- funding-and-governance
+- workforce-and-leadership
 ---
 
 # Future Libraries: Change, Options and How to Get There

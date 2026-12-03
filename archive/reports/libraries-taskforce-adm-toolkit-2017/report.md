@@ -1,24 +1,28 @@
 ---
 id: libraries-taskforce-adm-toolkit-2017
-title: "Libraries: Alternative Delivery Models Toolkit"
-subtitle: "Toolkit and Case Studies for Library Service Delivery Models"
+title: 'Libraries: Alternative Delivery Models Toolkit'
+subtitle: Toolkit and Case Studies for Library Service Delivery Models
 creators:
-- "Libraries Taskforce"
-- "Optimo Partnership"
-publisher: "Libraries Taskforce"
-publication_date: "2017-03-28"
+- Libraries Taskforce
+- Optimo Partnership
+publisher: Libraries Taskforce
+publication_date: '2017-03-28'
 year: 2017
-publication_place: "London"
-country: "England"
-language: "en"
-document_type: "guidance"
+publication_place: London
+country: England
+language: en
+document_type: guidance
 pages: 1
 identifier: null
 isbn: null
-source_url: "https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit"
-source_pdf: "source/publication.json"
-pdf_sha256: "ebf20a015ff1769b33f9254daac759edf1fb04e425f7824124cb3222e129f3fe"
-review_level: "reviewed"
+source_url: https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit
+source_pdf: source/publication.json
+pdf_sha256: ebf20a015ff1769b33f9254daac759edf1fb04e425f7824124cb3222e129f3fe
+review_level: reviewed
+topics:
+- funding-and-governance
+- economic-impact-and-enterprise
+- community-managed-libraries
 ---
 
 <!-- PAGE: 1 -->

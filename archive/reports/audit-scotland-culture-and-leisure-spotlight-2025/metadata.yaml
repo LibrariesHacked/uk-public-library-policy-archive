@@ -1,6 +1,8 @@
 id: audit-scotland-culture-and-leisure-spotlight-2025
 title: 'Local Government Performance: Spotlight on Culture and Leisure Services'
-subtitle: Overview of local authority funding, ALEO trust governance, service delivery, equality impact assessments, and performance trends in Scottish culture, leisure, and public library services
+subtitle: Overview of local authority funding, ALEO trust governance, service delivery,
+  equality impact assessments, and performance trends in Scottish culture, leisure,
+  and public library services
 creators:
 - Accounts Commission
 - Audit Scotland
@@ -10,10 +12,10 @@ year: 2025
 publication_place: Edinburgh
 country: Scotland
 language: en
-document_type: audit-report
+document_type: independent-review
 pages: 24
 identifier: null
-isbn: '978-1-915839-85-5'
+isbn: 978-1-915839-85-5
 issn: null
 series: Local Government Performance
 edition: null
@@ -21,3 +23,8 @@ source_url: https://audit.scot/publications/local-government-performance-spotlig
 source_pdf: source/audit-scotland-culture-and-leisure-spotlight-2025.pdf
 rights: © Audit Scotland, October 2025.
 review_level: converted
+topics:
+- funding-and-governance
+- inclusion-and-equality
+- health-and-wellbeing
+- closures-and-statutory-duty

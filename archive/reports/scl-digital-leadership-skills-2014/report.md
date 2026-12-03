@@ -1,27 +1,31 @@
 ---
 id: scl-digital-leadership-skills-2014
-title: "Digital Leadership Skills: Overview Report"
-subtitle: "A report by Shared Intelligence for the Society of Chief Librarians"
+title: 'Digital Leadership Skills: Overview Report'
+subtitle: A report by Shared Intelligence for the Society of Chief Librarians
 creators:
-  - "Shared Intelligence"
-  - "Society of Chief Librarians"
-publisher: "Society of Chief Librarians"
-publication_date: "2014-07-01"
+- Shared Intelligence
+- Society of Chief Librarians
+publisher: Society of Chief Librarians
+publication_date: '2014-07-01'
 year: 2014
-publication_place: "London"
-country: "England"
-language: "en"
-document_type: "research-report"
+publication_place: London
+country: England
+language: en
+document_type: research
 pages: 17
 identifier: null
 isbn: null
 issn: null
 series: null
 edition: null
-source_url: "http://goscl.com/wp-content/uploads/Digital-leadership-research-Overview-Report-July-2014.pdf"
-source_pdf: "source/scl-digital-leadership-skills-2014.pdf"
-rights: "Copyright © Society of Chief Librarians and Shared Intelligence."
-review_level: "converted"
+source_url: http://goscl.com/wp-content/uploads/Digital-leadership-research-Overview-Report-July-2014.pdf
+source_pdf: source/scl-digital-leadership-skills-2014.pdf
+rights: Copyright © Society of Chief Librarians and Shared Intelligence.
+review_level: converted
+topics:
+- digital-inclusion
+- workforce-and-leadership
+- single-digital-presence
 ---
 
 <!-- PAGE: 1 -->

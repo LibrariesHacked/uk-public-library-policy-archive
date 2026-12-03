@@ -10,7 +10,7 @@ year: 2012
 publication_place: Wales
 country: Wales
 language: en
-document_type: research-report
+document_type: research
 pages: 49
 identifier: null
 isbn: null
@@ -21,3 +21,8 @@ source_url: http://goscl.com/wp-content/uploads/SCLWPublicLibrariesinWalesHealth
 source_pdf: source/scl-wales-health-wellbeing-2012.pdf
 rights: Copyright © Society of Chief Librarians in Wales 2012.
 review_level: converted
+topics:
+- health-and-wellbeing
+- reading-and-literacy
+- children-and-young-people
+- inclusion-and-equality

@@ -1,25 +1,30 @@
 ---
 id: lic-new-library-the-peoples-network-1997
-title: "New Library: The People's Network"
+title: 'New Library: The People''s Network'
 subtitle: null
 creators:
-- "Library and Information Commission Working Group on Information Technology"
-- "Matthew Evans"
-- "John Dolan"
-publisher: "Library and Information Commission"
-publication_date: "1997-10-15"
+- Library and Information Commission Working Group on Information Technology
+- Matthew Evans
+- John Dolan
+publisher: Library and Information Commission
+publication_date: '1997-10-15'
 year: 1997
-publication_place: "London"
-country: "United Kingdom"
-language: "en"
-document_type: "strategy"
+publication_place: London
+country: United Kingdom
+language: en
+document_type: strategy
 pages: 1
 identifier: null
-isbn: "1-902394-03-8"
-source_url: "https://www.ukoln.ac.uk/services/lic/newlibrary/full.html"
-source_pdf: "source/new_library_full.html"
-pdf_sha256: "f1ac7eda7e15eb93a1c74894543b3d71fbf5e5057b2e960d326e45477a376753"
-review_level: "reviewed"
+isbn: 1-902394-03-8
+source_url: https://www.ukoln.ac.uk/services/lic/newlibrary/full.html
+source_pdf: source/new_library_full.html
+pdf_sha256: f1ac7eda7e15eb93a1c74894543b3d71fbf5e5057b2e960d326e45477a376753
+review_level: reviewed
+topics:
+- funding-and-governance
+- digital-inclusion
+- economic-impact-and-enterprise
+- children-and-young-people
 ---
 
 <!-- PAGE: 1 -->

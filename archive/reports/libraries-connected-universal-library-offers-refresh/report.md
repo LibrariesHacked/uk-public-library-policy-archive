@@ -1,15 +1,19 @@
 ---
 id: libraries-connected-universal-library-offers-refresh
-title: "Universal Library Offers"
-subtitle: "A national strategic framework for public libraries in England and Wales"
-author: "Libraries Connected"
-publisher: "Libraries Connected"
-date: "2025-01-01"
+title: Universal Library Offers
+subtitle: A national strategic framework for public libraries in England and Wales
+author: Libraries Connected
+publisher: Libraries Connected
+date: '2025-01-01'
 year: 2025
-country: "England"
-document_type: "strategy"
-review_level: "converted"
-source_url: "https://www.librariesconnected.org.uk/sites/default/files/2026-03/ULO%20Infographics%202025%20-%20branded.pdf"
+country: England
+document_type: strategy
+review_level: converted
+source_url: https://www.librariesconnected.org.uk/sites/default/files/2026-03/ULO%20Infographics%202025%20-%20branded.pdf
+topics:
+- reading-and-literacy
+- health-and-wellbeing
+- culture-and-creativity
 ---
 
 <!-- PAGE: 1 -->

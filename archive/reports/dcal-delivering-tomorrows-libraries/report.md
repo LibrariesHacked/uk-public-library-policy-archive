@@ -1,15 +1,21 @@
 ---
 id: dcal-delivering-tomorrows-libraries
-title: "Delivering Tomorrow's Libraries"
-subtitle: "Principles and priorities for the development of public libraries in Northern Ireland"
-author: "Department of Culture, Arts and Leisure"
-publisher: "Department of Culture, Arts and Leisure"
-date: "2006-07-01"
+title: Delivering Tomorrow's Libraries
+subtitle: Principles and priorities for the development of public libraries in Northern
+  Ireland
+author: Department of Culture, Arts and Leisure
+publisher: Department of Culture, Arts and Leisure
+date: '2006-07-01'
 year: 2006
-country: "Northern Ireland"
-document_type: "policy-paper"
-review_level: "converted"
-source_url: "https://webarchive.proni.gov.uk/20151003232911/http://www.dcalni.gov.uk/delivering_tomorrow_s_libraries.pdf"
+country: Northern Ireland
+document_type: policy-paper
+review_level: converted
+source_url: https://webarchive.proni.gov.uk/20151003232911/http://www.dcalni.gov.uk/delivering_tomorrow_s_libraries.pdf
+topics:
+- buildings-and-sustainability
+- funding-and-governance
+- digital-inclusion
+- inclusion-and-equality
 ---
 
 <!-- PAGE: 1 -->

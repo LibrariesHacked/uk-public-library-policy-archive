@@ -1,6 +1,7 @@
 id: scl-national-information-offer-evaluation-2012
 title: 'National Information Offer: Evaluation Report'
-subtitle: A pilot project developed in partnership by the Society of Chief Librarians and Arts Council England
+subtitle: A pilot project developed in partnership by the Society of Chief Librarians
+  and Arts Council England
 creators:
 - Sarah Wilkie
 - Russell Pask
@@ -12,7 +13,7 @@ year: 2012
 publication_place: London
 country: England
 language: en
-document_type: evaluation-report
+document_type: research
 pages: 83
 identifier: null
 isbn: null
@@ -23,3 +24,6 @@ source_url: http://www.goscl.com/wp-content/uploads/2012/06/Evaluation-FINAL-12-
 source_pdf: source/scl-national-information-offer-evaluation-2012.pdf
 rights: Copyright © Society of Chief Librarians and Arts Council England 2012.
 review_level: converted
+topics:
+- workforce-and-leadership
+- economic-impact-and-enterprise

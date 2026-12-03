@@ -11,7 +11,7 @@ year: 2013
 publication_place: Wales
 country: Wales
 language: en
-document_type: research-report
+document_type: research
 pages: 45
 identifier: null
 isbn: null
@@ -22,3 +22,8 @@ source_url: http://goscl.com/wp-content/uploads/SCLWalesPublicLibraryWorkforce20
 source_pdf: source/scl-wales-workforce-2013.pdf
 rights: Copyright © Society of Chief Librarians (Wales) 2013.
 review_level: converted
+topics:
+- workforce-and-leadership
+- inclusion-and-equality
+- reading-and-literacy
+- health-and-wellbeing

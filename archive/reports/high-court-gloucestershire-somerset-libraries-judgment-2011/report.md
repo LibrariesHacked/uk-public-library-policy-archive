@@ -1,29 +1,29 @@
 ---
 id: high-court-gloucestershire-somerset-libraries-judgment-2011
-title: "R (Green) v Gloucestershire County Council & R (Rowe and Hird) v Somerset County Council"
-subtitle: "High Court Judgment on Public Library Closures and the Public Sector Equality Duty ([2011] EWHC 2687 (Admin))"
-author: "His Honour Judge McKenna (Sitting as a Deputy Judge of the High Court)"
-publisher: "High Court of Justice (Queen's Bench Division, Administrative Court)"
+title: R (Green) v Gloucestershire County Council & R (Rowe and Hird) v Somerset County
+  Council
+subtitle: High Court Judgment on Public Library Closures and the Public Sector Equality
+  Duty ([2011] EWHC 2687 (Admin))
+author: His Honour Judge McKenna (Sitting as a Deputy Judge of the High Court)
+publisher: High Court of Justice (Queen's Bench Division, Administrative Court)
 year: 2011
-date: "2011-11-16"
-country: "GB-ENG"
-language: "en"
-review_level: "converted"
+date: '2011-11-16'
+country: GB-ENG
+language: en
+review_level: converted
 coverage:
-  geography: "Gloucestershire; Somerset; England"
-  temporal: "2011"
+  geography: Gloucestershire; Somerset; England
+  temporal: '2011'
 topics:
-  - "legislation"
-  - "equality"
-  - "judicial-review"
-  - "local-government"
-  - "closures"
+- closures-and-statutory-duty
+- inclusion-and-equality
 sectors:
-  - "public-libraries"
-source_url: "https://caselaw.nationalarchives.gov.uk/ewhc/admin/2011/2687"
+- public-libraries
+source_url: https://caselaw.nationalarchives.gov.uk/ewhc/admin/2011/2687
 identifiers:
-  citation: "[2011] EWHC 2687 (Admin)"
-  case_number: "CO/4093/2011; CO/4097/2011"
+  citation: '[2011] EWHC 2687 (Admin)'
+  case_number: CO/4093/2011; CO/4097/2011
+document_type: legal-and-statutory
 ---
 
 <!-- PAGE: 1 -->

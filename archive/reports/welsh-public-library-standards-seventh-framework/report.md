@@ -1,29 +1,30 @@
 ---
 id: welsh-public-library-standards-seventh-framework
-title: "Public Libraries Supporting Sustainable and Connected Communities"
-subtitle: "The Seventh Quality Framework of Welsh Public Library Standards (2025 to 2028)"
-author: "Welsh Government"
-publisher: "Welsh Government"
+title: Public Libraries Supporting Sustainable and Connected Communities
+subtitle: The Seventh Quality Framework of Welsh Public Library Standards (2025 to
+  2028)
+author: Welsh Government
+publisher: Welsh Government
 year: 2025
-date: "2025-04-01"
-country: "GB-WLS"
-language: "en"
-review_level: "converted"
+date: '2025-04-01'
+country: GB-WLS
+language: en
+review_level: converted
 coverage:
-  geography: "Wales"
-  temporal: "2025-2028"
+  geography: Wales
+  temporal: 2025-2028
 topics:
-  - "standards"
-  - "legislation"
-  - "performance-indicators"
-  - "public-libraries"
-  - "well-being"
+- health-and-wellbeing
+- funding-and-governance
+- community-managed-libraries
+- reading-and-literacy
 sectors:
-  - "public-libraries"
-source_url: "https://www.gov.wales/sites/default/files/publications/2025-04/public-libraries-supporting-sustainable-and-connected-communities-the-seventh-quality-framework-of-welsh-public-libraries-standards-2025-to-2028.pdf"
+- public-libraries
+source_url: https://www.gov.wales/sites/default/files/publications/2025-04/public-libraries-supporting-sustainable-and-connected-communities-the-seventh-quality-framework-of-welsh-public-libraries-standards-2025-to-2028.pdf
 identifiers:
-  isbn: "978-1-83715-289-6"
-  wg_number: "WG50695"
+  isbn: 978-1-83715-289-6
+  wg_number: WG50695
+document_type: standards
 ---
 
 <!-- PAGE: 1 -->

@@ -1,26 +1,30 @@
 ---
 id: dcms-calderdale-library-inquiry-decision-2023
-title: "Final decision letter on public library provision in Calderdale"
-subtitle: "Letter from Minister for Arts and Heritage stating the Secretary of State's decision not to hold a local inquiry into Calderdale Council's library provision"
+title: Final decision letter on public library provision in Calderdale
+subtitle: Letter from Minister for Arts and Heritage stating the Secretary of State's
+  decision not to hold a local inquiry into Calderdale Council's library provision
 creators:
-  - "![Lord Parkinson of Whitley Bay Signature](assets/signature-lord-parkinson.png)
+- '![Lord Parkinson of Whitley Bay Signature](assets/signature-lord-parkinson.png)
 
-Lord Parkinson of Whitley Bay"
-  - "Department for Culture, Media and Sport"
-publisher: "Department for Culture, Media and Sport"
-publication_date: "2023-12-21"
+  Lord Parkinson of Whitley Bay'
+- Department for Culture, Media and Sport
+publisher: Department for Culture, Media and Sport
+publication_date: '2023-12-21'
 year: 2023
-publication_place: "London"
-country: "England"
-language: "en"
-document_type: "correspondence"
+publication_place: London
+country: England
+language: en
+document_type: legal-and-statutory
 pages: 3
-identifier: "INT2023/12128/DC"
+identifier: INT2023/12128/DC
 isbn: null
-source_url: "https://www.gov.uk/government/publications/final-decision-letter-on-public-library-provision-in-calderdale"
-source_pdf: "source/Letter_to_Councillor_Scullion__Leader_Calderdale_Council.pdf"
-pdf_sha256: "8fd79fa28df5b9246c4bbb61ec4ec91c7be25017246097ce022709f5a8009f98"
-review_level: "reviewed"
+source_url: https://www.gov.uk/government/publications/final-decision-letter-on-public-library-provision-in-calderdale
+source_pdf: source/Letter_to_Councillor_Scullion__Leader_Calderdale_Council.pdf
+pdf_sha256: 8fd79fa28df5b9246c4bbb61ec4ec91c7be25017246097ce022709f5a8009f98
+review_level: reviewed
+topics:
+- closures-and-statutory-duty
+- culture-and-creativity
 ---
 
 <!-- PAGE: 1 -->

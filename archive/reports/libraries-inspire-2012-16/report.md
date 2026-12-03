@@ -1,16 +1,22 @@
 ---
 id: libraries-inspire-2012-16
-title: "Libraries Inspire: The Strategic Development Framework for Welsh Libraries 2012–16"
-subtitle: "The strategic development framework for Welsh libraries 2012–16"
+title: 'Libraries Inspire: The Strategic Development Framework for Welsh Libraries
+  2012–16'
+subtitle: The strategic development framework for Welsh libraries 2012–16
 year: 2011
 date: 2011-11-01
-publisher: "Welsh Government"
+publisher: Welsh Government
 country: Wales
 document_type: strategy
 pages: 48
-isbn: "978-0-7504-6749-0"
-source_url: "https://webarchive.nationalarchives.gov.uk/ukgwa/20140405121327mp_/http://wales.gov.uk/docs/drah/publications/111104librariesinspireen.pdf"
+isbn: 978-0-7504-6749-0
+source_url: https://webarchive.nationalarchives.gov.uk/ukgwa/20140405121327mp_/http://wales.gov.uk/docs/drah/publications/111104librariesinspireen.pdf
 review_level: converted
+topics:
+- reading-and-literacy
+- health-and-wellbeing
+- culture-and-creativity
+- workforce-and-leadership
 ---
 
 <!-- PAGE: 1 -->

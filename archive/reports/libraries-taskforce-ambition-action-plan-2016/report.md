@@ -1,23 +1,26 @@
 ---
 id: libraries-taskforce-ambition-action-plan-2016
-title: "Libraries Deliver: Ambition Action Plan"
-subtitle: "Action Plan to 2021 and Challenge to Central and Local Government"
+title: 'Libraries Deliver: Ambition Action Plan'
+subtitle: Action Plan to 2021 and Challenge to Central and Local Government
 creators:
-- "Libraries Taskforce"
-publisher: "Libraries Taskforce"
-publication_date: "2016-12-01"
+- Libraries Taskforce
+publisher: Libraries Taskforce
+publication_date: '2016-12-01'
 year: 2016
-publication_place: "London"
-country: "England"
-language: "en"
-document_type: "action-plan"
+publication_place: London
+country: England
+language: en
+document_type: policy-paper
 pages: 9
 identifier: null
 isbn: null
-source_url: "https://www.gov.uk/government/publications/libraries-deliver-ambition-for-public-libraries-in-england-2016-to-2021"
-source_pdf: "source/Ambition_Action_Plan_December_2016.pdf"
-pdf_sha256: "d030201fee35594074f8e1b92bbf1040aec23118a1387ca94c37d456c604eaf0"
-review_level: "reviewed"
+source_url: https://www.gov.uk/government/publications/libraries-deliver-ambition-for-public-libraries-in-england-2016-to-2021
+source_pdf: source/Ambition_Action_Plan_December_2016.pdf
+pdf_sha256: d030201fee35594074f8e1b92bbf1040aec23118a1387ca94c37d456c604eaf0
+review_level: reviewed
+topics:
+- funding-and-governance
+- workforce-and-leadership
 ---
 
 <!-- PAGE: 1 -->

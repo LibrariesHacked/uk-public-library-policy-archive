@@ -1,14 +1,17 @@
 ---
 id: libraries-connected-service-redesign-legal-considerations-2024
-title: "Library Service Redesign: Legal Considerations"
-subtitle: "Briefing guidance for local library authorities in England"
+title: 'Library Service Redesign: Legal Considerations'
+subtitle: Briefing guidance for local library authorities in England
 year: 2024
-publisher: "Libraries Connected"
-country: "England"
-language: "en"
-document_type: "guidance"
-review_level: "converted"
-cover_image: "assets/cover.jpg"
+publisher: Libraries Connected
+country: England
+language: en
+document_type: guidance
+review_level: converted
+cover_image: assets/cover.jpg
+topics:
+- closures-and-statutory-duty
+- inclusion-and-equality
 ---
 
 <!-- PAGE: 1 -->

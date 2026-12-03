@@ -1,26 +1,28 @@
 ---
 id: libraries-ni-opening-hours-policy-2024
-title: "Opening Hours Policy"
+title: Opening Hours Policy
 subtitle: null
 creators:
-  - "Libraries NI"
-publisher: "Libraries NI"
-publication_date: "2024-09-21"
+- Libraries NI
+publisher: Libraries NI
+publication_date: '2024-09-21'
 year: 2024
-publication_place: "Lisburn"
-country: "Northern Ireland"
-language: "en"
-document_type: "policy"
+publication_place: Lisburn
+country: Northern Ireland
+language: en
+document_type: policy-paper
 pages: 4
-identifier: "POL045"
+identifier: POL045
 isbn: null
 issn: null
 series: null
-edition: "Version 4 (September 2024)"
-source_url: "https://www.librariesni.org.uk/about-us/corporate-documents-and-information/policies-and-procedures/"
-source_pdf: "source/opening-hours-policy-v4-september-2024.pdf"
-rights: "Copyright © Northern Ireland Library Authority (Libraries NI) 2024."
-review_level: "converted"
+edition: Version 4 (September 2024)
+source_url: https://www.librariesni.org.uk/about-us/corporate-documents-and-information/policies-and-procedures/
+source_pdf: source/opening-hours-policy-v4-september-2024.pdf
+rights: Copyright © Northern Ireland Library Authority (Libraries NI) 2024.
+review_level: converted
+topics:
+- buildings-and-sustainability
 ---
 
 <!-- PAGE: 1 -->

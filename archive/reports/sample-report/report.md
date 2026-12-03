@@ -1,11 +1,16 @@
 ---
 id: sample-report-001
-title: "Demonstration Public Library Review"
-subtitle: "Statutory Provision, Community Access, and Digital Infrastructure in Fictional Shire"
-publisher: "Department for Public Culture and Local Services"
+title: Demonstration Public Library Review
+subtitle: Statutory Provision, Community Access, and Digital Infrastructure in Fictional
+  Shire
+publisher: Department for Public Culture and Local Services
 year: 2026
-source_url: "https://example.org/publications/demonstration-public-library-review-2026"
+source_url: https://example.org/publications/demonstration-public-library-review-2026
 review_level: verified
+document_type: independent-review
+topics:
+- mobile-and-rural-services
+- inclusion-and-equality
 ---
 
 <!-- PAGE: 1 -->

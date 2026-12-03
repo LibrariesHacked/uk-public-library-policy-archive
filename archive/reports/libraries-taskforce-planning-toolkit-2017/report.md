@@ -1,23 +1,28 @@
 ---
 id: libraries-taskforce-planning-toolkit-2017
-title: "Libraries Shaping the Future: Good Practice Toolkit"
-subtitle: "Guidance for Library Services and Local Authorities"
+title: 'Libraries Shaping the Future: Good Practice Toolkit'
+subtitle: Guidance for Library Services and Local Authorities
 creators:
-- "Libraries Taskforce"
-publisher: "Libraries Taskforce"
-publication_date: "2017-03-28"
+- Libraries Taskforce
+publisher: Libraries Taskforce
+publication_date: '2017-03-28'
 year: 2017
-publication_place: "London"
-country: "England"
-language: "en"
-document_type: "guidance"
+publication_place: London
+country: England
+language: en
+document_type: guidance
 pages: 1
 identifier: null
 isbn: null
-source_url: "https://www.gov.uk/government/publications/libraries-shaping-the-future-good-practice-toolkit/libraries-shaping-the-future-good-practice-toolkit"
-source_pdf: "source/libraries-shaping-the-future-good-practice-toolkit.html"
-pdf_sha256: "061b441d043201cf4ea5c70a11c915561cb8e542f60e353589d1691799161af7"
-review_level: "reviewed"
+source_url: https://www.gov.uk/government/publications/libraries-shaping-the-future-good-practice-toolkit/libraries-shaping-the-future-good-practice-toolkit
+source_pdf: source/libraries-shaping-the-future-good-practice-toolkit.html
+pdf_sha256: 061b441d043201cf4ea5c70a11c915561cb8e542f60e353589d1691799161af7
+review_level: reviewed
+topics:
+- health-and-wellbeing
+- reading-and-literacy
+- economic-impact-and-enterprise
+- funding-and-governance
 ---
 
 <!-- PAGE: 1 -->

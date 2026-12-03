@@ -1,7 +1,8 @@
 ---
 id: libraries-connected-apprenticeships-survey-2026
-title: 'Insights from the Apprenticeships in Public Libraries Survey'
-subtitle: Research report examining apprenticeship uptake, standards, benefits, and barriers across public library services in England and Wales
+title: Insights from the Apprenticeships in Public Libraries Survey
+subtitle: Research report examining apprenticeship uptake, standards, benefits, and
+  barriers across public library services in England and Wales
 creators:
 - Becky Scott
 - Libraries Connected
@@ -9,8 +10,12 @@ publisher: Libraries Connected
 publication_date: '2026-11-01'
 year: 2026
 pages: 28
-document_type: research-report
+document_type: research
 review_level: converted
+topics:
+- workforce-and-leadership
+- funding-and-governance
+- economic-impact-and-enterprise
 ---
 
 <!-- PAGE: 1 -->

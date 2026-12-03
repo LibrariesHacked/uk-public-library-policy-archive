@@ -1,24 +1,28 @@
 ---
 id: dcms-libraries-for-all-1999
-title: "Libraries for All: Social Inclusion in Public Libraries"
-subtitle: "Policy Guidance for Local Authorities in England"
+title: 'Libraries for All: Social Inclusion in Public Libraries'
+subtitle: Policy Guidance for Local Authorities in England
 creators:
-  - "Department for Culture, Media and Sport"
-  - "Chris Smith"
-publisher: "Department for Culture, Media and Sport"
-publication_date: "1999-10"
+- Department for Culture, Media and Sport
+- Chris Smith
+publisher: Department for Culture, Media and Sport
+publication_date: 1999-10
 year: 1999
-publication_place: "London"
-country: "England"
-language: "en"
-document_type: "guidance"
+publication_place: London
+country: England
+language: en
+document_type: guidance
 pages: 28
-identifier: "PP 267"
+identifier: PP 267
 isbn: null
-source_url: "https://webarchive.nationalarchives.gov.uk/ukgwa/20080906034348/http://www.culture.gov.uk/what_we_do/libraries/3413.aspx"
-source_pdf: "source/Social_Inclusion_PLibraries.pdf"
-pdf_sha256: "a677dbbf476e1426f9c85a161fb812132e87af06c84b92b907a6b1e737034035"
-review_level: "reviewed"
+source_url: https://webarchive.nationalarchives.gov.uk/ukgwa/20080906034348/http://www.culture.gov.uk/what_we_do/libraries/3413.aspx
+source_pdf: source/Social_Inclusion_PLibraries.pdf
+pdf_sha256: a677dbbf476e1426f9c85a161fb812132e87af06c84b92b907a6b1e737034035
+review_level: reviewed
+topics:
+- inclusion-and-equality
+- digital-inclusion
+- buildings-and-sustainability
 ---
 
 <!-- PAGE: 1 -->

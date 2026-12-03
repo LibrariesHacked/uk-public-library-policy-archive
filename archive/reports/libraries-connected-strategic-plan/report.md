@@ -1,15 +1,20 @@
 ---
 id: libraries-connected-strategic-plan
-title: "Libraries Connected Strategic Plan 2023–2027"
-subtitle: "Strategic Plan 2023–2027"
+title: Libraries Connected Strategic Plan 2023–2027
+subtitle: Strategic Plan 2023–2027
 year: 2022
 date: 2022-11-01
-publisher: "Libraries Connected"
+publisher: Libraries Connected
 country: England
 document_type: strategy
 pages: 16
-source_url: "https://www.librariesconnected.org.uk/resources/libraries-connected-strategic-plan-2023-2027"
+source_url: https://www.librariesconnected.org.uk/resources/libraries-connected-strategic-plan-2023-2027
 review_level: converted
+topics:
+- funding-and-governance
+- inclusion-and-equality
+- workforce-and-leadership
+- health-and-wellbeing
 ---
 
 <!-- PAGE: 1 -->

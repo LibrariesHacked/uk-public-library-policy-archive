@@ -1,26 +1,31 @@
 ---
 id: framework-for-the-future-action-plan
-title: "Framework for the Future: Action Plan 2003–06"
+title: 'Framework for the Future: Action Plan 2003–06'
 subtitle: null
 creators:
-  - "Resource: The Council for Museums, Archives and Libraries"
-publisher: "Resource: The Council for Museums, Archives and Libraries"
-publication_date: "2003-09-01"
+- 'Resource: The Council for Museums, Archives and Libraries'
+publisher: 'Resource: The Council for Museums, Archives and Libraries'
+publication_date: '2003-09-01'
 year: 2003
-publication_place: "London"
-country: "England"
-language: "en"
-document_type: "action-plan"
+publication_place: London
+country: England
+language: en
+document_type: policy-paper
 pages: 36
 identifier: null
-isbn: "1-903743-34-7"
+isbn: 1-903743-34-7
 issn: null
 series: null
 edition: null
-source_url: "https://webarchive.nationalarchives.gov.uk/ukgwa/20040104234631/http://www.resource.gov.uk/documents/fff_ap2003.pdf"
-source_pdf: "source/framework-for-the-future-action-plan.pdf"
-rights: "Open Government Licence v3.0 / Crown Copyright & Resource 2003."
-review_level: "converted"
+source_url: https://webarchive.nationalarchives.gov.uk/ukgwa/20040104234631/http://www.resource.gov.uk/documents/fff_ap2003.pdf
+source_pdf: source/framework-for-the-future-action-plan.pdf
+rights: Open Government Licence v3.0 / Crown Copyright & Resource 2003.
+review_level: converted
+topics:
+- workforce-and-leadership
+- economic-impact-and-enterprise
+- reading-and-literacy
+- funding-and-governance
 ---
 
 <!-- PAGE: 1 -->

@@ -9,7 +9,7 @@ year: 2002
 publication_place: London
 country: England
 language: en
-document_type: research-report
+document_type: research
 pages: 58
 identifier: null
 isbn: 1-86240-351-1
@@ -21,3 +21,7 @@ source_pdf: source/building-better-library-services.pdf
 rights: Copyright © Audit Commission 2002. Open Government Licence / Crown Copyright
   via UK Government Web Archive.
 review_level: converted
+topics:
+- funding-and-governance
+- buildings-and-sustainability
+- reading-and-literacy
