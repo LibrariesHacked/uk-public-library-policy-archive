@@ -118,9 +118,9 @@ Foreword 5
 
 Appendix 28 <!-- PAGE: 4 --> <!-- PAGE: 5 -->
 
-Foreword
+## Foreword
 
-Foreword
+![John Griffiths AM, Minister for Culture and Sport](assets/photo-john-griffiths.jpg)
 
 I know from my many visits and from meeting people at events that the public library is a very important and valued service at the heart of communities. It provides a friendly space for learning and leisure, for meeting people and taking part in events. The modern library is also available 24/7 through online services such as e-books, e-magazines, and other digital resources. In poorer parts of Wales, libraries provide vital free access to digital services including information about welfare benefits and jobs.
 
@@ -130,7 +130,15 @@ April 2014 sees the start of the next assessment framework. It has been prepared
 
 I am therefore pleased to publish this fifth framework of the Welsh Public Library Standards and to also acknowledge the continuing partnership between the Welsh Government and local authorities. Together we can work to ensure that library services in Wales remain at the heart of our efforts to improve the lives of the people of Wales.
 
-John Griffiths AM Minister for Culture and Sport April 2014 <!-- PAGE: 6 --> <!-- PAGE: 7 -->
+![Signature of John Griffiths AM](assets/signature-john-griffiths.jpg)
+
+**John Griffiths AM**
+
+Minister for Culture and Sport
+
+*April 2014*
+
+<!-- PAGE: 6 --><!-- PAGE: 7 -->
 
 ## 1. Introduction
 
