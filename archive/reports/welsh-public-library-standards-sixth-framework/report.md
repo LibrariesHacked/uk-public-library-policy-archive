@@ -22,7 +22,6 @@ topics:
 
 # Connected and Ambitious Libraries: Welsh Public Library Standards 2017–2020 (Sixth Quality Framework)
 
-
 ![Connected and Ambitious Libraries illustration](assets/figure-p01-1.jpg)
 
 Connected and

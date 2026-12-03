@@ -32,7 +32,6 @@ document_type: legal-and-statutory
 
 # R (Green) v Gloucestershire County Council & R (Rowe and Hird) v Somerset County Council
 
-
 Neutral Citation Number: [2011] EWHC 2687 (Admin) Case No: CO/4093/2011
 CO/4097/2011
 IN THE HIGH COURT OF JUSTICE QUEEN'S BENCH DIVISION

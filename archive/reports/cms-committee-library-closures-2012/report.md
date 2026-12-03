@@ -147,7 +147,7 @@ Libraries need to evolve to meet the challenges and opportunities of the 21st ce
 **7.** The Public Libraries and Museums Act 1964 imposes a duty on the Secretary of State to promote the improvement of the public library service provided by local authorities in England and Wales and sets out the statutory duty for all local authorities to provide a
 
 <!-- PAGE: 9 -->
-• encouraging adults and children to make full use of the library service.[^7] The Act contains provisions allowing the Secretary of State to hold an inquiry into any local authority’s library service if there is a complaint to the effect that the authority is running an inadequate service and is therefore in breach of the Act. It also states that if, following an inquiry, a local authority is found to be in breach of the Act, the Secretary of State can take direct control of the public libraries in that area.[^8]
+encouraging adults and children to make full use of the library service.[^7] The Act contains provisions allowing the Secretary of State to hold an inquiry into any local authority’s library service if there is a complaint to the effect that the authority is running an inadequate service and is therefore in breach of the Act. It also states that if, following an inquiry, a local authority is found to be in breach of the Act, the Secretary of State can take direct control of the public libraries in that area.[^8]
 
 **9.** The view of the DCMS is: The closure of one or even a small number of library branches is not necessarily a breach of the 1964 Act. Sometimes a local authority will close a library to ensure a better, more efficient service across its whole area. We judge such cases on the basis of the authority’s overall provision. We would be concerned if libraries were closed, or their services disproportionately reduced, just to save money.[^9]
 
@@ -160,7 +160,7 @@ Libraries need to evolve to meet the challenges and opportunities of the 21st ce
 **12.** On 3 April 2009, the then Secretary of State for Culture, Media and Sport, Andy Burnham MP, exercised his power under section 10(1) of the 1964 Act to commence a local inquiry into Wirral MBC’s compliance with the duties imposed upon it by section 7
 
 <!-- PAGE: 10 -->
-• On assessment of local needs, did Wirral MBC act reasonably in meeting such needs through their proposals in the context of available resources and their statutory obligations?[^12]
+On assessment of local needs, did Wirral MBC act reasonably in meeting such needs through their proposals in the context of available resources and their statutory obligations?[^12]
 
 **13.** In its final Report in September 2009, the inquiry found the Council’s decision to restructure its Library Service to be in breach of its statutory duties to provide a “comprehensive and efficient” service.[^13] Wirral MBC revoked its decision to close the 11 library branches. On 30 November 2009, DCMS issued a press release explaining that the Secretary of State had concluded that, since the closures had been revoked, it was no longer appropriate to rule on whether the decision to close them had been in breach of the 1964 Act.[^14]
 

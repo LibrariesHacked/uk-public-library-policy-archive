@@ -45,9 +45,9 @@ You MUST adhere to all of the following requirements without exception:
 
 5. HEADING HIERARCHY
    Preserve visual hierarchy exactly:
-   - `#`: Document Title
-   - `##`: Major divisions, prelims, executive summary, numbered chapters (`## 1 Introduction`, `## 2 The Position of Libraries`, `## 3 Libraries' Modern Mission`)
-   - `###`: Section subheadings within chapters (e.g. `### Supporting early learning`, `### Supporting older students`, `### For the taskforce`)
+   - `#`: Document Title ONLY (exactly ONE `#` H1 heading per file, on Page 1)
+   - `##`: Major divisions, prelims, Contents, executive summary, numbered chapters, Appendices, Footnotes (`## 1 Introduction`, `## 2 The Position of Libraries`)
+   - `###`: Section subheadings within chapters (never skip directly from `#` to `###` or from `##` to `####`)
    - `####`: Minor sub-topics
    - UNITE CHAPTER NUMBERS AND TITLES: In PDF layouts, large numerals (e.g. `3`) often sit above or beside chapter titles. Always unite them into a single heading (`## 3 Libraries' Modern Mission`). Never allow an isolated chapter number to merge into an adjacent case study (e.g. `3 > ### Case Study...` is strictly forbidden).
    - NEVER DROP SUBHEADINGS: Identify all topical subheadings across all columns and format them as `### Subheading`. Never leave them as unstyled plain text or merge them into adjacent paragraphs.
@@ -124,6 +124,12 @@ STRICT PROHIBITIONS
 - Never paraphrase or rewrite sentences.
 - Never silently correct OCR errors or typographical mistakes present in the original source.
 - Never drop text running at the bottom of columns.
+- Never produce multiple `#` H1 headings or skip heading levels (`#` -> `###`).
+- Never leave raw PDF hard line-wraps inside prose paragraphs; unwrap prose cleanly.
+- Never leave unconverted Unicode bullets (`•`, `◦`, `▪`), literal tabs (`\t`), non-breaking spaces (`\xa0`), soft hyphens (`\xad`), or Unicode ligatures (`ﬁ`, `ﬂ`).
+- Never convert decimal numbers (`£84.4`, `$165.9`), large numbers (`100,000`), or section numbers (`1.1`, `1.2`) into footnote references (`[^4]`, `[^100],000`, `1.[^1]`).
+- Never hotlink external `http(s)://` image URLs; always download images into `assets/` and give descriptive alt text + italic captions.
+- Never leave bare unlinked URLs (`https://...`); wrap them in `<https://...>` or `[Title](url)`.
 - Never produce lines containing only whitespace (`'  '`).
 - Never introduce multiple consecutive blank lines (`\n{3,}`); separate paragraphs with exactly one blank line (`\n\n`).
 - When converting from HTML sources, convert `<br>` tags to clean newlines (`\n`), never trailing double spaces (`  \n`).

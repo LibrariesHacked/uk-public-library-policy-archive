@@ -10,7 +10,7 @@ from jsonschema import Draft202012Validator, FormatChecker
 from common import ROOT, SCHEMAS_DIR, Problems, load_yaml, rel, report_dirs, split_front_matter
 
 # Fields that, when present in report.md front matter, must equal metadata.yaml.
-SHARED_FIELDS = ("id", "title", "subtitle", "publisher", "year", "source_url", "review_level")
+SHARED_FIELDS = ("id", "title", "subtitle", "publisher", "year", "document_type", "topics", "source_url", "review_level")
 
 
 def validator(name: str) -> Draft202012Validator:

@@ -230,6 +230,36 @@ def check_report(problems: Problems, path: Path) -> None:
         if kind == "NUM" and idx not in valid_ordered_lines:
             problems.warn(where, f"line {idx}: bare numbered list item '{s[:25]}...'; genuine ordered lists must start at 1 and increment sequentially without intervening headings. Use bold numbering ('**N.**') for policy clauses.")
 
+    # Single H1 discipline, whitespace/artifact hygiene, external images, and empty table cells
+    h1_count = 0
+    in_code_block = False
+    for idx, raw in enumerate(body_lines, 1):
+        s = raw.strip()
+        if s.startswith("```"):
+            in_code_block = not in_code_block
+            continue
+        if in_code_block:
+            continue
+
+        if re.match(r"^#\s+", s):
+            h1_count += 1
+        if raw != raw.rstrip(" \t"):
+            problems.error(where, f"line {idx}: trailing whitespace")
+        if "\t" in raw or "\xa0" in raw or "\xad" in raw:
+            problems.error(where, f"line {idx}: literal tab, non-breaking space, or soft hyphen")
+        if re.match(r"^(?:>\s*)?[•◦▪▫]\s+", s):
+            problems.error(where, f"line {idx}: unconverted Unicode bullet; use '-'")
+        if re.search(r"!\[[^\]]*\]\(https?://", s):
+            problems.error(where, f"line {idx}: external hotlinked image; localize to assets/")
+        if s.startswith("|") and s.endswith("|") and "|" in s[1:-1] and not re.match(r"^\|[\s:\-|]+\|$", s):
+            if re.search(r"\|\s*\|", s):
+                problems.error(where, f"line {idx}: empty pipe table cell ('| |'); use '—'")
+
+    if h1_count != 1:
+        problems.error(where, f"expected exactly 1 '# ' H1 heading, found {h1_count}")
+    if "\n\n\n" in body:
+        problems.error(where, "multiple consecutive blank lines ('\\n\\n\\n')")
+
 
 def main() -> None:
     problems = Problems("validate-markdown")

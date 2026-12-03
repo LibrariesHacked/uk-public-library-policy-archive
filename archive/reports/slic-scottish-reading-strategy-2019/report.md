@@ -510,7 +510,7 @@ To give all individuals and communities in Scotland the power to enhance their l
 
 <!-- PAGE: 26 -->
 
-# SCOTTISH READING STRATEGY
+## SCOTTISH READING STRATEGY
 
 ## REPORT AND RECOMMENDATIONS
 

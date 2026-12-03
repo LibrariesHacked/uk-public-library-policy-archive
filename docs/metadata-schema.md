@@ -102,18 +102,19 @@ The primary UK nation or jurisdiction to which the policy document applies or in
 BCP 47 / ISO 639-1 language code(s) of the document text. Defaults to `"en"` (English) or `["en", "cy"]` for bilingual Welsh/English publications.
 
 ### `document_type` *(Optional, string or null)*
-The functional genre of the policy publication.
-- **Recommended values**:
-  - `"policy-paper"`
-  - `"strategy"`
-  - `"standards"`
-  - `"independent-review"`
-  - `"consultation"`
-  - `"action-plan"`
-  - `"impact-report"`
-  - `"guidance"`
-  - `"research-report"`
-  - `"select-committee-report"`
+The normalized functional genre of the policy publication (9 controlled values):
+- `"strategy"` — National/regional strategies and long-term visions
+- `"policy-paper"` — White papers, policy statements, consultations, action plans
+- `"independent-review"` — Commissioned reviews and audit reports
+- `"standards"` — Quality frameworks, statutory standards, accreditation
+- `"annual-report"` — Statutory annual reports to Parliament, corporate/annual reviews
+- `"research"` — Research reports, impact evaluations, economic studies, feasibility studies
+- `"guidance"` — Toolkits, operational guidance, Universal Offers
+- `"briefing"` — Parliamentary briefings and select committee reports
+- `"legal-and-statutory"` — High Court judgments, DCMS inquiry decision letters
+
+### `topics` *(Required/Controlled, array of 1–4 strings)*
+Controlled thematic policy tags drawn from the archive's 14-tag taxonomy (`digital-inclusion`, `single-digital-presence`, `reading-and-literacy`, `health-and-wellbeing`, `economic-impact-and-enterprise`, `community-managed-libraries`, `closures-and-statutory-duty`, `funding-and-governance`, `workforce-and-leadership`, `children-and-young-people`, `culture-and-creativity`, `inclusion-and-equality`, `mobile-and-rural-services`, `buildings-and-sustainability`).
 
 ### `pages` *(Optional, integer or null)*
 The total number of pages in the source PDF file (or printed pagination count where explicitly consistent).

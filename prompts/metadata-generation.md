@@ -40,7 +40,8 @@ year: <integer>
 publication_place: <string or null>
 country: <"England" | "Scotland" | "Wales" | "Northern Ireland" | "United Kingdom" | "England and Wales" | "Great Britain" | null>
 language: <string or list of strings, e.g. "en">
-document_type: <string or null>
+document_type: <"strategy" | "policy-paper" | "independent-review" | "standards" | "annual-report" | "research" | "guidance" | "briefing" | "legal-and-statutory" | null>
+topics: <list of 1-4 controlled tags from: digital-inclusion, single-digital-presence, reading-and-literacy, health-and-wellbeing, economic-impact-and-enterprise, community-managed-libraries, closures-and-statutory-duty, funding-and-governance, workforce-and-leadership, children-and-young-people, culture-and-creativity, inclusion-and-equality, mobile-and-rural-services, buildings-and-sustainability>
 pages: <integer or null>
 identifier: <string or null>
 isbn: <string or null>

@@ -26,6 +26,10 @@ subtitle: "Statutory Provision, Community Access, and Digital Infrastructure in 
 publisher: "Department for Public Culture and Local Services"
 year: 2026
 source_url: "https://example.org/publications/demonstration-public-library-review-2026"
+document_type: "independent-review"
+topics:
+  - "funding-and-governance"
+  - "digital-inclusion"
 review_level: reviewed
 ---
 ```
@@ -164,8 +168,10 @@ Preserve the heading hierarchy, numbering, and wording of the source document **
 - Level 4 (`####`): Minor sub-topics or titled sub-clauses.
 
 ### Key Rules for Headings
-1. **Unite Chapter Numbers and Titles**: In decorative PDF designs, chapter numerals (`1`, `2`, `3`) often appear on separate lines or coordinates above the title. They must ALWAYS be united into a single heading: `## 3 Libraries' Modern Mission`. Never allow an orphaned chapter number to attach to an adjacent case study box (e.g. `3 > ### Case Study...` is invalid).
-2. **Never Drop Subheadings**: All topical section subheadings within chapters must be mapped to `### Subheading`. Never omit them, merge them into the body text, or leave them as unstyled plain text.
+1. **Single H1 Only**: Reserve `#` (Level 1) strictly for the document title on Page 1. Every `report.md` must have **exactly one** `#` heading; all chapters, prelims, contents, and appendices must use `##` or deeper.
+2. **No Skipped Levels**: Never jump from `#` directly to `###` or from `##` to `####` without an intervening level.
+3. **Unite Chapter Numbers and Titles**: In decorative PDF designs, chapter numerals (`1`, `2`, `3`) often appear on separate lines or coordinates above the title. They must ALWAYS be united into a single heading: `## 3 Libraries' Modern Mission`. Never allow an orphaned chapter number to attach to an adjacent case study box (e.g. `3 > ### Case Study...` is invalid).
+4. **Never Drop Subheadings**: All topical section subheadings within chapters must be mapped to `### Subheading`. Never omit them, merge them into the body text, or leave them as unstyled plain text.
 
 ---
 
@@ -332,7 +338,16 @@ Older UK library policy reports (particularly scanned publications from 1995–2
 
 It warns, without failing, when page numbers skip (so that a maintainer can confirm no pages are missing).
 
+### Specialized Document Genres
+- **Parliamentary Select Committee Q&A**: Format each speaker turn as its own unwrapped paragraph with bold speaker/question identifiers (`**Q1 Chair (Name):** ...`, `**Witness Name:** ...`).
+- **Legal Judgments**: Place `# Case Title` on Page 1, format the party/counsel caption block cleanly (or as a blockquote), and preserve numbered paragraphs (`**1.**` or `**[1]**`) and neutral citations (`[2011] EWHC 2687 (Admin)`).
+- **Official Correspondence / Decision Letters**: Keep letterhead, recipient address, and date cleanly formatted in the body, and embed ministerial/author signatures in the body (`![Signature](assets/...)`)—never inside YAML front matter.
+- **Charts & Infographics**: Always download external images into `assets/` (never hotlink `https://` URLs), provide descriptive alt text, add a verbatim italic caption (`*Figure N: ...*`), and include a concise GFM data table beneath the image when key figures are not stated in the surrounding prose.
+
 ### Whitespace and Formatting Hygiene
+- **No unconverted PDF artifacts**: Strip trailing spaces, literal tabs (`\t`), non-breaking spaces (`\xa0`), soft hyphens (`\xad`), Unicode ligatures (`ﬁ`, `ﬂ`), and convert Unicode bullet glyphs (`•`, `◦`, `▪`) to standard Markdown `- ` list items.
+- **Unwrapped prose paragraphs**: Join mid-sentence PDF column/line wraps into continuous paragraphs, and wrap bare URLs in `<...>`.
+- **Table `<br>` scope**: `<br>` is permitted **only** inside GFM pipe table cells for multiline cell content (never in prose).
 - **No whitespace-only lines**: Lines must never contain only space or tab characters (`'  '`).
 - **No multiple blank lines**: Consecutive paragraphs must be separated by exactly one blank line (`\n\n`), never three or more consecutive newlines (`\n{3,}`).
 - **Clean HTML conversion**: When converting from HTML sources, `<br>` tags must be converted to standard newlines (`\n`), never trailing double spaces (`  \n`). All trailing spaces on lines must be stripped.
