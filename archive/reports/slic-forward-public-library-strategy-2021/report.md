@@ -32,61 +32,60 @@ Inspiring individuals and communities to reach their full potential through inno
 Contents
 Introduction: Advisory Group Chair
  2
-Sustainable Development Goals
+## Sustainable Development Goals
 
  3
-Executive Summary
+## Executive Summary
 
  4
-Scotland’s Public Libraries
+## Scotland’s Public Libraries
 
  6
-National Policy & Public Libraries
+## National Policy & Public Libraries
 
  10
-Delivering Services for Scotland’s Future
+## Delivering Services for Scotland’s Future
 
  14
-Strategic Aims 2021- 25
+## Strategic Aims 2021- 25
  16
-Foundations for Success
+## Foundations for Success
 
  18
-Strategic Aims & Actions
+## Strategic Aims & Actions
 
  21
 
-People
+### People
 
  21
 
-Place
+### Place
  31
 
-Partnership
+### Partnership
 
  45
 Mapping Strategic Aims to
 The National Performance Framework
 
  56
-Development Process
+## Development Process
 
  58
-Implementing the Strategy
+## Implementing the Strategy
 
  60
-Advisory group members
+## Advisory group members
 
  62
-Acknowledgements
+## Acknowledgements
 
  63
-Bibliography
+## Bibliography
 
  64
 “
-1
 Forward: Scotland’s Public Library Strategy 2021-2025 <!-- PAGE: 3 -->
 ![Forward Strategy illustration](assets/figure-p03-1.jpg)
 
@@ -111,15 +110,13 @@ Sustainable
 Development
 Goals
 Jeanette Castle
-3
 Forward: Scotland’s Public Library Strategy 2021-2025
-2
 Forward: Scotland’s Public Library Strategy 2021-2025 <!-- PAGE: 4 -->
 ![Forward Strategy illustration](assets/figure-p04-1.jpg)
 
-People
-Place
-Partnership
+### People
+### Place
+### Partnership
 1.1 Embed libraries as lead contributors to reading and literacy by closing the learning gap in communities, through national programmes and local initiatives.
 2.1 Deploy people-centred design principles and decision making to ensure service development is collaborative.
 3.1 Develop partnerships which support more resilient, fairer, healthier communities.
@@ -137,19 +134,17 @@ Partnership
 3.5 Develop a service improvement culture which embeds consistent data measurement and self- evaluation practices.
 Executive
 Summary
-5
 Forward: Scotland’s Public Library Strategy 2021-2025
-4
 Forward: Scotland’s Public Library Strategy 2021-2025
 Forward:  A Public Library Strategy for Scotland 2021-2025
 clearly marks the direction of travel for Scotland’s public libraries. It is the result of a comprehensive research and consultation process, global in reach yet firmly focused on the needs of individuals and communities in Scotland.
 As a result of the COVID-19 pandemic, this strategy embraces the collective desire to not simply return to normal but to do things differently, more efficiently, and more sustainably.
 Informed and shaped by key national policies and priorities, it places libraries at the heart of recovery. Three key themes underpin the vision for public libraries in Scotland from 2021-2025:
-People
+### People
 Libraries will support people and communities to reach their full potential and celebrate the unique skill set of staff.
-Place
+### Place
 Libraries will be recognised as both valued places and place makers, with community led design at the heart.
-Partnership
+### Partnership
 Libraries will deliver on local and national priorities through a strategic approach to collaboration and partnership.
 Strategic Aims
 The aims are underpinned by five foundations for success which will ensure libraries deliver effective outcomes:
@@ -196,7 +191,6 @@ Libraries, Lockdown and Looking Ahead 6 Scottish Library & Information Council (
 A more detailed look at the development process can be found on page 58.
 ©Celeste Noche
 6
-7
 Forward: Scotland’s Public Library Strategy 2021-2025
 Forward: Scotland’s Public Library Strategy 2021-2025 <!-- PAGE: 6 -->
 ![Forward Strategy illustration](assets/figure-p06-1.jpg)
@@ -222,9 +216,7 @@ Library visits are one thing
 I’ve missed the most! Can’t wait to get back.”
 Aberdeen City Library User
 “
-9
 Forward: Scotland’s Public Library Strategy 2021-2025
-8
 Forward: Scotland’s Public Library Strategy 2021-2025 <!-- PAGE: 7 -->
 ![Forward Strategy illustration](assets/figure-p07-1.jpg)
 
@@ -254,7 +246,6 @@ Economic Recovery
 COVID-19 has had a profound effect on the way people work resulting in a greater focus on the local. The need for a collaborative place-based approach to future growth and renewal is embedded in  The Economic Recovery Implementation Plan (2020)  and in the calls to action of  ‘If Not Now, When? The Social Renewal Advisory Board Report (2021).The Report from the independent Advisory Group on Economic Recovery, established by the Scottish Government to provide expert advice in the wake of the COVID-19 epidemic, advocates “an approach to recovery and economic development that is grounded in local and regional approaches and partnership”.8 Libraries are perfectly placed to be anchor institutions for the principles of Community Wealth Building and support the ‘20 Minute Neighbourhood’ model by offering a space for work, study, learning, recreation, and social interaction.
 National Performance Framework
 10
-11
 Forward: Scotland’s Public Library Strategy 2021-2025
 Forward: Scotland’s Public Library Strategy 2021-2025 <!-- PAGE: 8 -->
 SPOTLIGHT: UNCRC
@@ -300,9 +291,7 @@ Library Strategy
 2021-2025
 A Culture
 Strategy for Scotland
-13
 Forward: Scotland’s Public Library Strategy 2021-2025
-12
 Forward: Scotland’s Public Library Strategy 2021-2025 <!-- PAGE: 9 -->
 Delivering
 Library
@@ -320,18 +309,17 @@ Strategic Aims
 To enable and empower
 Scotland’s communities through public libraries Mapping the strategy against local priorities allows Scotland’s public library services to create and deliver against innovative library service plans which are responsive to local need. This is complemented by transformational, nationally driven programmes.
 Vision
-People
+### People
 Libraries will support people and communities to reach their full potential and celebrate the unique skill set of staff.
-Place
+### Place
 Libraries will be recognised as both valued places and place-makers, with community led design at the heart.
-Partnership
+### Partnership
 Libraries will deliver on local and national priorities through a strategic approach to collaboration and partnership.
 14
-15
 Forward: Scotland’s Public Library Strategy 2021-2025
 Forward: Scotland’s Public Library Strategy 2021-2025 <!-- PAGE: 10 -->
 Strategic Aims 2021-2025
-People
+### People
 1.1 Embed libraries as lead contributors to reading and literacy by closing the learning gap in communities, through national programmes and local initiatives.
 1.2 Improve wellbeing and support post COVID-19 recovery with programmes which target health, economic growth, and strengthen communities.
 1.3 Encourage active citizenship through access to trusted, accurate information which empowers communities to make informed decisions.
@@ -347,16 +335,15 @@ People
 3.4 Explore sustainable investment opportunities and preventative spend impact whilst demonstrating libraries return on investment.
 3.5 Develop a service improvement culture which embeds consistent data measurement and self- evaluation practices.
 3.2 Amplify the voice of public libraries through inclusive communication to ensure key messaging reaches all stakeholders.
-Place
-Partnership
+### Place
+### Partnership
 16
-17
 Forward: Scotland’s Public Library Strategy 2021-2025
 Forward: Scotland’s Public Library Strategy 2021-2025 <!-- PAGE: 11 -->
 Seamless Customer Journey
 Deliberative research with library users and non-users presented strong evidence of the inconsistencies around service provision. Customers felt it was important to be able to move between local authority areas and still recognise core services and a cohesive brand.11 This has further cemented the need for libraries to offer a modern and financially supported digital offer which blends with the physical offer. Customers will be able to seamlessly transition between physical and digital library services with both areas offering quality and ease of use. Library services will collaborate on a core identity across the library offer which allows for creative, local delivery.
 Accompanying Actions: Strategic Aims 2.3 & 3.2
-Foundations for Success
+## Foundations for Success
 The strategic aims provide a framework to allow public libraries to develop services that meet the changing needs and expectations of individuals and communities. These aims are underpinned by solid foundations which enable libraries to succeed:
 Data Driven
 Service
@@ -386,14 +373,13 @@ Forward: Scotland’s Public Library Strategy 2021-2025 <!-- PAGE: 12 -->
 “
 Libraries are full of life and interaction!”
 Deliberative Research participant
-People
+### People
 The greatest resource of any library are the people who make up the unique and diverse communities within which libraries sit, and the committed and highly valued workforce that help bring the library service to life. Library staff connect people to ideas, knowledge and learning whilst fostering a sense of belonging that connects communities. Libraries provide a crucial place for interaction and are at the forefront of combating the growing issues of loneliness and social isolation. Scotland’s public libraries are viewed as kind and supportive12, and this will be vitally important as people recover from the COVID-19 pandemic. Experiences will be holistic. People will be made to feel welcome, and staff will be equipped with the skills to deliver services confidently.
 12
 Carnegie UK Trust (2018), Quantifying kindness, public engagement, and place:
 
 Experiences of people in the UK and Ireland 21
 Forward: Scotland’s Public Library Strategy 2021-2025
-20
 Forward: Scotland’s Public Library Strategy 2021-2025 <!-- PAGE: 13 -->
 ![Forward Strategy illustration](assets/figure-p13-1.jpg)
 
@@ -427,7 +413,6 @@ Reading Campaign which supports mental health.
 which contributes to Scotland becoming a reading nation.
 Strategic Aim: 1.1
 22
-23
 Forward: Scotland’s Public Library Strategy 2021-2025
 Forward: Scotland’s Public Library Strategy 2021-2025
 CASE STUDY
@@ -482,7 +467,6 @@ for community advice and support which brings together key partners.
 Strategic Aim: 1.2
 © John Maher
 24
-25
 Forward: Scotland’s Public Library Strategy 2021-2025
 Forward: Scotland’s Public Library Strategy 2021-2025 <!-- PAGE: 15 -->
 ![Forward Strategy illustration](assets/figure-p15-1.jpg)
@@ -521,9 +505,7 @@ Wikimedia UK and Creative
 Commons through data literacy programmes.
 Strategic Aim: 1.3
 Strategic Aim: 1.3
-27
 Forward: Scotland’s Public Library Strategy 2021-2025
-26
 Forward: Scotland’s Public Library Strategy 2021-2025 <!-- PAGE: 16 -->
 Strategic Aim: 1.5
 Strategic Aim: 1.4
@@ -578,9 +560,7 @@ as part of national workforce data pilot.
 guidelines to ensure equity of access across Scottish libraries.
 Strategic Aim: 1.5
 Strategic Aim: 1.5
-29
 Forward: Scotland’s Public Library Strategy 2021-2025
-28
 Forward: Scotland’s Public Library Strategy 2021-2025 <!-- PAGE: 17 -->
 ![Forward Strategy illustration](assets/figure-p17-1.jpg)
 
@@ -589,19 +569,17 @@ Forward: Scotland’s Public Library Strategy 2021-2025 <!-- PAGE: 17 -->
 ![Forward Strategy illustration](assets/figure-p17-3.jpg)
 
 © Alan Cawley Photography
-Place
+### Place
 The public library has long been one of the most important shared civic spaces. For many the doors to the library open up a world of exploration, escape, learning and research. Since inception, library spaces have flexed to meet the needs of the surrounding communities.  The ability to adapt and develop has never been more important as services emerge from the challenges of physical closures. Public libraries were historically designed to house books; the future will firmly focus on design to welcome people both physically and in the digital world. Co- design where libraries listen and learn from communities is crucial to success. Libraries need to re-build confidence in physical spaces, level-up the digital space and make the library visible in the community. The place-making role libraries play in communities brings vital social benefit: a sense of belonging, companionship, support, and inspiration. Therefore, the notion of the library as a ‘Place’ continues to be essential.
 “
 Libraries are part of the fabric of local communities. They are vital hubs and safe places where the public can meet, exchange ideas and promote a sense of wellbeing.”
 Staff survey
-31
 Forward: Scotland’s Public Library Strategy 2021-2025
-30
 Forward: Scotland’s Public Library Strategy 2021-2025 <!-- PAGE: 18 -->
 ![Forward Strategy illustration](assets/figure-p18-1.jpg)
 
 Strategic Aim: 2.1
-People-Centred
+### People-Centred
 Design
 Often referred to as ‘the community living room’, good public libraries foster a sense of belonging. Public libraries across Scotland worked together to produce a people-centred design toolkit examining the physical and digital future of libraries. Public libraries will apply the outcomes of this ground-breaking work to redefine the physical and digital spaces of libraries and ensure communities are included in the process.
 CASE STUDY
@@ -634,7 +612,6 @@ Actions
 opportunities around people centred service design.
 Strategic Aim: 2.1
 © Marco Heyda
-32
 Forward: Scotland’s Public Library Strategy 2021-2025
 Forward: Scotland’s Public Library Strategy 2021-2025
 33 <!-- PAGE: 19 -->
@@ -648,9 +625,7 @@ However the Active-E roadshow combined a fresh new design with a chance for visi
 Around 7,000 people visited the roadshow and 3D printer demos, engaged with library staff, and gained a better appreciation of the library service.
 The roadshow visited hospitals, a hospice, schools, job centres, rural festivals, community centres, a university campus, supermarkets, family fun days, and of course libraries, where members were often surprised by the resources that were already accessible.
 The hands-on promotion of the eResources resulted in significant increases in usage, but perhaps the most valuable outcome of Active-E was in challenging people’s perceptions of the library service, including colleagues in the Council and Leisure Trust who were often surprised by the digital participation opportunities provided by the library service.
-35
 Forward: Scotland’s Public Library Strategy 2021-2025
-34
 Forward: Scotland’s Public Library Strategy 2021-2025
 Strategic Aim: 2.2
 Community
@@ -684,9 +659,7 @@ New and future trends in digital are identified and trialled by a dedicated, inn
 Libraries will  play a pivotal role in supporting communities to reskill as the technology of the future becomes an everyday reality. The Digital Champion network will continue to seek out new and emerging technology and embed libraries as the place to go to access and experiment with it.
 SPOTLIGHT ON
 © Ipswich Libraries
-37
 Forward: Scotland’s Public Library Strategy 2021-2025
-36
 Forward: Scotland’s Public Library Strategy 2021-2025
 Blended
 Services
@@ -730,9 +703,7 @@ This joint recognition that many patrons from disadvantaged backgrounds were fac
 Digital services for children and young people were developed including weekly Bookbug sessions, monthly neuro-diverse AU-Some sessions with Makaton signing, and online sessions in partnership with HSCP.  Schools were provided with a blended programme of virtual library visits and resources with sessions tailored for each primary level.
 Libraries provided secondary pupils with an online creative writing competition with supporting digital workshops.  Existing after school clubs went online with virtual activity sessions and links to exclusive video content.
 The pandemic accelerated what librarians do best. The Inverclyde team learned ways to adapt, build new areas of expertise, to reconfigure and engage communities in different ways and to recognise that outreach and digital outreach will be essential to succeed in a post pandemic world.
-39
 Forward: Scotland’s Public Library Strategy 2021-2025
-38
 Forward: Scotland’s Public Library Strategy 2021-2025
 Strategic Aim: 2.4
 Culture &
@@ -791,7 +762,6 @@ Great gig, wasn’t sure whether to return 2 books or join the mosh pit!”
 “Great venue for a gig, the sound is great.”
 “
 40
-41
 Forward: Scotland’s Public Library Strategy 2021-2025
 Forward: Scotland’s Public Library Strategy 2021-2025 <!-- PAGE: 23 -->
 ![Forward Strategy illustration](assets/figure-p23-1.jpg)
@@ -806,9 +776,7 @@ The new £7 million Paisley Learning and Cultural Hub will be a new modern home 
 Libraries have similarly been at the heart of culture-led planning approaches in Perth & Kinross  and Dundee.
 In 2014 Renfrewshire Council commissioned a strategy: Paisley, The Untold Story:
 Paisley Town Centre Strategy and Action Plan. The consultants behind the report recognised that Paisley’s unique selling point was its heritage and culture and recommended that the town amplify what it already had and sell it to the world. One of the key recommendations was to bid to be UK City of Culture 2021. Whilst the bid was unsuccessful, it was a hugely beneficial process. It generated an enormous amount of commitment, energy, and new partnerships all on a visible platform. This cemented a commitment to change Paisley with culture and creativity as the basis for that change.
-43
 Forward: Scotland’s Public Library Strategy 2021-2025
-42
 Forward: Scotland’s Public Library Strategy 2021-2025
 Strategic Aim: 2.5
 Economic
@@ -843,11 +811,10 @@ Strategic Aim: 2.5 <!-- PAGE: 24 -->
 “
 Libraries are placed to support
 Scotland’s people to become better skilled, healthier, more resilient.”
-45
 Forward: Scotland’s Public Library Strategy 2021-2025
 Forward: Scotland’s Public Library Strategy 2021-2025
 44
-Partnership
+### Partnership
 Scotland’s public libraries have a strong track record of successful and innovative partnerships with national, regional, and local organisations. Partnerships have benefitted not only those organisations involved but especially the communities libraries serve. The opportunity exists to extend this working model and welcome partners to support economic wellbeing, to ensure sustainable communities, to reduce inequality and to eradicate poverty. Key partner organisations will provide expertise to capture the data needed to demonstrate the exceptional contribution libraries make across society.
 Public libraries return a healthy dividend on investment and relationships will support the further development of robust data sets which evidence this return. The global pandemic has highlighted a unique opportunity to learn from each other and an embedded service improvement culture will ensure Scotland’s public libraries benefit from these lessons for years to come.
 
@@ -866,7 +833,6 @@ My daughter was very excited to see the fire officer, and the huge bag of books.
 Parent of 10-year-old girl
 “
 46
-47
 Forward: Scotland’s Public Library Strategy 2021-2025
 Forward: Scotland’s Public Library Strategy 2021-2025
 New
@@ -901,9 +867,7 @@ As of early 2021, it had 73,500 followers which compares favourably to the Orkne
 During lockdown 2020, Twitter and Facebook were used to reach out – Lego and jigsaw challenges proved very popular, and the interaction received from all over the world demonstrated the reach of social media.  Weekly contributors from the United States sent entries to the Lego challenge and requests for jigsaws occurred regularly.
 Orkney Library & Archive’s
 Twitter account demonstrates the potential of social media to bring library services to the attention of the wider world and showcase the wealth of materials in the service collection.
-49
 Forward: Scotland’s Public Library Strategy 2021-2025
-48
 Forward: Scotland’s Public Library Strategy 2021-2025
 Advocacy & Inclusive
 Communication
@@ -939,9 +903,7 @@ Promoting sustainability through a community gardening initiative National Perfo
 Library staff led information literacy sessions using books and the internet to research what food to grow and the growing process.
 Craft sessions were hosted to upcycle tyres to become planters. Fruit, vegetables, salad leaves and herbs harvested have been used in local community cafes and given away to library customers. Tomatoes grown in the windows of one library became a local talking point and an orchard was developed by Duke of Edinburgh volunteers in secondary school grounds. Staff have used Canny Cookers (low energy, portable tools) to produce healthy and quick one- pot meals using fresh ingredients to provide hot soup at library events!
 The project exceeded expectations and several different approaches have been developed using indoor and outdoor spaces, adapting all types of libraries to improve the health and wellbeing of local communities. Sustainability was in-built as the equipment purchased has become part of a tool library. Seed libraries were developed to encourage communities to grow produce during the 2020 pandemic.
-51
 Forward: Scotland’s Public Library Strategy 2021-2025
-50
 Forward: Scotland’s Public Library Strategy 2021-2025
 Sustainable
 Development
@@ -972,7 +934,6 @@ legacy.
 Strategic Aim: 3.3 <!-- PAGE: 28 -->
 SPOTLIGHT ON
 53
-52
 Forward: Scotland’s Public Library Strategy 2021-2025
 Forward: Scotland’s Public Library Strategy 2021-2025
 The Library Dividend
@@ -1029,7 +990,6 @@ National Performance Outcome
 The City of Ipswich, which boasts the youngest population demographic in Australia, is a local government area in Queensland with a population of 200,000. The city is known for its architectural, cultural, and natural heritage and its innovative library service, which is at the heart of its community. Ipswich Libraries  have transformed library services in the city through substantial investment in the library estate. Between 2018 and mid 2021 two existing libraries were refurbished, a further four new facilities launched, and the digital platform rebuilt. In addition, a fully self-service pod was installed in a local shopping village. Innovation is a key focus for Ipswich Libraries who have invested heavily in future focused technology through a strong Makerspace offer that is developed and refreshed when necessary.
 This has been combined with the use of data- driven policies, customer feedback and iterative service design to build collections that truly respond to community need.   Most notable has been the creation of a modern library “Marketplace” with a cohesive look and feel across both the physical and digital spaces to create a more retail like experience for users. Library staff are responsible for curating the collections, but robust data is used to ensure collections are performing.  Ipswich Libraries invested in Business Intelligence software through the library management system to ensure success can be monitored and staff can access meaningful, up to date performance information. Team members at all levels are responsible for the service with performance data provided daily, weekly, monthly, and quarterly depending on the required audience. The Marketplace strategy has seen a huge boost in borrowing rates with 80% of the collection on loan. It provides accurate information about reading patterns and user preferences meaning Ipswich Libraries truly tailor the book stock to match the choices of the surrounding communities.
 © Ipswich Libraries
-54
 Forward: Scotland’s Public Library Strategy 2021-2025
 Forward: Scotland’s Public Library Strategy 2021-2025
 55
@@ -1135,7 +1095,6 @@ Explore sustainable investment opportunities and preventative spend impact whils
 Develop a service improvement culture which embeds consistent data measurement and self-evaluation practices.
 •
 56
-57
 Forward: Scotland’s Public Library Strategy 2021-2025
 Forward: Scotland’s Public Library Strategy 2021-2025 <!-- PAGE: 31 -->
 Development process
@@ -1157,13 +1116,11 @@ Staff from libraries as well as other key stakeholders to develop a toolkit for 
 8
 90-minute online focus groups with 55 participants 28 in-depth telephone interviews with users and non-users 82 Participants Deliberative Research with users and non-users Staff & Stakeholder survey 3 Virtual Visits 59
 Forward: Scotland’s Public Library Strategy 2021-2025
-58
 Forward: Scotland’s Public Library Strategy 2021-2025 <!-- PAGE: 32 -->
 ![Forward Strategy illustration](assets/figure-p32-1.jpg)
 
 Implementing the Strategy and Monitoring Progress 61
 Forward: Scotland’s Public Library Strategy 2021-2025
-60
 Forward: Scotland’s Public Library Strategy 2021-2025
 An Implementation Group will be formed to deliver the vision in this strategy.
 The Group, chaired by COSLA, will bring together key stakeholders to:
@@ -1209,7 +1166,7 @@ Observers
 - SLIC, Marion Kunderan
 Advisory
 Group
-Acknowledgements
+## Acknowledgements
 SLIC would like to thank everyone involved in the development of this strategy.
 A special thank you to:
 - The Chair and members of the Advisory Group for their input to the meetings
@@ -1219,17 +1176,13 @@ Ramdarshan Bold, Senior Lecturer in Children’s Literature Studies, University 
 Professor R. David Lankes, Director of the University of South Carolina’s Information Science Department; Morag McPherson,  Head of Cultural Services, Renfrewshire Leisure; Marie Østergård, Director of Aarhus Public Libraries, Denmark; Matt Pascoe, Customer Experience Manager, Ipswich Libraries, Queensland; Professor Peter Reid, Professor of Librarianship at Robert Gordon University; Annike Selmer, Head of Library Services, Deichman Bjørvika Library, Oslo for their invaluable contributions.
 - Library staff and stakeholders who
 participated in the various workshops and consultation that informed the development of the strategy.
-63
 Forward: Scotland’s Public Library Strategy 2021-2025
-62
 Forward: Scotland’s Public Library Strategy 2021-2025 <!-- PAGE: 34 -->
 ![Forward Strategy illustration](assets/figure-p34-1.jpg)
 
-65
 Forward: Scotland’s Public Library Strategy 2021-2025
-64
 Forward: Scotland’s Public Library Strategy 2021-2025
-Bibliography
+## Bibliography
 - British Library (2019)  Democratising Entrepreneurship:
 Libraries as Engines of Economic Growth A three-year economic impact analysis. 2016-18
 - Carnegie UK Trust (2016) Shining a Light: Country Factsheet,

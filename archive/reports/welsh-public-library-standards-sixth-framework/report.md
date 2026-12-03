@@ -27,22 +27,21 @@ topics:
 Connected and
 Ambitious Libraries:
 
-The sixth quality framework of Welsh Public Library Standards 2017-2020
+The sixth quality framework of Welsh Public Library Standards 2017-2020.
 
-1 <!-- PAGE: 2 -->
+<!-- PAGE: 2 -->
 
-Contents
-
-Foreword
+## Contents
+## Foreword
 3
 
-**1.** Introduction 4
+- 1. Introduction (p. 4)
 
-**2.** Core entitlements 10
+- 2. Core entitlements (p. 10)
 
-**4.** Reporting, monitoring and assessment 22
+- 4. Reporting, monitoring and assessment (p. 22)
 
-**3.** Quality indicators 12
+- 3. Quality indicators (p. 12)
 
 **5.** The Well-being
 of Future
@@ -50,14 +49,13 @@ Generations Act
 24
 
 **6.** Community
-managed libraries
-26
+managed libraries.
 
-2 <!-- PAGE: 3 -->
+<!-- PAGE: 3 -->
 
 ![Ken Skates AM](assets/figure-p03-1.jpg)
 
-Foreword
+## Foreword
 
 Public libraries connect people, information and culture. The Welsh Government and local authorities have an established record of working well together to achieve ambitious goals for our library services. I am delighted to be working collaboratively with local authorities on a new framework of Welsh Public Library Standards, to ensure that we continue to provide the citizens of Wales with high quality public library services.
 
@@ -72,25 +70,25 @@ I am pleased that this new framework increases the emphasis on outcome and impac
 
 I welcome this new framework of the Standards and the opportunities that it provides to continue the positive partnership between the Welsh Government and local authorities to continue to deliver an outstanding connected and ambitious public library service in Wales.
 
-Ken Skates, AM
+**Ken Skates, AM**
 
 Cabinet Secretary for
-Economy and Infrastructure
+Economy and Infrastructure.
 
-3 <!-- PAGE: 4 -->
+<!-- PAGE: 4 -->
 
-1. Introduction
+## 1. Introduction
 
-“Freedom, Prosperity and the Development of society and
+“Freedom, Prosperity and the Development of society and
 
 individuals are fundamental human values. They will only be attained through the ability of well-informed citizens to exercise their democratic rights and to play an active role in society.
 Constructive participation and the development of democracy depend on satisfactory education as well as on free and unlimited access to knowledge, thought, culture and information.
 
-“The public library, the local gateway to knowledge, provides a basic
+“The public library, the local gateway to knowledge, provides a basic
 
 condition for lifelong learning, independent decision-making and cultural development of the individual and social groups.”1
 
-1.1. The benefits of using public libraries
+### 1.1. The benefits of using public libraries
 
 Library service engagement with individuals and with the wider community drives benefits in many of the Welsh Government’s priority areas such as prosperity, resilience, equality, cohesive communities, culture, learning and health and well being. How the library interacts with its stakeholders – chiefly the users (and potential users) of the service – is key to the provision of a quality service.
 User perceptions of the services available derive from their experiences.
@@ -118,13 +116,13 @@ Good libraries play an important part in shaping people's views of local governm
 
 sustainable services to the public, libraries need active leadership and a programme for development enabling them to respond in a timely way to the changing information and cultural needs of their local communities. Staff must have the skills, knowledge and confidence to deliver services and meet customer needs, demonstrated by appropriate professional qualifications. Libraries have the opportunity to contribute to a range of wider local and national government agendas, but this will only happen if the library is pro-active in promoting its role, based on a strong vision linked to those agendas.
 
-1.2. What this means for the people of Wales
+### 1.2. What this means for the people of Wales
 
 The sixth framework of Welsh public library standards builds on the developments in the fifth framework. It comprises 12 core entitlements and 16 quality indicators to monitor how well library services realise these benefits for the people of Wales. The mapping between benefits and indicators is not a simplistic one, as measuring outcomes and impacts at a service-wide level cannot be achieved directly, but must be inferred from broader indicators.
 
 The table below shows the indicators in this framework which are most directly related to some of the key benefits of using public libraries. Libraries which perform well on these indicators will be engaging appropriately with their customers to make a difference to their lives.
 
-5 <!-- PAGE: 6 -->
+<!-- PAGE: 6 -->
 
 Outcomes and impacts
 Core entitlements
@@ -144,7 +142,7 @@ People in Wales can participate more fully in local affairs via the facilities i
 
 Other core entitlements and quality indicators are concerned with the effective management of services, which underpins the effective delivery of the outcomes and impacts. All can be related to one or more of the seven goals of the Well-being of Future Generations Act; details are given in Section 5.
 
-1.3. Fulfilling the statutory duty
+### 1.3. Fulfilling the statutory duty
 
 The Public Libraries and Museums Act 19642 makes it a duty of the relevant Welsh Ministers (currently the Cabinet Secretary for Economy and Infrastructure)
 “to superintend and promote the improvement of the public library service provided by local authorities and to secure the proper discharge by local authorities of the functions in relation to libraries conferred upon them as library authorities under this Act”.
@@ -173,12 +171,12 @@ by the Welsh Government for the sector, have helped public library services to i
 
 Local authorities have a statutory duty (under section 7 of the Act) to provide a library service and encourage both adults and children to make full use of that library service. The performance indicators listed here will assist the Welsh Government in assessing whether or not local authorities in Wales are fulfilling their duties under the 1964 Act, and in assessing the comprehensiveness and efficiency, in terms of the manner of delivery, of library services in Wales.
 
-1.4. Community managed libraries
+### 1.4. Community managed libraries
 
 Since about 2014 the number of independent and semi-independent libraries in Wales, frequently referred to as community managed libraries, has increased. Guidance issued by the Welsh Government in 2015 on community managed libraries has now been updated and is included here, at Section 6, rather than in a separate document, as previously.
 It includes criteria to be fulfilled in order that a community managed library might be included in the library service’s annual return as part of the statutory service, and details of the data to be provided on all community managed libraries.
 
-1.5. The sixth quality framework
+### 1.5. The sixth quality framework
 
 The aims of this sixth framework of Welsh Public Library Standards are to:
 
@@ -206,9 +204,9 @@ library services and local communities; and
 - minimise the burden of data collection
 on library authorities.
 
-3 Taking Wales Forward 2016-2021, available at <http://gov.wales/docs/> strategies/160920-taking-wales-forward-en.pdf
+3 Taking Wales Forward 2016-2021, available at <http://gov.wales/docs/> strategies/160920-taking-wales-forward-en.pdf.
 
-7 <!-- PAGE: 8 -->
+<!-- PAGE: 8 -->
 
 ![Connected and Ambitious Libraries illustration](assets/figure-p08-1.jpg)
 
@@ -254,11 +252,11 @@ evidence of the impact of the service on individuals and the community.
 Library provision spans a range of Welsh Government outcomes, offering a range of services which often support two or more of the outcomes simultaneously.
 The Well-being of Future Generations Act5 lists seven broad areas of priority, and Section 5 of this framework document aligns the core entitlements and quality indicators with these areas, giving examples of the contribution the library service makes.
 
-5 See <http://gov.wales/topics/people-and-communities/> people/future-generations-act/?lang=en for details
+5 See <http://gov.wales/topics/people-and-communities/> people/future-generations-act/?lang=en for details.
 
-9 <!-- PAGE: 10 -->
+<!-- PAGE: 10 -->
 
-2. Core entitlements
+## 2. Core entitlements
 
 A set of core library entitlements for Welsh citizens was first incorporated into Making a Difference, the fifth quality framework of Welsh Public Library Standards. These entitlements have been revised and refocused for this sixth framework, to enable the public to know what they can expect from their public library service.
 
@@ -295,11 +293,11 @@ WPLSCE 12 Libraries in Wales will provide access to the library service’s stra
 
 ![Connected and Ambitious Libraries illustration](assets/figure-p11-1.jpg)
 
-11 <!-- PAGE: 12 -->
+<!-- PAGE: 12 -->
 
 ![Connected and Ambitious Libraries illustration](assets/figure-p12-1.jpg)
 
-3. Quality indicators
+## 3. Quality indicators
 
 The quality indicators in this sixth framework build on the previous framework, and include additional measures covering the outcomes and impact of the library service. They fall into two broad types; those which are provided for monitoring and benchmarking performance over time and between authorities, and those which have specific targets.
 
@@ -405,38 +403,38 @@ i.
 Book Prescription Wales scheme
 
 ii.
-Better with Books scheme
+Better with Books scheme.
 
-13 <!-- PAGE: 14 -->
+<!-- PAGE: 14 -->
 
 ![Connected and Ambitious Libraries illustration](assets/figure-p14-1.jpg)
 
-iii.  Designated health and well-being
+iii.  Designated health and well-being
 
 collection
 
-iv.  Information about healthier lifestyles
+iv.  Information about healthier lifestyles
 
 and healthy behaviours - leaflets, books etc
 
 v.
-Signposting to health and well-being services
+Signposting to health and well-being services
 
 b) Authorities will report the number of
 
 static service points open for 10 hours per week or more in which the following services are available on a regular basis
 
 i.
-Shared Reading groups (reading aloud together)
+Shared Reading groups (reading aloud together)
 
 ii.
-Book clubs (discussion of chosen book)
+Book clubs (discussion of chosen book)
 
-iii.  Macmillan cancer or other health
+iii.  Macmillan cancer or other health
 
 information partnerships
 
-iv.  Dementia Friendly services
+iv.  Dementia Friendly services
 
 v.
 Mental health awareness activities
@@ -491,7 +489,7 @@ WPLSQI 7 Location of service points
 
 No stipulation is made with regard to minimum opening hours of static libraries (on a site by site basis) however, authorities are asked to consider the viability of service points which are open for fewer than 10 hours per week. Equally, no stipulation is made with regard to length or frequency of mobile library stops, however it is expected that mobile libraries will visit each scheduled stop at least 12 times per year.
 
-15 <!-- PAGE: 16 -->
+<!-- PAGE: 16 -->
 
 Authorities shall ensure that they meet the following criteria for the location of service points and mobile library stops, according to their population density:
 
@@ -582,18 +580,18 @@ WPLSQI 11 Online access
 a) Every static library should provide
 
 i.
-A minimum of one device giving public access to the Internet and networked digital content.
+A minimum of one device giving public access to the Internet and networked digital content.
 Computers, laptops, tablets, and other mobile devices are all included.
 
 ii.
-Wi-Fi access for users to bring their own laptops or mobile devices.
+Wi-Fi access for users to bring their own laptops or mobile devices.
 
 b) Authorities will report the total number
 
 of devices giving public access to the Internet
 
 i.
-Available in static libraries, per 10,000 resident population
+Available in static libraries, per 10,000 resident population
 
 ii.
 Available in mobile libraries.
@@ -624,19 +622,19 @@ Material which is not owned by the library but must be acquired by purchase or b
 WPLSQI 13 Staffing levels and qualifications
 
 i.
-Library authorities shall achieve total establishment staffing levels for the service of 3.6 (full time equivalent) per 10,000 resident population.
+Library authorities shall achieve total establishment staffing levels for the service of 3.6 (full time equivalent) per 10,000 resident population.
 Staff who do not work directly in service provision, e.g. cleaners, are excluded. Include only those staff paid from the library service budget.
 
 ii.
-The total number of staff (full time equivalent) holding recognised qualifications in librarianship, information science or information management per 10,000 resident population should not fall below 0.65. Staff with qualifications in cognate areas, such as ICT, heritage or leisure management or education and learning may be included in the calculations if they occupy posts on the library staff establishment which require those qualifications, and when the qualifications held are relevant to their current roles and functions within the library service.
+The total number of staff (full time equivalent) holding recognised qualifications in librarianship, information science or information management per 10,000 resident population should not fall below 0.65. Staff with qualifications in cognate areas, such as ICT, heritage or leisure management or education and learning may be included in the calculations if they occupy posts on the library staff establishment which require those qualifications, and when the qualifications held are relevant to their current roles and functions within the library service.
 
-17 <!-- PAGE: 18 -->
+<!-- PAGE: 18 -->
 
 ![Connected and Ambitious Libraries illustration](assets/figure-p18-1.jpg)
 
 Include only those staff paid from the library service budget.
 
-iii.  The designated operational
+iii.  The designated operational
 
 manager of the library service shall, either be the holder of recognised qualifications in librarianship, information science or information management, or, have undertaken relevant library management training within the last 3 years.
 
@@ -654,7 +652,7 @@ c) where that post sits within the local
 
 authority management structure.
 
-iv.  A minimum of 1% of aggregate
+iv.  A minimum of 1% of aggregate
 
 staff working hours should be spent in training and personal / professional development during the year. All library staff should
 
@@ -663,7 +661,7 @@ staff working hours should be spent in training and personal / professional deve
 be encouraged to undertake training and development relevant to their role and responsibilities, and to improve their skills.
 
 v.
-Library authorities may offer members of the community the opportunity to volunteer, to support additional services in libraries managed and run by the library authority. Such opportunities can, for example, enhance the life skills and employability of individuals, contributing to tackling poverty outcomes.
+Library authorities may offer members of the community the opportunity to volunteer, to support additional services in libraries managed and run by the library authority. Such opportunities can, for example, enhance the life skills and employability of individuals, contributing to tackling poverty outcomes.
 
 Where there is community involvement in delivering the library service at a branch level, we expect there to be paid staff working alongside the volunteers in the libraries, for some of the time.
 
@@ -720,11 +718,7 @@ b) the percentages of this total spent
 
 on staff, materials and information resources, maintenance, repair and replacement of equipment and buildings, and other operational costs;
 
-6 See <http://iiv.investinginvolunteers.org.uk/inyourcountry/iiv-wales> for more information
-
-19 <!-- PAGE: 20 -->
-
-c) total capital expenditure per 1,000
+6 See <http://iiv.investinginvolunteers.org.uk/inyourcountry/iiv-wales> for more information <!-- PAGE: 20 --> c) total capital expenditure per 1,000
 
 resident population.
 
@@ -746,12 +740,12 @@ Authorities which complete the CIPFA public library actuals return should use th
 WPLSQI 16 Opening hours
 
 i.
-Welsh public libraries should achieve a level of aggregate staffed (paid staff and/or volunteers) opening hours across all service points administered by the authority of no less than 120 hours per annum per 1,000 resident population.
+Welsh public libraries should achieve a level of aggregate staffed (paid staff and/or volunteers) opening hours across all service points administered by the authority of no less than 120 hours per annum per 1,000 resident population.
 
 ii.
-Authorities will report the total number of unstaffed opening hours across all service points administered by the authority per 1,000 resident population.
+Authorities will report the total number of unstaffed opening hours across all service points administered by the authority per 1,000 resident population.
 
-iii.  This part of the indicator is
+iii.  This part of the indicator is
 
 concerned with the adequacy of the library service’s maintenance programme and staffing strategy.
 Authorities will report:
@@ -770,15 +764,15 @@ Scheduled opening hours not open as a result of adverse weather conditions, or a
 
 ![Connected and Ambitious Libraries illustration](assets/figure-p21-1.jpg)
 
-21 <!-- PAGE: 22 -->
+<!-- PAGE: 22 -->
 
-4. Reporting, monitoring
+## 4. Reporting, monitoring
 and assessment
 
 The statutory requirements of public library service provision in Wales are enshrined in the Public Libraries and Museums Act 1964.
 The performance indicators listed here will assist the Welsh Government in assessing whether or not local authorities in Wales are fulfilling their duties under the 1964 Act, and in assessing the efficiency of the manner of delivery of library services in Wales.
 
-4.1. Reporting requirements
+### 4.1. Reporting requirements
 
 Each year, local authorities will be required to report their performance against the various elements of the framework. The return will include a compliance rating against the core entitlements – indicating whether these are fully met, partially met, or not met, with appropriate description / explanation. For all entitlements which are not fully met, the return should also include a strategy for improvement in the following year.
 
@@ -800,7 +794,7 @@ adequately considered by the member with responsibility for library services and
 
 A reporting template will be provided to authorities to ensure that reporting is consistent and comparable across Wales.
 
-4.2. Monitoring and assessment procedures
+### 4.2. Monitoring and assessment procedures
 
 The process of monitoring and assessing will be led by MALD: Museums Archives and Libraries division of the Welsh Government, and will follow the pattern established in earlier frameworks. Annual returns should be submitted by the deadline each year, and will be scrutinised for completeness by an independent reviewer and a peer reference group. The independent reviewer will then prepare a formal written feedback report, covering all aspects of the framework, including all quality indicators and narrative elements, which will be delivered to each authority in the autumn, in time to address any issues raised as part of their formal service planning process. This feedback will be formally disseminated to library authority chief executives and also to council leaders, scrutiny officers or performance managers as well as to the managers of library services. The annual reports will be made public, via the MALD web pages.
 
@@ -817,22 +811,22 @@ As the ultimate sanction in the cases of failure to deliver a comprehensive and 
 
 To date, it has not been necessary to implement any of these sanctions due to constructive discussion between the relevant parties.
 
-23 <!-- PAGE: 24 -->
+<!-- PAGE: 24 -->
 
 ![Connected and Ambitious Libraries illustration](assets/figure-p24-1.jpg)
 
-5. The Well-being of Future
+## 5. The Well-being of Future
 Generations Act
 
 Libraries have a clear contribution to make to the seven goals of the Well-being of Future Generations Act.
 
-5.1. A prosperous Wales
+### 5.1. A prosperous Wales
 
 Development of a skilled and well- educated population is a fundamental aspect of public libraries’ activity. Examples of how this is achieved include providing access to a world of lifelong learning through relevant book stock and online information, and the provision of free IT equipment, broadband and Wi-Fi , which supports education, small businesses and job seeking. Core entitlements 2, 3, 6 and 7, and quality indicators 1, 3, 5, 7, 8, 9, 12, 13 and 15 all monitor aspects of public libraries’ contribution to this goal.
 
 24
 
-5.2. A resilient Wales
+### 5.2. A resilient Wales
 
 Social and economic resilience is supported by encouraging and promoting individual personal development, enabling people and society to adapt to changing circumstances.
 
@@ -840,34 +834,34 @@ Regular consultation with users ensures that the services themselves are resilie
 
 <!-- PAGE: 25 -->
 
-5.3. A healthier Wales
+### 5.3. A healthier Wales
 
 Physical and mental well-being is a key offer of public libraries, not only by providing information on which to base informed choices for the benefit of health in the future but also designated collections and schemes such as Book Prescription Wales titles loaned through libraries, which directly benefit individuals with health concerns. Relevant core entitlements for this goal are 3 and 4; quality indicators 1, 4, and 6 monitor activity.
 
-5.4. A more equal Wales
+### 5.4. A more equal Wales
 
 Libraries are welcoming, inclusive and offer pro-active outreach and public engagement activities in deprived and socially excluded communities. Support for government initiatives such as Universal Jobmatch and Universal Credit enable those without IT skills or facilities to fulfil their potential. Core entitlements 1, 2, 4, 6 and 7, and quality indicators 3, 4, 11, 13 and 14, all monitor public libraries’ contribution to this goal.
 
-5.5. A Wales of cohesive communities
+### 5.5. A Wales of cohesive communities
 
 Libraries offer a safe neutral place within the community which provides opportunities for people to connect with each other. The one-stop-shop or hub model being developed in many areas further connects local communities with the services they need. Other examples include support for community involvement through the provision of information about the local area. Core entitlements 1, 3 and 5, and quality indicators 1, 6, 13 and 16 monitor aspects of public libraries’ contribution to this goal.
 
-5.6. A Wales of vibrant culture and thriving Welsh language
+### 5.6. A Wales of vibrant culture and thriving Welsh language
 
 With explicit provision in the current framework covering the provision of material in the Welsh language, libraries are well placed to contribute in this area.
 They promote and protect Welsh culture and language, and encourage participation in the arts and recreation through the availability of a good range of stock in Welsh, and a host of cultural events and activities. Core entitlements include 2, 3, 6, 8, 9, and 10, and quality indicators 2, 6, 8, 9 and particularly 10 are all relevant here.
 
-5.7. A globally responsible Wales
+### 5.7. A globally responsible Wales
 
 A commitment to make the most efficient use of resources is embodied in the quality indicators. MALD works with the British Standards Institute and International Standards Organisation in developing and using quality indicators for libraries which conform to ISO 11620.
 
 Further, the borrowing of books is a great recycling tool, reducing the impact on the environment. Libraries in Wales work together in book purchasing consortia, digital/e-book consortia and the All- Wales Library Management System. Core entitlement 12 is directly related to global good practice, while quality indictors 14 and 15 are related to the balance and efficiency of service provision.
 
-25 <!-- PAGE: 26 -->
+<!-- PAGE: 26 -->
 
 ![Connected and Ambitious Libraries illustration](assets/figure-p26-1.jpg)
 
-6. Community
+## 6. Community
 managed libraries
 
 Since about 2014 there has been a growing number of independent and semi‑independent libraries in Wales, frequently referred to as community managed libraries. Guidance issued by the Welsh Government in 2015 on community managed libraries has now been updated and is included here rather than in a separate document, as previously.
@@ -909,7 +903,7 @@ The purpose of these criteria is to ensure that the public receives a high quali
 
 As identified above, this is achievable by entering a partnership with their local authority public library service and/or working with community councils and groups.
 
-6.1. Reporting and data collection
+### 6.1. Reporting and data collection
 
 If community managed libraries are considered by the authority to be part of the statutory service and are included in the annual return, the guidance document on what data to gather and how applies to all the libraries. The same rigour should be used to gather data in community managed libraries as in other libraries.
 
@@ -925,14 +919,14 @@ i.
 Paid staff
 
 ii.
-Full access to and use of the local authority’s library catalogue for members of the public
+Full access to and use of the local authority’s library catalogue for members of the public
 
 iii.  Support for the ICT facilities
 
 iv.  Shared and rotated stock services
 
 v.
-A service level agreement including resource sharing activities such as inter‑library loans
+A service level agreement including resource sharing activities such as inter‑library loans
 
 b) The total annual aggregate opening hours
 
@@ -944,7 +938,7 @@ annum dedicated to supporting community managed libraries. Include front-line st
 
 Separate figures for the above will be sought for those community managed libraries included in the return (i.e. those meeting all five bullet points above), and those not included, where available.
 
-27 <!-- PAGE: 28 -->
+<!-- PAGE: 28 -->
 
 ![Connected and Ambitious Libraries illustration](assets/figure-p28-1.jpg)
 
