@@ -59,42 +59,14 @@ CONTENTS
 <!-- PAGE: 5 -->
 
 ## 2. The need for a Library Service in Somerset
-1.1. Somerset’s population and geography
-As at June 2015, an estimated 545,390 people lived in Somerset.  Around 12%
-of the population regularly borrow items through the library service, and on
-average each person in Somerset visits a Somerset library four times per year.
-Somerset's population is projected to continue rising by at least 3,000 a year for
-the next two decades or so, reaching 600,000 by 2030.  Somerset's population
-is older than the national average, and is becoming older - the number of
-people aged 75 or more is projected to double by 2039.  The under-16
-population is projected to increase by 9% by 2039, with the great majority of
-this increase in the next ten years; however, the ‘working age’ population is
-projected to witness a 2% decline over the next twenty-five years.  Somerset
-does not have a university, and there is a net flow of 18-24 year olds out of the
-county.  The majority of Somerset residents are ‘White British’, that is, White:
-English, Welsh, Scottish or Northern Irish. At the time of the 2011 Census there
-were 28,414 Somerset residents whose ethnicity was not White British,
-equating to 5.4% of the county’s overall population.
+1.1. Somerset’s population and geography As at June 2015, an estimated 545,390 people lived in Somerset.  Around 12% of the population regularly borrow items through the library service, and on average each person in Somerset visits a Somerset library four times per year.
+Somerset's population is projected to continue rising by at least 3,000 a year for the next two decades or so, reaching 600,000 by 2030.  Somerset's population is older than the national average, and is becoming older - the number of people aged 75 or more is projected to double by 2039.  The under-16 population is projected to increase by 9% by 2039, with the great majority of this increase in the next ten years; however, the ‘working age’ population is projected to witness a 2% decline over the next twenty-five years.  Somerset does not have a university, and there is a net flow of 18-24 year olds out of the county.  The majority of Somerset residents are ‘White British’, that is, White:
+English, Welsh, Scottish or Northern Irish. At the time of the 2011 Census there were 28,414 Somerset residents whose ethnicity was not White British, equating to 5.4% of the county’s overall population.
 Somerset is a rural county, which creates problems with accessing services.
-48% of the population live in a rural area – the 8th most rural of all English
-counties.  This rurality is reflected by the relatively high number of libraries (35,
-including one mobile library) maintained across the county.  Away from the
-main transport corridors transport links can be poor; 88% of Somerset's roads
-are categorised as 'rural' compared with 64% in Great Britain as a whole.
-Communities in rural West Somerset are particularly isolated; in parts of
-Exmoor households can be on average around 40 minutes by public transport
-from their nearest food store and 50 minutes from a GP. As may be expected,
-car ownership is high in rural Somerset with around half of households having
-at least two vehicles. However, around one in nine households in rural
-Somerset have access to only one car/van or no vehicles at all.
-Generally, Somerset is better than the national average in terms of overall
-levels of deprivation, however levels of deprivation are variable across the
-county.  The number of ‘highly deprived’ neighbourhoods in Somerset
-(categorised as being within the 20% most deprived in England according to
-the ‘Index of Multiple Deprivation’) increased to 25 in 2015, up from 14 in 2010.
-Around 38,000 Somerset residents now live in a neighbourhood identified as
-one of the 20% most deprived in England, with the highest levels of deprivation
-found within the county’s larger urban areas.
+48% of the population live in a rural area – the 8th most rural of all English counties.  This rurality is reflected by the relatively high number of libraries (35, including one mobile library) maintained across the county.  Away from the main transport corridors transport links can be poor; 88% of Somerset's roads are categorised as 'rural' compared with 64% in Great Britain as a whole.
+Communities in rural West Somerset are particularly isolated; in parts of Exmoor households can be on average around 40 minutes by public transport from their nearest food store and 50 minutes from a GP. As may be expected, car ownership is high in rural Somerset with around half of households having at least two vehicles. However, around one in nine households in rural Somerset have access to only one car/van or no vehicles at all.
+Generally, Somerset is better than the national average in terms of overall levels of deprivation, however levels of deprivation are variable across the county.  The number of ‘highly deprived’ neighbourhoods in Somerset (categorised as being within the 20% most deprived in England according to the ‘Index of Multiple Deprivation’) increased to 25 in 2015, up from 14 in 2010.
+Around 38,000 Somerset residents now live in a neighbourhood identified as one of the 20% most deprived in England, with the highest levels of deprivation found within the county’s larger urban areas.
 What does this mean for the Library Service?
 - Populations of older people and younger children – key user groups for  Library Services - are expected to rise.
 - The design of Library Service provision needs to take account of the  rurality of the county and the paucity of transport links in some areas.
@@ -102,32 +74,12 @@ What does this mean for the Library Service?
 
 <!-- PAGE: 6 -->
 
-1.2. Somerset’s economy & employment
-In 2014, the Somerset economy was worth £9.586 billion, an increase of 3.2%
-since 2013.  The credit crunch caused Somerset’s economic output (measured
-by GVA – gross value added) to contract by 4.6% between 2007 and 2010;
-however since 2012 the Somerset economy has been growing at a faster rate
-than the Local Economic Partnership (LEP) area and the UK as a whole.
-Somerset’s economic productivity consistently lags behind the UK level, with a
-difference of 18.4% in GVA per full-time equivalent job in 2014.
-The majority of Somerset’s GVA (£6.7bn in 2014) is generated by service-
-based industries, but production and manufacturing play a greater role in the
-County than at a national level.  Somerset’s economy is predominantly made
-up of small businesses - 76.3% of the County’s businesses have fewer than 5
-employees and a further 13% have 5-9 employees.  Somerset has higher levels
-of self-employment than the UK (17.5% compared to 14.7%).  In 2013, there
-were 2,355 ‘business births’ in Somerset, a rate of 11.2%. This is lower than
-the birth rates of 14.1% for the UK and 11.5% for the LEP area.
+1.2. Somerset’s economy & employment In 2014, the Somerset economy was worth £9.586 billion, an increase of 3.2% since 2013.  The credit crunch caused Somerset’s economic output (measured by GVA – gross value added) to contract by 4.6% between 2007 and 2010; however since 2012 the Somerset economy has been growing at a faster rate than the Local Economic Partnership (LEP) area and the UK as a whole.
+Somerset’s economic productivity consistently lags behind the UK level, with a difference of 18.4% in GVA per full-time equivalent job in 2014.
+The majority of Somerset’s GVA (£6.7bn in 2014) is generated by service- based industries, but production and manufacturing play a greater role in the County than at a national level.  Somerset’s economy is predominantly made up of small businesses - 76.3% of the County’s businesses have fewer than 5 employees and a further 13% have 5-9 employees.  Somerset has higher levels of self-employment than the UK (17.5% compared to 14.7%).  In 2013, there were 2,355 ‘business births’ in Somerset, a rate of 11.2%. This is lower than the birth rates of 14.1% for the UK and 11.5% for the LEP area.
 Average earnings in Somerset are consistently lower than the UK level.
-Although gross disposable household income is higher than the UK average,
-housing affordability in Somerset is worse than at national level. In 2013, the
-lower quartile house price was 7.5 times the lower quartile wage, compared to
-6.5 times nationally. Affordability ratios escalated significantly after 2001 and
-have not returned to these lower levels since, despite the economic downturn.
-In December 2014, 13,500 people in Somerset were unemployed; equating to a
-rate of 5.2%, which is slightly below the average national rate of
-unemployment.    Construction and operation of the Hinkley Point C nuclear
-reactor will bring new jobs.
+Although gross disposable household income is higher than the UK average, housing affordability in Somerset is worse than at national level. In 2013, the lower quartile house price was 7.5 times the lower quartile wage, compared to 6.5 times nationally. Affordability ratios escalated significantly after 2001 and have not returned to these lower levels since, despite the economic downturn.
+In December 2014, 13,500 people in Somerset were unemployed; equating to a rate of 5.2%, which is slightly below the average national rate of unemployment.    Construction and operation of the Hinkley Point C nuclear reactor will bring new jobs.
 What does this mean for the Library Service?
 - Libraries can help small businesses and self-employed entrepreneurs to  start up and grow, providing a range of quality business information and signposting services.  Small businesses and self-employed people are more prevalent in Somerset than the national average.
 - Somerset has a relatively small but significant number of unemployed  people; through providing digital access and resources to support start- ups and micro-businesses, Somerset Libraries have a role to play in supporting people into work or self-employment. 1.3. Health and wellbeing in Somerset Health in Somerset is better than, or not significantly different from, the England average in respect of most of the 2017 Health Profile indicators published by Public Health England.  However, Somerset is worse than the national average for child obesity, smoking in pregnancy and alcohol-related hospital admissions amongst under-18s.   The number of people being diagnosed with Diabetes is increasing rapidly.  Life expectancy for both men and women is higher than the England average but inequalities exist: life expectancy is 6.3 years lower for <!-- PAGE: 7 --> men and 4.3 years lower for women in the most deprived areas of Somerset than in the least deprived areas.   Somerset has a higher prevalence of dementia than the national average, and the ageing population is likely to increase the health burden of dementia. Results from the Measuring National Well-being programme suggest that personal well-being in Somerset is better than the national average, but not significantly so. In line with overall national trends, rural areas tend to have higher levels of subjective well-being than urban areas.  In comparison to Somerset's statistical neighbours (i.e., areas with similar population demographics), people in Somerset report higher levels of happiness. Research has shown how loneliness can affect both mental and physical wellbeing, and reducing levels of social isolation is a key role for Public Library Services in improving health and wellbeing.  Analysis of the 2011 census shows that 33,500 people in Somerset aged 65 or older live on their own (1 in 7 households), and there are more than 27,000 one-person households in which the resident has a long-term health problem or disability. The results of a 2015 analysis of social isolation risk factors suggested that the Somerset neighbourhoods most vulnerable to social isolation are mostly urban, with ‘hotspots’ in parts of Bridgwater, Highbridge, Taunton, Chard, Yeovil, Martock, Wellington and Minehead. What does this mean for the Library Service?
@@ -137,75 +89,27 @@ What does this mean for the Library Service?
 
 <!-- PAGE: 8 -->
 
-to experience relatively poor outcomes.  Those in more deprived areas
-experience much lower attainment.
-About 14,300 Somerset children live in low-income households. Whilst not all
-will be ‘vulnerable’, poverty is a strong indicator of poor wellbeing and lack of
-opportunity.  In the main, these households are tightly clustered in specific
-localities of Taunton, Bridgwater and Yeovil.  West Somerset is the worst
-performing area for social mobility in the whole of England, ranking lowest
-against adulthood social mobility indicators and second-lowest against Early
-Years indicators.
-The Somerset Children and Young People’s Survey found 29% of primary age
-children reported high self-esteem, compared to 38% nationally.  The rate of
-young person hospital admissions due to substance misuse and the rate of
-hospital admissions as a result of self-harm are both higher in Somerset than
-nationally.
+to experience relatively poor outcomes.  Those in more deprived areas experience much lower attainment.
+About 14,300 Somerset children live in low-income households. Whilst not all will be ‘vulnerable’, poverty is a strong indicator of poor wellbeing and lack of opportunity.  In the main, these households are tightly clustered in specific localities of Taunton, Bridgwater and Yeovil.  West Somerset is the worst performing area for social mobility in the whole of England, ranking lowest against adulthood social mobility indicators and second-lowest against Early Years indicators.
+The Somerset Children and Young People’s Survey found 29% of primary age children reported high self-esteem, compared to 38% nationally.  The rate of young person hospital admissions due to substance misuse and the rate of hospital admissions as a result of self-harm are both higher in Somerset than nationally.
 What does this mean for the Library Service?
 - Library Services can play an important role in inspiring and engaging  children who feel less confident in a school setting; by targeting services towards vulnerable groups the service could improve educational outcomes and social mobility.
 - Research provides compelling evidence that library usage is an  important factor in literacy skill levels and general educational attainment3.
 - There is some evidence that Children and Young People in Somerset  are likely to be more affected by problems with mental health and wellbeing than is the case nationally.  Library Services can improve young people’s confidence and wellbeing.
 
-1.5. Use of the Library Service in Somerset
-The way people use Library Services is changing.  In Somerset, physical visits
-to libraries have been reducing in line with a national trend. However, a richer
-level of engagement with the Library Service is occurring; levels of participation
-in a diverse programme of events and activities that make use of library space
-and resources have increased significantly in recent years:
-3 Arts Council England, (2014), Evidence review, economic value of libraries (studies on libraries’
-educational and social impact)
+1.5. Use of the Library Service in Somerset The way people use Library Services is changing.  In Somerset, physical visits to libraries have been reducing in line with a national trend. However, a richer level of engagement with the Library Service is occurring; levels of participation in a diverse programme of events and activities that make use of library space and resources have increased significantly in recent years:
+3 Arts Council England, (2014), Evidence review, economic value of libraries (studies on libraries’ educational and social impact)
 
 <!-- PAGE: 9 -->
 
 ### Fig. 1: Participation in Somerset Libraries events and activities
 
 ![Fig. 1: Participation in Somerset Libraries events and activities](assets/page-9-img-1.png)
-Libraries are uniquely placed to reach the whole community, as a ‘cradle to the
-grave’ service. They do not operate in isolation, and help people to connect
-with the services they need. Their strengths as trusted and popular places
-results in the delivery of a range of services that extend beyond the traditional
-loaning of printed material. In Somerset, Libraries play a substantial role in the
-lives of many of the people who use them, contributing in a meaningful way to
-people’s quality of life. People are using libraries in new ways that encourage a
-love of reading but also help build digital skills, provide business support, acting
-as venues for a variety of community and collaborative activities, strengthening
-community resilience and wellbeing.
+Libraries are uniquely placed to reach the whole community, as a ‘cradle to the grave’ service. They do not operate in isolation, and help people to connect with the services they need. Their strengths as trusted and popular places results in the delivery of a range of services that extend beyond the traditional loaning of printed material. In Somerset, Libraries play a substantial role in the lives of many of the people who use them, contributing in a meaningful way to people’s quality of life. People are using libraries in new ways that encourage a love of reading but also help build digital skills, provide business support, acting as venues for a variety of community and collaborative activities, strengthening community resilience and wellbeing.
 
 <!-- PAGE: 10 -->
 
-Fig. 2: Key usage metrics – 2016/17 financial year
-Total number of children attending reading activities 13,960
-Total number of adults attending reading activities 14,971
-Number of items borrowed 2,184,250
-Take up of People's Network sessions 33%
-Number of UK Online learners 539
-Number of digital event attendees 1408
-Number of Wi-Fi sessions 87,806
-Number of volunteer hours 18,851
-Number of active friends groups 18
-Number of library visits 1,801,765
-Number of attendees at Health activities in libraries 1,243
-Number of attendees at Wellbeing activities in libraries 9,859
-Number of Books on Prescription issues 7980
-Number of Home Library Service customers 532
-Participation in Glass Box activities 91 events, 449
-adults, 430
-children
-Number of searches on online business resources 1442*
-Number of business providers or businesses using the Glass Box or
-libraries to deliver services
-12
-Number of Glass Box visits 15,411
+Fig. 2: Key usage metrics – 2016/17 financial year Total number of children attending reading activities 13,960 Total number of adults attending reading activities 14,971 Number of items borrowed 2,184,250 Take up of People's Network sessions 33% Number of UK Online learners 539 Number of digital event attendees 1408 Number of Wi-Fi sessions 87,806 Number of volunteer hours 18,851 Number of active friends groups 18 Number of library visits 1,801,765 Number of attendees at Health activities in libraries 1,243 Number of attendees at Wellbeing activities in libraries 9,859 Number of Books on Prescription issues 7980 Number of Home Library Service customers 532 Participation in Glass Box activities 91 events, 449 adults, 430 children Number of searches on online business resources 1442* Number of business providers or businesses using the Glass Box or libraries to deliver services 12 Number of Glass Box visits 15,411
 1. More people enjoy a vibrant and dynamic reading experience
 2. More people are enabled and inspired to make the most of the digital world
 3. Library Services strengthen and enable communities
@@ -213,10 +117,7 @@ Number of Glass Box visits 15,411
 choices for their health and wellbeing
 5. Libraries contribute to economic growth
 *Data only available for part year
-1.6. Customer feedback on the Library Service in Somerset
-A customer satisfaction survey was undertaken in June / July 2017, with over
-1200 responses received.  Results indicate that customers value the service
-and are overwhelmingly positive about their experience:
+1.6. Customer feedback on the Library Service in Somerset A customer satisfaction survey was undertaken in June / July 2017, with over 1200 responses received.  Results indicate that customers value the service and are overwhelmingly positive about their experience:
 - 99% of respondents rated the quality of staff support as Very Helpful or  Helpful (87% Very Helpful).
 - 98% of respondents said the library was Important or Very Important to  them and their family (81% Very Important).
 - 90% of respondents rated the service overall as ‘Excellent’ or ‘Very Good’  (51% ‘Excellent’).  9% of the remaining participants rated the service as ‘Good’; only 1% of respondents rated the service as ‘Poor’. The responses to the question ‘How have library services helped you?’ illustrate how Somerset’s Library Service has a positive impact across the
@@ -226,14 +127,8 @@ range of outcomes, and how customers value this broad range of services:
 
 ![User feedback: How might libraries be improved?](assets/page-11-img-1.jpg)
 
-The main themes emerging from the question ‘how might libraries be
-improved?’ were improving the range and selection of book stock, improving
-technology, and increasing opening hours.  However, 112 respondents (the
-second largest theme) answered this question positively, e.g. by saying that
-they were satisfied with the service as it was, or complimenting the way the
-service was run at present.
-1.7. Data sources and further information
-Information in this section is taken from the following sources:
+The main themes emerging from the question ‘how might libraries be improved?’ were improving the range and selection of book stock, improving technology, and increasing opening hours.  However, 112 respondents (the second largest theme) answered this question positively, e.g. by saying that they were satisfied with the service as it was, or complimenting the way the service was run at present.
+1.7. Data sources and further information Information in this section is taken from the following sources:
 - Somerset Intelligence website – see www.somersetintelligence.org.uk.
 - State of the Somerset Economy Report – available from  www.somerset.gov.uk.
 - Joint Strategic Needs Assessment – available from  www.somersetintelligence.org.uk.
@@ -243,19 +138,9 @@ Information in this section is taken from the following sources:
 <!-- PAGE: 12 -->
 
 ## National Public Library Service Policy in a Local Context
-2.1. The national vision for public library services
-Following the publication of the Sieghart report in 2014, a national ‘Libraries
-Taskforce’ was asked by the Department for Digital, Culture, Media and Sport
-(DCMS) and the Local Government Association (LGA) to provide leadership
-and help to reinvigorate the public library sector in England, as well as
-showcasing and promoting the excellent work already happening in libraries
-across the country.  The taskforce was asked to develop a vision for the future
-of public libraries in England.
-‘Libraries Deliver: Ambition for Public Libraries in England 2016-2021’ was
-published by the national Libraries Taskforce during 2016 challenging local and
-central government to ‘think and act differently to transform library services’.
-This key report outlines a vision for Public Libraries – an ambition that people
-will:
+2.1. The national vision for public library services Following the publication of the Sieghart report in 2014, a national ‘Libraries Taskforce’ was asked by the Department for Digital, Culture, Media and Sport (DCMS) and the Local Government Association (LGA) to provide leadership and help to reinvigorate the public library sector in England, as well as showcasing and promoting the excellent work already happening in libraries across the country.  The taskforce was asked to develop a vision for the future of public libraries in England.
+‘Libraries Deliver: Ambition for Public Libraries in England 2016-2021’ was published by the national Libraries Taskforce during 2016 challenging local and central government to ‘think and act differently to transform library services’.
+This key report outlines a vision for Public Libraries – an ambition that people will:
 - choose to use libraries because they see clear benefits and positive  outcomes from doing so
 - understand what library services offer and how they can make the most  of what’s available to them
 - be introduced to new ideas and opportunities, then given confidence and  quick and easy access to tools, skills and information they need to improve their quality of life
@@ -270,8 +155,7 @@ Taskforce has set an objective for all Public Library Services to:
 
 <!-- PAGE: 13 -->
 
-The 7 outcomes are set out in the Libraries Deliver report in detail; broadly they
-cover:
+The 7 outcomes are set out in the Libraries Deliver report in detail; broadly they cover:
 - Cultural and Creative enrichment
 - Increased reading and literacy
 - Increased digital access and literacy
@@ -319,54 +203,17 @@ Society of Chief
 Librarians -
 Universal Offers
 ### Outcome 1: More people
-enjoy a vibrant and
-dynamic reading
-experience
-Increasing reading and
-literacy
-Reading
+enjoy a vibrant and dynamic reading experience Increasing reading and literacy Reading
 ### Outcome 2: More people
-are enabled and inspired
-to make the most of the
-digital world
-Improved digital access
-and literacy
-Digital
-Information
-Learning
+are enabled and inspired to make the most of the digital world Improved digital access and literacy Digital Information Learning
 ### Outcome 3: Library
-services strengthen and
-enable communities
-Stronger, more resilient
-communities
-Cultural and creative
-enrichment
-Learning
+services strengthen and enable communities Stronger, more resilient communities Cultural and creative enrichment Learning
 ### Outcome 4: People, in
-particular the most
-vulnerable, are enabled to
-make informed choices for
-their health and wellbeing
-Healthier and happier
-lives
-Health
-Information
+particular the most vulnerable, are enabled to make informed choices for their health and wellbeing Healthier and happier lives Health Information
 ### Outcome 5: Libraries
-contribute to economic
-growth in Somerset
-Greater prosperity
-Helping everyone
-achieve their full potential
-Information
-Learning <!-- PAGE: 16 --> The 5 Somerset outcomes provide a focus for service delivery within
-Somerset’s Library Service, and represent the priority objectives for the service.
-Many of the outcomes map directly to the national outcomes and universal
-offers; they also reflect Somerset County Council’s wider strategic priorities.
-The Society of Chief Librarian’s (SCL) Learning and Information Offers (and the
-related ‘helping everyone achieve their full potential’ outcome) map less directly
-to the Somerset Library Service outcomes framework; however, there is a
-considerable overlap and the Somerset Library Service delivers in these areas
-in the following ways:
+contribute to economic growth in Somerset Greater prosperity Helping everyone achieve their full potential Information Learning <!-- PAGE: 16 --> The 5 Somerset outcomes provide a focus for service delivery within Somerset’s Library Service, and represent the priority objectives for the service.
+Many of the outcomes map directly to the national outcomes and universal offers; they also reflect Somerset County Council’s wider strategic priorities.
+The Society of Chief Librarian’s (SCL) Learning and Information Offers (and the related ‘helping everyone achieve their full potential’ outcome) map less directly to the Somerset Library Service outcomes framework; however, there is a considerable overlap and the Somerset Library Service delivers in these areas in the following ways:
 - Frontline staff  have completed the training modules developed by SCL  to support digital and information services, and we have developed further local information training for frontline staff at our new Library Hub in Glastonbury.  Work is ongoing to embed the delivery of this offer in frontline service delivery, and this will form part of our workforce strategy going forward.
 - We deliver UK Online courses, advice clinics to support new tablet users  and access to online learning resources (for example, MOOCs and Google digital garage).  We also signpost service users to education and adult learning partners and promote local learning opportunities within Libraries. Although cultural and creative enrichment is not an explicit, priority outcome for Somerset, we have a regular programme of literary and other cultural events
 running across the Somerset Library network:
@@ -388,15 +235,8 @@ design principles set out in the taskforce report:
 ### Fig. 1: Somerset libraries deliver a range of outcomes
 
 ![Fig. 1: Somerset libraries deliver a range of outcomes](assets/page-18-img-1.png)
-Further information on how we are delivering the Somerset Outcomes framework
-can be found in a short video produced to showcase our achievements in 2016/17 –
-available at:
-<https://www.powtoon.com/online-presentation/cY4Ng815UFg/libraries->
-v3/?mode=movie <!-- PAGE: 19 --> ## Somerset’s Library Service: Current Position and Future Challenges
-challenges
-3.1. Strengths, Weaknesses, Opportunities and Threats
-Our current assessment of Strengths, Weaknesses, Opportunities and Threats
-is set out below:
+Further information on how we are delivering the Somerset Outcomes framework can be found in a short video produced to showcase our achievements in 2016/17 – available at:
+<https://www.powtoon.com/online-presentation/cY4Ng815UFg/libraries-> v3/?mode=movie <!-- PAGE: 19 --> ## Somerset’s Library Service: Current Position and Future Challenges challenges 3.1. Strengths, Weaknesses, Opportunities and Threats Our current assessment of Strengths, Weaknesses, Opportunities and Threats is set out below:
 Strengths
 - Strong evidence that Somerset Libraries provide good value for money  and are valued by customers (2015/16 CIPFA benchmarking and 2017 customer survey).
 - Clear vision and outcomes framework effectively guides service  development.
@@ -435,35 +275,17 @@ forecast reduction in the net budget available to the service:
 (£'000)
 2020/21
 (£'000)
-Estimated service
-budget for the year: 3,890 3,690 3,560 3,570
-After accounting for the absorption of inflation (likely to be unfunded in the
-2018/19 budget, in line with corporate financial planning assumptions) the
-service is likely to have to deliver a real terms cost reduction of around
-£500,000 over the next three years.  This cumulative level of reduction, whilst
-challenging, is at a lower level per annum than the service has delivered in
-recent years.
+Estimated service budget for the year: 3,890 3,690 3,560 3,570 After accounting for the absorption of inflation (likely to be unfunded in the 2018/19 budget, in line with corporate financial planning assumptions) the service is likely to have to deliver a real terms cost reduction of around £500,000 over the next three years.  This cumulative level of reduction, whilst challenging, is at a lower level per annum than the service has delivered in recent years.
 The estimated budget reduction set out above is only an estimate at this stage.
-No decisions have been made on budget reductions; indeed, final decisions will <!-- PAGE: 21 --> only be taken after specific proposals have been developed and consulted on,
-and impacts have been assessed and considered.  The budget reduction has
-been modelled as a first step in determining what sort of Library Service the
-County Council can afford; taking this into account will inform the development
-of a strategy, the evaluation of impact, and the development of proposals to
-meet assessed need whilst reducing cost.  In due course, this iterative process
-will enable decision-makers to weigh up these various factors in order to form a
-judgment on the allocation of diminished resources.
+No decisions have been made on budget reductions; indeed, final decisions will <!-- PAGE: 21 --> only be taken after specific proposals have been developed and consulted on, and impacts have been assessed and considered.  The budget reduction has been modelled as a first step in determining what sort of Library Service the County Council can afford; taking this into account will inform the development of a strategy, the evaluation of impact, and the development of proposals to meet assessed need whilst reducing cost.  In due course, this iterative process will enable decision-makers to weigh up these various factors in order to form a judgment on the allocation of diminished resources.
 
 <!-- PAGE: 22 -->
 
 ## 4. A vision for Somerset Libraries
 
 ![Somerset Libraries Vision Graphic](assets/page-22-img-1.png)
-The level of financial challenge envisaged is significant.  However, the likely budget
-available to the service at the end of the financial planning horizon will be sufficient
-to fund an ambitious level of service delivery.  The service is therefore proposing to
-retain its existing vision statement:
-We will continue to develop a modern, innovative library service in Somerset, which
-aims to:
+The level of financial challenge envisaged is significant.  However, the likely budget available to the service at the end of the financial planning horizon will be sufficient to fund an ambitious level of service delivery.  The service is therefore proposing to retain its existing vision statement:
+We will continue to develop a modern, innovative library service in Somerset, which aims to:
 - Improve the lives of Somerset citizens by delivering a wide range of  outcomes.
 - Maintain library services based on people’s needs appropriate to each stage  of life – including children and young people, learners, people as active members of their communities, and into old age.
 - Provide a customer focused service that results in a positive experience  however people interact with libraries e.g. face to face or digitally.
@@ -497,116 +319,30 @@ to this document.  In summary:
 
 ## 6. Service development: Re-design and strategic priorities
 6.1. Service delivery model
-Somerset Library Service commissioners have examined the potential benefits
-and dis-benefits of alternative service delivery models for the Library Service,
-and following this analysis have recommended that Somerset maintains an in-
-house service delivery model for the next three years. This is for the following
-reasons:
+Somerset Library Service commissioners have examined the potential benefits and dis-benefits of alternative service delivery models for the Library Service, and following this analysis have recommended that Somerset maintains an in- house service delivery model for the next three years. This is for the following reasons:
 - The Library Service is highly integrated with a wide range of SCC  departments and external partners, and this is an area of rapid, ongoing development.  The growth in joint work between the Library Service and other SCC services is likely to be more productive and un-constrained whilst the service remains in-house.
 - In order for the service to further reduce costs in line with the forecast  funding reduction for the council as a whole, fundamental service re- design will be necessary.  This re-design can be more effectively managed in-house – externalisation may subsequently be considered from a more sustainable financial position.
 - Although some Library Services have externalised successfully, and  there is some evidence of the benefits of externalisation, many Library Service alternative delivery models are relatively new.  As such, evidence of the long term success of alternative delivery models is limited.
 - Substantial one-off resources would be needed to fund specialist legal  and project support, and to address pension deficit and backlog maintenance issues.  These costs materially impact on the business case for externalisation, and are likely to be unaffordable at the present time given the County Council’s general reserve position. This is not to say that externalisation or a shared service option with another Library Service is not the right solution for Somerset’s Library Service in the longer term.  Service commissioners will review the case for externalisation in 2020, by which time there is likely to be more evidence on the track record and potential benefits of alternative delivery models. In the meantime, if any specific shared service opportunities arise for the Library Service these will be considered on their own merits.  We will also continue to be the lead partner in the LibrariesWest partnership, and work with the other LibrariesWest partners to develop the partnership, building on the significant value for money gains and financial savings achieved to date. 6.2. Service Re-design The vision and outcomes framework set out in sections 4 and 5 above sets out a high level of ambition for the Library Service, particularly given some of the challenges noted in section 3 of the report – in particular, the likely need to reduce the cost of the service in order to make savings.  However, we believe that to deliver value commensurate with significant ongoing revenue expenditure funding, and to remain relevant as we approach the centenary year <!-- PAGE: 26 --> of the service, Somerset Libraries should remain a dynamic service directly supporting wider County Council and partner objectives. In order to continue to deliver a thriving Library Service and a broad range of outcomes within a reducing affordability envelope, a long term, strategic approach to service re-design is required.  We are proposing to maintain the current, modernising direction of travel.  We will also aim to address the most critical investment needs whilst re-designing aspects of the service to make it more sustainable, putting Somerset Libraries on a more secure financial footing in the longer term.    We will focus our resources on delivering support where it is needed most; using innovative approaches to reduce inequalities.  The
 proposed approach is summarised below:
 1. We will continue to offer and develop a broad spectrum of services
-focused on delivering a range of outcomes.  This is necessary to maximise
-the support the Library Service provides to a wide range of service users,
-including vulnerable people and certain groups with protected characteristics.
-To achieve this we will build on the existing delivery of economic
-development, health and wellbeing, reading and digital inclusion outcomes, as
-well as exploring new opportunities to support wider health outcomes.  We will
-engage with the Sustainability and Transformation Programme team, and
-extend and develop our current offer to Children and Young People.  As a
-secondary objective, we will improve our delivery of the SCL information offer
-and our compliance with the Six Steps Promise for blind and partially sighted
-people.  This work will be resourced through the existing libraries
-development team and frontline workforce (working closely with partners,
-volunteers and communities), utilising external funding where appropriate and
-available.
+focused on delivering a range of outcomes.  This is necessary to maximise the support the Library Service provides to a wide range of service users, including vulnerable people and certain groups with protected characteristics.
+To achieve this we will build on the existing delivery of economic development, health and wellbeing, reading and digital inclusion outcomes, as well as exploring new opportunities to support wider health outcomes.  We will engage with the Sustainability and Transformation Programme team, and extend and develop our current offer to Children and Young People.  As a secondary objective, we will improve our delivery of the SCL information offer and our compliance with the Six Steps Promise for blind and partially sighted people.  This work will be resourced through the existing libraries development team and frontline workforce (working closely with partners, volunteers and communities), utilising external funding where appropriate and available.
 2. We will review and re-design the libraries network, seeking community
-solutions where possible to sustain library provision and maximise
-value for money and service effectiveness across the network.  This is
-necessary to improve value for money in some of our less well-used libraries,
-and to ensure the service is sustainable within a diminishing resource
-envelope.  To achieve this we will work with stakeholders to develop the
-criteria we will use to analyse need, access and demand in each area.  We
-will also consult with communities and stakeholder groups to re-determine the
-statutory ‘comprehensive and efficient’ library network and the funding
-provided beyond that network.  Working with other council programmes and
-communities, we will improve the utilisation of library buildings, co-locating
-and integrating with other services wherever possible and appropriate to
-share premises and staff costs.  Where funding might be withdrawn or
-reduced to individual libraries, we will work with community groups to consider
-transferring assets to community management where appetite exists.  In
-parallel, we will develop outreach service delivery models to improve the
-delivery of outcomes in areas where we are not addressing need through the
-current network – moving beyond the traditional focus on library buildings
-towards a more holistic and innovative model of library service delivery, more
-targeted on supporting people who need our help most.  This objective will be
-developed and informed by an extensive process of engaging with <!-- PAGE: 27 --> stakeholder groups and consulting with the public and communities.  We will
-also assess and evaluate the impact of potential changes on staff and service
-users, including those with characteristics that are protected under the
-Equality Act.
+solutions where possible to sustain library provision and maximise value for money and service effectiveness across the network.  This is necessary to improve value for money in some of our less well-used libraries, and to ensure the service is sustainable within a diminishing resource envelope.  To achieve this we will work with stakeholders to develop the criteria we will use to analyse need, access and demand in each area.  We will also consult with communities and stakeholder groups to re-determine the statutory ‘comprehensive and efficient’ library network and the funding provided beyond that network.  Working with other council programmes and communities, we will improve the utilisation of library buildings, co-locating and integrating with other services wherever possible and appropriate to share premises and staff costs.  Where funding might be withdrawn or reduced to individual libraries, we will work with community groups to consider transferring assets to community management where appetite exists.  In parallel, we will develop outreach service delivery models to improve the delivery of outcomes in areas where we are not addressing need through the current network – moving beyond the traditional focus on library buildings towards a more holistic and innovative model of library service delivery, more targeted on supporting people who need our help most.  This objective will be developed and informed by an extensive process of engaging with <!-- PAGE: 27 --> stakeholder groups and consulting with the public and communities.  We will also assess and evaluate the impact of potential changes on staff and service users, including those with characteristics that are protected under the Equality Act.
 3. We will review the roles of our frontline library workforce, including
-reviewing the use of volunteers, which may lead to a workforce re-
-structure.  This is necessary to enable the service to reach its potential, to
-address current service resilience issues, and to recognise that the role of our
-frontline workforce is changing.  Volunteers already play a significant role in
-our service delivery.  Making better use of volunteers will ensure that the
-Library Service has a more vibrant and sustainable future – for example, by
-working with volunteers and communities, we aim to reverse the decline in
-library opening hours.  Across the service, any use of volunteer resource will
-be supported by skilled staff who will support volunteers, and focus on higher
-level tasks such as developing links with partners and the delivery of activity
-programmes – both within libraries and through outreach services.  Most of
-our libraries are likely to retain a predominantly paid workforce, with
-volunteers providing ‘added value’ activities as they do now and enabling our
-paid workforce to make the most of their skills, delivering more to our
-customers, and in particular to groups who need our support. Again, we will
-assess and evaluate the impact of potential changes on staff and service
-users, including those with protected characteristics. We will work closely with
-our staff and unions in developing this objective, with full consultation at
-appropriate stages.
+reviewing the use of volunteers, which may lead to a workforce re- structure.  This is necessary to enable the service to reach its potential, to address current service resilience issues, and to recognise that the role of our frontline workforce is changing.  Volunteers already play a significant role in our service delivery.  Making better use of volunteers will ensure that the Library Service has a more vibrant and sustainable future – for example, by working with volunteers and communities, we aim to reverse the decline in library opening hours.  Across the service, any use of volunteer resource will be supported by skilled staff who will support volunteers, and focus on higher level tasks such as developing links with partners and the delivery of activity programmes – both within libraries and through outreach services.  Most of our libraries are likely to retain a predominantly paid workforce, with volunteers providing ‘added value’ activities as they do now and enabling our paid workforce to make the most of their skills, delivering more to our customers, and in particular to groups who need our support. Again, we will assess and evaluate the impact of potential changes on staff and service users, including those with protected characteristics. We will work closely with our staff and unions in developing this objective, with full consultation at appropriate stages.
 4. We will invest in and develop technology infrastructure in libraries, and
-seek longer term financing solutions to improve library buildings.  This is
-necessary because some of our technology is reaching the end of its normal
-life.  Improved technology will also improve the productivity of our workforce.
-Good quality digital access and self-serve RFID technologies are fundamental
-to our current operations, and are also core to our continuing role in delivering
-digital inclusion and economic development outcomes.  We will also pilot
-technology solutions that could extend opening hours, and enable greater
-community use of library buildings. This objective represents a significant
-investment in the Library Service, much of which is funded through current
-capital investment budgets – where funding has not currently been allocated,
-we will develop business cases and bids for further investment.  Where
-changes are made to existing technologies used in service delivery, we will
-consider the implications for service users and staff, including those with
-protected characteristics.  In the longer term (following the completion of the
-network re-design exercise) we will explore innovative forms of financing to
-fund investment in the condition of some of our library buildings, where these
-are retained by the council.
-The service re-design strategy set out above will be taken forward in line with
-the 7 design principles set out in the Libraries Deliver: Ambition report – for
-more detail, see section 7 below.  The implementation of the strategy will be
-subject to a full needs assessment, Equalities Impact Assessment, and staff
-and public consultation.
+seek longer term financing solutions to improve library buildings.  This is necessary because some of our technology is reaching the end of its normal life.  Improved technology will also improve the productivity of our workforce.
+Good quality digital access and self-serve RFID technologies are fundamental to our current operations, and are also core to our continuing role in delivering digital inclusion and economic development outcomes.  We will also pilot technology solutions that could extend opening hours, and enable greater community use of library buildings. This objective represents a significant investment in the Library Service, much of which is funded through current capital investment budgets – where funding has not currently been allocated, we will develop business cases and bids for further investment.  Where changes are made to existing technologies used in service delivery, we will consider the implications for service users and staff, including those with protected characteristics.  In the longer term (following the completion of the network re-design exercise) we will explore innovative forms of financing to fund investment in the condition of some of our library buildings, where these are retained by the council.
+The service re-design strategy set out above will be taken forward in line with the 7 design principles set out in the Libraries Deliver: Ambition report – for more detail, see section 7 below.  The implementation of the strategy will be subject to a full needs assessment, Equalities Impact Assessment, and staff and public consultation.
 
 <!-- PAGE: 28 -->
 
 6.3. Other strategic objectives
-Other strategic objectives are less transformational and will represent a
-continuation of work already underway within the service; however, they are no
-less important and will remain a significant aspect of ‘business as usual’ service
-development.
+Other strategic objectives are less transformational and will represent a continuation of work already underway within the service; however, they are no less important and will remain a significant aspect of ‘business as usual’ service development.
 6.3.1. Income generation
-The library service has already begun to generate additional income streams
-for commissioned services and we will continue to seek opportunities to grow
-this source of funding.  We have been successful in bidding for a number of
-grants – both for specific projects and initiatives and for ongoing activity.  We
-are also being funded by other public bodies – the NHS, District Councils and
-other County Council services – for delivering a range of services on their
-behalf (for example, customer ‘meet and greet’ services and appointment
-booking, support for business start-ups, health checks and maintaining
-specialist collections).  We will build on progress in this area by:
+The library service has already begun to generate additional income streams for commissioned services and we will continue to seek opportunities to grow this source of funding.  We have been successful in bidding for a number of grants – both for specific projects and initiatives and for ongoing activity.  We are also being funded by other public bodies – the NHS, District Councils and other County Council services – for delivering a range of services on their behalf (for example, customer ‘meet and greet’ services and appointment booking, support for business start-ups, health checks and maintaining specialist collections).  We will build on progress in this area by:
 - Continuing to maintain strong links with our key internal partners and  develop relationships with District Councils and NHS bodies locally.
 - Build commercial and bid-writing skills in our development team, and  encourage and enable frontline teams to develop new income streams at a local library level. 6.3.2. Sharing assets and shared services We share premises costs with other partners at 11 of our libraries, a number that grows each year.  At a local library level, we will build on work already underway to share assets and develop shared customer service teams to improve efficiency and financial sustainability.  The Library Service will continue to be key partner in the County Council’s One Public Estate programme, which is building on the success of the Glastonbury Library Hub by actively exploring shared asset opportunities in Yeovil and Shepton Mallet.  Local communities and library friends groups will be involved in shaping these local solutions, and all shared asset and shared service proposals will need to align with the strategic re-design of the library network. 6.3.3. Marketing and Promotion Somerset Libraries have established a digital marketing presence with a new events calendar website and an active social media presence across facebook, twitter and Instagram.  In partnership with the County Council’s communications function we have a good local media profile, with regular positive media coverage of events and a regular morning radio slot on BBC
 Somerset.  We will build on this progress by:
@@ -622,8 +358,7 @@ Somerset.  We will build on this progress by:
 <!-- PAGE: 30 -->
 
 ## 7. Taking the vision forward
-We will take the vision and strategic direction set out in this document forward in
-stages as follows:
+We will take the vision and strategic direction set out in this document forward in stages as follows:
 - Informal engagement with staff and stakeholders is already underway and will  conclude in November 2017.
 - Feedback from this informal engagement will inform the development of a  comprehensive needs assessment, as well as the further development of an Equalities Impact Assessment (EIA).  Staff and stakeholder views will also shape proposals for workforce re-design and potential volunteer roles.
 - The needs assessment and EIA will be used to develop specific proposals for  each of our current libraries, as well as a proposed overarching plan for the delivery of Library Services in Somerset (which will include outreach services). In parallel, we will also develop detailed proposals for the restructure of the frontline workforce and potential volunteer roles.  We envisage that these proposals will be finalised during December 2017.
