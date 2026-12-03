@@ -41,26 +41,26 @@ June 2014
 - Foreword from Arts Council England (1)
 - Executive summary (2)
 - 1. Introduction (6)
-  - 1.[^1] Aims and Context (6)
-  - 1.[^2] Methodology (7)
+  - 1.1 Aims and Context (6)
+  - 1.2 Methodology (7)
 - 2. Three key “hypotheses” (8)
-- 3. Hypothesis[^1]: Economic impact (10)
-- 4. Hypothesis[^2]: Place-based economic development (12)
-- 5. Hypothesis[^3]: Benefit-cost and total economic value (14)
-  - 5.[^1] Summary (18)
+- 3. Hypothesis 1: Economic impact (10)
+- 4. Hypothesis 2: Place-based economic development (12)
+- 5. Hypothesis 3: Benefit-cost and total economic value (14)
+  - 5.1 Summary (18)
 - 6. Libraries’ social and educational benefits (20)
-  - 6.[^1] Children’s and young people’s education and personal development (21)
-  - 6.[^2] Adult education, skills and employability (27)
-  - 6.[^3] Health and wellbeing (31)
-  - 6.[^4] Community support and cohesion (37)
-  - 6.[^5] Digital inclusion (43)
+  - 6.1 Children’s and young people’s education and personal development (21)
+  - 6.2 Adult education, skills and employability (27)
+  - 6.3 Health and wellbeing (31)
+  - 6.4 Community support and cohesion (37)
+  - 6.5 Digital inclusion (43)
 - 7. Conclusion (48)
 - 8. Improving the evidence base (53)
 - 9. Bibliography (54)
 
 ### Table of Figures
 
-- Figure[^1]: How the three key hypotheses link up (9)
+- Figure 1: How the three key hypotheses link up (9)
 
 *Front cover: Readers at the opening of Manchester Central Library. Photo: Joel Fildes*
 
@@ -328,7 +328,7 @@ account of their true value.
 
 ## 1. Introduction
 
-### 1.[^1] Aims and Context
+### 1.1 Aims and Context
 In February 2014, BOP was commissioned by Arts Council England to
 undertake a literature review on how public libraries and their services
 contribute to the economy.
@@ -392,7 +392,7 @@ value of libraries in the future.
 
 <!-- PAGE: 9 -->
 
-### 1.[^2] Methodology
+### 1.2 Methodology
 This evidence review is based on a rapid but thorough literature review
 of the latest evidence in the area of research. It focuses in particular on
 literature published since 2009, when the last detailed literature review
@@ -469,7 +469,7 @@ research, the vast bulk of existing studies is produced in the anglophone
 world, and much of it in the US. The studies fall into three broadly
 defined categories. Each category represents a different hypothesis as
 to how libraries create economic value in communities.
-- Hypothesis[^1]: Financial impact – a simple assertion that libraries are
+- Hypothesis 1: Financial impact – a simple assertion that libraries are
 important actors in the local economy: they employ a significant
 number of people, they purchase goods and services in the local
 economy and they attract visitors who make other expenditures as
@@ -477,7 +477,7 @@ part of their trip to the library. Methodologies concentrate on
 quantifying the financial flows of expenditure made by libraries and
 their visitors.
 
-- Hypothesis[^2]: Place-based impact – public library buildings of
+- Hypothesis 2: Place-based impact – public library buildings of
 sufficient scale and interest can be catalysts within wider area
 regeneration or physical development programmes because of the
 visitors that they draw to the location and the enhancement to the
@@ -486,7 +486,7 @@ further to local economic development by supporting business and
 enterprise through specialist library services. This element of
 libraries’ economic contribution is the least studied within the
 literature.
-- Hypothesis[^3]: Benefit-cost analyses and ‘total economic value’
+- Hypothesis 3: Benefit-cost analyses and ‘total economic value’
 approaches – depending on what method is chosen and in which
 study, these accounts are founded upon the premise that libraries
 deliver a variety of services to individuals that have value even though
@@ -518,13 +518,13 @@ instance, in driving footfall that helps other businesses in the immediate
 vicinity to thrive), or for the business support services that they provide
 but are not used by many in the population.
 
-Figure[^1] How the three key  “hypotheses” link up
+Figure 1 How the three key  “hypotheses” link up
 
-![Figure[^1]: How the three key hypotheses link up](assets/figure-1-hypotheses.png)
+![Figure 1: How the three key hypotheses link up](assets/figure-1-hypotheses.png)
 
 *Source: BOP Consulting, 2014*
 
-Our depiction in Figure[^1] above of how Hypothesis[^3] is linked to[^1] and[^2]
+Our depiction in Figure 1 above of how Hypothesis 3 is linked to 1 and 2
 is theoretical at present. This is because within studies that attempt to
 derive a global figure for the total economic value of a particular library
 or library service, it is not possible to breakdown what ‘use value’ or
@@ -550,7 +550,7 @@ economy through the impact of specific library service areas.
 
 <!-- PAGE: 12 -->
 
-## 3. Hypothesis[^1]: Economic impact
+## 3. Hypothesis 1: Economic impact
 Studies that seek to quantify the expenditure streams made by public
 libraries are overwhelmingly US-based and conceptually the simplest in
 terms of what they are trying to capture. Studies look at the turnover of
@@ -589,8 +589,8 @@ A similar approach for the UK was used in:
 - The economic value of library services (2013)[^10] found that libraries
 supported[^1],296 jobs in Scotland, 596 in Wales and 327 in Northern
 Ireland (in addition to direct employment)
-- Birmingham Library Economic Appraisal (2009)[^11] estimated £84.[^4]
-million in benefits and £10.[^9] million in costs for a[^30]-year period (in
+- Birmingham Library Economic Appraisal (2009)[^11] estimated £84.4
+million in benefits and £10.9 million in costs for a[^30]-year period (in
 this particular reference case)
 However, these non-UK studies have only a limited applicability
 within a UK public policy context. This is because the methodologies
@@ -628,7 +628,11 @@ As this explication suggests, an economic impact approach is
 only likely to be useful in the UK context for a very small number of large
 libraries. For instance, BOP was commissioned by Birmingham City
 Council to estimate the likely economic impact of the new £50 million
-12central library. The new library was expected to support the creation of <!-- PAGE: 14 --> 4.Hypothesis[^2]:
+central library. The new library was expected to support the creation of [UNCERTAIN]
+
+<!-- PAGE: 14 -->
+
+## 4. Hypothesis 2:
 Place-based economic
 development
 As noted in section two, the second hypothesis regarding how libraries
@@ -670,13 +674,13 @@ The eight storefronts were vacant when the library moved in.
 Now, four years later, the shopping strip is completely full.
 Though the South Branch library is not the only factor in the
 revitalization of the South Mall commercial strip, it is reasonable
-to conclude that local businesses reap a ‘spin-off’ benefit from the[^100],000 visitors that stop by the library each year.[^13]
+to conclude that local businesses reap a ‘spin-off’ benefit from the100,000 visitors that stop by the library each year.[^13]
 A UK example from the literature is provided by BOP’s study on the
 anticipated economic benefits that the new £50 million Birmingham
 Library would bring to the city[^14]. The report drew on a series of
 international case studies of major new capital projects, including new
 library buildings and major galleries and museums. It looked at projects
-like Seattle’s public library, opened in 2004 at a cost of $165.[^9] million, an
+like Seattle’s public library, opened in 2004 at a cost of $165.9 million, an
 iconic project that led to an increase of[^55] per cent in library usage
 during the first[^10] years. Figures for the first year suggested that net new
 spending associated with the library amounted to $16 million. The study
@@ -743,7 +747,7 @@ librarians to properly engage with this agenda.
 
 <!-- PAGE: 16 -->
 
-## 5. Hypothesis[^3]: Benefit-cost and total economic value
+## 5. Hypothesis 3: Benefit-cost and total economic value
 The third hypothesis regarding libraries’ economic benefits is the most
 holistic and contains the most methodologically complex approaches.
 Rather than look specifically at the financial flows of library expenditure
@@ -852,7 +856,7 @@ establishing a separate valuation through the revealed preference of
 the opportunity cost of the time spent by teachers and business users
 - a price list/matrix of market substitutes that was developed to assess
 the value provided (consumer surplus) by the libraries (eg price of a
-book $14, magazine $2.[^95]).
+book $14, magazine $2.95).
 Using a range of methods provided a range of different overall
 valuations. For instance, the aggregate value derived when different
 library users were asked for their willingness to accept the closure of the
@@ -871,15 +875,15 @@ WTA sum.
 The St Louis study has been followed by many more benefit-cost
 studies in the US, such as:
 - 22Taxpayer Return on Investment in Florida Public Libraries (2004) –
-the study reported that Florida’s public libraries returned $6.[^54] for
+the study reported that Florida’s public libraries returned $6.54 for
 every $1 invested from all sources. Valuations were derived from
 several methods: market substitutes; monetisation of time saved
 through use of libraries, and an economic impact analysis.
 - Value for Money: Southwestern Ohio’s Return from Investment in
 Public Libraries (2006)[^23] – this report used a market substitution
 approach to estimate that for every dollar invested in library
-operations the public received about $2.[^56] in directly quantiﬁable
-beneﬁts. However, the method is questionable as the figures derived
+operations the public received about $2.56 in directly quantifiable
+benefits. However, the method is questionable as the figures derived
 through the market substitute calculation then had an ‘economic
 impact’-style multiplier applied to them.
 - The economic impact of Libraries in Indiana (2007)[^24], which
@@ -891,7 +895,7 @@ et al in 2002, which sought to place a value on library book lending in the
 UK. The study used a WTP method to establish that, compared with a
 cost to public libraries of £724 million to provide the service, library book
 borrowers valued the service at £814 million, representing a consumer
-surplus of £91.[^4] million[^25]. However, the study is seriously undermined by
+surplus of £91.4 million[^25]. However, the study is seriously undermined by
 having a very small sample size (100 responses from book borrowers at
 just four libraries in England) on which to base such a large aggregate
 calculation.
@@ -913,10 +917,10 @@ on a large sample (1,742)[^27].
 Around the same time, the Museums, Libraries and Archives
 Council (MLA) commissioned a study of Bolton’s three museums,[^15]
 libraries and its central archive[^28]. The study also included non-use value
-and the total economic value was estimated to be £10.[^4] million (£4.[^4]
-million by library users, £2.[^8] million by museum users, £200,000 by
+and the total economic value was estimated to be £10.4 million (£4.4
+million by library users, £2.8 million by museum users, £200,000 by
 archive users, and £3 million by local non-users of any of the services).
-Given total costs of £6.[^5] million, this provided a benefit-cost ratio of[^1].[^6]:[^1].
+Given total costs of £6.5 million, this provided a benefit-cost ratio of[^1].[^6]:[^1].
 While the sample size was adequate for users (325), unfortunately it was
 small for non-users (68).
 More recently, research consultancy ERS undertook a 2012 study
@@ -927,8 +931,8 @@ benefit-cost analysis that was driven by the value of the cost savings that
 respondents identified they made by using library services. Although the
 study does not seek to establish a figure for non-use value, the research
 is based on a large sample size of users (4,000) across the three
-territories. The study identified values of £24.[^10] by users per visit in
-Scotland, £26.[^38] in Wales and £27.[^27] in Northern Ireland, which <!-- PAGE: 19 --> translates into a value per visit of[^5].[^5] times,[^7].[^5] times and six times above
+territories. The study identified values of £24.10 by users per visit in
+Scotland, £26.38 in Wales and £27.27 in Northern Ireland, which <!-- PAGE: 19 --> translates into a value per visit of[^5].[^5] times,[^7].[^5] times and six times above
 cost respectively.
 CV studies have also been undertaken in Europe. Scandinavia is
 relatively well represented in the field, principally due to the work of
@@ -953,14 +957,14 @@ Norway (two)[^31]. Her review covered market substitute and various types
 of CV approaches, as well as providing median and mean ROI at several
 geographical scales: national, state, county and individual level. The
 reported mean ROI ratios are:
-- 3.[^5]:[^1] for studies that estimated the benefits at the national level (of
+- 3.5:[^1] for studies that estimated the benefits at the national level (of
 which there were five studies)
 - 5:[^1] for studies that estimated the benefits at the state level (six
 studies)
 
-- 4.[^6]:[^1] for studies that estimated the benefits at the county level (seven
+- 4.6:[^1] for studies that estimated the benefits at the county level (seven
 studies)
-- 4.[^2]:[^1] for studies that estimated the benefits at the individual library
+- 4.2:[^1] for studies that estimated the benefits at the individual library
 level (18 studies).
 She then deepens the analysis by undertaking a regression analysis on
 the studies and finds that CV methods tend to produce a lower valuation
@@ -968,12 +972,12 @@ than market substitute approaches.
 Elsewhere in Europe:
 - Two student theses in German have looked at city libraries in Berlin
 Mitte and Melle, Lower Saxony. The first estimated a benefit-cost of
-€5.[^60] return for each euro invested, based on a combination of
+€5.60 return for each euro invested, based on a combination of
 market substitutes and WTP methods[^32], while the Melle study
 estimated annual benefits from the city library of €3 million per year[^33].
 - 34A 2014 study in Spanish ambitiously provides estimates for[^19]
 regional areas covering the whole of Spain and two Spanish
-territories in Africa. It finds that the ROI is between €2.[^8]-3.[^83] per euro
+territories in Africa. It finds that the ROI is between €2.8-3.83 per euro
 invested. Unfortunately the study is again compromised by being
 based on a survey sample of[^1],500, which is too small to be able to
 generate robust estimates for so many different territories.
@@ -1000,20 +1004,20 @@ well as two from Australia and the first British Library study. It was also
 able to include one existing local CV study in Korea of the Jungrang
 Public Library that was conducted by Chung and published in 2008.
 The results covered by Kim’s review range widely in terms of
-benefit-cost estimates: from $0.[^84] to $10.[^33] of benefit per $1 invested.
+benefit-cost estimates: from $0.84 to $10.33 of benefit per $1 invested.
 Echoing Aabø’s review finding, Kim also finds that CV methods produce
 lower estimates of the benefit-cost of libraries than revealed preference
 methods:
-- the median result across the CV studies was $3.[^79] of benefit per $1
+- the median result across the CV studies was $3.79 of benefit per $1
 invested (six studies), compared with
-- a median result across the revealed preference studies of $4.[^46] of
+- a median result across the revealed preference studies of $4.46 of
 benefit per $1 invested (nine studies).
 Interestingly the one study which contained a negative benefit-cost ratio
-of $0.[^84] of benefit per $1 invested was the local Korean study which
+of $0.84 of benefit per $1 invested was the local Korean study which
 applied a dissonance minimizing (DM) format to its initial CV results. The
 application of the DM format was intended to control for cognitive
 biases that are a feature of CV methods. Before applying the DM format
-to the results, Chung’s study had a much higher and positive ratio of[^36]$2.[^95] of benefit per $1 invested.
+to the results, Chung’s study had a much higher and positive ratio of[^36]$2.95 of benefit per $1 invested.
 The third Korean article details an empirical CV study that sought to
 measure the ROI for[^22] Korean libraries, based on responses from[^1],220
 questionnaires; a small sample for so many libraries. WTP estimates
@@ -1024,7 +1028,7 @@ Korean won (KRW) invested. However, the ROI differed according to the
 different type of libraries:[^3].[^58] KRW for large libraries,[^4].06 KRW for
 medium sized libraries, and[^3].[^9] KRW for small libraries.
 
-### 5.[^1] Summary
+### 5.1 Summary
 Benefit-cost approaches, whether based on market substitutes, time and
 cost savings, or contingent WTP/WTA methods show near universal
 consistency in reporting positive benefit-cost ratios for public libraries,
@@ -1121,7 +1125,7 @@ evidence).
 
 <!-- PAGE: 23 -->
 
-### 6.[^1] Children’s and young people’s education and personal development
+### 6.1 Children’s and young people’s education and personal development
 
 ![Logic model: Children's and young people's education and personal development](assets/children-young-people-logic-model.png)
 
@@ -1200,7 +1204,7 @@ Available evidence of the take-up of targeted services focuses
 largely on a few national programmes: for example, the annual Summer
 Reading Challenge had the highest recorded participation levels in 2013,
 reaching 800,000 UK children aged[^4]-11 across the UK[^46]; the Boys into
-Books project engaged over[^13],000 schools and reached 330,000
+Books project engaged over13,000 schools and reached 330,000
 children[^47]. Evidence of the take up of the day-by-day activities within
 individual library services is patchier – while figures exist for individual
 case studies, no aggregate figures are available to provide a picture of
@@ -1288,7 +1292,7 @@ The authors added that ‘it is well known that early cognitive ability is a
 strong predictor of final educational attainment (Galindo-Rueda and
 58Vignoles 2005)’.
 Another recent study, which analysed the reading behaviour of
-around[^6],000 young people followed by the 1970 British Cohort Study,
+around6,000 young people followed by the 1970 British Cohort Study,
 found that children who read for pleasure made more progress in maths,
 vocabulary and spelling between the ages of[^10]-16 than those who
 rarely read. The authors concluded that the combined effect on
@@ -1428,7 +1432,7 @@ literacy’[^74].
 
 <!-- PAGE: 29 -->
 
-### 6.[^2] Adult education, skills and employability
+### 6.2 Adult education, skills and employability
 
 ![Logic model: Adult education, skills and employability](assets/adult-education-skills-logic-model.jpg)
 
@@ -1504,7 +1508,7 @@ cent), compared with senior managers or professionals (two per cent)[^80].
 This is echoed by the Taking Part survey, which found that adults in
 upper socioeconomic groups had a higher rate of library attendance
 
-(39.[^7] per cent) than people in lower socioeconomic groups (33 per
+(39.7 per cent) than people in lower socioeconomic groups (33 per
 cent)[^81].
 Interestingly, the Carnegie survey also revealed that[^52] per cent
 of those who said they had used a library in the previous year were
@@ -1527,7 +1531,7 @@ to indicate the usage of the range of library-based learning activities
 targeted at adults. John Crawford and Christine Irving[^83] refer to data from
 the Caerphilly County Borough Council library service, which played a
 key part in a learning project involving[^56] libraries from the public and
-educational sectors, and which attracted[^2],000 participants to its
+educational sectors, and which attracted2,000 participants to its
 information literacy training sessions. A 2009 MLA report included
 information on an initiative across the Suffolk library service, which
 embedded financial learning within its IT learning opportunities,
@@ -1547,7 +1551,7 @@ convincingly, Rachana Bhatt found that proximity to a library was
 strongly associated with higher rates of library use, and, as mentioned
 before, that this in turn increased time spent reading by an average of[^27]
 85minutes per day. Adult library users recognise this link –a US-based
-survey[^86] of nearly[^3],000 people aged[^16]+ found that[^95] per cent thought
+survey[^86] of nearly3,000 people aged[^16]+ found that[^95] per cent thought
 public libraries were important because they promote literacy and a love
 87of reading. In the UK, the 2012 Carnegie Trust survey found a clear
 relationship between how many books people read and how often they
@@ -1579,7 +1583,7 @@ role in ‘giving everyone a chance to succeed’,[^72] per cent consider the
 available research resources at libraries as very important or somewhat
 important and[^81] per cent say that public libraries provide many services
 89people would have a hard time finding elsewhere. Based on a
-representative telephone survey of[^1],000+ respondents, Usherwood et
+representative telephone survey of1,000+ respondents, Usherwood et
 al found that ‘the fact that museums, libraries and archives can cater to a
 90variety of learning styles and needs is highly valued’. The 2010 MLA
 survey found that access to reference books was given as an important
@@ -1596,7 +1600,7 @@ an informal environment for learning’[^91].
 Less evidence is available on the impact of libraries’ core offer
 and learning activities on adult learning and skills development. A 2008
 92report by City University for MLA cited a previous study from 2004,
-based on a survey of[^1],000 learners in libraries, museums and other
+based on a survey of1,000 learners in libraries, museums and other
 venues in London, which found that learning in libraries made learners
 more confident (88 per cent), encouraged learners to get more
 qualifications (76 per cent) and put learners in a stronger position to get
@@ -1656,7 +1660,7 @@ conceded that the main challenge was to retain jobseekers for three
 
 <!-- PAGE: 33 -->
 
-### 6.[^3] Health and wellbeing
+### 6.3 Health and wellbeing
 
 ![Logic model: Health and wellbeing](assets/health-wellbeing-logic-model.png)
 
@@ -1737,7 +1741,7 @@ studies, evidence of this remains anecdotal. An MLA report in 2009[^105] for
 example mentioned activities such as an ‘Over-50s Roadshow’ that had
 been run across libraries in North Yorkshire for several years and which
 included information stands by health providers and health checks.
-Across seven events held in March 2009, over[^2],000 people attended,
+Across seven events held in March 2009, over2,000 people attended,
 with one library attracting 500 people. The report also mentioned a
 Skilled for Health[^106] pilot project run across five London library
 authorities, in which ‘a wide range of local people participated with
@@ -1986,19 +1990,19 @@ Finally, to illustrate the importance of the prevention agenda, it is
 worth pointing to the high costs that are currently incurred due to ill
 health in Great Britain overall:
 - According to the NHS, the wider economic cost of mental illness in
-England has been estimated at £105.[^2] billion each year, including
+England has been estimated at £105.2 billion each year, including
 costs of services, lost productivity at work, and reduced quality of life.
-In 2008/09, the NHS spent around £10.[^4] billion (10.[^8] per cent of its
+In 2008/09, the NHS spent around £10.4 billion (10.8 per cent of its
 annual secondary healthcare budget) on mental health services[^138].
 - According to a 2011 study published in the Journal of Public Health, in
-2006–07, poor diet-related ill health cost the NHS in the UK £5.[^8]
+2006–07, poor diet-related ill health cost the NHS in the UK £5.8
 billion, the cost of physical inactivity was £900 million, smoking cost
-was £3.[^3] billion, alcohol cost £3.[^3] billion and overweight and obesity
-cost £5.[^1] billion[^139].
+was £3.3 billion, alcohol cost £3.3 billion and overweight and obesity
+cost £5.1 billion[^139].
 
 <!-- PAGE: 39 -->
 
-### 6.[^4] Community support and cohesion
+### 6.4 Community support and cohesion
 
 ![Logic model: Community support and cohesion](assets/community-support-cohesion-logic-model.png)
 
@@ -2035,7 +2039,7 @@ noticed a similar pattern in the US, finding that ‘even as their reliance on
 their local public library dips, adults in their late 20s start to express a
 greater appreciation for libraries in general’, with almost three quarters
 saying that the library is important to them and their families[^144]. Carolyn
-Miller et al found that, based on their survey of nearly[^3],000 people aged <!-- PAGE: 40 --> While this provides a clear indication of the value that people
+Miller et al found that, based on their survey of nearly3,000 people aged <!-- PAGE: 40 --> While this provides a clear indication of the value that people
 place on the availability of libraries’ core offer (of space, books and ICT)
 for the community, evidence of the provision and uptake of library-based
 community activities and library usage by community groups is largely
@@ -2091,7 +2095,7 @@ contribute to social mixing among the local community. The 2010 MLA
 survey found that the opportunity for social contact at libraries was seen
 as a very important motivation for some user groups, particularly older
 people, parents and people in rural areas[^150]. Similarly, a 2006 study[^151]
-based on a telephone survey of[^1],000 respondents found that
+based on a telephone survey of1,000 respondents found that
 ‘museums, libraries and archives are seen as social, recreational places
 [with] the opportunity to mix with fellow users and receive professional
 advice’. The key to this seems to lie in libraries functioning as community
@@ -2345,7 +2349,7 @@ crime.
 
 <!-- PAGE: 45 -->
 
-### 6.[^5] Digital inclusion
+### 6.5 Digital inclusion
 
 ![Logic model: Digital inclusion](assets/digital-inclusion-logic-model.png)
 
@@ -2380,13 +2384,13 @@ particularly strong with regard to disability. Some[^3].[^8] million (33 per
 cent) of those who were disabled had never used the internet,
 representing[^50] per cent of the[^7].[^4] million adults who had never used the
 internet. Of those adults who reported no disability, only nine per cent
-(3.[^5] million adults) had never used the internet. Income results in a
+(3.5 million adults) had never used the internet. Income results in a
 smaller difference – six per cent of those earning less than £200 per
 week had never used the internet compared with only two per cent of
 those earning above £500 per week.
 Alongside this, studies demonstrate the existing level of available
 ICT provision across the public library networks. In 2004, the People’s
-Network evaluation found that almost all of the UK’s[^4],000 libraries were
+Network evaluation found that almost all of the UK’s4,000 libraries were
 connected to the internet and concluded that ‘citizens can now go into
 any library and be confident of gaining [internet] access’[^180]. The number <!-- PAGE: 46 --> has increased rapidly - recent CIPFA figures[^181] show that in 2012/13,
 there were[^34],075 terminals with library catalogues and internet access
@@ -2400,7 +2404,7 @@ users to get online via one-to-one and group support.[^76] per cent
 claimed they offered specific support for older people and[^86] per cent
 offered support to the unemployed to get online, eg for job searching (76
 per cent) and CV writing (71 per cent). All libraries are now UKOnline
-centres and they account for around half of the[^6],000 UKOnline centres
+centres and they account for around half of the6,000 UKOnline centres
 184in the country, meaning that ‘libraries provide free internet access to
 people of all age, supported by trained staff’[^185].
 Several large-scale surveys also demonstrate the high usage of
@@ -2515,7 +2519,7 @@ skills are needed by some: ‘education and training for digital
 technologies … underpins everything we do in the 21st century’.
 Indeed, Catherine McDonald references a 2012 survey which found that[^72] per cent of employers say they would not interview an entry level
 candidate without basic IT skills, and suggested that ‘getting online
-could really benefit the[^75],000 Jobseeker’s Allowance claimants who
+could really benefit the75,000 Jobseeker’s Allowance claimants who
 currently have never been online’[^202].
 Although not a research study, Helen Milner, chief executive of
 203the Tinder Foundation, in a recent article for Guardian Professional
@@ -2559,7 +2563,7 @@ provision.
 The UK government in 2013 calculated that by shifting the
 transactional services offered by central government departments from
 offline to digital channels – by going ‘digital by default’ – it could make
-an estimated £1.[^7] billion to £1.[^8] billion total annual savings[^210]. Echoing
+an estimated £1.7 billion to £1.8 billion total annual savings[^210]. Echoing
 211this, McDonald cited an earlier Tinder Foundation study, which
 suggested that the NHS could save £108 million if only one per cent of its
 face-to-face visits were converted to online services, and that the
@@ -2578,7 +2582,7 @@ full cost of exclusion in the US. By developing and looking at different
 categories in which digital inclusion is becoming increasingly important,
 including, among others, health care, education, economic opportunity
 and e-government, they provided a conservative approximation of the
-annual costs of digital exclusion of around $55.[^2] billion[^213].
+annual costs of digital exclusion of around $55.2 billion[^213].
 Finally looking at the personal economic benefits to digital
 inclusion, a 2009 PricewaterhouseCoopers study for the government-
 appointed Champion of Digital Inclusion Task Force claimed that people

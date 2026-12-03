@@ -50,7 +50,7 @@ Specifically, the LOFE fund aimed to support projects that would:
 
 The fund was also delivered within the framework of the Society of Chief Librarians’ (now called Libraries Connected) then 5 [Universal Offers](https://www.librariesconnected.org.uk/page/universal-offers), and the Libraries Deliver: Ambition’s 7 strategic outcomes.
 
-![](https://assets.publishing.service.gov.uk/media/5be17f76ed915d14f5559918/s960_Figure_1___2.jpg)
+![Figure 1   2](assets/s960-figure-1---2.jpg)
 
 Figure 1: Libraries Deliver: Ambition's 7 strategic outcomes
 
@@ -234,7 +234,7 @@ Managed by the Arts Council, the £3.9 million fund awarded grants to 30 project
 
 Each of these projects also delivered within the Society of Chief Librarians’ (now called Libraries Connected) then 5 [Universal Offers](https://www.librariesconnected.org.uk/page/universal-offers) and the [Libraries Deliver: Ambition](https://www.gov.uk/government/publications/libraries-deliver-ambition-for-public-libraries-in-england-2016-to-2021/libraries-deliver-ambition-for-public-libraries-in-england-2016-to-2021)’s 7 strategic outcomes. The latter are shown below and referenced as icons throughout the report where project impacts were considered to have contributed towards them.
 
-![](https://assets.publishing.service.gov.uk/media/5be17f7640f0b6050306aee4/s960_Figure_1___2.jpg)
+![Figure 1   2](assets/s960-figure-1---2.jpg)
 
 Figure 2: Libraries Deliver: Ambition's 7 strategic outcomes
 
@@ -258,7 +258,7 @@ The evaluation of the LOFE fund applied a mixed method approach that incorporate
 
 This focused on helping projects to collect and collate their own quantitative data (how many, how much and how often) and qualitative data (what happened, what effects were felt and why).
 
-![](https://assets.publishing.service.gov.uk/media/5be06cec40f0b604ba030ea2/s960_Figure_3.jpg)
+![Figure 3](assets/s960-figure-3.jpg)
 
 Figure 3: the evaluation methodology
 
@@ -359,7 +359,7 @@ These have then been structured in line with the 5 co-produced theories of chang
 
 Three LOFE-funded projects focused on activities relating to arts and culture (Figure 4)[[footnote 4]](#fn:4).
 
-![](https://assets.publishing.service.gov.uk/media/5be06cece5274a6e1f36ee97/s960_Figure_4.jpg)
+![Figure 4](assets/s960-figure-4.jpg)
 
 Figure 4: overview of projects grouped within the arts and culture cluster
 
@@ -498,7 +498,7 @@ In Redbridge, Middlesbrough, Lewisham and Merton, activities included a showcase
 
 Participants across all of the projects in this cluster self-reported perceived increases in their confidence levels, including day-to-day confidence and their confidence to join other arts and culture activities.
 
-![](https://assets.publishing.service.gov.uk/media/5be06cece5274a6e355faa37/s960_Figure_5.jpg)
+![Figure 5](assets/s960-figure-5.jpg)
 
 Figure 5: increased confidence in Merton and Middlesbrough
 
@@ -510,7 +510,7 @@ The development of confidence and skills has, in some cases, potentially had an 
 
 A total of 8 LOFE-funded projects focused on reducing digital exclusion through introducing and training participants in how to use digital tools (Figure 6). Projects in the ‘Makerspaces’ cluster developed similar activities, but are reported separately.
 
-![](https://assets.publishing.service.gov.uk/media/5be06cece5274a6e355faa38/s960_Figure_6.jpg)
+![Figure 6](assets/s960-figure-6.jpg)
 
 Figure 6: overview of projects grouped within the digital cluster
 
@@ -698,7 +698,7 @@ One of the main driving forces behind the projects within the digital cluster ha
 
 Taking participants on a journey of digital awareness was often reported as one of the biggest successes by project leads. The technology that was made available to service users through the LOFE fund was often new to them, as shown in a selection of survey results below:
 
-![](https://assets.publishing.service.gov.uk/media/5be06cede5274a6e1a5ad6d0/s960_Figure_7.jpg)
+![Figure 7](assets/s960-figure-7.jpg)
 
 Figure 7: increased knowledge about digital tools in Manchester, Barnsley and Sandwell
 
@@ -719,7 +719,7 @@ In some instances, access to new digital tools had the potential to have an imme
 
 As result of actively engaging in the sessions, participants have not just gained awareness of what opportunities digital technologies can bring to their lives but have also picked up skills in how to use them, whether for socialising, job-seeking or other purposes.
 
-![](https://assets.publishing.service.gov.uk/media/5be06ced40f0b604cbff239a/s960_Figure_8.jpg)
+![Figure 8](assets/s960-figure-8.jpg)
 
 Figure 8: increased skills in Manchester, Hampshire and Barnsley
 
@@ -789,7 +789,7 @@ In Sandwell, 95% of participants strongly agreed or agreed that the project had 
 
 A total of 6 LOFE-funded projects had a significant focus on activities aimed at increasing wellbeing among individuals and families (Figure 9).
 
-![](https://assets.publishing.service.gov.uk/media/5be06ced40f0b604f41b86d6/s960_Figure_9.jpg)
+![Figure 9](assets/s960-figure-9.jpg)
 
 Figure 9: overview of projects within the families and wellbeing theme
 
@@ -977,7 +977,7 @@ Furthermore, the Library Makers website and challenge structure aimed to stimula
 
 These outcomes are not unique to Luton, with project leads from Staffordshire also reporting that through its nature, co-production had helped improve the engagement of those involved:
 
-![](https://assets.publishing.service.gov.uk/media/5be06cede5274a6e1404b02c/s960_Figure_10.jpg)
+![Figure 10](assets/s960-figure-10.jpg)
 
 Figure 10: co-production in Staffordshire
 
@@ -987,7 +987,7 @@ Project leads from Tameside also reported that their storytelling activities, th
 
 Both projects in Tameside and East Sussex worked with writers with a view to improving literacy and engagement with literature among target groups. As shown below, participant feedback forms from Tameside indicated that:
 
-![](https://assets.publishing.service.gov.uk/media/5be06dc6e5274a6e1404b02d/s960_Figure_11.jpg)
+![Figure 11](assets/s960-figure-11.jpg)
 
 Figure 11: increased confidence in engaging with literature in Tameside
 
@@ -997,7 +997,7 @@ The Writer in Residence employed by East Sussex libraries also provided examples
 
 A total of 6 LOFE-funded projects focused on engaging vulnerable and marginalised groups in their communities and bringing literature to life through storytelling activities and opportunities for creative expression[[footnote 6]](#fn:6) (Figure 12).
 
-![](https://assets.publishing.service.gov.uk/media/5be06dc6e5274a6e2877170a/s960_Figure_12.jpg)
+![Figure 12](assets/s960-figure-12.jpg)
 
 Figure 12: overview of projects grouped within the literature and creative expression cluster
 
@@ -1156,7 +1156,7 @@ Project participants, SW Region of Readers
 
 In Norfolk, 70% of participants said that prior to the project their everyday confidence had been affected by their low reading ability. At the midpoint of the project:
 
-![](https://assets.publishing.service.gov.uk/media/5be06dc6e5274a6e174bdad7/s960_Figure_13.jpg)
+![Figure 13](assets/s960-figure-13.jpg)
 
 Figure 13: Norfolk Reading Pathway outcomes
 
@@ -1200,7 +1200,7 @@ For example, nearly 100% of Cultural Community Solutions participants with speci
 
 Similar outcomes were reported in Bradford, where participants with learning disabilities used sensory stacks to either connect with or re-enact stories. As shown below, project feedback forms showed that for one group:
 
-![](https://assets.publishing.service.gov.uk/media/5be06dc640f0b604ba030ea3/s960_Figure_14.jpg)
+![Figure 14](assets/s960-figure-14.jpg)
 
 Figure 14: participant feedback in Bradford
 
@@ -1236,7 +1236,7 @@ A total of 7 LOFE-funded projects proposed building a makerspace and delivering 
 
 Makerspaces are [‘physical locations where people gather to co-create, share resources and knowledge, work on projects, network, and build’](https://www.gov.uk/government/publications/libraries-and-makerspaces/libraries-and-makerspaces).
 
-![](https://assets.publishing.service.gov.uk/media/5be06dc6ed915d150754ebaa/s960_Figure_15.jpg)
+![Figure 15](assets/s960-figure-15.jpg)
 
 Figure 15: overview of projects grouped within the makerspaces cluster
 
@@ -1451,7 +1451,7 @@ Participants from Liverpool’s Maker Club commented that activities had whet th
 
 As a core objective for the makerspaces cluster, changes in participants’ levels of digital and technical literacy were measured across most libraries through quantifiable surveys or discussions with staff and volunteers at the start and end of the training sessions. For example:
 
-![](https://assets.publishing.service.gov.uk/media/5be06dc6e5274a6e33ce6be9/s960_Figure_16.jpg)
+![Figure 16](assets/s960-figure-16.jpg)
 
 Figure 16: improved digital skills in Warwickshire, Kent and Redbridge
 
@@ -1493,7 +1493,7 @@ At the end of the project in Merton:
 
 Project leads in the digital and makerspaces clusters reported increased confidence among library staff in using different types of technology. Across libraries, many staff members had never heard of some of the technologies before the start of their projects and were either resistant to change or lacked self-assurance. One measure of success was when the same staff later showed increased levels of awareness and enthusiasm to carry on using technology, which helped improve the libraries’ competitive position as a service provider. Feedback from library staff and volunteers are summarised below:
 
-![](https://assets.publishing.service.gov.uk/media/5be06dc6ed915d1524361fef/s960_Figure_17.jpg)
+![Figure 17](assets/s960-figure-17.jpg)
 
 Figure 17: improved staff confidence in Warwickshire, Kent and Redbridge
 
@@ -1511,7 +1511,7 @@ Many libraries designed spaces and ran activities with their LOFE funding, which
 
 As shown on below, these spaces and activities not only challenged participants’ expectations of what a library can offer and achieve, but also provided staff with an invaluable opportunity to improve awareness of the libraries’ wider service provision.
 
-![](https://assets.publishing.service.gov.uk/media/5be06dc6ed915d14ee6e212a/s960_Figure_18.jpg)
+![Figure 18](assets/s960-figure-18.jpg)
 
 Figure 18: improved perceptions of libraries in Lewisham, Redbridge and Plymouth
 

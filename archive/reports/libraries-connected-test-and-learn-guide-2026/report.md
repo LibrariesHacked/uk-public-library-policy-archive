@@ -356,13 +356,9 @@ Through this project, staff were able to:
 ### Summary: How Test and Learn drives workforce engagement
 
 | Role | Core Actions | Outcome |
-
 | :--- | :--- | :--- |
-
 | **Leaders** | Encourage innovation in practice; create time and space for experimentation; model positive risk-taking. | Culture of continuous improvement and empowerment. |
-
 | **Staff** | Test ideas with purpose; run small experiments; build skills through hands-on learning. | Increased capability, confidence, and job satisfaction. |
-
 | **Data and learning** | Gathered during practice; used to inform decisions; shared across peers to support improvement. | More responsive, effective services + more engaged workforce. |
 
 Staff comfort with innovation and experimentation grew significantly across all measures between the baseline and end-of-project surveys.

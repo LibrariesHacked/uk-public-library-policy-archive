@@ -287,7 +287,7 @@ CLs for the survey sample were identified through consultation with the Librarie
 
 Responding libraries were located across 30 local authority areas and were comprised of a diverse range of organisational legal statuses and community library models. Chart 1 provides information regarding legal status and CL model reported from the online survey respondents.
 
-![](https://assets.publishing.service.gov.uk/media/5a61634ee5274a75f1ddcd84/s960_Chart_1b.jpg)
+![Chart 1b](assets/s960-chart-1b.jpg)
 
 2 pie charts showing the online survey respondents with the CL model type and legal status
 
@@ -318,7 +318,7 @@ However, across all CL models, the majority of respondents reported that they of
 
 Of those who offer computer access, just under two thirds (60%, 15 CSLs, 9 CMLs, and 1 IL) note that they provide this service for free. Around a third (31%, 7 CSLs, 10 CMLs, and 1 IL) said that computer access is free for a set period (for example 1 hour) or for certain people (such as children or library members), and then is subsequently chargeable. The remaining 9% (2 CSLs, 2 CMLs and 1 IL) said that all their computer access is chargeable.
 
-![](https://assets.publishing.service.gov.uk/media/5a61ff4d40f0b63b5e49551e/s960_Chart_2.jpg)
+![Chart 2](assets/s960-chart-2.jpg)
 
 Bar chart showing the core services provided by community-supported, community-managed, and independent libraries
 
@@ -363,7 +363,7 @@ Groups for children and young people was the service that libraries were most li
 
 Similarly, business advice, laptop or tablet loan, and healthy eating/ cooking sessions were currently on offer by only 5% (1 CSL, 1 CML and 1 IL), 4% (1 CSL and 1 CML) and 4% (1 CSL and 1 IL) of libraries respectively; with only 1, 3 and 4 libraries indicating that they plan to offer these services in future.
 
-![](https://assets.publishing.service.gov.uk/media/5a621148ed915d265c5108d4/s960_Chart_3.jpg)
+![Chart 3](assets/s960-chart-3.jpg)
 
 Bar chart showing the enhanced services provided by community-supported, community-managed, and independent libraries
 
@@ -404,7 +404,7 @@ Parcel collection was not offered by any of the CLs surveyed. In addition:
 
 Although CSL and CML libraries reported providing a number of similar income raising services, there were some notable differences. For example, a higher proportion of CMLs reported providing craft sales (52%, compared to 29% of CSLs); database research (42%, compared to 29% of CSLs); and exhibition areas (56%, compared to 33% of CSLs). This may be somewhat related to the nature of CMLs, and their increased reliance on additional, sustainable sources of funding.
 
-![](https://assets.publishing.service.gov.uk/media/5a61d12740f0b60abc67691c/s960_Chart_4.jpg)
+![Chart 4](assets/s960-chart-4.jpg)
 
 Bar chart showing the income raising services provided by community-supported, community-managed, and independent libraries
 
@@ -465,7 +465,7 @@ Overall, income raising services were similarly rated as effective by the majori
 * exhibition areas (71%, 5 CSLs, 9 CMLs and 1 IL); and
 * database research (58%, 3 CSLs and 4 CMLs)
 
-![](https://assets.publishing.service.gov.uk/media/5a61d018ed915d0afa3b5c52/s960_Chart_5.jpg)
+![Chart 5](assets/s960-chart-5.jpg)
 
 Bar chart showing the effectiveness of core, enhanced and income raising services as rated by community supported, community managed, and independent libraries
 
@@ -506,7 +506,7 @@ The income-raising services that libraries were most likely to report that users
 * craft sales (76%, 3 CSLs, 11 CMLs and 2 ILs)
 * café (62%, 4 CSLs, 3 CMLs and 1 IL)
 
-![](https://assets.publishing.service.gov.uk/media/5a61283540f0b652634cd1d0/s960_Chart_6.jpg)
+![Chart 6](assets/s960-chart-6.jpg)
 
 Bar chart showing user satisfaction of core, enhanced and income raising services as rated by community supported, community managed and independent libraries
 
@@ -530,7 +530,7 @@ The library’s relationship with the local council was cited as a barrier by 18
 
 > communication is a perennial issue; for example logistics of deliveries can be difficult, usually owing to LA staffing issues, and on-going training is logistically almost impossible
 
-![](https://assets.publishing.service.gov.uk/media/5a61223eed915d7dfea6c86f/s960_Chart_7.jpg)
+![Chart 7](assets/s960-chart-7.jpg)
 
 Bar chart showing barriers to growth reported by community supported, community managed, and independent libraries
 
@@ -581,7 +581,7 @@ Lastly, around a third of libraries also reported providing:
 
 CMLs were proportionally more likely than CSLs to provide training on use of internet resources (44% of CMLs, compared to 29% of CSLs).
 
-![](https://assets.publishing.service.gov.uk/media/5a612fef40f0b65266e7e4d8/s960_Chart_8.jpg)
+![Chart 8](assets/s960-chart-8.jpg)
 
 Bar chart showing types of training provided for volunteers reported by community support, community managed, and independent libraries
 
@@ -631,7 +631,7 @@ The most common paid for services that libraries reported providing were:
 
 In addition, ‘Friends of’ fundraising events were commonly reported; as were donations or grants from national charities/ organisations.
 
-![](https://assets.publishing.service.gov.uk/media/5a60dad440f0b652634c87a7/s960_Chart_9.jpg)
+![Chart 9](assets/s960-chart-9.jpg)
 
 Bar chart showing the types of income generating activities or marketing reported by community supported, community managed, and independent libraries
 
@@ -647,7 +647,7 @@ CLs reported similar planned future income generating activities to those they a
 
 In addition, some CLs reported they plan to generate income from direct trading and retail (33%, 6 CSLs, 4 CMLs and 2 ILs); precepts from parish and town councils (31%, 4 CLS and 7 CMLs) and community infrastructure levy/ section 106 agreements (28%, 4 CSLs, 5 CMLs and 1 IL).
 
-![](https://assets.publishing.service.gov.uk/media/5a60cf2b40f0b652634c7bd6/s960_Chart_10.jpg)
+![Chart 10](assets/s960-chart-10.jpg)
 
 Bar chart showing the types of planned income generating activities or marketing reported
 
@@ -686,7 +686,7 @@ Other primary reasons for using the library included, ‘to meet people’, repo
 
 Furthermore, around one fifth of respondents reported that they used the library to ‘attend community events’ and ‘attend groups or clubs’ (19%, 30 out of 161 and 18%, 28 out of 160 respectively). A small number of users attend their library ‘to learn new things and/or develop skills through classes’ (13%, 21 out of 161).
 
-![](https://assets.publishing.service.gov.uk/media/5a6143ece5274a75f1ddb174/s960_Chart_11.jpg)
+![Chart 11](assets/s960-chart-11.jpg)
 
 Bar chart showing the frequency of library use by service amongst respondents
 
@@ -748,7 +748,7 @@ Specifically, as Chart 13 shows, 28% (44 out of 160) reported that efficiency wa
 
 22 respondents (14% 22 out of 161) were ‘neutral’ around the importance of the efficiency and only 6% (10 out of 161) of respondents reported that speed and efficiency were ‘not very important’. No users reported that efficiency was ‘not at all important’.
 
-![](https://assets.publishing.service.gov.uk/media/5a61e40440f0b60abc67788d/s960_Chart_13.jpg)
+![Chart 13](assets/s960-chart-13.jpg)
 
 Pie chart showing the user importance rating of efficiency of library services
 
@@ -774,7 +774,7 @@ Chart 14 illustrates that the majority of respondents were ‘very satisfied’ 
 
 There was very little or no dissatisfaction with any of the library services available across all of the libraries surveyed, demonstrating the ability of the CLs within the survey to deliver services to a generally high standard from a user perspective.
 
-![](https://assets.publishing.service.gov.uk/media/5a60ec9aed915d7dfb57f944/s960_Chart_14.jpg)
+![Chart 14](assets/s960-chart-14.jpg)
 
 Bar chart showing the user satisfaction regarding library services
 
@@ -872,7 +872,7 @@ Regarding stakeholder perceptions of CMLs’ ability to deliver against the 7 Ou
 
 > Where CMLs receive no support from the council they are quite ineffective because they lack professional advice and expertise’
 
-![](https://assets.publishing.service.gov.uk/media/5a6222d9ed915d265c511667/s960_Chart_15.jpg)
+![Chart 15](assets/s960-chart-15.jpg)
 
 Bar chart showing stakeholder perceptions of CMLs ability to deliver against the '7 Outcomes'
 
@@ -942,7 +942,7 @@ CLs responding to the online baseline survey were also asked for consent to be c
 
 52% of total respondents (32 libraries) provided financial information. Chart 17 provides an overview of the distribution of income against expenditure for the latest full financial year by community library model type.
 
-![](https://assets.publishing.service.gov.uk/media/5a61de4140f0b60abc6773bb/s960_Chart_17.jpg)
+![Chart 17](assets/s960-chart-17.jpg)
 
 Chart showing the annual income against expenditure 2015/16 by community library model
 
@@ -986,7 +986,7 @@ CLs operating for 3 years reported having comparatively high levels of growth, i
 
 Secondly, when comparing the CML models to the CSL model, the CSL has a neutral growth rate. This could be attributed to the nature of the CSL model, where core funding from the local authority, and subsequent re-investment into diversified services is controlled by the requirements of local authority. However, CSL’s lower but more stable revenues may ensure they benefit, outside of local authority core funding changes, from being insulated from market forces affecting revenues.
 
-![](https://assets.publishing.service.gov.uk/media/5a616948e5274a3d25be7cb8/s960_Chart_18.jpg)
+![Chart 18](assets/s960-chart-18.jpg)
 
 Bar chart showing the sustainable growth rate (%) by community model type and years in operation
 
@@ -1006,7 +1006,7 @@ The results imply that if the CMLs analysed as part of this sample were to conti
 
 This entrepreneurial requirement is a point that has been validated by CMLs in the case studies, who identified raising awareness and profile of CML services as an area where greater support, or a better relationship with their local authority to support this entrepreneurial drive, would be beneficial.
 
-![](https://assets.publishing.service.gov.uk/media/5a616fc0ed915d0afa3b0832/s960_Chart_19.jpg)
+![Chart 19](assets/s960-chart-19.jpg)
 
 Chart showing the average pricing index by community model type and years in operation
 
@@ -1020,7 +1020,7 @@ The level of operating expense control across all the CL models analysed is gene
 
 The one exception is the CML operating for 5 years, which reported a far higher ratio than the other CLs analysed. This higher ratio represents proportionally greater exposure to overhead expenses against net revenues generated by the library. Subsequently, the ability of this CML to manage their costs through revenues could be more challenging. The impact of this can be seen in other analysis in this report, which indicate proportionately lower gross and net profit margins of this CML when compared to others. This also suggests that this CML is more exposed to full economic costs than other CMLs or CSLs. It is not possible to say why this may be the case, but may be attributable to the specific circumstances of this CML.
 
-![](https://assets.publishing.service.gov.uk/media/5a61b409e5274a0a204879e6/s960_Chart_20.jpg)
+![Chart 20](assets/s960-chart-20.jpg)
 
 Bar chart showing the average operating expense control ratio against community library model and years in operation
 
@@ -1036,7 +1036,7 @@ As indicated in Chart 21, gross profit margins across the majority of CL models 
 
 Therefore, CLs are highly sensitive to factors affecting gross and net profit margin, for example increasing overhead costs through rent or utility bill rises. Given the relatively small value these margins represent in real terms, small changes to overheads or income can have proportionately significant impact, risking longer term sustainability.
 
-![](https://assets.publishing.service.gov.uk/media/5a61b50fed915d0afc465381/s960_Chart_21.jpg)
+![Chart 21](assets/s960-chart-21.jpg)
 
 Bar chart showing the average gross and net profit margin (%) by community library model type and years in operation
 
@@ -1062,7 +1062,7 @@ CLs in operation for 1 year or less also reported positive year-end cash reserve
 
 Considering the 2 CMLs and CSL* mentioned previously, the remaining CLs indicated a stable or increasing net cash flow position. Where cash flow reserves varied in CLs that have been in operation for 3 years or more relates directly to their level of re-investment into enhanced services. This difference marks a change in confidence levels to re-invest when comparing CLs operating for longer periods to those that have been created within the past year. Overall, the reported cash flow reserves indicate that the CLs analysed are highly capable of servicing regular, day to day, trading.
 
-![](https://assets.publishing.service.gov.uk/media/5a6203c6e5274a0a3ad8fe20/s960_Chart_22.jpg)
+![Chart 22](assets/s960-chart-22.jpg)
 
 Chart showing the net cash flow growth / decline (£s) by community library model and years in operation
 
@@ -1076,7 +1076,7 @@ As can be seen from Chart 23, there is significant variation across the differen
 
 Except for one CSL, who reported they had no overhead costs due to core funding from their local authority, all CLs demonstrated that volunteer productivity and contribution to overall profit is positive. This highlights the importance of attracting and maintaining volunteer numbers and efficiency to maintain sustainability. This is echoed in the case studies, where CLs expressed the importance of volunteers. Of note is the baseline survey analysis which cited the availability of volunteers as the greatest barrier to the continued operation of CLs. Combined with their importance for generating revenue and subsequently profit, it is suggested that further research is undertaken regarding volunteer recruitment, satisfaction and retention.
 
-![](https://assets.publishing.service.gov.uk/media/5a61bd8340f0b60abc67584b/s960_Chart_23.jpg)
+![Chart 23](assets/s960-chart-23.jpg)
 
 Chart showing the staff / volunteer productivity ratio by community library model and years in operation
 

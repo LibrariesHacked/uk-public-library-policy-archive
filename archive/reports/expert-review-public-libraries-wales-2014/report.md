@@ -902,7 +902,7 @@ Providers are able to deliver free/low cost resources direct to people wherever 
 
 73% of households and 77% of adults currently use the Internet according to the National Survey of Wales, 2012-13: Digital Inclusion.33
 
-Statistics of public library use in Sweden show a signiﬁcant decline in the use of printed books, newspapers and journals, including the loans of children’s books in public libraries. The increase in the loans of e-books does not compensate for this decrease. One of the reasons for this decrease may be this lack of suitable e-content in public libraries.34
+Statistics of public library use in Sweden show a significant decline in the use of printed books, newspapers and journals, including the loans of children’s books in public libraries. The increase in the loans of e-books does not compensate for this decrease. One of the reasons for this decrease may be this lack of suitable e-content in public libraries.34
 
 32  State Government of Victoria. (2012/13). Tomorrow’s Library: Stage 1 and 2. Available from <http://tinyurl.com/ptldym3>
 

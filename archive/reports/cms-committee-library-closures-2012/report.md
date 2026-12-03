@@ -528,10 +528,7 @@ Written evidence was ordered to be reported to the House for printing with the R
 
 | No. | Submitter | Reference |
 |---:|:---|:---|
-| 46 | Library Closures
-List of additional written evidence
-(published in Volume II on the Committee’s website www.parliament.uk/cmscom)
-1 S R Sibley, Chief Executive Officer, W F Howes Ltd | Ev w1 |
+| 1 | S R Sibley, Chief Executive Officer, W F Howes Ltd | Ev w1 |
 | 2 | Mr D J Williams | Ev w2 |
 | 3 | Simon Barron | Ev w2 |
 | 4 | Lechlade & District Civic Society | Ev w3 |
@@ -584,8 +581,7 @@ List of additional written evidence
 | 47 | Watchet Library Friends Group | Ev w110 |
 | 48 | Users and Friends of Manor House Library | Ev w114 |
 | 49 | Mrs J E Orman | Ev w117 |
-| 50 | Professor John Irven, Treasurer of Watchet Library Friends and Friends of
-Somerset Libraries | Ev w118 |
+| 50 | Professor John Irven, Treasurer of Watchet Library Friends and Friends of Somerset Libraries | Ev w118 |
 | 51 | Mrs R G Lawler | Ev w122 |
 | 52 | Friends of Waterloo Library | Ev w123 |
 | 53 | The Combined Regions Ltd | Ev w124 |
@@ -617,8 +613,7 @@ Somerset Libraries | Ev w118 |
 | 79 | The Friends of Wiveliscombe Library | Ev w192 |
 | 80 | Save Friern Barnet Library Group | Ev w194 |
 | 81 | We Care Foundation | Ev w198 |
-| 82 | Simon Randall CBE, Consultant, and Joanna Bussell, Partner of Solicitors,
-Winckworth Sherwood LLP | Ev w200 |
+| 82 | Simon Randall CBE, Consultant, and Joanna Bussell, Partner of Solicitors, Winckworth Sherwood LLP | Ev w200 |
 | 83 | The Bookseller | Ev w203 |
 | 84 | Kirkburton Parish Council | Ev w205 |
 | 85 | Alison Hopkins | Ev w206 |
@@ -627,8 +622,7 @@ Winckworth Sherwood LLP | Ev w200 |
 
 | No. | Submitter | Reference |
 |---:|:---|:---|
-| 48 | Library Closures
-86 Elizabeth Chapman | Ev w207 |
+| 86 | Elizabeth Chapman | Ev w207 |
 | 87 | Old Coulsdon Library Supporters Group | Ev w210 |
 | 88 | Birmingham Library and Archive Services | Ev w211 |
 | 89 | Laura Collignon | Ev w213 |
