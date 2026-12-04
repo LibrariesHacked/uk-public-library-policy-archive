@@ -33,6 +33,7 @@ topics:
 # Libraries Taskforce: Six Month Progress Report (October 2018 to March 2019)
 
 **Eighth Progress Report to Ministers and the Local Government Association**
+
 *2019-05-03*
 
 ---
@@ -53,9 +54,9 @@ The [Libraries Taskforce](https://www.gov.uk/government/groups/libraries-taskfor
 
 The Taskforce undertakes a wide variety of activities through collective and individual member actions. This collaborative approach has helped build stronger links across the library sector, as well as increasing the impact we can make in promoting the continuing value of libraries. The Taskforce publishes [progress reports](/government/collections/progress-reports) every 6 months. This seventh progress report covers October 2018 to March 2019. It includes:
 
-* information on the transition of the Libraries Taskforce activity
-* progress on commitments in the in the [Action Plan to March 2020](/government/uploads/system/uploads/attachment_data/file/686062/Libraries_Taskforce_-_Action_Plan_to_March_2020.pdf) to March 2020 that accompanies [Libraries Deliver: Ambition for Public Libraries in England 2016 to 2021](/government/publications/libraries-deliver-ambition-for-public-libraries-in-england-2016-to-2021/libraries-deliver-ambition-for-public-libraries-in-england-2016-to-2021) - details of both documents are set out in [Annex B](#annex-b)
-* the areas of work the Libraries Taskforce will focus on over the next 6 months
+- information on the transition of the Libraries Taskforce activity
+- progress on commitments in the in the [Action Plan to March 2020](/government/uploads/system/uploads/attachment_data/file/686062/Libraries_Taskforce_-_Action_Plan_to_March_2020.pdf) to March 2020 that accompanies [Libraries Deliver: Ambition for Public Libraries in England 2016 to 2021](/government/publications/libraries-deliver-ambition-for-public-libraries-in-england-2016-to-2021/libraries-deliver-ambition-for-public-libraries-in-england-2016-to-2021) - details of both documents are set out in [Annex B](#annex-b)
+- the areas of work the Libraries Taskforce will focus on over the next 6 months
 
 ## 3. Transition of Taskforce activity
 
@@ -89,14 +90,14 @@ The [All Party Parliamentary Group for libraries](//publications.parliament.uk/p
 
 During Libraries Week, the Taskforce published a series of blog posts which started with a post by the Libraries Minister, and then went on to illustrate each of the 7 Outcomes from Libraries Deliver:
 
-* [Why I’m looking forward to Libraries Week](//librariestaskforce.blog.gov.uk/2018/10/08/why-im-looking-forward-to-libraries-week/) by Michael Ellis MP
-* digital: [A focus on outcomes: digital access/literacy - 100% digital Leeds](//librariestaskforce.blog.gov.uk/2018/10/09/a-focus-on-outcomes-digital-access-literacy-100-digital-leeds/)
-* wellbeing: [Not just treating the symptoms](//librariestaskforce.blog.gov.uk/2018/10/09/not-just-treating-the-symptoms/) - Taskforce member Dr Neil Churchill reflects on the benefits of social prescribing and the role libraries can play
-* culture: [Encounters: Whitby Library](//librariestaskforce.blog.gov.uk/2018/10/10/encounters-whitby-library/) - Celebrating Cook 250 in Yorkshire
-* prosperity: [Your library, your work club and The Great Project](//librariestaskforce.blog.gov.uk/2018/10/10/your-library-your-work-club-and-the-great-project/) - helping people find work in Leicestershire
-* communities: [With a little help from my friends: the vital contribution made by Friends Groups](//librariestaskforce.blog.gov.uk/2018/10/11/with-a-little-help-from-my-friends-the-vital-contribution-made-by-friends-groups/) - examples from around the country, including a filmed interview with the chair of Thurston Friends group in Suffolk
-* learning: [Contribution libraries make to early years](//librariestaskforce.blog.gov.uk/2018/10/11/contribution-libraries-make-to-early-years/) - post which pulls together lots of research and references which illustrate libraries work with young children
-* literacy: [Summer Reading Challenge - getting more children reading](//librariestaskforce.blog.gov.uk/2018/10/12/summer-reading-challenge-getting-more-children-reading/) - from The Reading Agency
+- [Why I’m looking forward to Libraries Week](//librariestaskforce.blog.gov.uk/2018/10/08/why-im-looking-forward-to-libraries-week/) by Michael Ellis MP
+- digital: [A focus on outcomes: digital access/literacy - 100% digital Leeds](//librariestaskforce.blog.gov.uk/2018/10/09/a-focus-on-outcomes-digital-access-literacy-100-digital-leeds/)
+- wellbeing: [Not just treating the symptoms](//librariestaskforce.blog.gov.uk/2018/10/09/not-just-treating-the-symptoms/) - Taskforce member Dr Neil Churchill reflects on the benefits of social prescribing and the role libraries can play
+- culture: [Encounters: Whitby Library](//librariestaskforce.blog.gov.uk/2018/10/10/encounters-whitby-library/) - Celebrating Cook 250 in Yorkshire
+- prosperity: [Your library, your work club and The Great Project](//librariestaskforce.blog.gov.uk/2018/10/10/your-library-your-work-club-and-the-great-project/) - helping people find work in Leicestershire
+- communities: [With a little help from my friends: the vital contribution made by Friends Groups](//librariestaskforce.blog.gov.uk/2018/10/11/with-a-little-help-from-my-friends-the-vital-contribution-made-by-friends-groups/) - examples from around the country, including a filmed interview with the chair of Thurston Friends group in Suffolk
+- learning: [Contribution libraries make to early years](//librariestaskforce.blog.gov.uk/2018/10/11/contribution-libraries-make-to-early-years/) - post which pulls together lots of research and references which illustrate libraries work with young children
+- literacy: [Summer Reading Challenge - getting more children reading](//librariestaskforce.blog.gov.uk/2018/10/12/summer-reading-challenge-getting-more-children-reading/) - from The Reading Agency
 
 The Libraries Minister, Michael Ellis, visited Wimbledon library to help mark the week, as did the Secretary of State, Jeremy Wright (who visited Salisbury library) and the Schools Minister, (who visited a library in his constituency).
 
@@ -106,11 +107,11 @@ To coincide with libraries week, Redbridge Library and Culture Service ran their
 
 Libraries Week 2019 will take place between 7 to 12 October with a digital theme and will celebrate and explore how libraries are:
 
-* engaging communities through technology
-* building digital skills and confidence
-* encouraging digital participation and inclusion
-* supporting health, wellbeing and education
-* supporting local business and enterprise
+- engaging communities through technology
+- building digital skills and confidence
+- encouraging digital participation and inclusion
+- supporting health, wellbeing and education
+- supporting local business and enterprise
 
 #### APPG on Arts, Health and Wellbeing
 
@@ -162,13 +163,13 @@ The Taskforce believes that national support through toolkits and guidance, as w
 
 The Taskforce continues to promote the good practice set out in its toolkits and guidance:
 
-* [Libraries Shaping the Future: good practice toolkit and case studies](https://www.gov.uk/government/collections/libraries-shaping-the-future-report-and-case-studies)
-* [Community Libraries: good practice toolkit and case studies](https://www.gov.uk/government/collections/community-libraries-good-practice-toolkit)
-* [Libraries: Alternative Delivery Models](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit)
-* [Strategic planning of library services](https://www.gov.uk/government/publications/longer-term-evidence-based-sustainable-planning-toolkit/longer-term-evidence-based-sustainable-planning-toolkit)
-* [Benchmarking Framework for public libraries](https://www.gov.uk/government/publications/benchmarking-framework-for-library-services)
-* [Makerspaces and Libraries](https://www.gov.uk/government/publications/libraries-and-makerspaces)
-* [Applying for funding](https://www.gov.uk/government/publications/libraries-applying-for-funding)
+- [Libraries Shaping the Future: good practice toolkit and case studies](https://www.gov.uk/government/collections/libraries-shaping-the-future-report-and-case-studies)
+- [Community Libraries: good practice toolkit and case studies](https://www.gov.uk/government/collections/community-libraries-good-practice-toolkit)
+- [Libraries: Alternative Delivery Models](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit)
+- [Strategic planning of library services](https://www.gov.uk/government/publications/longer-term-evidence-based-sustainable-planning-toolkit/longer-term-evidence-based-sustainable-planning-toolkit)
+- [Benchmarking Framework for public libraries](https://www.gov.uk/government/publications/benchmarking-framework-for-library-services)
+- [Makerspaces and Libraries](https://www.gov.uk/government/publications/libraries-and-makerspaces)
+- [Applying for funding](https://www.gov.uk/government/publications/libraries-applying-for-funding)
 
 Since publication, these toolkits have been viewed almost 153,000 times (over 31,600 times during the period covered by this report). The case studies associated with them have together been viewed almost 50,000 times. We also provide advice and support to individual library services when they approach us for help or guidance.
 
@@ -188,14 +189,14 @@ Traverse was selected by DCMS to undertake an independent evaluation of the LOFE
 
 The [evaluation was published](https://librariestaskforce.blog.gov.uk/2018/11/08/libraries-opportunities-for-everyone-innovation-fund-evaluation/) in November 2018 and [the report](https://www.gov.uk/government/publications/evaluation-of-the-libraries-opportunities-for-everyone-innovation-fund) is supplemented by:
 
-* a Project Information Booklet which provides further information about the aims, activities and impacts of each funded project, as well as contact details
-* infographics which provide an overview of the LOFE fund and illustrate some of the impact of the projects
+- a Project Information Booklet which provides further information about the aims, activities and impacts of each funded project, as well as contact details
+- infographics which provide an overview of the LOFE fund and illustrate some of the impact of the projects
 
 The evaluation found that the fund had engaged with regular, non-regular and non-users of libraries to combat disadvantage. For example, the projects:
 
-* developed spaces and schemes that provided access to a range of technologies and training
-* worked alongside community groups to consult, engage, or work with vulnerable and marginalised individuals to co-design and co-produce activities
-* supported participation in new activities that helped individuals to develop skills and confidence
+- developed spaces and schemes that provided access to a range of technologies and training
+- worked alongside community groups to consult, engage, or work with vulnerable and marginalised individuals to co-design and co-produce activities
+- supported participation in new activities that helped individuals to develop skills and confidence
 
 Across all projects, funding was felt to have provided the opportunity to invest in high value equipment and resources, support staff through training, and market their libraries to local communities.
 
@@ -221,8 +222,7 @@ These challenges will provide each successful applicant with free expert, neutra
 
 #### Regional Development Officer
 
-As part of the transition of responsibility of the delivery of the Libraries Taskforce governance role to ACE from DCMS, a new post has been created to improve the regional support available for all libraries.
-This new Regional Development post will work with regional networks and organisations to enhance the resilience and capability of all libraries in England.
+As part of the transition of responsibility of the delivery of the Libraries Taskforce governance role to ACE from DCMS, a new post has been created to improve the regional support available for all libraries. This new Regional Development post will work with regional networks and organisations to enhance the resilience and capability of all libraries in England.
 
 #### Community Infrastructure Levy
 
@@ -260,9 +260,9 @@ In December and January the LGA ran the 11th and 12th [Leadership Essentials: Cu
 
 On 9 November 2018, ACE published a report into the [potential for partnership working between libraries and higher education institutions](https://www.artscouncil.org.uk/publication/higher-education-and-public-libraries-partnerships-research%C2%A0). Conducted by Independent Mind, the report explored 3 main themes:
 
-* the capacity and appetite within local authority services and higher education institutions to generate meaningful partnerships
-* what brokering requirements may be necessary to initiate and maintain partnerships
-* the opportunities for shared digital and physical resources
+- the capacity and appetite within local authority services and higher education institutions to generate meaningful partnerships
+- what brokering requirements may be necessary to initiate and maintain partnerships
+- the opportunities for shared digital and physical resources
 
 #### Summer Reading Challenge Evaluation
 
@@ -286,18 +286,18 @@ The British Library’s Business and IP Centre (BIPC) National Network continued
 
 The latest figures from the British Library show that between 2017 and 2018 more than 19,000 people were supported through the network to set up new businesses in the UK. Amongst the impressive total of people helped between 2017 and 2018:
 
-* over half (59%) were women
-* 35% were from black and Asian minority ethnic backgrounds
-* 36% were planning to start a business and 21% were in the process of setting up a business
-* almost 20% (19%) were working whilst being employed
-* 12% were unemployed or a student
-* 32% were aged 16-34
+- over half (59%) were women
+- 35% were from black and Asian minority ethnic backgrounds
+- 36% were planning to start a business and 21% were in the process of setting up a business
+- almost 20% (19%) were working whilst being employed
+- 12% were unemployed or a student
+- 32% were aged 16-34
 
 In December 2018, The British Library was commissioned by ACE to conduct an economic impact evaluation of the Business and IP Centre network. The evaluation will be conducted by an external provider and will look to demonstrate the impact of the Business and IP Centres on local entrepreneurs, and how the network continues to deliver excellent value for money and return on investment. The scope of the evaluation will include:
 
-* to what extent the services have led to the creation of small businesses and jobs
-* how the services have increased the sustainability of businesses, and to what extent they have supported businesses to scale and grow
-* to what extent the services have contributed to new economic opportunities for people from disadvantaged communities
+- to what extent the services have led to the creation of small businesses and jobs
+- how the services have increased the sustainability of businesses, and to what extent they have supported businesses to scale and grow
+- to what extent the services have contributed to new economic opportunities for people from disadvantaged communities
 
 #### Leading the Way – a guide to privacy for public library staff
 
@@ -355,12 +355,12 @@ Progress is reported to Parliament via the [DCMS Annual Report to Parliament on 
 
 By the time we next report we’ll aim, amongst other things, to have;
 
-* updated the public library skills strategy so that it is relevant and effective in supporting essential skills within the sector
-* commissioned a supplier to develop a common Library Management System specification for all library services to use
-* implemented a new Taskforce communications strategy which highlights a shared national vision for public libraries which will be delivered by ACE and Libraries Connected
-* commissioned a study to explore the value citizens place on libraries in their communities
-* progressed the development of a peer support offer to enable the sector to reflect on practice and improve
-* delivered impact data research into the regional Business and Intellectual Property Centres (BIPC)
+- updated the public library skills strategy so that it is relevant and effective in supporting essential skills within the sector
+- commissioned a supplier to develop a common Library Management System specification for all library services to use
+- implemented a new Taskforce communications strategy which highlights a shared national vision for public libraries which will be delivered by ACE and Libraries Connected
+- commissioned a study to explore the value citizens place on libraries in their communities
+- progressed the development of a peer support offer to enable the sector to reflect on practice and improve
+- delivered impact data research into the regional Business and Intellectual Property Centres (BIPC)
 
 ## 6. Annex A: Information on the Taskforce
 
@@ -368,17 +368,16 @@ By the time we next report we’ll aim, amongst other things, to have;
 
 Information on the background and structure of the Taskforce is set out on [GOV.UK](https://www.gov.uk/government/groups/libraries-taskforce). Our [Terms of Reference](https://www.gov.uk/government/publications/leadership-for-libraries-taskforce-terms-of-reference/libraries-taskforce-terms-of-reference-june-2017) were last reviewed in February 2019.
 
-The Taskforce reports to the DCMS Libraries Minister, and to the LGA Culture, Sport and Tourism Board. The Minister for Arts, Heritage and Tourism is Michael Ellis MP. Councillor Gerald Vernon-Jackson chairs the LGA Culture, Tourism and Sport Board.
-The Taskforce adopted an [action plan to March 2020](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/686062/Libraries_Taskforce_-_Action_Plan_to_March_2020.pdf) which was published on 7 March 2018. This set the goals for 2018, 2019 and 2020, and the potential direction of travel after March 2020. After consultation with Taskforce partners at the 22nd Taskforce meeting in December 2018, a new set of actions points were outlined which set the goals for the period up to March 2020. The new action plan was agreed at the 23rd Taskforce meeting in March 2019 and will be published in soon.
+The Taskforce reports to the DCMS Libraries Minister, and to the LGA Culture, Sport and Tourism Board. The Minister for Arts, Heritage and Tourism is Michael Ellis MP. Councillor Gerald Vernon-Jackson chairs the LGA Culture, Tourism and Sport Board. The Taskforce adopted an [action plan to March 2020](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/686062/Libraries_Taskforce_-_Action_Plan_to_March_2020.pdf) which was published on 7 March 2018. This set the goals for 2018, 2019 and 2020, and the potential direction of travel after March 2020. After consultation with Taskforce partners at the 22nd Taskforce meeting in December 2018, a new set of actions points were outlined which set the goals for the period up to March 2020. The new action plan was agreed at the 23rd Taskforce meeting in March 2019 and will be published in soon.
 
-#### Taskforce meetings
+### Taskforce meetings
 
 Over the period covered by this progress report, the Taskforce held the following meetings:
 
-* [Colliers Wood library, 11 December 2018](//www.gov.uk/government/publications/twenty-second-meeting-of-the-libraries-taskforce)
-* Leeds Central Library, 20 March 2018
+- [Colliers Wood library, 11 December 2018](//www.gov.uk/government/publications/twenty-second-meeting-of-the-libraries-taskforce)
+- Leeds Central Library, 20 March 2018
 
-#### Taskforce membership
+### Taskforce membership
 
 Councillor Mike Bell stepped down from Taskforce membership in October 2018. He has been succeeded by Councillor Matthew Lee, Leader of South Kesteven DC, as the LGA representative from its Culture, Tourism and Sport Board.
 
@@ -394,24 +393,24 @@ Simon Richardson, Head of Libraries Superintendence and British Library Sponsors
 
 The Taskforce would like to put on record its appreciation to all these members for their insight and participation.
 
-#### Funding for the Taskforce
+### Funding for the Taskforce
 
 DCMS provided initial £250,000 funding for 2015 to 2016 to set up and support the Taskforce. Continued funding of £500,000 per year to March 2020 was confirmed as part of the DCMS Spending Review on 25 November 2015. This covers the costs of the core staff and Taskforce administrative costs (such as Taskforce publications and the workshops, sector forums and events the Taskforce runs). The Taskforce also identifies other funding and resources to deliver its main priorities.
 
-#### Taskforce staff
+### Taskforce staff
 
 In the period up to the transition in December, the dedicated Taskforce team consisted of three full time staff based at DCMS:
 
-* interim head of Taskforce team/policy lead
-* communication lead
-* programme and project manager
+- interim head of Taskforce team/policy lead
+- communication lead
+- programme and project manager
 
 Since the transition to ACE in December 2018, the dedicated Taskforce team in ACE now consists of four staff; DCMS has retained two Taskforce funded posts to support DCMS and Taskforce library policy. The posts at ACE are:
 
-* senior project manager
-* communications manager (3 days a week)
-* governance and business support officer
-* regional development officer
+- senior project manager
+- communications manager (3 days a week)
+- governance and business support officer
+- regional development officer
 
 ## 7. Annex B: Libraries Deliver: Ambition for public libraries in England 2016 to 2021
 
@@ -419,22 +418,22 @@ Since the transition to ACE in December 2018, the dedicated Taskforce team in AC
 
 In November 2015, DCMS asked the Libraries Taskforce to develop a vision for the next 5 years, providing a framework to stimulate and inform discussion about library services at local and national levels. To develop the document, we drew on the knowledge of Taskforce members, information gained from visits to libraries, meetings with library staff and stakeholders, and previous reports such as the [Independent Library Report for England](https://www.gov.uk/government/publications/independent-library-report-for-england) and [Envisioning the Library of the Future](http://www.artscouncil.org.uk/sector-resilience/envisioning-library-future). We also [consulted widely](https://www.gov.uk/government/consultations/libraries-deliver-ambition-for-public-libraries-in-england-2016-2021) through an online questionnaire and wide range of events run throughout England.
 
-#### What the document covers
+### What the document covers
 
 We published a document on 1 December 2016, which is endorsed and supported by central government and the LGA (on behalf of local government), and sets out the context that libraries operate within. It looks at how they are adapting and developing their offer in response to these changing needs and circumstances and will need to do so in future. It describes the Taskforce’s vision for public library services in England and details the 7 Outcomes that the public library network supports:
 
-* cultural and creative enrichment
-* enhanced reading and literacy
-* increased digital literacy and access
-* helping everyone achieve their full potential
-* healthier and happier lives
-* increased prosperity
-* stronger, more resilient communities
+- cultural and creative enrichment
+- enhanced reading and literacy
+- increased digital literacy and access
+- helping everyone achieve their full potential
+- healthier and happier lives
+- increased prosperity
+- stronger, more resilient communities
 
 It also explores:
 
-* how leaders of councils and other public services can invest in libraries to achieve their strategic objectives around the future health, well-being, strength, happiness and prosperity of local people and communities
-* objectives around the future health, well-being, strength, happiness and prosperity of local people and communities
-* how libraries can innovate and adapt to meet the changing needs of users and communities
-* how strong local leadership of libraries can be complemented and supported by nationally co-ordinated initiatives
-* ways to support libraries’ longer-term financial resilience and sustainability by looking at new delivery models and financing approaches
+- how leaders of councils and other public services can invest in libraries to achieve their strategic objectives around the future health, well-being, strength, happiness and prosperity of local people and communities
+- objectives around the future health, well-being, strength, happiness and prosperity of local people and communities
+- how libraries can innovate and adapt to meet the changing needs of users and communities
+- how strong local leadership of libraries can be complemented and supported by nationally co-ordinated initiatives
+- ways to support libraries’ longer-term financial resilience and sustainability by looking at new delivery models and financing approaches

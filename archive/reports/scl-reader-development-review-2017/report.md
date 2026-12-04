@@ -840,15 +840,15 @@ Certain priority areas may be more suited to case-study and information sharing 
 
 ## Appendix 2: Case studies
 
-## Case study 1: Kirklees Libraries “Beyond Words”
+### Case study 1: Kirklees Libraries “Beyond Words”
 
-### What is the aim of this project?
+#### What is the aim of this project?
 
 ‘Beyond Words’ aims to re-define how high quality literature can be ‘read’ and who is able to read it. By developing an immersive cross-arts approach to engaging people with learning disabilities and/or dementia we want to increase participation in arts and culture and achieve high quality artistic outcomes for hard to reach communities in Kirklees. By training frontline staff and volunteers to develop and deliver their own multisensory stories we aim to embed this way of working within the libraries service at all levels.
 
-### What did you do?
+#### What did you do?
 
-‘Beyond Words’ is a partnership between Kirklees Libraries and Purple Patch Arts: a region wide organisation who specialise in inclusive cross-arts practice.  This project is currently being developed and the library service will:
+‘Beyond Words’ is a partnership between Kirklees Libraries and Purple Patch Arts: a region wide organisation who specialise in inclusive cross-arts practice. This project is currently being developed and the library service will:
 
 - Commission Purple Patch Arts to develop and deliver cross-arts adaptations of 6 pieces of classic literature.
 - Train a selection of librarians, frontline staff and volunteers in how to develop and deliver a cross-arts approach to literature for audiences who have learning disabilities and/or dementia.
@@ -856,7 +856,7 @@ Certain priority areas may be more suited to case-study and information sharing 
 - Produce a ‘Make a Noise in Libraries’ (MANIL) festival focussing on storytelling, to encourage greater participation in cross arts approaches from wider audiences.
 - Commission expert arts evaluator Susan Potter to write a sector-wide publication exploring a crossarts approach to ‘reading’ and the impact it can have on libraries and audiences.
 
-### What was the outcome?
+#### What was the outcome?
 
 ‘Beyond Words’ will:
 
@@ -868,27 +868,31 @@ Certain priority areas may be more suited to case-study and information sharing 
 
 <!-- PAGE: 35 -->
 
-## Case study 2: Rochdale Libraries “Generation Z”
+### Case study 2: Rochdale Libraries “Generation Z”
 
-### What was the aim of the project?
+#### What was the aim of the project?
 
-The aim of the project was to engage with younger audiences as part of Rochdale Literature and Ideas festival.  The evidence from our evaluation forms showed that a very small percentage of our audiences were from the age range of 14-25.   The aim was to create more engagement by using three different strategies and to fundamentally sustain growth in future years by developing a relationship with this audience and by working with our partners to help lever this strategy in place. The festival is part funded by the Maskew Bequest with a theme of classic literature and philosophy resonating through the programme. Generation Z should have a similar verve (http://rochdaleliteraturefestival.co.uk/).  Arts Council funding was secured to support this part of the festival programme.
+The aim of the project was to engage with younger audiences as part of Rochdale Literature and Ideas festival. The evidence from our evaluation forms showed that a very small percentage of our audiences were from the age range of 14-25. The aim was to create more engagement by using three different strategies and to fundamentally sustain growth in future years by developing a relationship with this audience and by working with our partners to help lever this strategy in place. The festival is part funded by the Maskew Bequest with a theme of classic literature and philosophy resonating through the programme. Generation Z should have a similar verve (<http://rochdaleliteraturefestival.co.uk/>). Arts Council funding was secured to support this part of the festival programme.
 
-### What did we do?
+#### What did we do?
 
-Firstly, we programmed performances from young people's theatre, literature & spoken word, linking with some works from the Maskew Collection, (classic literature & philosophy). Our shows included:  Owen Jones (The Establishment - And how they get away with it), Testament (Ten Past The Tempest), Goat & Monkey (The Devil Speaks True - Shakespeare’s Macbeth as told by Banquo) and Hannah Butterfield (21,000 Miles of Rail).  This created a colourful programme which was branded as Generation Z.  A proportion of half price tickets were reserved for 14 – 25 year olds to maximise the opportunity for young people to see top selling author and political commentator Owen Jones. Secondly, we created a 'zine', a magazine, produced, edited and distributed by young people with Flux and our creative writing-partner Cartwheel Arts.  We worked with Rochdale youth service who helped recruit young people from across Rochdale, working with a writer to facilitate workshops and overall production.  The zine was called ‘Unmasked’ and featured interviews and graphic imagery to present a cutting edge publication. The zine was distributed to 'youth hubs' before the festival, to several colleges within the area and arts venues. This form of experimental marketing also created features and promotion on our twitter feed and unique website www.unmasked.com Finally, we formed a young programmers’ group, 'Future Producers' and interviewed young people from the borough of Rochdale, with the help and support of Contact Theatre.  The ‘Future Producers’ became ‘Young Producers’ and have visited the festival shows and events across literature, theatre and the arts to help support their knowledge and expertise to programme a space in the 2017 festival next autumn and a small event in February 2017.
+Firstly, we programmed performances from young people's theatre, literature & spoken word, linking with some works from the Maskew Collection, (classic literature & philosophy). Our shows included: Owen Jones (The Establishment - And how they get away with it), Testament (Ten Past The Tempest), Goat & Monkey (The Devil Speaks True - Shakespeare’s Macbeth as told by Banquo) and Hannah Butterfield (21,000 Miles of Rail). This created a colourful programme which was branded as Generation Z. A proportion of half price tickets were reserved for 14 – 25 year olds to maximise the opportunity for young people to see top selling author and political commentator Owen Jones.
 
-### What was the Outcome?
+Secondly, we created a 'zine', a magazine, produced, edited and distributed by young people with Flux and our creative writing-partner Cartwheel Arts. We worked with Rochdale youth service who helped recruit young people from across Rochdale, working with a writer to facilitate workshops and overall production. The zine was called ‘Unmasked’ and featured interviews and graphic imagery to present a cutting edge publication. The zine was distributed to 'youth hubs' before the festival, to several colleges within the area and arts venues. This form of experimental marketing also created features and promotion on our twitter feed and unique website www.unmasked.com
 
-This project is still ongoing, but the early signs are that this is a hugely effective way of working with young people, our initial evaluation analysis suggests engagement from this particular audience has increased from 1% last year to 15% this year.    The Young Producers are finalising their idea for their event in February and we hope this new milestone will build our audiences further with this demographic.
+Finally, we formed a young programmers’ group, 'Future Producers' and interviewed young people from the borough of Rochdale, with the help and support of Contact Theatre. The ‘Future Producers’ became ‘Young Producers’ and have visited the festival shows and events across literature, theatre and the arts to help support their knowledge and expertise to programme a space in the 2017 festival next autumn and a small event in February 2017.
+
+#### What was the Outcome?
+
+This project is still ongoing, but the early signs are that this is a hugely effective way of working with young people, our initial evaluation analysis suggests engagement from this particular audience has increased from 1% last year to 15% this year. The Young Producers are finalising their idea for their event in February and we hope this new milestone will build our audiences further with this demographic.
 
 <!-- PAGE: 36 -->
 
-## Case study 3: Medway Libraries “Year 2 Book Groups”
+### Case study 3: Medway Libraries “Year 2 Book Groups”
 
-Through partnership working with local schools, it was evident that no support existed for children who exceeded their reading levels - only for children who were reluctant readers or struggling with their reading. The aim of the ‘Year 2 Book Groups’  is to provide children whose reading levels have exceeded for their year group, an opportunity to further develop their reading and literacy skills in a library setting.  Working closely in partnership with the Education Professionals in 2 local primary schools, we provide a service that matches the needs of the pupils – endeavouring to improve junior literacy, foster a love of reading and lifelong use of libraries. The Year 2 Book groups have been successfully running for 3 years.
+Through partnership working with local schools, it was evident that no support existed for children who exceeded their reading levels - only for children who were reluctant readers or struggling with their reading. The aim of the ‘Year 2 Book Groups’ is to provide children whose reading levels have exceeded for their year group, an opportunity to further develop their reading and literacy skills in a library setting. Working closely in partnership with the Education Professionals in 2 local primary schools, we provide a service that matches the needs of the pupils – endeavouring to improve junior literacy, foster a love of reading and lifelong use of libraries. The Year 2 Book groups have been successfully running for 3 years.
 
-### What we do:
+#### What we do:
 
 - The 2 local schools choose 5 pupils each to visit their local Medway library on a weekly basis.
 - Sessions are led by a Community Librarian or by a trained Library Assistant.
@@ -896,9 +900,15 @@ Through partnership working with local schools, it was evident that no support e
 - An opportunity to join the library and choose books.
 - Explore the world of stories, through the storyline, characters, illustrations and the authors.
 - Activities nurture a love of reading, compliment and develop the literacy skills used in the classroom.
-- Share stories within the group, to create a ‘reading community’. The outcome at the end of the academic year for each child is to be able to:-
+- Share stories within the group, to create a ‘reading community’.
+
+The outcome at the end of the academic year for each child is to be able to:-
+
 - Describe the roles of an author, illustrator, and publisher.
-- Create an illustrated story - based on a particular style. Or to gain:-
+- Create an illustrated story - based on a particular style.
+
+Or to gain:-
+
 - An understanding of various different types of reading material, through planned craft and writing activities.
 - A love of reading.
 - An introduction to new authors.
@@ -906,114 +916,155 @@ Through partnership working with local schools, it was evident that no support e
 
 <!-- PAGE: 37 -->
 
-## Case study 4: Somerset Libraries and BBC Radio Somerset “Love to Read” Book Group
+### Case study 4: Somerset Libraries and BBC Radio Somerset “Love to Read” Book Group
 
-### What was the aim?
+#### What was the aim?
 
-The Love to Read Book Club is a partnership between BBC Radio Somerset and Somerset Library Services.  The partnership began as a result of the BBC #LovetoRead campaign.  The show is broadcast on a weekday between 9am and 12noon and the Book Club slot is between 10am and 11am. The aim is raise awareness of the library service across the county and to encourage listeners to read for pleasure and try something they wouldn’t normally pick up.
+The Love to Read Book Club is a partnership between BBC Radio Somerset and Somerset Library Services. The partnership began as a result of the BBC #LovetoRead campaign. The show is broadcast on a weekday between 9am and 12noon and the Book Club slot is between 10am and 11am.
 
-### What did you do?
+The aim is raise awareness of the library service across the county and to encourage listeners to read for pleasure and try something they wouldn’t normally pick up.
 
-Each month I read and review a fiction book for the show and introduce the book for next month. Whichever book is chosen I ensure that there are multiple copies available across the county, so listeners can borrow the book.  I also try to ensure that the book is available in different formats e.g. Large Print, Talking book, e-book. Reading fiction also gives me the chance to introduce topics that might not get discussed and to raise awareness of the collections of stock that we have available in Somerset e.g. Autism collection, Dementia collection. At the end of each slot I talk about the different and varied events that are happening across the county.  This helps to reinforce the message that libraries have changed and are vibrant and dynamic places.
+#### What did you do?
 
-### What were the outcomes?
+Each month I read and review a fiction book for the show and introduce the book for next month. Whichever book is chosen I ensure that there are multiple copies available across the county, so listeners can borrow the book. I also try to ensure that the book is available in different formats e.g. Large Print, Talking book, e-book.
 
-The partnership has only been running for 6 months, so is still fairly new.  A Friend of Taunton library volunteered to discuss the first book with me and this is something I’d like to develop, along with getting staff involved.  We are also in the process of arranging a broadcast to take place live from one of the libraries in the county, so we can showcase what libraries in Somerset have to offer.
+Reading fiction also gives me the chance to introduce topics that might not get discussed and to raise awareness of the collections of stock that we have available in Somerset e.g. Autism collection, Dementia collection.
+
+At the end of each slot I talk about the different and varied events that are happening across the county. This helps to reinforce the message that libraries have changed and are vibrant and dynamic places.
+
+#### What were the outcomes?
+
+The partnership has only been running for 6 months, so is still fairly new. A Friend of Taunton library volunteered to discuss the first book with me and this is something I’d like to develop, along with getting staff involved. We are also in the process of arranging a broadcast to take place live from one of the libraries in the county, so we can showcase what libraries in Somerset have to offer.
 
 <!-- PAGE: 38 -->
 
-## Case study 5: Somerset Libraries “Yeovil Literary Festival 2016”
+### Case study 5: Somerset Libraries “Yeovil Literary Festival 2016”
 
-### What were the aims?
+#### What were the aims?
 
-The Yeovil Literary Festival is a not-for-profit partnership between The Octagon Theatre (South Somerset District Council), Yeovil Community Arts Association, Yeovil Library (Somerset County Council) and Waterstones Yeovil.  The Festival brings together writers, thinkers, entertainers and broadcasters to create a varied and diverse programme of events. The aim of the Festival is to inspire, stimulate and delight residents and visitors to South Somerset by encouraging them to discover a love of literature and the appreciation for how a good book can allow you to escape, learn something new or simply put a smile on your face.
+The Yeovil Literary Festival is a not-for-profit partnership between The Octagon Theatre (South Somerset District Council), Yeovil Community Arts Association, Yeovil Library (Somerset County Council) and Waterstones Yeovil. The Festival brings together writers, thinkers, entertainers and broadcasters to create a varied and diverse programme of events.
 
-### What did you do?
+The aim of the Festival is to inspire, stimulate and delight residents and visitors to South Somerset by encouraging them to discover a love of literature and the appreciation for how a good book can allow you to escape, learn something new or simply put a smile on your face.
 
-The Festival takes place in October and is now in its fourth year.  A window display promoting the books for each author is created using library stock, and Waterstones also sell the authors’ books at each event, so customers can either buy or borrow. The Festival has brought people into the library that hadn’t been in for years, or even at all, and given the library a presence in the town.  There were many comments like this one “This is not how I remember libraries – fun and vibrant!” To encourage people to try new/different events a “Discovery Ticket” was offered.  This gave them the chance to try a different event for free, which opened their minds to something new.
+#### What did you do?
 
-### What were the outcomes?
+The Festival takes place in October and is now in its fourth year. A window display promoting the books for each author is created using library stock, and Waterstones also sell the authors’ books at each event, so customers can either buy or borrow.
 
-The Festival has been a huge success this year with 42 events, nearly 5000 visitors, £16,000 in book sales and press coverage.  The Yeovil library events saw a 15.5% increase in attendance compared to 2015, with the overall event attendance increasing by 40% and the book sales increasing by 33%. A favourite quote from a festival goer this year was “I’ve been inspired, I’ve laughed, I’ve cried. What a wonderful festival it has been.”
+The Festival has brought people into the library that hadn’t been in for years, or even at all, and given the library a presence in the town. There were many comments like this one “This is not how I remember libraries – fun and vibrant!”
+
+To encourage people to try new/different events a “Discovery Ticket” was offered. This gave them the chance to try a different event for free, which opened their minds to something new.
+
+#### What were the outcomes?
+
+The Festival has been a huge success this year with 42 events, nearly 5000 visitors, £16,000 in book sales and press coverage. The Yeovil library events saw a 15.5% increase in attendance compared to 2015, with the overall event attendance increasing by 40% and the book sales increasing by 33%.
+
+A favourite quote from a festival goer this year was “I’ve been inspired, I’ve laughed, I’ve cried. What a wonderful festival it has been.”
 
 <!-- PAGE: 39 -->
 
-## Case study 6: Cheshire West and Chester Libraries “Thick as Thieves”
+### Case study 6: Cheshire West and Chester Libraries “Thick as Thieves”
 
-### What was the aim of the project?
+#### What was the aim of the project?
 
-We were approached by the Thick As Thieves theatre company to see if we were interested on putting Shakespeare based theatre shows .  These were funded by Arts Council England so there was no cost to us. We used the opportunity to scope out opportunities for various of our libraries:
+We were approached by the Thick As Thieves theatre company to see if we were interested on putting Shakespeare based theatre shows . These were funded by Arts Council England so there was no cost to us.
+
+We used the opportunity to scope out opportunities for various of our libraries:
 
 - The suitability of libraries for small-scale theatre shows.
 - The receptiveness of audiences.
 - What the best charging structures would be.
 - How to promote non-traditional library events.
 
-### What did you do?
+#### What did you do?
 
-We identified three branches for shows.  These were the large and busy but cramped Northwich Library, a small library two miles from it in Barnton and a library in an area of some disadvantage in a suburb of Chester, Blacon.  There were two evening performances (Northwich and Blacon) and one afternoon show (Barnton). Each branch promoted the show in different ways and charged different amounts - £5 (£3.50 concession) for Barnton in the afternoon and £5 (£3.50 concessions) for Blacon in the evening plus £10 (£8 concessions) for Northwich at night-time. Barnton approached a local school who arranged for their Year 6 class to attend, having paid for the tickets as well as traditional over the counter sales.  Blacon concentrated on social media and over the counter and Northwich went for a full-spectrum promotion using all media.  Blacon is in a joint use building and so needed to arrange the show in consultation with the building managers. We put relevant Shakespeare stock out on display in branches.
+We identified three branches for shows. These were the large and busy but cramped Northwich Library, a small library two miles from it in Barnton and a library in an area of some disadvantage in a suburb of Chester, Blacon. There were two evening performances (Northwich and Blacon) and one afternoon show (Barnton). Each branch promoted the show in different ways and charged different amounts - £5 (£3.50 concession) for Barnton in the afternoon and £5 (£3.50 concessions) for Blacon in the evening plus £10 (£8 concessions) for Northwich at night-time.
 
-### What was the outcome?
+Barnton approached a local school who arranged for their Year 6 class to attend, having paid for the tickets as well as traditional over the counter sales. Blacon concentrated on social media and over the counter and Northwich went for a full-spectrum promotion using all media. Blacon is in a joint use building and so needed to arrange the show in consultation with the building managers.
+
+We put relevant Shakespeare stock out on display in branches.
+
+#### What was the outcome?
 
 We learnt a lot from this experiment:
 
-- The suitability of libraries for small-scale theatre shows. Barnton Library and Northwich Library required the moving of shelves to allow for the audience. This took around one or two hours to achieve at each venue was proven to be practical.  We chose a quiet time at Barnton on a Friday afternoon, half during opening hours and half when closed to see if this was possible.  It turned out that the production passed unhindered despite members of the public borrowing books and using the computers.
-- Receptiveness of the audiences. We were at peak capacity for each show, with all saying how much they enjoyed the productions and how they much they’d like to be involved in future ones.  There was no negative feedback.
-- What the best charging structures would be. There was no concern about having radically different pricing for the same product at libraries two miles apart.  The rationale was one was in the evening when the library was closed and the other was in the less popular time of the afternoon.  This was the first time that we have differentiated prices in this way and it shows <!-- PAGE: 40 --> that it is feasible.  It is also the first time that we have charged so much (up to £10) in any of these venues.
-
-- How to promote non-traditional library events.  Each show was a sell-out so it showed all promotional techniques tried, with the stand-out best performer being over-the-counter recommendation and displays. Social media and online promotion played a relatively small part.
+- The suitability of libraries for small-scale theatre shows. Barnton Library and Northwich Library required the moving of shelves to allow for the audience. This took around one or two hours to achieve at each venue was proven to be practical. We chose a quiet time at Barnton on a Friday afternoon, half during opening hours and half when closed to see if this was possible. It turned out that the production passed unhindered despite members of the public borrowing books and using the computers.
+- Receptiveness of the audiences. We were at peak capacity for each show, with all saying how much they enjoyed the productions and how they much they’d like to be involved in future ones. There was no negative feedback.
+- What the best charging structures would be. There was no concern about having radically different pricing for the same product at libraries two miles apart. The rationale was one was in the evening when the library was closed and the other was in the less popular time of the afternoon. This was the first time that we have differentiated prices in this way and it shows <!-- PAGE: 40 --> that it is feasible. It is also the first time that we have charged so much (up to £10) in any of these venues.
+- How to promote non-traditional library events. Each show was a sell-out so it showed all promotional techniques tried, with the stand-out best performer being over-the-counter recommendation and displays. Social media and online promotion played a relatively small part.
 - None of the Shakespeare material was borrowed, but the profile of the library was raised by those which attended, notably the school and so the hope is that the shows will result in book borrowing at later dates.
-- We also learned that “cold-calling” companies like Thick As Thieves can produce a quality product. It would have been easy for us have declined the offer but we are so glad that we did not.  We will therefore be more open to opportunities such as this in the future.
-- For the future, each venue is keen to do more similar performances, with Blacon now fired up for when it becomes one of our See It Live In Libraries (also Arts Council England funded) next year.  Each branch is now happy to charge what was before seen as high prices for quality performances and are also content to radically re-use their space for future events.  The events were a real high point and morale booster for all of the branches involved.
+- We also learned that “cold-calling” companies like Thick As Thieves can produce a quality product. It would have been easy for us have declined the offer but we are so glad that we did not. We will therefore be more open to opportunities such as this in the future.
+- For the future, each venue is keen to do more similar performances, with Blacon now fired up for when it becomes one of our See It Live In Libraries (also Arts Council England funded) next year. Each branch is now happy to charge what was before seen as high prices for quality performances and are also content to radically re-use their space for future events. The events were a real high point and morale booster for all of the branches involved.
 
 <!-- PAGE: 41 -->
 
-## Case study 7: Kent Libraries “Get Kent Reading”
+### Case study 7: Kent Libraries “Get Kent Reading”
 
-### What is the aim of this project?
+#### What is the aim of this project?
 
-As part of a county-wide campaign to ‘Get Kent Reading’ we wanted to trial some slightly ‘braver’ advertising to non-users within specific audiences. To do this we did a trial in two rural areas in Kent called Tenterden and Headcorn where issues and memberships were in significant decline. We researched the gaps in audiences at the libraries in those two towns using mosaic profiling tools and our internal data. Our aim was to trial a series of advertising campaigns to those groups whilst monitoring the visitor numbers at both libraries to see if any impact was noticeable. We identified young children, older teenagers and young adults as being priorities for the two libraries in question.
+As part of a county-wide campaign to ‘Get Kent Reading’ we wanted to trial some slightly ‘braver’ advertising to non-users within specific audiences.
 
-### What did you do?
+To do this we did a trial in two rural areas in Kent called Tenterden and Headcorn where issues and memberships were in significant decline. We researched the gaps in audiences at the libraries in those two towns using mosaic profiling tools and our internal data. Our aim was to trial a series of advertising campaigns to those groups whilst monitoring the visitor numbers at both libraries to see if any impact was noticeable.
 
-We then created adverts we felt would motivate our target audiences - or at the very least get their attention. As you can see we wanted to focus on the outcomes that reading can give people – escapism, adventure, freedom, excitement etc. - whilst making the visuals eye-catching and different to the more conservative approach we would traditionally have taken. For young adults we also wanted the adverts to focus on some of the digital offers we have as we know from non-user research that many a) don’t have time to visit the library and b) don’t know about the downloadable offers we have. As budgets were limited the collateral consisted of posters at carefully selected community areas (i.e. for children it was nurseries, schools, dentists, doctors, football clubs etc.). The biggest spend was on large billboard style posters at the two train stations which are situated in the town centres and serve young commuters as they head to London. We also did leaflet drops that featured the visuals along with some special offers to new housing estates in the areas.
+We identified young children, older teenagers and young adults as being priorities for the two libraries in question.
 
-### What was the outcome?
+#### What did you do?
 
-After around 9 months of the campaign we recorded significant results at Staplehurst Library – where visitor figures and issues increased during the trial. We noticed less impressive results at Headcorn. We feel that this was due to a number of factors but mainly the fact that the library there is not in a very accessible location (Staplehurst is close to shops and parking whereas Headcorn is not visible and more ‘off the beaten track’) and has limited opening hours – making the offer much less attractive. Overall, as a campaign to specifically increase reading and issues in the trial areas, we had most success with Staplehurst. The difficulty, as with any printed campaign, is around being able to directly attribute the advertising to the statistics (i.e. would an increase in visitors at Staplehurst have happened anyway?). We did had some verbal feedback from new customers who said they had seen the adverts in town, so we know it had an impact on some – but for future campaigns more work on this would be ideal.
+We then created adverts we felt would motivate our target audiences - or at the very least get their attention. As you can see we wanted to focus on the outcomes that reading can give people – escapism, adventure, freedom, excitement etc. - whilst making the visuals eye-catching and different to the more conservative approach we would traditionally have taken. For young adults we also wanted the adverts to focus on some of the digital offers we have as we know from non-user research that many a) don’t have time to visit the library and b) don’t know about the downloadable offers we have.
+
+As budgets were limited the collateral consisted of posters at carefully selected community areas (i.e. for children it was nurseries, schools, dentists, doctors, football clubs etc.). The biggest spend was on large billboard style posters at the two train stations which are situated in the town centres and serve young commuters as they head to London. We also did leaflet drops that featured the visuals along with some special offers to new housing estates in the areas.
+
+#### What was the outcome?
+
+After around 9 months of the campaign we recorded significant results at Staplehurst Library – where visitor figures and issues increased during the trial. We noticed less impressive results at Headcorn. We feel that this was due to a number of factors but mainly the fact that the library there is not in a very accessible location (Staplehurst is close to shops and parking whereas Headcorn is not visible and more ‘off the beaten track’) and has limited opening hours – making the offer much less attractive.
+
+Overall, as a campaign to specifically increase reading and issues in the trial areas, we had most success with Staplehurst. The difficulty, as with any printed campaign, is around being able to directly attribute the advertising to the statistics (i.e. would an increase in visitors at Staplehurst have happened anyway?). We did had some verbal feedback from new customers who said they had seen the adverts in town, so we know it had an impact on some – but for future campaigns more work on this would be ideal.
 
 <!-- PAGE: 42 -->
 
-## Case study 8: Cumbria Libraries “Sharing Stories”
+### Case study 8: Cumbria Libraries “Sharing Stories”
 
-### What is the aim of this project?
+#### What is the aim of this project?
 
-To promote books, reading for pleasure and libraries to hard to reach families in areas of social deprivation, working with families with typically low literacy skills who would not normally engage with libraries or have books in the home.  In the areas where Sharing Stories has been delivered, children score lower than the national, and Cumbrian, average in the Early Years Foundation Stage Profile. We also aimed to increase the children’s social skills and confidence and to provide volunteering opportunities for young people.
+To promote books, reading for pleasure and libraries to hard to reach families in areas of social deprivation, working with families with typically low literacy skills who would not normally engage with libraries or have books in the home. In the areas where Sharing Stories has been delivered, children score lower than the national, and Cumbrian, average in the Early Years Foundation Stage Profile.
 
-### What did you do?
+We also aimed to increase the children’s social skills and confidence and to provide volunteering opportunities for young people.
 
-We ran the project jointly with local Children’s Centres.  The Children’s Centres ,  reception teachers and literacy co ordinators in local schools  were vital in recruiting suitable families to attend, ensuring we were inviting our targeted audience. Families were given a personal invitation asking them to attend,   and it was emphasised that the sessions were aimed at parents as well as children.  This personal approach played an important part in encouraging families to attend. We also wanted to give some young volunteers the opportunity to work alongside us. Sessions lasting one hour, ran straight after school for five consecutive weeks, including half term. They ran in local community venues familiar to the families attending. The aim was to show that books were fun.  Given that we had targeted children who would not normally access or engage with books, we concentrated on picture books with the emphasis on funny/disgusting stories which have  a proven track record of  appealing to kids of all ages. Each session had a theme, ( eg monsters, food) and followed a set format.
+#### What did you do?
+
+We ran the project jointly with local Children’s Centres. The Children’s Centres , reception teachers and literacy co ordinators in local schools were vital in recruiting suitable families to attend, ensuring we were inviting our targeted audience.
+
+Families were given a personal invitation asking them to attend, and it was emphasised that the sessions were aimed at parents as well as children. This personal approach played an important part in encouraging families to attend.
+
+We also wanted to give some young volunteers the opportunity to work alongside us.
+
+Sessions lasting one hour, ran straight after school for five consecutive weeks, including half term. They ran in local community venues familiar to the families attending.
+
+The aim was to show that books were fun. Given that we had targeted children who would not normally access or engage with books, we concentrated on picture books with the emphasis on funny/disgusting stories which have a proven track record of appealing to kids of all ages. Each session had a theme, ( eg monsters, food) and followed a set format.
 
 - Game/Icebreaker
 - Read a story
 - Craft /activity
-- Read a second story Both stories followed the theme,   as did the game/icebreaker and the craft.   Parents were encouraged to listen to the stories with their children and to help them with the crafts.   Book based games and crafts lent a new dimension to a story and encouraged children to re read the story afterwards.  By modelling how to read the story, and using it as a basis for other activities,   the hope was to encourage the parents to repeat this at home. After reading the second story,  the children could choose one of the stories to take home and keep. This gifting was an essential part of the project
+- Read a second story
 
-### What were the outcomes?
+Both stories followed the theme, as did the game/icebreaker and the craft. Parents were encouraged to listen to the stories with their children and to help them with the crafts. Book based games and crafts lent a new dimension to a story and encouraged children to re read the story afterwards. By modelling how to read the story, and using it as a basis for other activities, the hope was to encourage the parents to repeat this at home.
+
+After reading the second story, the children could choose one of the stories to take home and keep. This gifting was an essential part of the project
+
+#### What were the outcomes?
 
 <!-- PAGE: 43 -->
 
-- Most families attended all five sessions and feedback highlighted increased interest in books and reading from both parents and children,  and increased use of books in the home.  Increase in confidence of many of the kids,  particularly those with learning / behavioural  difficulties “Books aren’t boring anymore” (quote from child with dyslexia) Some parents with literacy issues were also inspired to take steps to address them
+- Most families attended all five sessions and feedback highlighted increased interest in books and reading from both parents and children, and increased use of books in the home. Increase in confidence of many of the kids, particularly those with learning / behavioural difficulties “Books aren’t boring anymore” (quote from child with dyslexia) Some parents with literacy issues were also inspired to take steps to address them
 - New library members.
 - Opportunity for young volunteers to learn new skills.
-- Opportunity to re -establish and build on partnership working between Library Services and Children’s Centres  and local schools.
-- Increase in confidence of library staff in delivering the sessions,   particularly those who do not often work directly with children.
+- Opportunity to re -establish and build on partnership working between Library Services and Children’s Centres and local schools.
+- Increase in confidence of library staff in delivering the sessions, particularly those who do not often work directly with children.
 
 <!-- PAGE: 44 -->
 
-## Case study 9: Cumbria Libraries “Borderlines Festival”
+### Case study 9: Cumbria Libraries “Borderlines Festival”
 
-### What was the aim of this project?
+#### What was the aim of this project?
 
 The aims of the Borderlines Festival are :
 
@@ -1022,16 +1073,22 @@ The aims of the Borderlines Festival are :
 - To promote literacy and a life-long love of reading across all sections and ages of the community.
 - To create a sense of occasion and identification with the Festival, raising the profile of Carlisle nationally and stimulating economic opportunities for local businesses.
 
-### What did you do?
+#### What did you do?
 
-Borderlines Book Festival has been developed through partnership working between public and private enterprise: Bookends Carlisle (the local independent book shop); Cumbria County Council’s Library Service; Tullie House Museum & Gallery and Carlisle Cathedral.  The festival is in association with Cumbria Life, which is our media partner. Borderlines has been constituted as a not-for profit organisation -  every penny goes back into the festival. There is a festival steering group which is comprised of representatives from the partner organisations, as well as volunteers from the community. Volunteers are also used during the festival weekend as event marshals, ticket collectors etc. The festival is an annual event, with the first taking place in 2014. Events are held in a range of venues in the heart of the city of Carlisle:
+Borderlines Book Festival has been developed through partnership working between public and private enterprise: Bookends Carlisle (the local independent book shop); Cumbria County Council’s Library Service; Tullie House Museum & Gallery and Carlisle Cathedral. The festival is in association with Cumbria Life, which is our media partner.
+
+Borderlines has been constituted as a not-for profit organisation - every penny goes back into the festival.
+
+There is a festival steering group which is comprised of representatives from the partner organisations, as well as volunteers from the community. Volunteers are also used during the festival weekend as event marshals, ticket collectors etc.
+
+The festival is an annual event, with the first taking place in 2014. Events are held in a range of venues in the heart of the city of Carlisle:
 
 - Carlisle Library
 - Tullie House Museum and Art Gallery lecture Theatre , and Community Room
 - The ballroom of the impressive Edwardian Crown and Mitre Hotel in the city centre (our main house for our headline writers, with a capacity of 260), with writing workshops and masterclasses taking place in smaller function rooms
 - The Fratry and the Prior’s Room in Carlisle Cathedral
 
-### What was the outcome?
+#### What was the outcome?
 
 The festival has just enjoyed a very successful third year and has seen an annual growth in the number of festival events, the duration of the festival and the number of people attending.
 
@@ -1040,31 +1097,45 @@ The festival has just enjoyed a very successful third year and has seen an annua
 
 <!-- PAGE: 45 -->
 
-- The 2016 festival had events taking place over the main festival weekend and also during the week running up to it. Ticket sales were 2,567 – an almost 40% increase on 2015. The festival talks offer a varied range of quality authors for audiences to enjoy and engage with, including, in 2016, Alexander McCall Smith, Val McDermid, Hunter Davies, Alan Johnson, Alison Weir, Sarah Hall, Juliet Barker, Salley Vickers, Mari Hannah, Susan Calman , Joanna Cannon, Anna Pavord, Rebecca Smith, Jimmy McGovern, David and Ben Crystal, Max Adams, Antonia Hodgson, Will Smith and Stuart Cosgrove. As a venue for festival events – both author talks and writing workshops – the library is visited by people who may not have previously used the building or our services. Themed stock displays in the run up to the event allow us to showcase the range and variety of our holdings and tempt library users to try something new. The festival also directly contributes to the economic growth of the area, through overnight stays, eating out, and other expenditure. This year people attended from  as far afield as London, Ruislip, York, Motherwell, Gateshead, Warrington, Liverpool, Hexham, Leeds, Lancaster, Newcastle and Edinburgh , as well as from Carlisle and surrounding areas, and other parts of Cumbria.
+- The 2016 festival had events taking place over the main festival weekend and also during the week running up to it. Ticket sales were 2,567 – an almost 40% increase on 2015.
+
+The festival talks offer a varied range of quality authors for audiences to enjoy and engage with, including, in 2016, Alexander McCall Smith, Val McDermid, Hunter Davies, Alan Johnson, Alison Weir, Sarah Hall, Juliet Barker, Salley Vickers, Mari Hannah, Susan Calman , Joanna Cannon, Anna Pavord, Rebecca Smith, Jimmy McGovern, David and Ben Crystal, Max Adams, Antonia Hodgson, Will Smith and Stuart Cosgrove.
+
+As a venue for festival events – both author talks and writing workshops – the library is visited by people who may not have previously used the building or our services. Themed stock displays in the run up to the event allow us to showcase the range and variety of our holdings and tempt library users to try something new.
+
+The festival also directly contributes to the economic growth of the area, through overnight stays, eating out, and other expenditure. This year people attended from as far afield as London, Ruislip, York, Motherwell, Gateshead, Warrington, Liverpool, Hexham, Leeds, Lancaster, Newcastle and Edinburgh , as well as from Carlisle and surrounding areas, and other parts of Cumbria.
 
 <!-- PAGE: 46 -->
 
-## Case study 10: Cumbria Libraries “Poetry by Heart”
+### Case study 10: Cumbria Libraries “Poetry by Heart”
 
-### What was the aim of this project?
+#### What was the aim of this project?
 
-Poetry By Heart is a pioneering national competition designed to encourage pupils aged 14 to 18 and at school and college in England to learn and to recite poems by heart.  It is designed to give greater understanding and appreciation of poetry.  The former Poet Laureate Andrew Motion is Co-Director of the poetry Archive and plays a lead role in Poetry by Heart.
+Poetry By Heart is a pioneering national competition designed to encourage pupils aged 14 to 18 and at school and college in England to learn and to recite poems by heart. It is designed to give greater understanding and appreciation of poetry. The former Poet Laureate Andrew Motion is Co-Director of the poetry Archive and plays a lead role in Poetry by Heart.
 
-### What did you do?
+#### What did you do?
 
-The six Cumbrian secondary schools that took part in the competition had their own in-school competition, the winner of which went onto the county final.  This has been organised by the Library Service since the inception of the competition in 2012.  The county winner went onto the regional/national finals at Homerton College, Cambridge.  All of the Cumbrian participants were also invited to take part in the Borderlines Book Festival in Carlisle. As part of organising the competition Library service staff have made contact with The University of Cumbria and local poets, a number of whom have acted as judges and comperes of the event.  We have in the past found it difficult to make links with secondary schools; this project has helped raise our profile here.  This is especially so this year, when we made the link between Poetry by Heart and Borderlines. The event at The Borderlines festival was very successful and the festival organisers have asked that next year’s Poetry by Heart competitors be involved in the next festival.  The event also featured local poets reading their work, giving the pupils greater exposure to modern poetry. Madeleine Wynn, the Cumbrian winner from 2016 has written a piece about her experiences of the competition.  This is being used to promote involvement in the competition amongst schools in Cumbria for 2017.
+The six Cumbrian secondary schools that took part in the competition had their own in-school competition, the winner of which went onto the county final. This has been organised by the Library Service since the inception of the competition in 2012. The county winner went onto the regional/national finals at Homerton College, Cambridge. All of the Cumbrian participants were also invited to take part in the Borderlines Book Festival in Carlisle.
 
-### What was the outcome?
+As part of organising the competition Library service staff have made contact with The University of Cumbria and local poets, a number of whom have acted as judges and comperes of the event. We have in the past found it difficult to make links with secondary schools; this project has helped raise our profile here. This is especially so this year, when we made the link between Poetry by Heart and Borderlines.
 
-Feedback from teachers in participating schools indicates that taking part in the competition gives pupils pleasure and confidence, raises their self-esteem, their verbal skills, and their powers of communication. Participation in the competition gave young people a range of opportunities they would not otherwise have had.  It also raises aspirations, young people were talking about how they were going to improve their performance the following year.
+The event at The Borderlines festival was very successful and the festival organisers have asked that next year’s Poetry by Heart competitors be involved in the next festival. The event also featured local poets reading their work, giving the pupils greater exposure to modern poetry.
+
+Madeleine Wynn, the Cumbrian winner from 2016 has written a piece about her experiences of the competition. This is being used to promote involvement in the competition amongst schools in Cumbria for 2017.
+
+#### What was the outcome?
+
+Feedback from teachers in participating schools indicates that taking part in the competition gives pupils pleasure and confidence, raises their self-esteem, their verbal skills, and their powers of communication.
+
+Participation in the competition gave young people a range of opportunities they would not otherwise have had. It also raises aspirations, young people were talking about how they were going to improve their performance the following year.
 
 <!-- PAGE: 47 -->
 
-## Case study 11: Cumbria Libraries “Seven Stories”
+### Case study 11: Cumbria Libraries “Seven Stories”
 
-### What was the aim of this project?
+#### What was the aim of this project?
 
-The Seven Stories project consisted of a series of creative workshops taking place at Carlisle and Penrith Libraries, involving Prism Arts ( a Carlisle-based inclusive Arts organisation)  and local schools. The target was to produce seven stories, with one story to be developed by each participant group, and with each story being contained in an imaginative and thematically appropriate “vessel”. The project aimed to:
+The Seven Stories project consisted of a series of creative workshops taking place at Carlisle and Penrith Libraries, involving Prism Arts ( a Carlisle-based inclusive Arts organisation) and local schools. The target was to produce seven stories, with one story to be developed by each participant group, and with each story being contained in an imaginative and thematically appropriate “vessel”. The project aimed to:
 
 - inspire young people to engage in a lifelong interest in reading and creativity
 - use the library as an exhibition venue in the heart of the city showcasing high quality art
@@ -1075,13 +1146,21 @@ The Seven Stories project consisted of a series of creative workshops taking pla
 - help the library to access and provide a service for hard to reach groups
 - increase the services and level of engagement for and with the general public
 
-### What did you do?
+#### What did you do?
 
-Collaborating with Prism Arts, Carlisle Library secured participant commitment and project partners prior to the project launch.  Prism Arts liaised with the various groups, contracted artists and developed a workshop schedule that involved young students from three local primary schools, adults with mental health issues, older people with dementia and those who have been affected by stroke. In order to stimulate the imagination of the young students, they were introduced to the library shelves and the books to provide the inspiration to create vessels (the holders or containers for the stories) and the contents, and ultimately produce an exhibition at Carlisle and Penrith Libraries. The different groups, accompanied by an artist, explored the mass of knowledge, ideas and stories that are held within the library. The project did not relegate groups to sections of the library deemed to be appropriate to them, for example; older people working on local history, children in the children’s section. The project encouraged a full exploration of the library and the wealth of knowledge it holds. Groups were encouraged to discover the collection for themselves, finding the subjects, topics and stories that appealed to them and challenged them. Collaboratively, each group agreed on a story or theme and decided which type of vessel was most suitable to convey that theme. One of the exhibits was based on a 400 year old book that the library holds in its collection. Creative writing and music workshops were also created and recorded and then broadcast on BBC Radio Cumbria. New partnerships were created with these groups and existing partnerships strengthened as a result of this project.
+Collaborating with Prism Arts, Carlisle Library secured participant commitment and project partners prior to the project launch. Prism Arts liaised with the various groups, contracted artists and developed a workshop schedule that involved young students from three local primary schools, adults with mental health issues, older people with dementia and those who have been affected by stroke.
+
+In order to stimulate the imagination of the young students, they were introduced to the library shelves and the books to provide the inspiration to create vessels (the holders or containers for the stories) and the contents, and ultimately produce an exhibition at Carlisle and Penrith Libraries. The different groups, accompanied by an artist, explored the mass of knowledge, ideas and stories that are held within the library. The project did not relegate groups to sections of the library deemed to be appropriate to them, for example; older people working on local history, children in the children’s section. The project encouraged a full exploration of the library and the wealth of knowledge it holds.
+
+Groups were encouraged to discover the collection for themselves, finding the subjects, topics and stories that appealed to them and challenged them. Collaboratively, each group agreed on a story or theme and decided which type of vessel was most suitable to convey that theme.
+
+One of the exhibits was based on a 400 year old book that the library holds in its collection. Creative writing and music workshops were also created and recorded and then broadcast on BBC Radio Cumbria.
+
+New partnerships were created with these groups and existing partnerships strengthened as a result of this project.
 
 <!-- PAGE: 48 -->
 
-### What was the outcome?
+#### What was the outcome?
 
 - Seven stories project has allowed Carlisle and Penrith Libraries to engage with hard to reach groups to increase participation in arts and culture.
 - A spectacularly colourful high quality exhibition providing the city with a unique cultural experience and highlighting the talents of those challenged with disabilities.
@@ -1091,11 +1170,9 @@ Collaborating with Prism Arts, Carlisle Library secured participant commitment a
 
 <!-- PAGE: 49 -->
 
-## Case study 12: Staffordshire Library and Arts Service “J.R.R. Tolkien in Staffordshire 1915-1918
+### Case study 12: Staffordshire Library and Arts Service “J.R.R. Tolkien in Staffordshire 1915-1918 Touring Exhibition”
 
-Touring Exhibition”
-
-### What was the aim of this project?
+#### What was the aim of this project?
 
 The aim of this project was to raise awareness of the important link between Staffordshire and the author J.R.R. Tolkien who was stationed in the County during the Great War. Some of his earliest prose detailing the origins of Middle-earth, were written in Staffordshire.
 
@@ -1106,7 +1183,7 @@ The aim of this project was to raise awareness of the important link between Sta
 - To engage with volunteers and offer them an opportunity to support a project which offers scope for different interests and abilities and an opportunity to engage with activities within their community and be actively involved in their own heritage.
 - To produce more knowledge about 'Tolkien in Staffordshire' and put it on public record for the whole world to know, securing a lasting legacy.
 
-### What did you do?
+#### What did you do?
 
 - Close involvement with the writing of a HLF bid with The Haywood Society, ensuring that libraries would benefit from audience development opportunities
 - Development of exhibition content working closely with The Haywood Society
@@ -1116,11 +1193,13 @@ The aim of this project was to raise awareness of the important link between Sta
 - Organising class visits to each venue and other supporting heritage/arts events.
 - Supporting the exhibition with a stock collection
 - Develop the media campaign to support exhibition, including social media and liaison with The Tolkien Society
-- Organisation of supporting events, such as Tolkien Trail walks. This stage of the project involved (and still involves) considerable close partnership working and cooperation between Library officer and Haywood Society project Lead as well as significant working with partners within the museums, arts and heritage organisations and libraries who are hosting the touring exhibition.
+- Organisation of supporting events, such as Tolkien Trail walks.
+
+This stage of the project involved (and still involves) considerable close partnership working and cooperation between Library officer and Haywood Society project Lead as well as significant working with partners within the museums, arts and heritage organisations and libraries who are hosting the touring exhibition.
 
 <!-- PAGE: 50 -->
 
-### What was the outcome?
+#### What was the outcome?
 
 - Exhibition launched in March 2016 and up to now has had in excess of 47,000 visitors at 6 venues, including 4 libraries (2 rural) and museum and a village hall in Great Haywood. It is currently at the Art Gallery in Stafford. Further dates have been added which will see the exhibition visit libraries and museums in Staffordshire at least until early 2018.
 - 8 Staffordshire schools have engaged with the project in heritage/arts sessions involving historians/artists/re-enactors
@@ -1129,7 +1208,10 @@ The aim of this project was to raise awareness of the important link between Sta
 - 25 volunteers have been engaged and over 565 volunteering hours have been given in support of the project.
 - Partnership opportunity to work with Friends of Cannock Chase on a HLF funded project on the Great War.
 - Raised awareness of ‘Tolkien in Staffordshire’ Story supported by the visits of important Tolkien scholars, Professor Nils Ivar Agoy, Magne Bergland from Norway and John Garth, Tolkien’s key biographer of the Great War period. Tolkien Society support has also helped to raise awareness.
-- Over 500 forms of positive feedback have been received This project has:
+- Over 500 forms of positive feedback have been received
+
+This project has:
+
 - Demonstrated how libraries can be key drivers of innovative projects bringing together cross sector partners and the voluntary sector.
 - Demonstrated how ‘support in kind’ involvement in a project can offer great rewards for libraries and raise our profile, increase visits and encourage reading.
 - Staff and volunteers have developed new skills and experiences
@@ -1139,17 +1221,17 @@ The aim of this project was to raise awareness of the important link between Sta
 
 <!-- PAGE: 51 -->
 
-## Case study 13: Coventry Libraries and Information Service “World Book Night”
+### Case study 13: Coventry Libraries and Information Service “World Book Night”
 
-### What was the aim of the project?
+#### What was the aim of the project?
 
 The aim of the project was to engage with council staff at Whitley transport site in Coventry. Staff typically haven’t always been engaged in learning and some were reluctant readers and/or had lower levels of literacy.
 
-### What did you do?
+#### What did you do?
 
 As part of the World Book Night event, libraries teamed up with the Learning Unison representatives to support learners at the site. We saw a fantastic turn out from manual workers and office based staff alike. Staff were treated to titles from authors including: Roddy Doyle; Mary Gibson; James Bowen and Rachel Joyce and over the course of the 3 hours well over 120 books were handed out. Improvements in literacy and numeracy are one of the central aims of the work that the Unison Reps have embarked on at Whitley over the last year and we were able to support this aim with free books for staff while also highlighting the services that libraries provide.
 
-### What was the outcome?
+#### What was the outcome?
 
 We met people who were regular readers or occasional readers, but also those who hadn’t picked up a book for years or had never picked up a book up in their lives!
 
@@ -1157,41 +1239,65 @@ We met people who were regular readers or occasional readers, but also those who
 - We joined new members to the library
 - We highlighted the services libraries provide for these staff and their families
 - We increased partnership ties
-- We are hoping to set up deposit collections at the sites’ Learning Room One of the best moments of the afternoon was when we chatted with a member of staff who told us he didn’t read books and wasn’t really interested in starting. We persuaded him to try the Roddy Doyle ‘quick read’ called Dead Man Talking. He reluctantly agreed and while on his break started reading. After 10 minutes we noticed he was still engrossed in the book!
+- We are hoping to set up deposit collections at the sites’ Learning Room
+
+One of the best moments of the afternoon was when we chatted with a member of staff who told us he didn’t read books and wasn’t really interested in starting. We persuaded him to try the Roddy Doyle ‘quick read’ called Dead Man Talking. He reluctantly agreed and while on his break started reading. After 10 minutes we noticed he was still engrossed in the book!
 
 <!-- PAGE: 52 -->
 
-## Case study 14: Bolton Library &Museum Service “Making it REAL Literacy Project”
+### Case study 14: Bolton Library &Museum Service “Making it REAL Literacy Project”
 
-### What was the aim of this project?
+#### What was the aim of this project?
 
-Making it REAL (Raising Early Achievement in Literacy) is a targeted project that was originally devised by Cathy Nutbrown and Peter Hannon from the University of Sheffield. More information about the aims of the project can be found here: <http://www.real-> online.group.shef.ac.uk/aboutreal-text.html In January 2016, Bolton Library & Museum Service were approached by Bolton Council’s Early years and Childcare Team, who coordinate Making it REAL in Bolton, to be involved with the project. The project involves early years practitioners visiting families at home, as well as holding events both within and outside their setting, to promote family literacy activities.
+Making it REAL (Raising Early Achievement in Literacy) is a targeted project that was originally devised by Cathy Nutbrown and Peter Hannon from the University of Sheffield. More information about the aims of the project can be found here: <http://www.real-online.group.shef.ac.uk/aboutreal-text.html>
 
-### What did you do?
+In January 2016, Bolton Library & Museum Service were approached by Bolton Council’s Early years and Childcare Team, who coordinate Making it REAL in Bolton, to be involved with the project. The project involves early years practitioners visiting families at home, as well as holding events both within and outside their setting, to promote family literacy activities.
 
-We attended REAL project training and networking meetings and talked to the Early Years practitioners about our services and what support we could offer them with the project. We invited the settings involved in the project to bring their families into the library and museum for bespoke workshops. The workshops involved stories and rhymes on a theme of the settings’ choice, as well as information about the library and lots of time to explore the books. Before the library visit took place, wherever possible, we went out to the settings to read a story and collect completed membership forms, so that library cards could be given out during the workshop and families could take books home straight away. We also read stories at a celebration event for Phase 1 of the project at a local Children’s Centre and we are really pleased that the celebration event for Phase 2 will take place at Farnworth Library in March 2017. This will be a family fun day, with lots of different literacy-related activities and will involve all the settings as well as the library and museum service. This project has enabled us to develop stronger relationships with the settings involved, as well as the Council’s Early Years and Childcare Team, which enables us to work together to spread key messages. For example, we have since supported the Early Years and Childcare Team with their Summer Fun events and they have recently supported us with our first ever baby shower in a library.
+#### What did you do?
 
-### What was the outcome?
+We attended REAL project training and networking meetings and talked to the Early Years practitioners about our services and what support we could offer them with the project.
 
-So far, six different settings have brought children and families down to the library as part of the REAL project. Some settings have just brought the children involved in the project and their parents, whilst others have brought whole year groups. We have registered more than 150 children as library members through these visits and they have borrowed at least one book each so far. With Phase 2 of the project, we have also given the children a Bear’s Reading Adventure sticker book, to encourage them to keep coming to the library and maintain their excitement about reading.
+We invited the settings involved in the project to bring their families into the library and museum for bespoke workshops. The workshops involved stories and rhymes on a theme of the settings’ choice, as well as information about the library and lots of time to explore the books.
+
+Before the library visit took place, wherever possible, we went out to the settings to read a story and collect completed membership forms, so that library cards could be given out during the workshop and families could take books home straight away.
+
+We also read stories at a celebration event for Phase 1 of the project at a local Children’s Centre and we are really pleased that the celebration event for Phase 2 will take place at Farnworth Library in March 2017. This will be a family fun day, with lots of different literacy-related activities and will involve all the settings as well as the library and museum service.
+
+This project has enabled us to develop stronger relationships with the settings involved, as well as the Council’s Early Years and Childcare Team, which enables us to work together to spread key messages. For example, we have since supported the Early Years and Childcare Team with their Summer Fun events and they have recently supported us with our first ever baby shower in a library.
+
+#### What was the outcome?
+
+So far, six different settings have brought children and families down to the library as part of the REAL project. Some settings have just brought the children involved in the project and their parents, whilst others have brought whole year groups.
+
+We have registered more than 150 children as library members through these visits and they have borrowed at least one book each so far.
+
+With Phase 2 of the project, we have also given the children a Bear’s Reading Adventure sticker book, to encourage them to keep coming to the library and maintain their excitement about reading.
 
 <!-- PAGE: 53 -->
 
-Settings that have come to the library as part of the REAL project have given very positive feedback about their visits and have indicated that they will now bring groups in for more regular visits. “Hi Emma thanks so much for today. We all had a great time and it was so lovely to see the children so excited about reading!! It was a wonderful experience for them!” Vicky Turner, Gaskell Primary School teacher “We will be coming every term!” Teacher, Canterbury’s Nursery.
+Settings that have come to the library as part of the REAL project have given very positive feedback about their visits and have indicated that they will now bring groups in for more regular visits.
+
+> “Hi Emma thanks so much for today. We all had a great time and it was so lovely to see the children so excited about reading!! It was a wonderful experience for them!”
+>
+> Vicky Turner, Gaskell Primary School teacher
+
+> “We will be coming every term!”
+>
+> Teacher, Canterbury’s Nursery.
 
 <!-- PAGE: 54 -->
 
-## Case study 15: Tameside MBC Libraries “Theatre Tracks”
+### Case study 15: Tameside MBC Libraries “Theatre Tracks”
 
-### What was the aim of this project?
+#### What was the aim of this project?
 
 To develop a connection between Looked After Children and Libraries, encourage young people to utilise the library, and raise self-esteem by gaining an award. The concept was to bring a book to life, so it was easier to engage with.
 
-### What did you do?
+#### What did you do?
 
-The project which brought together performance arts and the written word was collaboration between Born and Bred Dance Theatre, Tameside Libraries and local charity Our Kids Eyes who facilitated funding for the project.  It was developed through consultation with young people of the Children in Care Council.  The project theme was ‘The Railway Children’ by E. Nesbitt. Weekly workshops were held in Denton library, encouraging children to explore the book through dance and drama. In addition participants went to see ‘The Railway Children’ being performed as a play, and experienced a ride on a steam train. Finally they put on a performance for friends and family in the library. Participants gained their Arts Award Discover over the course of the project.
+The project which brought together performance arts and the written word was collaboration between Born and Bred Dance Theatre, Tameside Libraries and local charity Our Kids Eyes who facilitated funding for the project. It was developed through consultation with young people of the Children in Care Council. The project theme was ‘The Railway Children’ by E. Nesbitt. Weekly workshops were held in Denton library, encouraging children to explore the book through dance and drama. In addition participants went to see ‘The Railway Children’ being performed as a play, and experienced a ride on a steam train. Finally they put on a performance for friends and family in the library. Participants gained their Arts Award Discover over the course of the project.
 
-### What was the outcome?
+#### What was the outcome?
 
 - 17 looked after children aged from 6 – 12 attended the sessions, 12 successfully completed Arts Award.
 - Children looked forward to attending every week; the project broke down barriers and changed their perception of libraries and books. Several children joined the library and have borrowed books.
@@ -1201,11 +1307,13 @@ The project which brought together performance arts and the written word was col
 
 <!-- PAGE: 55 -->
 
-## Case study 16: Wirral Libraries “Facilitating the Reading Ahead Scheme to encourage reading”
+### Case study 16: Wirral Libraries “Facilitating the Reading Ahead Scheme to encourage reading”
 
-### What is the aim of this project?
+#### What is the aim of this project?
 
-Reading Ahead run by the Reading Agency is a scheme to encourage participation in reading by choosing six reads, then  rating and reviewing them in a diary. Completers are presented with a certificate as a record of their success. Reading Ahead is aimed at young people and adults who want to increase their reading confidence and build a love of reading The aim is to encourage reluctant readers to take part in reading activities,
+Reading Ahead run by the Reading Agency is a scheme to encourage participation in reading by choosing six reads, then rating and reviewing them in a diary. Completers are presented with a certificate as a record of their success. Reading Ahead is aimed at young people and adults who want to increase their reading confidence and build a love of reading
+
+The aim is to encourage reluctant readers to take part in reading activities,
 
 - Target young people and adults who struggle with the written word or who don’t read for pleasure
 - Engage with people who have a reading disability such as dyslexia
@@ -1213,17 +1321,17 @@ Reading Ahead run by the Reading Agency is a scheme to encourage participation i
 - Change the perception of reading so that it becomes an enjoyable activity
 - To boost reader confidence by offering a tangible proof of their success by awarding certificates
 - Encourage library use by making the library a welcoming, relaxed and inclusive space that is open to everyone
-- Provide reading and auditory materials in the library suitable for  reluctant readers
+- Provide reading and auditory materials in the library suitable for reluctant readers
 
-### What did you do?
+#### What did you do?
 
 - Formed a partnership with Wirral Life Long Learning Services and Unison
-- Encouraged  learners who attend basic Mathematics and English courses within the library environs to take on the Reading Ahead Challenge
+- Encouraged learners who attend basic Mathematics and English courses within the library environs to take on the Reading Ahead Challenge
 - Launched the scheme at Birkenhead Central Library with the author Andy McNab, who himself had reading difficulties when younger, encouraging participation in the scheme. This was attended by staff, members of Unison and students from LifeLong Learners classes
 - Purchased sets of Quick Reads and encouraged staff to signpost these to users who would benefit from borrowing them
 - With the help of our partners we organised an awards day with the Mayor of Wirral to award certificates to those who had taken part
 
-### What was the Outcome?
+#### What was the Outcome?
 
 - 50 people gained a certificate for completing the challenge by of six reads and recording their impressions
 - Used the library space to welcome new users and introduce them to services and materials that can be accessed such as job clubs, courses, reading materials, events DVD etc
@@ -1233,11 +1341,11 @@ Reading Ahead run by the Reading Agency is a scheme to encourage participation i
 
 <!-- PAGE: 56 -->
 
-## Case study 17: Suffolk, Norfolk and Cambridgeshire “Brave New Reads”
+### Case study 17: Suffolk, Norfolk and Cambridgeshire “Brave New Reads”
 
 Brave New Reads is a partnership project between the library services in Norfolk, Suffolk and Cambridgeshire and Writers’ Centre Norwich, supported using funding from Arts Council England, running between 2013 and 2016.
 
-### What were your aims?
+#### What were your aims?
 
 The project aims, as defined in the Grants for the Arts bid, were to:
 
@@ -1247,20 +1355,32 @@ The project aims, as defined in the Grants for the Arts bid, were to:
 - Bring readers together through digital and community-based engagement
 - Up-skill library staff to support adventurous reading.
 
-### What did you do?
+#### What did you do?
 
-In each of the 3 years, the project focussed around a selection of 6 books, chosen by the Readers Circle, a network of over 100 readers throughout the 3 counties.  The books were selected as strong, accessible books that will guide readers beyond their usual reading and potentially out of their comfort zones. The annual programme fell into 2 main elements: the selection process and the promotion delivery:
+In each of the 3 years, the project focussed around a selection of 6 books, chosen by the Readers Circle, a network of over 100 readers throughout the 3 counties. The books were selected as strong, accessible books that will guide readers beyond their usual reading and potentially out of their comfort zones.
 
-- The selection process, which ran from around September to January, was approached as much more than just a logistical necessity, it was very much a part of the reader engagement.   It generated a genuine ownership of the project by the readers involved and created strong relationship between readers, local libraries and the project’s central team.  It also resulted in final selections that featured some fantastic books – recommended by readers for other readers.
-- The promotion itself took place in May and June of each year.  Multiple copies of the 6 selected books were available and heavily promoted in and by the participating libraries.  Attractive, professional print materials were provided.  Alongside this there was a programme of events and activities which enabled readers to engage with each other, the books, the library and in some case the authors.
+The annual programme fell into 2 main elements: the selection process and the promotion delivery:
 
-### What where the outcomes?
+- The selection process, which ran from around September to January, was approached as much more than just a logistical necessity, it was very much a part of the reader engagement. It generated a genuine ownership of the project by the readers involved and created strong relationship between readers, local libraries and the project’s central team. It also resulted in final selections that featured some fantastic books – recommended by readers for other readers.
+- The promotion itself took place in May and June of each year. Multiple copies of the 6 selected books were available and heavily promoted in and by the participating libraries. Attractive, professional print materials were provided. Alongside this there was a programme of events and activities which enabled readers to engage with each other, the books, the library and in some case the authors.
 
-The full project evaluation is yet to be completed and as such full figures and feedback and figures are not yet collated.  However, early indications show the project to have been successful. Numbers participating and the general success of the project grew over the 3 years it ran.  The Readers’ Circle grew from around 50 members in the first year to over 100 in the second and third years. In the final year, book issues for the featured titles were at an average of around 900 per title (in Suffolk).  Several of the featured titles appeared in our lists of most borrowed titles (across all library stock).  For the year 2016-17 to date, one of the titles (The Last Pilot, a debut novel) appeared as the third most borrowed title, after The Girl on the Train and newest Lee Child novel.
+#### What where the outcomes?
+
+The full project evaluation is yet to be completed and as such full figures and feedback and figures are not yet collated. However, early indications show the project to have been successful. Numbers participating and the general success of the project grew over the 3 years it ran. The Readers’ Circle grew from around 50 members in the first year to over 100 in the second and third years.
+
+In the final year, book issues for the featured titles were at an average of around 900 per title (in Suffolk). Several of the featured titles appeared in our lists of most borrowed titles (across all library stock). For the year 2016-17 to date, one of the titles (The Last Pilot, a debut novel) appeared as the third most borrowed title, after The Girl on the Train and newest Lee Child novel.
 
 <!-- PAGE: 57 -->
 
-Attendance at the events and activities was varied across the participating was varied.  The most successful events were those featuring authors of the featured books. A series of ‘Reader Workshops’, in which readers were encouraged to discuss more deeply their reactions to and experiences of reading the books, were offered in participating libraries. Attendance at these was relatively low, it seemed that the concept was difficult to sell.  However, those who did attend reported that they found the sessions enlightening and interesting. One of the aspirations of the project was to reach smaller, more isolated rural communities.  In terms of book loans this was achieved.  However, it was in these locations that it was more difficult to attract an audience for the activities and events and in many cases any success in this respect was reliant on pre-existing book groups. It was clear that in those places where the library staff really engaged with the project it was more successful. Full project evaluation is not yet available.  However, questionnaires completed at the mid-point showed the following:
+Attendance at the events and activities was varied across the participating was varied. The most successful events were those featuring authors of the featured books.
+
+A series of ‘Reader Workshops’, in which readers were encouraged to discuss more deeply their reactions to and experiences of reading the books, were offered in participating libraries. Attendance at these was relatively low, it seemed that the concept was difficult to sell. However, those who did attend reported that they found the sessions enlightening and interesting.
+
+One of the aspirations of the project was to reach smaller, more isolated rural communities. In terms of book loans this was achieved. However, it was in these locations that it was more difficult to attract an audience for the activities and events and in many cases any success in this respect was reliant on pre-existing book groups.
+
+It was clear that in those places where the library staff really engaged with the project it was more successful.
+
+Full project evaluation is not yet available. However, questionnaires completed at the mid-point showed the following:
 
 - New discoveries – 65% of readers surveyed did something new as a direct result of participating in Brave New Reads – this stretches from trying new food and drink to joining a reading group, setting reading challenges, and reading more poetry.
 - Broader reading – 62% of readers felt they had developed increased confidence to read broadly.
@@ -1270,33 +1390,41 @@ Attendance at the events and activities was varied across the participating was 
 
 <!-- PAGE: 58 -->
 
-## Case study 18: Leicestershire “Make Friends with a Book”
+### Case study 18: Leicestershire “Make Friends with a Book”
 
-### What was the aim of this project?
+#### What was the aim of this project?
 
-The aim of the Make Friends With a Book Project  is to reduce social isolation and improve mental and physical health and wellbeing by sharing good quality literature and poetry in groups led by trained volunteers in selected Libraries in Leicestershire.  The model, of using trained volunteers to lead groups, is one developed successfully by The Reader in Liverpool in other locations such as Residential Homes, prisons etc.  Leicestershire Libraries partnered with Public Health who provided funding to support the project. The Reader has been able to supply extensive research undertaken with Liverpool University to support the benefits of this model of reading and social interaction.
+The aim of the Make Friends With a Book Project is to reduce social isolation and improve mental and physical health and wellbeing by sharing good quality literature and poetry in groups led by trained volunteers in selected Libraries in Leicestershire. The model, of using trained volunteers to lead groups, is one developed successfully by The Reader in Liverpool in other locations such as Residential Homes, prisons etc. Leicestershire Libraries partnered with Public Health who provided funding to support the project. The Reader has been able to supply extensive research undertaken with Liverpool University to support the benefits of this model of reading and social interaction.
 
-### What did you do?
+#### What did you do?
 
 - The group was publicised by local Outreach Workers taking flyers to the groups and individuals with whom they liaised. The group was also promoted within the library with all the community groups using the space and at events.
 - Volunteers were recruited through local networks. Training was purchased from The Reader and the 12 volunteers were trained, including 2 members of staff.
 - Shared Reading groups were initially established at 5 libraries. Later more volunteers were recruited and groups set up a 3 more libraries. It has been found that having 2 volunteers for each group works best. This gives flexibility of cover and the opportunity of a different voice and choice of reading matter as leader.
 - Promotional locations now included Dementia groups, Women’s Aid, Well Family Clinics, Supporting Leicestershire Families, local newspapers and other local venues. Staff have also promoted effectively within the library setting
 
-### What was the outcome?
+#### What was the outcome?
 
-### Outcomes for the library service include:
+Outcomes for the library service include:
 
 - Increased loans and footfall
 - Raised profile with groups within the local community such as Dementia Support, Older persons Forums and with individuals.
 - Helping to meet targets for social inclusion and reducing loneliness.
-- Figures to December 2016 indicate that 315 people have benefited from the groups. Feedback was gathered from group members via initial Baseline and then follow up surveys from The Reader, and group leaders collect remarks made. Comments from the members include: “It has become a must for my husband, he has memory problems and looks forward to the group”, (His wife looks for books in the library afterward by the authors they have read.) “I find this group has revitalised the way I think of books. I find it interesting and enjoyable. Authors who I have never read before have come to life for me. Poetry has suddenly become something I now read!!Thank you”
+- Figures to December 2016 indicate that 315 people have benefited from the groups.
+
+Feedback was gathered from group members via initial Baseline and then follow up surveys from The Reader, and group leaders collect remarks made. Comments from the members include:
+
+> “It has become a must for my husband, he has memory problems and looks forward to the group”,
+
+(His wife looks for books in the library afterward by the authors they have read.)
+
+> “I find this group has revitalised the way I think of books. I find it interesting and enjoyable. Authors who I have never read before have come to life for me. Poetry has suddenly become something I now read!!Thank you”
 
 <!-- PAGE: 59 -->
 
-## Case study 19: Blackburn “Community Living Rooms”
+### Case study 19: Blackburn “Community Living Rooms”
 
-### What were the aims of your project?
+#### What were the aims of your project?
 
 - To introduce communities to great art in a place where they feel safe and comfortable.
 - To give communities the lead role in influencing and developing arts and cultural programmes that they want to attend.
@@ -1304,63 +1432,75 @@ The aim of the Make Friends With a Book Project  is to reduce social isolation a
 - To improve mental well-being and reduce isolation in the borough for those aged 50+
 - To support cultural well-being in the borough.
 
-### What did you do?
+#### What did you do?
 
-- The library service made a successful bid to the Arts Council’s ‘Grants for the Arts Libraries Fund’ in 2014, while partners in Age UK, the council’s Healthy Lifestyles & Public Health departments and Friends of Darwen Library also contributed.  Some income was also generated as the project went along, and the Older People’s Forum came on board at a later stage.
-- The project was trialled in libraries serving three diverse communities.  In each setting, groups were formed with existing and new customers who participated in a series of taster sessions which would allow them to try out different experiences and identify preferred programmes for later development.
+- The library service made a successful bid to the Arts Council’s ‘Grants for the Arts Libraries Fund’ in 2014, while partners in Age UK, the council’s Healthy Lifestyles & Public Health departments and Friends of Darwen Library also contributed. Some income was also generated as the project went along, and the Older People’s Forum came on board at a later stage.
+- The project was trialled in libraries serving three diverse communities. In each setting, groups were formed with existing and new customers who participated in a series of taster sessions which would allow them to try out different experiences and identify preferred programmes for later development.
 - Once individual groups had identified their primary areas of interest, related collections of non- fiction books were purchased and allocated to the relevant library.
 - The sessions were facilitated by Action Factory, a community arts organisation who mentored the groups and reported progress to a project management group, sharing ideas and good practise.
 - A virtual project was created, recording and collecting ‘living e-books’ covering diverse topics. Volunteers shared experiences, knowledge and memories, including a series of ‘How to’ demonstrations using a YouTube channel which was specially created for the purpose. <https://www.youtube.com/channel/UCd3McVqILNdGedvj079Nwww>
 
-### What was the outcome?
+#### What was the outcome?
 
 - Local libraries are now thought of as welcoming and creative spaces.
 - The groups evolved along different lines, with a focus on handicrafts & singing (Darwen Library), gardening (Mill Hill Library) and painting & drawing (Blackburn Library).
-- The gardening group later moved to Livesey Library (where they were able to cultivate a plot of land), but retained a presence at Mill Hill Library by alternating between gardening sessions at Livesey and sewing sessions at Mill Hill.  As a group, they have called themselves ‘Sew & Sow’.
-- The groups are now in a transition phase, with Action Factory acting as consultants and facilitators, rather than leaders and organisers.  Each group is responsible for planning its own programme, and has been allocated a share of the remaining funds from the original Arts Council grant to pay for materials and artists to lead sessions.
+- The gardening group later moved to Livesey Library (where they were able to cultivate a plot of land), but retained a presence at Mill Hill Library by alternating between gardening sessions at Livesey and sewing sessions at Mill Hill. As a group, they have called themselves ‘Sew & Sow’.
+- The groups are now in a transition phase, with Action Factory acting as consultants and facilitators, rather than leaders and organisers. Each group is responsible for planning its own programme, and has been allocated a share of the remaining funds from the original Arts Council grant to pay for materials and artists to lead sessions.
 - At the time of writing, all groups are thriving with active, regular membership (although the gardening group has decided to take a break during the winter months, and concentrate all their energy on sewing instead).
 
 <!-- PAGE: 60 -->
 
-- It is hoped that the groups will be successful in terms of attracting further funding and/or generating income to put them on a sustainable footing once their current funding arrangements run out.  The library service will offer them as much assistance as possible.
+- It is hoped that the groups will be successful in terms of attracting further funding and/or generating income to put them on a sustainable footing once their current funding arrangements run out. The library service will offer them as much assistance as possible.
 
 <!-- PAGE: 61 -->
 
-## Case study 20: Solihull “Silent Reading Café”
+### Case study 20: Solihull “Silent Reading Café”
 
-### Concept and Context
+#### Concept and Context
 
-We now inhabit a world where we habitually depend on digital devices, having fewer opportunities to read and relax without any interruptions. Every so often we need to reclaim some silent space and step away. The Silent Reading Café concept is not new, originating in America it has rapidly taken off, a few have been held in this country  in coffee shops and bars and book shops, but  nothing , as far as we knew in a library type environment. Working with the arts team to provide a combined offer and developing the Core as a cultural venue gave us the ideal opportunity to rebrand something we already do, which is to offer space for silent reading but in a new and quirky way.
+We now inhabit a world where we habitually depend on digital devices, having fewer opportunities to read and relax without any interruptions. Every so often we need to reclaim some silent space and step away.
 
-### What is it?
+The Silent Reading Café concept is not new, originating in America it has rapidly taken off, a few have been held in this country in coffee shops and bars and book shops, but nothing , as far as we knew in a library type environment.
 
-It’s not a book-club, rather an hour long digital detox, and a chance to read anything you like in some good company. Silent reading cafes are held once a month in the Ovations area of the Core. Silent reading takes place between 6-7 with the opportunity afterwards to socialise and enjoy coffee and cake. The venture launched on the 31st October 2016, with subsequent cafes being held monthly over a period of 6 months. Target Audience
+Working with the arts team to provide a combined offer and developing the Core as a cultural venue gave us the ideal opportunity to rebrand something we already do, which is to offer space for silent reading but in a new and quirky way.
+
+#### What is it?
+
+It’s not a book-club, rather an hour long digital detox, and a chance to read anything you like in some good company.
+
+Silent reading cafes are held once a month in the Ovations area of the Core. Silent reading takes place between 6-7 with the opportunity afterwards to socialise and enjoy coffee and cake.
+
+The venture launched on the 31st October 2016, with subsequent cafes being held monthly over a period of 6 months.
+
+#### Target Audience
 
 - Young adults 25-40 – seeking the opportunity to zone out and have some quiet down time, but in the company of others
 - Anyone who enjoys reading, but is finding it difficult to find the time
 
-### Outcomes
+#### Outcomes
 
 - Improved well-being of local residents
 - Reading as a cultural activity which can contribute to well being
-- An innovative reading activity for local  residents
+- An innovative reading activity for local residents
 - Enhanced use of the Core Space and facilities after refurbishment
 
 <!-- PAGE: 62 -->
 
-## Case Study 21: Dudley Library Service: Books into Art
+### Case Study 21: Dudley Library Service: Books into Art
 
-### What was the aim of this project?
+#### What was the aim of this project?
 
-Dudley Libraries on behalf of Black Country Libraries in partnership was successful in securing Arts Council funding for an exciting project – Books into Art. Kingswinford Library was chosen for this project because of the space available for performances and group sessions, its High Street location, the enthusiasm of the staff to take part in something innovative and the strong links with the local community who have already shown themselves to be eager to participate. The aim of the project was to encourage people to see libraries differently and to bring books to life through a variety of art forms. The well known classic “The Secret Garden” was chosen as the theme for the artistic transformation and stage setting as it offers a wealth of artistic possibilities plus the book has a message at its heart that gardens and fresh air are good for health and wellbeing
+Dudley Libraries on behalf of Black Country Libraries in partnership was successful in securing Arts Council funding for an exciting project – Books into Art. Kingswinford Library was chosen for this project because of the space available for performances and group sessions, its High Street location, the enthusiasm of the staff to take part in something innovative and the strong links with the local community who have already shown themselves to be eager to participate.
 
-### What did you do?
+The aim of the project was to encourage people to see libraries differently and to bring books to life through a variety of art forms. The well known classic “The Secret Garden” was chosen as the theme for the artistic transformation and stage setting as it offers a wealth of artistic possibilities plus the book has a message at its heart that gardens and fresh air are good for health and wellbeing
+
+#### What did you do?
 
 - Children’s workshops – worked with years 5 and 6 from a local school.
 - Adult workshops – drop in sessions were attended by attendees from existing flower arranging class and members of the writing group
 - Storytelling Café
 
-### What was the outcome?
+#### What was the outcome?
 
 - In all, 203 people visited the library.
 - Children thoroughly enjoyed getting creative and messy, Matt was very good with them and engaged well.
@@ -1370,17 +1510,19 @@ Dudley Libraries on behalf of Black Country Libraries in partnership was success
 
 <!-- PAGE: 63 -->
 
-## Case Study 21: Dudley Libraries Walking Book Club
+### Case Study 21: Dudley Libraries Walking Book Club
 
-### What were the aims?
+#### What were the aims?
 
 A partnership has been established between AGE UK and Dudley Libraries to promote the benefits of walking and reading as both are good for your health, body and mind. The idea of a Walking Reading Group fitted nicely into AGE UKs program of walks with a difference.
 
-### What did you do?
+#### What did you do?
 
-AGE UK plans the one hour walk, completes the risk assessments and provides the walk leaders. Dudley libraries provide the books, and venue for the meeting at the end of the walk and a librarian to facilitate the book discussions. The reading group meets the first Wednesday of the month and starts the walk from a different Dudley borough library each month. During the one hour walk the librarian moves around the group discussing last month’s book with members. The group returns to the library to collect the next book and if time allows further discussions about other books and authors.
+AGE UK plans the one hour walk, completes the risk assessments and provides the walk leaders. Dudley libraries provide the books, and venue for the meeting at the end of the walk and a librarian to facilitate the book discussions.
 
-### What was the outcome?
+The reading group meets the first Wednesday of the month and starts the walk from a different Dudley borough library each month. During the one hour walk the librarian moves around the group discussing last month’s book with members. The group returns to the library to collect the next book and if time allows further discussions about other books and authors.
+
+#### What was the outcome?
 
 - Membership has grown over the year
 - Attendance varies between 5-14 people
