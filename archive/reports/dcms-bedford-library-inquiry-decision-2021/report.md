@@ -4,9 +4,7 @@ title: Final decision letter on public library provision in Bedford
 subtitle: Letter from Minister of State for Digital and Culture stating the Secretary
   of State's decision not to hold a local inquiry into Bedford Council's library provision
 creators:
-- '![Caroline Dinenage MP Signature](assets/signature-caroline-dinenage.jpg)
-
-  Caroline Dinenage MP'
+- Caroline Dinenage MP
 - Department for Digital, Culture, Media and Sport
 publisher: Department for Digital, Culture, Media and Sport
 publication_date: '2021-01-21'
@@ -34,8 +32,6 @@ Bedford Borough Council
 Borough Hall
 Cauldwell Street
 Bedford MK42 9AP
-
-![Caroline Dinenage MP Signature](assets/signature-caroline-dinenage.jpg)
 
 Caroline Dinenage MP
 Minister for Digital and Culture

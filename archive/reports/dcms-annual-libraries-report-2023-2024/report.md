@@ -28,7 +28,12 @@ topics:
 
 <!-- PAGE: 1 -->
 
-# Annual Libraries Report 2023 to 2024 **Department for Culture, Media and Sport** *Presented to Parliament pursuant to Section 17 of the Public Libraries and Museums Act 1964*
+# Annual Libraries Report 2023 to 2024
+
+**Department for Culture, Media and Sport**
+
+*Presented to Parliament pursuant to Section 17 of the Public Libraries and Museums Act 1964*
+
 *September 2024*
 
 ## Ministerial Foreword
@@ -47,14 +52,14 @@ I look forward to supporting the Secretary of State in her statutory role to sup
 
 I look forward to visiting many libraries in the months and years to come and seeing first-hand how they deliver for their communities. In particular, I look forward to meeting the dedicated and passionate staff and volunteers who keep our library network thriving, and to thank them for their hard work and dedication.
 
-### Chris Bryant MP - Minister for Creative Industries, Arts and Tourism
+**Chris Bryant MP - Minister for Creative Industries, Arts and Tourism**
 
 ## 1. Introduction
 
 The Public Libraries and Museums Act 1964 (section 17) requires the Secretary of State to lay annually before Parliament a report on the exercise of their functions under this Act. Those function are to:
 
-* superintend, and promote the improvement of, the public library service provided by local authorities in England; and
-* secure the proper discharge by local authorities of the functions in relation to libraries conferred on them as library authorities by or under the Act.
+- superintend, and promote the improvement of, the public library service provided by local authorities in England; and
+- secure the proper discharge by local authorities of the functions in relation to libraries conferred on them as library authorities by or under the Act.
 
 The report therefore focuses on the exercise of these functions and also the work of the DCMS Libraries team in supporting the sector.
 
@@ -96,7 +101,7 @@ We consider a complaint in two stages. The first stage is a thorough analysis of
 
 The second stage follows careful consideration of any further representations from library users or other interested persons (which are new and/or additional, or bring up to date previous detail submitted in relation to the complaint) before a final ministerial decision letter is issued. All decision [letters are published on the libraries pages](https://www.gov.uk/government/collections/ministerial-letters-regarding-dcms-consideration-of-representations-about-local-library-services) on gov.uk.
 
-Over the period of this annual report, the previous Minister for Arts, Heritage and Libraries  issued a [“minded to”](https://www.gov.uk/government/publications/minded-to-letter-on-public-library-provision-in-calderdale) and [final decision](https://www.gov.uk/government/publications/final-decision-letter-on-public-library-provision-in-calderdale) letter on a formal complaint in respect of Calderdale Council.
+Over the period of this annual report, the previous Minister for Arts, Heritage and Libraries issued a [“minded to”](https://www.gov.uk/government/publications/minded-to-letter-on-public-library-provision-in-calderdale) and [final decision](https://www.gov.uk/government/publications/final-decision-letter-on-public-library-provision-in-calderdale) letter on a formal complaint in respect of Calderdale Council.
 
 ### 2.4 Public Lending Right Scheme
 
@@ -104,18 +109,18 @@ The Public Lending Right (PLR) is the right for authors and other eligible right
 
 PLR payments are made annually by the British Library to eligible authors who register their books with the British Library’s PLR Office. This was particularly challenging this year because of the effects of the wider cyber attack on the British Library; but payments were still made by the statutory deadline.
 
-* PLR Scheme changes
+#### PLR Scheme changes
 
 The Government made some technical changes to the PLR Scheme during this reporting period following a positive response to a public consultation between 28 June to 6 August 2023.
 
 The specific changes made were:
 
-* to amend the Scheme so that it is less prescriptive regarding designation of sampling points, enabling the British Library to increase the sample size with the option to move to collecting comprehensive loans data from all library authorities in the UK; and
-* to remove the requirement, in certain circumstances, for an application for registration of a posthumously eligible book to be made by the deceased author’s personal representatives.
+- to amend the Scheme so that it is less prescriptive regarding designation of sampling points, enabling the British Library to increase the sample size with the option to move to collecting comprehensive loans data from all library authorities in the UK; and
+- to remove the requirement, in certain circumstances, for an application for registration of a posthumously eligible book to be made by the deceased author’s personal representatives.
 
 The changes were brought into force by statutory instrument on 31 October 2023.
 
-* PLR Rate per loan
+#### PLR Rate per loan
 
 Funding allocated by the British Library to PLR for the 2022/23 Scheme year (July 2022 to June 2023) was £6.92 million - with £6.29 million available for payments to authors and other rights holders and £0.63 million for Scheme running costs. The ‘Rate Per Loan’ was calculated in the normal way by dividing the PLR fund by the previous year’s national public library loans figures. This reporting year the new rate per loan was 13.69p (down from the previous rate of 30.53p). This arose from an increase in the number of loans during that year, as the number of book loans returned to levels of loans more consistent with the pre-pandemic period. This had a minimal impact on the overall distribution of earnings and this year the central fund was distributed to 22,698 authors (compared to 21,119 in respect of the 2021/22 Scheme year).
 
@@ -129,9 +134,9 @@ DCMS has published [model byelaws](https://www.gov.uk/government/publications/lo
 
 During this year DCMS has worked with colleagues across government on a wide range of issues – examples are:
 
-* [Creative Industries Sector Vision](https://www.gov.uk/government/publications/creative-industries-sector-vision/creative-industries-sector-vision-a-joint-plan-to-drive-growth-build-talent-and-develop-skills): published in June 2023, this is  a joint plan to drive growth, build talent and develop skills to realise the growth potential in creative clusters, create opportunities for young people and others, and enrich lives and strengthen pride in place across the UK. The CISV references the work of the British Library’s [Business and IP Centre](https://www.bl.uk/business-and-ip-centre/national-network?gclid=CjwKCAjw9J2iBhBPEiwAErwpeamhldHw828M4c4hb626ZOgJ5hpxvJVfjeoKBv8GfH2GQjq4ZlUFpBoC94sQAvD_BwE) national network which provides entrepreneurs and businesses with business support and advice on IP and their [Get Ready for Business Growth](https://www.bl.uk/business-and-ip-centre/get-ready-for-business-growth) programme, which includes teaching businesses how to maximise their Intellectual Property.
-* With the Department for Environment, Food & Rural Affairs on its  ‘[Unleashing Rural Opportunity](https://www.gov.uk/government/publications/unleashing-rural-opportunity/unleashing-rural-opportunity)’ publication - this included an action for DCMS, Arts Council England and the Local Government Association to work with the libraries sector to identify and share best practice on rural libraries.
-* With the Department for Education in relation to its [Reading Framework](https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1178136/The_Reading_Framework_2023.pdf). This now references public libraries as an important resource for teachers, parents and children. DfE spoke on 10 November 2023 at the Association of Senior Children’s and Education Librarians Conference exploring how public libraries and schools library services can listen to the children and young people in their communities and put them at the heart of their service. The Head of DCMS Libraries Team was a member of the expert panel and answered questions raised by attendees.
+- [Creative Industries Sector Vision](https://www.gov.uk/government/publications/creative-industries-sector-vision/creative-industries-sector-vision-a-joint-plan-to-drive-growth-build-talent-and-develop-skills): published in June 2023, this is a joint plan to drive growth, build talent and develop skills to realise the growth potential in creative clusters, create opportunities for young people and others, and enrich lives and strengthen pride in place across the UK. The CISV references the work of the British Library’s [Business and IP Centre](https://www.bl.uk/business-and-ip-centre/national-network?gclid=CjwKCAjw9J2iBhBPEiwAErwpeamhldHw828M4c4hb626ZOgJ5hpxvJVfjeoKBv8GfH2GQjq4ZlUFpBoC94sQAvD_BwE) national network which provides entrepreneurs and businesses with business support and advice on IP and their [Get Ready for Business Growth](https://www.bl.uk/business-and-ip-centre/get-ready-for-business-growth) programme, which includes teaching businesses how to maximise their Intellectual Property.
+- With the Department for Environment, Food & Rural Affairs on its ‘[Unleashing Rural Opportunity](https://www.gov.uk/government/publications/unleashing-rural-opportunity/unleashing-rural-opportunity)’ publication - this included an action for DCMS, Arts Council England and the Local Government Association to work with the libraries sector to identify and share best practice on rural libraries.
+- With the Department for Education in relation to its [Reading Framework](https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1178136/The_Reading_Framework_2023.pdf). This now references public libraries as an important resource for teachers, parents and children. DfE spoke on 10 November 2023 at the Association of Senior Children’s and Education Librarians Conference exploring how public libraries and schools library services can listen to the children and young people in their communities and put them at the heart of their service. The Head of DCMS Libraries Team was a member of the expert panel and answered questions raised by attendees.
 
 Libraries featured strongly on the government’s [Help for Households](https://helpforhouseholds.campaign.gov.uk/) map, highlighting free events taking place in public libraries. The website provided information on what support was available to help with the cost of living and save money.
 
@@ -161,47 +166,42 @@ DCMS commissioned independent research to understand more about why people may n
 
 ### 3.4 DCMS Funding
 
-### The Libraries Improvement Fund
+#### The Libraries Improvement Fund
 
 A further 43 successful projects benefited from £10.2 million of public funding in the third round of the Libraries Improvement Fund (LIF), which was [announced on 25 March 2024](https://www.gov.uk/government/news/nearly-70-museums-and-libraries-across-england-to-benefit-from-33-million-boost). This builds on the 52 successful projects and £9.9 million that was awarded in the first and second rounds of the Fund to help libraries across England to continue to adapt to the changing needs of users.
 
 Examples of some of the LIF projects from Rounds 1 and 2 that completed within the period of this report are included at Annex B.
 
-### Know your Neighbourhood Fund
+#### Know your Neighbourhood Fund
 
 The [Know Your Neighbourhood Fund](https://www.gov.uk/government/news/volunteering-boost-for-charities-libraries-and-museums) (KYN) is a Government funded package designed to widen participation in volunteering and tackle loneliness in disadvantaged areas across England. Over £2.3 million of funding was distributed by Arts Council England via Libraries Connected to 26 library services to create more volunteering opportunities in libraries and support people experiencing, or at risk of, chronic loneliness.
 
 In September 2023, as part of KYN, Libraries Connected hosted a [knowledge sharing event](https://www.youtube.com/playlist?list=PLuc-SY8bUJB3a2ZU-5jOGVOomu_x0CdVz), and hosted further [webinars](https://www.youtube.com/watch?v=1koEUILv4Og&list=PLuc-SY8bUJB3a2ZU-5jOGVOomu_x0CdVz) showcasing the projects that are underway.
 
-### Private Finance Initiatives
+#### Private Finance Initiatives
 
 A library PFI is where private sector investment is used to fund library projects, run and managed by the library authority.
 
 The Department currently has PFI arrangements with:
 
-Bournemouth – Central Library and community library ICT system
-
-Brighton – Jubilee Library
-
-Liverpool – Central Library and Archive Redevelopment
-
-Newcastle – City Library and High Heaton Community Library
-
-Oldham – Oldham Library & Lifelong Learning Centre
-
-Worcester – Worcester Library and History Centre
+- Bournemouth – Central Library and community library ICT system
+- Brighton – Jubilee Library
+- Liverpool – Central Library and Archive Redevelopment
+- Newcastle – City Library and High Heaton Community Library
+- Oldham – Oldham Library & Lifelong Learning Centre
+- Worcester – Worcester Library and History Centre
 
 These arrangements will be coming to an end over future years. Government is starting to work with the relevant library authorities on a rolling basis to ensure they conclude appropriately.
 
 ## 4. Annex A
 
-New Year’s and HM The King’s Birthday Honours list
+**New Year’s and HM The King’s Birthday Honours list**
 
 Congratulations to the following library sector people on being awarded Honours during this reporting year in recognition of their contribution to libraries:
 
 ### Order of the British Empire (OBE)
 
-HM The King’s Birthday 2023
+#### HM The King’s Birthday 2023
 
 Phil Spence. Chief Operating Officer, The British Library. For services to Libraries
 
@@ -209,7 +209,7 @@ Catherine Courtney. Project Director, Artists’ Lives, British Library. For ser
 
 ### Member of the Order of the British Empire (MBE)
 
-HM The King’s Birthday 2023
+#### HM The King’s Birthday 2023
 
 Christine Myhill. Libraries and Heritage Manager, Gateshead and Chair, Association of Senior Children’s and Education Librarians (ASCEL) For services to Public Libraries during Covid-19.
 
@@ -217,25 +217,23 @@ Caroline Thomson Rae. Libraries and Community Assets Manager, London Borough of 
 
 Janet Sally Zmroczek. Former Head, European and Americas Collections, British Library. For services to Literature and Heritage.
 
-New Year 2024
+#### New Year 2024
 
-Dr. Alasdair Bruce,  Boston Spa Renewed Programme Manager (British Library). For services to Libraries.
+Dr. Alasdair Bruce, Boston Spa Renewed Programme Manager (British Library). For services to Libraries.
 
 Carol Stump former Chief Librarian Kirklees’ Council and former President, Libraries Connected. For services to Public Libraries.
 
 ### The British Empire Medal (BEM)
 
-HM The King’s Birthday 2023
+#### HM The King’s Birthday 2023
 
 Kimberly Bryans. For services to Community Managed Libraries in the London Borough of Bexley.
 
-Karolynne Hart. Cultural and Arts Programme Manager, Gateshead Libraries.
-
-New Year 2024. For services to Public Libraries and to the Arts.
+Karolynne Hart. Cultural and Arts Programme Manager, Gateshead Libraries. New Year 2024. For services to Public Libraries and to the Arts.
 
 Julia Robinson. Principal Librarian, South Tyneside Council. For services to public libraries and to the community in the North East of England.
 
-New Year 2024
+#### New Year 2024
 
 Richard Fowler, Library Lead, Harbury Community Library, Warwickshire. For services to Libraries.
 
@@ -243,7 +241,7 @@ Christine Mellor, General Manager, Library Service, North Yorkshire Council. For
 
 ## 5. Annex B
 
-Libraries Improvement Fund (LIF) - Round 1 and 2 Completed Projects
+**Libraries Improvement Fund (LIF) - Round 1 and 2 Completed Projects**
 
 A number of library services in England have completed projects to upgrade their buildings or improve digital infrastructure using funding from Round 1 and Round 2 during the reporting year. Examples of these projects include:
 
@@ -283,62 +281,67 @@ ACE is the national [development agency](https://www.artscouncil.org.uk/supporti
 
 ACE continues to [support libraries](https://www.artscouncil.org.uk/supporting-libraries) to develop their practice; advocates for their value, impact and public benefit; and invests in projects and infrastructure across the public library sector that reflect their strategy, [Let’s Create](https://www.artscouncil.org.uk/letscreate). The Libraries Director and Team are important sector advocates and use ACE’s convening power to foster partnership working to maximise libraries’ potential locally, regionally, nationally and internationally.
 
-### Advocacy and Leadership
+#### Advocacy and Leadership
 
 ACE convenes and chairs the [English Public Library Strategic Working Group](https://www.artscouncil.org.uk/supporting-arts-museums-and-libraries/supporting-libraries/english-public-libraries-stakeholder-working-group) (EPL), bringing together stakeholders across the sector to develop policy and partnerships to target resource and investment in issues of significant impact on the library sector. EPL works with councillors and Heads of Library Services.
 
-### Working with partners to develop policy frameworks and infrastructure
+#### Working with partners to develop policy frameworks and infrastructure
 
 ACE has:
 
-* Commissioned an options appraisal for a public libraries data platform
-* Undertaken the annual refresh and publication of [English Library Basic Data Set](https://www.artscouncil.org.uk/supporting-arts-museums-and-libraries/supporting-libraries)
-* Supported a [Regional Development](https://www.librariesconnected.org.uk/page/regional-development-0) Programme to establish strategic objectives in 9 regions with Libraries Connected to continue to deliver a regional support programme across 2023-2026. The new posts were created with Libraries Connected working with each of the 9 regions to establish priorities and to work alongside Arts Council Library Relationship Managers.
-* Worked with the Association of Senior Childrens and Education Librarians (ASCEL) to [develop research](https://www.ascel.org.uk/itt-school-library-services) on the number, reach and location of school library services in England.
-* Funded CILIP to develop [Future Libraries](https://www.cilip.org.uk/general/custom.asp?page=future-libraries) guidance and a toolkit to support libraries to horizon scan and develop strategies based on futures literacy.
-* Agreed a framework for, explored capacity to deliver, and commenced the programme build of an accreditation scheme.
-* Signed a refreshed [collaboration agreement](https://www.artscouncil.org.uk/creative-matters/news/arts-council-england-and-national-archives-sign-new-agreement) with The National Archive to promote a comprehensive cultural public offer foregrounding the rich diversity of arts, museums, libraries and archives.
+- Commissioned an options appraisal for a public libraries data platform
+- Undertaken the annual refresh and publication of [English Library Basic Data Set](https://www.artscouncil.org.uk/supporting-arts-museums-and-libraries/supporting-libraries)
+- Supported a [Regional Development](https://www.librariesconnected.org.uk/page/regional-development-0) Programme to establish strategic objectives in 9 regions with Libraries Connected to continue to deliver a regional support programme across 2023-2026. The new posts were created with Libraries Connected working with each of the 9 regions to establish priorities and to work alongside Arts Council Library Relationship Managers.
+- Worked with the Association of Senior Childrens and Education Librarians (ASCEL) to [develop research](https://www.ascel.org.uk/itt-school-library-services) on the number, reach and location of school library services in England.
+- Funded CILIP to develop [Future Libraries](https://www.cilip.org.uk/general/custom.asp?page=future-libraries) guidance and a toolkit to support libraries to horizon scan and develop strategies based on futures literacy.
+- Agreed a framework for, explored capacity to deliver, and commenced the programme build of an accreditation scheme.
+- Signed a refreshed [collaboration agreement](https://www.artscouncil.org.uk/creative-matters/news/arts-council-england-and-national-archives-sign-new-agreement) with The National Archive to promote a comprehensive cultural public offer foregrounding the rich diversity of arts, museums, libraries and archives.
 
-### Investment to strengthen digital scope, capacity and access
+#### Investment to strengthen digital scope, capacity and access
 
 This is achieved by:
 
-* Supporting [LibraryOn](https://www.artscouncil.org.uk/supporting-arts-museums-and-libraries/supporting-libraries/libraryon#:~:text=Since%202018%2C%20the%20British%20Library,and%20library%20users%20can%20access.), an evolving single digital presence to drive up online and physical library footfall, increasing discoverability and access to services and collections. This includes a grants programme for public libraries in England to improve online presence.
-* Exploring e-licensing models, aiming to increase affordability and availability of digital content to public library services
+- Supporting [LibraryOn](https://www.artscouncil.org.uk/supporting-arts-museums-and-libraries/supporting-libraries/libraryon#:~:text=Since%202018%2C%20the%20British%20Library,and%20library%20users%20can%20access.), an evolving single digital presence to drive up online and physical library footfall, increasing discoverability and access to services and collections. This includes a grants programme for public libraries in England to improve online presence.
+- Exploring e-licensing models, aiming to increase affordability and availability of digital content to public library services
 
-### Investing in specific projects to strengthen library delivery
+#### Investing in specific projects to strengthen library delivery
 
 These include:
 
-* [Get Ready for Business Growth](https://www.bl.uk/bipc/) a BIPC national programme developing the sustainability of SMEs in the creative industries.
-* Support for The Reading Agency’s Summer Reading Challenge  cross-authority business model.
-* [Future Funding](https://www.librariesconnected.org.uk/page/future-funding-programme) – building local capacity to diversify income streams.
-* [Managing Safe and Inclusive Libraries](https://www.cilip.org.uk/general/custom.asp?page=safe-and-inclusive-guide) guidance and toolkit.
-* [Guidance on Seeking and Securing Developer Contributions for Library and Archive Provision in England](https://www.artscouncil.org.uk/research-and-data/guidance-seeking-and-securing-developer-contributions-library-and-archive-provision-england), supported in partnership with The National Archives.
+- [Get Ready for Business Growth](https://www.bl.uk/bipc/) a BIPC national programme developing the sustainability of SMEs in the creative industries.
+- Support for The Reading Agency’s Summer Reading Challenge cross-authority business model.
+- [Future Funding](https://www.librariesconnected.org.uk/page/future-funding-programme) – building local capacity to diversify income streams.
+- [Managing Safe and Inclusive Libraries](https://www.cilip.org.uk/general/custom.asp?page=safe-and-inclusive-guide) guidance and toolkit.
+- [Guidance on Seeking and Securing Developer Contributions for Library and Archive Provision in England](https://www.artscouncil.org.uk/research-and-data/guidance-seeking-and-securing-developer-contributions-library-and-archive-provision-england), supported in partnership with The National Archives.
 
-### Supporting workforce and place-based initiatives
+#### Supporting workforce and place-based initiatives
 
 These include
 
-* Supporting CILIP and Libraries Connected to strengthen workforce skills, including an [induction pack](https://www.cilip.org.uk/page/inductionpack) for new public library staff and a [digital skills](https://www.cilip.org.uk/page/digital-leadership-course) programme.
-* Funding a [Peer Challenges and a cross-cultural Senior Officer programme](https://www.local.gov.uk/publications/introduction-peer-challenge-process-and-role-peers) of leadership essentials and networking, with the introduction of a [New and Emerging Library Leaders](https://www.local.gov.uk/arts-culture-and-libraries-2024) programme. delivered by the LGA.
-* Investing in [The Europe Challenge](https://theeuropechallenge.eu/), enabling a number of libraries in England to develop place-based projects addressing local social challenges.
+- Supporting CILIP and Libraries Connected to strengthen workforce skills, including an [induction pack](https://www.cilip.org.uk/page/inductionpack) for new public library staff and a [digital skills](https://www.cilip.org.uk/page/digital-leadership-course) programme.
+- Funding a [Peer Challenges and a cross-cultural Senior Officer programme](https://www.local.gov.uk/publications/introduction-peer-challenge-process-and-role-peers) of leadership essentials and networking, with the introduction of a [New and Emerging Library Leaders](https://www.local.gov.uk/arts-culture-and-libraries-2024) programme. delivered by the LGA.
+- Investing in [The Europe Challenge](https://theeuropechallenge.eu/), enabling a number of libraries in England to develop place-based projects addressing local social challenges.
 
-### Programme funding
+#### Programme funding
 
 Libraries within the 2023-26 National Portfolio delivered a first year of activity including:
 
-* Gloucestershire Libraries’ Ageing with Creativity choir, helping to combat loneliness and isolation among the over-65s;
-* Sefton Libraries’ ‘Dreams of Jasmine’ poetry project working with women with experience of migration.
+- Gloucestershire Libraries’ Ageing with Creativity choir, helping to combat loneliness and isolation among the over-65s;
+- Sefton Libraries’ ‘Dreams of Jasmine’ poetry project working with women with experience of migration.
 
 National Lottery Project Grants, tailored to the four Universal Library Offers, continues to fund significant library projects. 2023/24 funded projects include:
 
-* Hackney Libraries’ Art at Heart programme which places creativity, community engagement and skills development at the heart of local libraries;
-* Blackpool Libraries’ tech project offering aspirational digital opportunities to young people using VR (Virtual Reality) and cutting-edge technology to tell stories; and Staffordshire Libraries’ young readers and writers’ programme;
-* ACE held National Lottery Project Grant roadshows for libraries across England, highlighting the funding available for projects focussing on the four Universal Library Offers;
-* ACE funded Libraries Connected to distribute grants to the 152 library services for activities that were reflective/celebratory of the King’s Coronation, and which incorporated any of the coronation’s themes of ‘youth, community, diversity, and sustainability’. Some services joined up regionally and used the investment for the whole region while others used the investment locally. Examples included: * Yorkshire & Humber – Playboxes for a nominated library within each service (fun and engaging self-serve activities for children under five and their families to enjoy in the library). * Southwest - #readtoyourseeds, partnering with Eden Project and the National Wildflower Centre to procure wildflower seeds for distribution through libraries. * Leicestershire - worked with Babygigs (music and instruments for early years). * Camden - worked with a visual artist based in Kentish Town to explore themes such as king making and commemoration. * Islington - Rub a Dub social event, focused on older age groups.
-* ACE has administered 3 rounds of the LIF (Libraries Improvement Fund) programme; evaluation of round 1 will be available August 2025.
-* The first year of activity in the ACE-commissioned Know Your Neighbourhood programme has commenced, focussing on volunteer recruitment to deliver activities to reduce social isolation and loneliness; an example is Middlesbrough’s Residents in Bloom activity which aimed to reduce loneliness amongst care home residents.
+- Hackney Libraries’ Art at Heart programme which places creativity, community engagement and skills development at the heart of local libraries;
+- Blackpool Libraries’ tech project offering aspirational digital opportunities to young people using VR (Virtual Reality) and cutting-edge technology to tell stories; and Staffordshire Libraries’ young readers and writers’ programme;
+- ACE held National Lottery Project Grant roadshows for libraries across England, highlighting the funding available for projects focussing on the four Universal Library Offers;
+- ACE funded Libraries Connected to distribute grants to the 152 library services for activities that were reflective/celebratory of the King’s Coronation, and which incorporated any of the coronation’s themes of ‘youth, community, diversity, and sustainability’. Some services joined up regionally and used the investment for the whole region while others used the investment locally. Examples included:
+  - Yorkshire & Humber – Playboxes for a nominated library within each service (fun and engaging self-serve activities for children under five and their families to enjoy in the library).
+  - Southwest - #readtoyourseeds, partnering with Eden Project and the National Wildflower Centre to procure wildflower seeds for distribution through libraries.
+  - Leicestershire - worked with Babygigs (music and instruments for early years).
+  - Camden - worked with a visual artist based in Kentish Town to explore themes such as king making and commemoration.
+  - Islington - Rub a Dub social event, focused on older age groups.
+- ACE has administered 3 rounds of the LIF (Libraries Improvement Fund) programme; evaluation of round 1 will be available August 2025.
+- The first year of activity in the ACE-commissioned Know Your Neighbourhood programme has commenced, focussing on volunteer recruitment to deliver activities to reduce social isolation and loneliness; an example is Middlesbrough’s Residents in Bloom activity which aimed to reduce loneliness amongst care home residents.
 
 ### 6.2 Libraries Connected
 
@@ -348,39 +351,39 @@ In this reporting year its focus was on supporting library services as they navi
 
 Other major programmes and strands of work in 2023/24 included:
 
-### Rural libraries
+#### Rural libraries
 
 Following on from the Defra publication [Unleashing rural opportunity](https://www.gov.uk/government/publications/unleashing-rural-opportunity), Libraries Connected convened a roundtable to identify the major challenges and opportunities facing rural library services. This led to the appointment of a rural libraries representative to the Arts Council’s rural stakeholders group, a webinar with the Rural Services Network and engagement with Action with Communities in Rural England, among other rural organisations. A briefing with policy proposals will be published in the next reporting year.
 
-New guidance notes: Creating Safer Libraries and Open Access Libraries
+#### New guidance notes: Creating Safer Libraries and Open Access Libraries
 
 Libraries Connected published new guidance notes addressing two important emerging issues within the sector. [Creating Safer Libraries](https://www.librariesconnected.org.uk/resource/guidance-note-creating-safer-libraries) offers clear, concise guidance on preventing, managing and responding to disruptive behaviour in public libraries, while [Open Access Libraries](https://www.librariesconnected.org.uk/resource/guidance-note-open-access-libraries) sets out best practice and advice in using self-service technology to extend opening hours.
 
-### Regional Development Programme
+#### Regional Development Programme
 
 Libraries Connected’s [Regional Development Programme](https://www.librariesconnected.org.uk/page/regional-development-0) was formally launched in November, with the appointment of an expert team. The programme will develop the charity’s nine regional public library networks into strategic partnerships that can deliver social impacts at scale, funded by investment from national, regional, and sub-regional sources. Arts Council England has provided a grant of £450,000 over the next three years, with an additional grant of £90,000 from The Combined Regions.
 
-### Warm Welcome Campaign
+#### Warm Welcome Campaign
 
 Libraries Connected was again a partner of the [Warm Welcome Campaign](https://www.warmwelcome.uk/), a network of public spaces offering warmth and friendship during the winter months. Research by Libraries Connected found that 93% of its member libraries offered a warm spaces scheme in the winter.
 
-### Elicensing
+#### Elicensing
 
 Libraries Connected, with funding from Arts Council England, began a new project with the aim of increasing the affordability and availability of ebooks to public libraries. Working with publishers, library services and their digital content platforms, it is piloting a range of simpler, more flexible licences. Alongside this pilot Libraries Connected commissioned market and audience research into library users’ book buying and borrowing habits. The pilot and research are due to be completed in late 2024, after which a report with recommendations will be published.
 
-### University of East Anglia research
+#### University of East Anglia research
 
 Libraries Connected East, the eastern regional network of Libraries Connected, commissioned the University of East Anglia to produce a research report and develop an evaluation tool aiming to help measure, manage, and evidence the impact of social connections in libraries. The project was funded by library services in the East of England, together with a £30,000 contribution from Arts Council England and published in a report titled [Libraries for living, and for living better.](https://www.librariesconnected.org.uk/resource/libraries-living-and-living-better)
 
-### Ready to Learn
+#### Ready to Learn
 
 [The Ready to Learn campaign](https://www.librariesconnected.org.uk/news/use-libraries-help-get-children-school-ready-say-teachers) highlighted the crucial role libraries play in helping young children settle in and succeed at school. As part of the campaign, Libraries Connected commissioned a poll of primary teachers, 90% of whom agreed that visiting a public library regularly can help young children prepare for starting school.
 
-### Know Your Neighbourhood
+#### Know Your Neighbourhood
 
 2023/24 saw the launch of the 26 projects that received funding through Know Your Neighbourhood, a £29 million package from DCMS designed to widen participation in volunteering and tackle loneliness in 27 disadvantaged areas across England. Libraries Connected is one of three delivery bodies working in partnership with Arts Council England to deliver £5 million of the KYN Fund to arts and culture organisations.
 
-### Workforce Development
+#### Workforce Development
 
 Libraries Connected continued to offer online and physical training and events to public library staff. The online courses remained popular with over 2500 online module enrollments. The most popular course, with over 600 enrollments, was ‘Key Digital skills’ which was funded by the DCMS and links to the Online Media Literacy Strategy.
 
@@ -394,24 +397,24 @@ ASCEL’s focus in 2023/24 was to amplify youth voice across the sector, develop
 
 ASCEL’s major programmes included:
 
-* Youth Engagement Network: Eight library services were involved during the 2023-24 pilot phase, working with young people aged 11-13 from all ethnic and cultural backgrounds who identify as LGBT+ and disabled and D/deaf.
-* Training Programme: ASCEL’s training programme is tailored to reflect the specific needs of the library workforce delivering services for young people and families across the country.
-* [Annual Conference](https://www.ascel.org.uk/news/ascel-conference-2023): ASCEL’s annual conference ‘Back to the Future’ explored the evolving landscape for children’s and school library services.
-* Schools Library Service Research: ASCEL commissioned University of Leeds to commence research on current SLS provision across England.
+- Youth Engagement Network: Eight library services were involved during the 2023-24 pilot phase, working with young people aged 11-13 from all ethnic and cultural backgrounds who identify as LGBT+ and disabled and D/deaf.
+- Training Programme: ASCEL’s training programme is tailored to reflect the specific needs of the library workforce delivering services for young people and families across the country.
+- [Annual Conference](https://www.ascel.org.uk/news/ascel-conference-2023): ASCEL’s annual conference ‘Back to the Future’ explored the evolving landscape for children’s and school library services.
+- Schools Library Service Research: ASCEL commissioned University of Leeds to commence research on current SLS provision across England.
 
 ASCEL’s Member Network highlighted successful local delivery and partnerships to spread good practice that contributes to key national agendas including:
 
-* Family Hubs and [support for children and families in their earliest years](https://www.local.gov.uk/publications/how-council-library-services-can-support-children-and-families-earliest-years)
-* Holiday Activity and Food programmes
-* Reading for pleasure and literacy programmes delivery including the Summer Reading Challenge and Bookstart
-* School readiness, speech, language and communication development
-* Reducing inequality and improving economic wellbeing
-* Inclusive services for children with special educational needs
-* Supporting mental wellbeing of children, parents and carers
-* Reducing digital inequality through digital skills and access to technology
-* Culture and creativity opportunities outside of school settings
-* Boosting confidence through volunteering and apprenticeships
-* Tackling rural isolation.
+- Family Hubs and [support for children and families in their earliest years](https://www.local.gov.uk/publications/how-council-library-services-can-support-children-and-families-earliest-years)
+- Holiday Activity and Food programmes
+- Reading for pleasure and literacy programmes delivery including the Summer Reading Challenge and Bookstart
+- School readiness, speech, language and communication development
+- Reducing inequality and improving economic wellbeing
+- Inclusive services for children with special educational needs
+- Supporting mental wellbeing of children, parents and carers
+- Reducing digital inequality through digital skills and access to technology
+- Culture and creativity opportunities outside of school settings
+- Boosting confidence through volunteering and apprenticeships
+- Tackling rural isolation.
 
 ### 6.4 The British Library
 
@@ -419,11 +422,11 @@ The British Library is a non-departmental public body sponsored by DCMS. As a le
 
 Although the British Library is not governed by the Secretary of State’s duty under the Public Libraries and Museums Act 1964, it plays an important and active role across the public libraries sector, including administration of the Public Lending Right scheme.
 
-The Public Lending Right Scheme
+#### The Public Lending Right Scheme
 
 The British Library administers Public Lending Right (PLR), the scheme through which authors are remunerated by the government for loans made by public libraries. This is covered in more detail in the body of this report.
 
-Partnerships with public libraries
+#### Partnerships with public libraries
 
 The British Library continued to work closely with public libraries in England and across the UK, through a number of key collaborations.
 
@@ -431,11 +434,11 @@ The Library’s network of [Business & IP (Intellectual Property) Centres](https
 
 [Democratising Entrepreneurship 2.0](https://www.artscouncil.org.uk/democratising-entrepreneurship) revealed that the BIPC national network:
 
-* Supported 62,900 individuals, 43% of whom were accessing business support services for the first time.
-* Helped to establish 18,175 new business (24 per working day),
-* Assisted both new and existing business to create an additional 6,124 jobs and £248m in turnover.
-* Generated £158m of Gross Value Added, with a payback of £6.63 for every £1 spent on the service.
-* Delivered a uniquely diverse model of business support: 72% of new business owners were women, 26% from a black and Asian minority ethnic background, 10% had a disability and 25% were previously unemployed.
+- Supported 62,900 individuals, 43% of whom were accessing business support services for the first time.
+- Helped to establish 18,175 new business (24 per working day),
+- Assisted both new and existing business to create an additional 6,124 jobs and £248m in turnover.
+- Generated £158m of Gross Value Added, with a payback of £6.63 for every £1 spent on the service.
+- Delivered a uniquely diverse model of business support: 72% of new business owners were women, 26% from a black and Asian minority ethnic background, 10% had a disability and 25% were previously unemployed.
 
 The [Living Knowledge Network](https://living-knowledge-network.co.uk/) was launched by the Library and its partners in 2019 as a UK wide partnership of over 30 national and local libraries which enables collaborative working to increase their impact – creating unique services and memorable experiences for the Network’s audiences, improving knowledge exchange, and sharing skills and resources for professional development.
 

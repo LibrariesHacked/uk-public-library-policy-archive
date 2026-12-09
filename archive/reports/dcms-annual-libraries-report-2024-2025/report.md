@@ -32,7 +32,9 @@ Presented to Parliament pursuant to Section 17 of the Public Libraries and Museu
 
 July 2025.
 
-<!-- PAGE: 2 --> <!-- PAGE: 3 -->
+<!-- PAGE: 2 -->
+
+<!-- PAGE: 3 -->
 
 Department for Culture, Media and Sport.
 
@@ -55,6 +57,7 @@ Department for Culture, Media & Sport
 © Crown copyright 2025
 
 ISBN 978-1-5286-5777-8
+
 E03135513.
 
 <!-- PAGE: 5 -->
@@ -104,8 +107,8 @@ I look forward to engaging with library services across the country, building on
 
 Section 17 of the Public Libraries and Museums Act 1964 (the Act) requires the Secretary of State to lay annually before Parliament a report on the exercise of their functions under this Act. Those functions include a duty to:
 
-* superintend, and promote the improvement of, the public library service provided by local authorities in England; and
-* secure the proper discharge by local authorities of the functions in relation to libraries conferred on them as library authorities by or under the Act.
+- superintend, and promote the improvement of, the public library service provided by local authorities in England; and
+- secure the proper discharge by local authorities of the functions in relation to libraries conferred on them as library authorities by or under the Act.
 
 The report focuses on the exercise of these functions and also the work of the DCMS Libraries team in supporting the sector. It covers the period April 2024 to March 2025.
 
@@ -137,11 +140,11 @@ The DCMS Libraries team also leads on policy areas including: the Public Lending
 
 ### 2.1 Library Usage and Research
 
-* Annual Participation Survey Data
+#### Annual Participation Survey Data
 
 The [Participation Survey](https://www.gov.uk/government/collections/participation-survey) provides nationally representative estimates of physical and digital engagement with the arts, heritage, museums & galleries, and libraries, as well as engagement with tourism, major events, live sports and digital. The annual survey results for 2024/25 will be published in Summer 2025.
 
-* Quarterly Participation Survey Data
+#### Quarterly Participation Survey Data
 
 Quarterly Participation Survey data for the first three quarters of the reporting period shows the following percentage of adults engaged with library services physically or digitally in the last 12 months:
 
@@ -170,12 +173,12 @@ The most popular physical activities in libraries are indicated in the table bel
 
 The fourth quarter data (January to March 2025) is expected to be published on GOV.UK in the autumn.
 
-* Understanding the barriers to library use
+#### Understanding the barriers to library use
 
 DCMS commissioned Ipsos to “investigate the main reasons why people do not use or engage with libraries and understand potential effective policy interventions that could be deployed by local or national government to promote library usage”.
 
-* Phase 1 was an exploratory qualitative approach including 22 focus groups, 20 depth interviews and an online journal task during which 12 participants took part in depth interviews to understand why some people were not engaged with libraries. The Report and Written Ministerial Statement were published in the House on 31 October 2024.
-* Phase 2 - was to test the findings and insights from phase 1 at scale through a nationally representative survey this contract was awarded to Ipsos in November 2024. The work ran to March 2025, and the report will be published in Summer 2025.
+- Phase 1 was an exploratory qualitative approach including 22 focus groups, 20 depth interviews and an online journal task during which 12 participants took part in depth interviews to understand why some people were not engaged with libraries. The Report and Written Ministerial Statement were published in the House on 31 October 2024.
+- Phase 2 - was to test the findings and insights from phase 1 at scale through a nationally representative survey this contract was awarded to Ipsos in November 2024. The work ran to March 2025, and the report will be published in Summer 2025.
 
 ### 2.2 Superintendence
 
@@ -193,12 +196,12 @@ We encourage councils to engage with the DCMS libraries team when they are consi
 
 In this reporting period DCMS directly engaged with 53 local authorities in relation to their library service. This involved:
 
-* holding introductory meetings with newly elected library portfolio holders, newly appointed library lead officers and local authority chief executives;
-* signposting councils to best practice guidance when they are developing library strategies;
-* assessing proposed changes to library services and the results of public consultations;
-* answering queries on statutory duties under the 1964 Act;
-* providing updates on funding opportunities; and
-* discussing other library-related matters.
+- holding introductory meetings with newly elected library portfolio holders, newly appointed library lead officers and local authority chief executives;
+- signposting councils to best practice guidance when they are developing library strategies;
+- assessing proposed changes to library services and the results of public consultations;
+- answering queries on statutory duties under the 1964 Act;
+- providing updates on funding opportunities; and
+- discussing other library-related matters.
 
 ### 2.4 Formal complaints
 
@@ -240,29 +243,27 @@ During the reporting period, an ACE-led working group on library data met regula
 
 ### 2.8 DCMS Funding
 
-* Libraries Improvement Fund
+#### Libraries Improvement Fund
 
 On 20 February the Secretary of State, Rt Hon Lisa Nandy MP, [announced](https://www.gov.uk/government/news/museums-and-libraries-set-to-receive-a-share-of-over-30-million-of-funding-to-improve-access-to-arts-and-culture) funding of £5.5 million for the Libraries Improvement Fund as part of the Government’s commitment to ensure libraries are able to upgrade their physical and digital infrastructure to adapt to changing user needs and can be enjoyed by future generations. Expressions of interest for funding opened on 6 May 2025.
 
 This funding for 2025/26 builds on the £20.5 million which has already supported 95 projects in the first three rounds of LIF covering the period 2021 to 2025. Examples of some of the LIF projects from the earlier rounds that have completed within the period of this report are included at Annex B.
 
-* Private Finance Initiatives
+#### Private Finance Initiatives
 
 A library PFI is where private sector investment is used to fund library projects, run and managed by the library authority.
 
 The Department currently has PFI arrangements with the following local authorities:
 
-Bournemouth – Central Library and community library ICT system
+- Bournemouth – Central Library and community library ICT system
+- Brighton – Jubilee Library
+- Liverpool – Central Library and Archive Redevelopment
 
-Brighton – Jubilee Library
+<!-- PAGE: 13 -->
 
-Liverpool – Central Library and Archive Redevelopment <!-- PAGE: 13 -->
-
-Newcastle – City Library and High Heaton Community Library
-
-Oldham – Oldham Library & Lifelong Learning Centre
-
-Worcester – Worcester Library and History Centre
+- Newcastle – City Library and High Heaton Community Library
+- Oldham – Oldham Library & Lifelong Learning Centre
+- Worcester – Worcester Library and History Centre
 
 These arrangements will be coming to an end over future years. The government is working with the relevant library authorities to manage this process smoothly.
 
@@ -272,7 +273,7 @@ The Public Lending Right (PLR) is the right for authors and other eligible right
 
 PLR payments are made annually by the British Library to eligible authors who register their books with the British Library’s PLR Office.
 
-* PLR Rate per loan
+#### PLR Rate per loan
 
 The PLR Scheme year runs from 1 July to 30 June each year. Payments for the Scheme year 2023/24 were made in 2024/25. The British Library reaches the estimated figure of loans of each eligible book by collecting actual loans data from a representative sample of public libraries throughout the UK and then ‘grossing’ up using total overall loan figures obtained by the ACE Libraries Data Group (English Libraries only), the PLR sample, directly from Library Authorities, and through estimation (using established methodology) where actual figures have been unobtainable.
 
@@ -284,14 +285,14 @@ During this year DCMS has worked with colleagues across government on a wide ran
 
 <!-- PAGE: 14 -->
 
-* Liaising with library stakeholders so they could respond to the Department for Education [call for evidence on its Curriculum and Assessment Review.](https://www.gov.uk/government/calls-for-evidence/improving-the-curriculum-and-assessment-system)
-* Regular bi-laterals with the Department for Education on cross cutting issues including promoting the benefits of reading and better integration of public libraries into policy work which supports families and early years. Also building on the work of [the reading framework](https://www.gov.uk/government/publications/the-reading-framework-teaching-the-foundations-of-literacy) guidance for primary and secondary schools by exploring ways to prompt education establishments to understand the potential power of library partnerships.
-* Regular bi-laterals with the Department for Science, Innovation and Technology’s Digital Inclusion team on the [National Digital Inclusion Action Plan](https://www.gov.uk/government/publications/digital-inclusion-action-plan-first-steps).
-* Regular engagement with the Department of Business and Trade, especially around their Small Business work. DCMS facilitated a presentation by the British Library, with IPO, to the Small Business Forum to raise awareness of the network with relevant officials from across Government.
-* Working with the Department for Environment, Food & Rural Affairs to ensure that any policy work to support access to digital services engages library services; to build on the importance of libraries as rural community infrastructure; and to highlight the potential for public libraries to be used as a hub to deliver assisted digital support services for those in rural areas.
-* Working with the Cabinet Office (Government Digital Service) to discuss the potential for increased reference to libraries as assisted digital partners for digital by default government services.
-* Regular bilaterals with the Ministry of Justice to discuss how stronger links could be built between prison libraries and public libraries.
-* Regular bi-laterals with the Department for Work and Pensions to explore ways to strengthen the links between DWP’s local partnership managers and the local library service. Through this joint working both parties have been able to maximise their impact and connect with local communities.
+- Liaising with library stakeholders so they could respond to the Department for Education [call for evidence on its Curriculum and Assessment Review.](https://www.gov.uk/government/calls-for-evidence/improving-the-curriculum-and-assessment-system)
+- Regular bi-laterals with the Department for Education on cross cutting issues including promoting the benefits of reading and better integration of public libraries into policy work which supports families and early years. Also building on the work of [the reading framework](https://www.gov.uk/government/publications/the-reading-framework-teaching-the-foundations-of-literacy) guidance for primary and secondary schools by exploring ways to prompt education establishments to understand the potential power of library partnerships.
+- Regular bi-laterals with the Department for Science, Innovation and Technology’s Digital Inclusion team on the [National Digital Inclusion Action Plan](https://www.gov.uk/government/publications/digital-inclusion-action-plan-first-steps).
+- Regular engagement with the Department of Business and Trade, especially around their Small Business work. DCMS facilitated a presentation by the British Library, with IPO, to the Small Business Forum to raise awareness of the network with relevant officials from across Government.
+- Working with the Department for Environment, Food & Rural Affairs to ensure that any policy work to support access to digital services engages library services; to build on the importance of libraries as rural community infrastructure; and to highlight the potential for public libraries to be used as a hub to deliver assisted digital support services for those in rural areas.
+- Working with the Cabinet Office (Government Digital Service) to discuss the potential for increased reference to libraries as assisted digital partners for digital by default government services.
+- Regular bilaterals with the Ministry of Justice to discuss how stronger links could be built between prison libraries and public libraries.
+- Regular bi-laterals with the Department for Work and Pensions to explore ways to strengthen the links between DWP’s local partnership managers and the local library service. Through this joint working both parties have been able to maximise their impact and connect with local communities.
 
 <!-- PAGE: 15 -->
 
@@ -311,8 +312,8 @@ Nicholas Poole - Former Chief Executive Officer, Chartered Institute of Library 
 
 HM The King’s Birthday 2024
 
-* Julie Kay Duffy - Vision Impairment Services Officer, Portsmouth Library Service. For services to Public Libraries and to the community in Portsmouth
-* Andrea Claire Ellison - Former Chief Librarian, Leeds Libraries. For services to Libraries
+- Julie Kay Duffy - Vision Impairment Services Officer, Portsmouth Library Service. For services to Public Libraries and to the community in Portsmouth
+- Andrea Claire Ellison - Former Chief Librarian, Leeds Libraries. For services to Libraries
 
 New Year 2025
 
@@ -327,15 +328,21 @@ Jill Terrell - Former Head of Libraries and Information Service. For contributio
 During the period of this report 23 library service projects, supported by the first three rounds of the Libraries Improvement Fund, were completed. Examples of these include:
 
 **Barnsley**
+
 The children’s area at Wombwell Library area reopened on 30 August 2024 following a refurbishment enabled by LIF funding. The updated space features a sensory story wall, cosy hideaways, bespoke furniture, tiered soft seating and new shelving. All the new additions have been installed whilst preserving the historic character of the building.
 
 **London Borough of Newham**
+
 LIF enabled the library service to turn the Rotunda gallery space at Beckton Globe Library into a multifunctional performance area / community room. To deliver this acoustics needed to be improved; lighting reviewed and lighting rigs installed; sound and lighting tech installed; along with new wooden (sprung) flooring and bleacher seating. The result is a unique room for the community that will be used as a rehearsal room, meeting room or event space.
 
 **Wigan**
+
 A £110,000 investment at Leigh Library has delivered a redesigned space which includes the creation of an accessible toilet and baby change, movable shelving to maximise use of space for community groups and a flexible stage/seating area for accessible, inclusive community usage, and increased collaboration with a wider range of cultural partners.
 
-<!-- PAGE: 17 --> <!-- PAGE: 18 -->
+<!-- PAGE: 17 -->
+
+<!-- PAGE: 18 -->
 
 ISBN 978-1-5286-5777-8
+
 E03135513

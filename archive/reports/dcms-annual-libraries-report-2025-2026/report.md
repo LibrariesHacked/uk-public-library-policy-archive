@@ -27,7 +27,12 @@ topics:
 
 <!-- PAGE: 1 -->
 
-# Annual Libraries Report 2025 to 2026 **Department for Culture, Media and Sport** *Presented to Parliament pursuant to Section 17 of the Public Libraries and Museums Act 1964*
+# Annual Libraries Report 2025 to 2026
+
+**Department for Culture, Media and Sport**
+
+*Presented to Parliament pursuant to Section 17 of the Public Libraries and Museums Act 1964*
+
 *July 2026*
 
 ## Ministerial foreword
@@ -46,14 +51,15 @@ Thank you to everyone who works so hard to strengthen and develop this vital pub
 
 Section 17 of the Public Libraries and Museums Act 1964 (the Act) requires the Secretary of State to lay annually before Parliament a report on the exercise of their functions under this Act. Those functions include a duty to:
 
-* superintend, and promote the improvement of, the public library service provided by local authorities in England; and
-* secure the proper discharge by local authorities of the functions in relation to libraries conferred on them as library authorities by or under the Act.
+- superintend, and promote the improvement of, the public library service provided by local authorities in England; and
+- secure the proper discharge by local authorities of the functions in relation to libraries conferred on them as library authorities by or under the Act.
 
 The report focuses on the exercise of these functions and also the work of the DCMS Libraries team in supporting the sector. It covers the period April 2025 to March 2026.
 
 Further information on individual organisations’ work in the public library sector during the period covered by this report is expected to be available later in the year, including organisational annual reports where applicable. Links to the publication pages where such information is expected to appear are listed below:
 
-[Arts Council England](https://www.artscouncil.org.uk/our-organisation/annual-reports)<br>
+[Arts Council England](https://www.artscouncil.org.uk/our-organisation/annual-reports)
+
 [Libraries Rising](https://register-of-charities.charitycommission.gov.uk/en/constituency-search/-/charity-details/5205127/accounts-and-annual-returns)
 
 [Libraries Connected](https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5114389/accounts-and-annual-returns)
@@ -80,12 +86,12 @@ The DCMS Libraries team also leads on policy areas including the Public Lending 
 
 Baroness Twycross undertook several engagements during the year including:
 
-* the reopening of Muswell Hill Library (Haringey);
-* a celebration of Green Libraries Week at Stratford library (LB Newham);
-* the launch of Job Centre Plus, Universal Credit Hub at Dagenham Library (LB Barking and Dagenham);
-* attending and speaking at the Libraries Connected’s celebration event to mark 175 years of the Public Libraries Act 1850 at Manchester Central Library;
-* the British Library’s Business and Intellectual Property Centre National StartUp Day; and
-* the Association of Senior Children’s and Education Librarians annual virtual conference
+- the reopening of Muswell Hill Library (Haringey);
+- a celebration of Green Libraries Week at Stratford library (LB Newham);
+- the launch of Job Centre Plus, Universal Credit Hub at Dagenham Library (LB Barking and Dagenham);
+- attending and speaking at the Libraries Connected’s celebration event to mark 175 years of the Public Libraries Act 1850 at Manchester Central Library;
+- the British Library’s Business and Intellectual Property Centre National StartUp Day; and
+- the Association of Senior Children’s and Education Librarians annual virtual conference
 
 ## Library usage and research
 
@@ -171,12 +177,12 @@ DCMS needs robust data about public libraries to carry out its statutory superin
 
 In August 2025, Arts Council England published the first annual English Public Libraries Activity Dataset, capturing activity within public libraries in England between April 2023 to March 2024. The dataset is collected from library services and contains metrics such as the number of active users, the number of and attendance at events, and information on loans and PC use. On 25 September 2025, DCMS published a secondary data analysis of this Activity Dataset to provide estimates of the national level of activity for a number of metrics. The headline analysis for 2023/24 were:
 
-* 6 million library members
-* 725,000 in-person events with 11 million attendees
-* 130 million physical book loans and 2 million physical audiobook loans
-* 13 million ebook loans and 12 million e-audiobook loans
-* 143 million physical visits
-* 25,000 public PCs and devices used for 14 million hours
+- 6 million library members
+- 725,000 in-person events with 11 million attendees
+- 130 million physical book loans and 2 million physical audiobook loans
+- 13 million ebook loans and 12 million e-audiobook loans
+- 143 million physical visits
+- 25,000 public PCs and devices used for 14 million hours
 
 ## DCMS funding
 
@@ -198,12 +204,12 @@ A library PFI is where private sector investment is used to fund library project
 
 The Department currently has PFI arrangements with the following local authorities:
 
-* Bournemouth – Central Library and community library ICT system, ending February 2032
-* Brighton – Jubilee Library, ending November 2029
-* Liverpool – Central Library and Archive Redevelopment, ending January 2039
-* Newcastle – City Library and High Heaton Community Library, ending February 2034
-* Oldham – Oldham Library & Lifelong Learning Centre, ending January 2031
-* Worcester – Worcester Library and History Centre, ending January 2037
+- Bournemouth – Central Library and community library ICT system, ending February 2032
+- Brighton – Jubilee Library, ending November 2029
+- Liverpool – Central Library and Archive Redevelopment, ending January 2039
+- Newcastle – City Library and High Heaton Community Library, ending February 2034
+- Oldham – Oldham Library & Lifelong Learning Centre, ending January 2031
+- Worcester – Worcester Library and History Centre, ending January 2037
 
 The government is working with the relevant library authorities to manage the process as these contracts come towards an end.
 
@@ -259,25 +265,37 @@ Congratulations to the following library sector people on being awarded Honours 
 
 HM The King’s Birthday 2025
 
-* Julie Bell. Head of Cultural Services, Lancashire County
+- Julie Bell. Head of Cultural Services, Lancashire County
 
 New Year 2026
 
-* Bobby Seagull, teacher, author, and broadcaster
-* Val Birchall, Assistant Director for culture, tourism and sport at Hammersmith and Fulham Council **British Empire Medal (BEM)** HM The King’s Birthday 2025
+- Bobby Seagull, teacher, author, and broadcaster
+- Val Birchall, Assistant Director for culture, tourism and sport at Hammersmith and Fulham Council
 
-* Charlotte Rebecca Clark. Manager, Southwold Library
-* Jason Tutin. Head, 100% Digital Leeds.
+**British Empire Medal (BEM)**
+
+HM The King’s Birthday 2025
+
+- Charlotte Rebecca Clark. Manager, Southwold Library
+- Jason Tutin. Head, 100% Digital Leeds.
 
 New Year 2026
 
-* Annabel Gittins, Library Support Manager, Shropshire Council; and Chair of Libraries Rising
-* Marguerite Ruffles, Home Library Service Volunteer, Royal Voluntary Service
-* Anna Simmons Head of Libraries and Information, Luton Libraries
-* John Vincent, owner of The Network – Tackling Social Exclusion
+- Annabel Gittins, Library Support Manager, Shropshire Council; and Chair of Libraries Rising
+- Marguerite Ruffles, Home Library Service Volunteer, Royal Voluntary Service
+- Anna Simmons Head of Libraries and Information, Luton Libraries
+- John Vincent, owner of The Network – Tackling Social Exclusion
 
-## Annex C - Libraries Improvement Fund **Completed projects[[footnote 1]](#fn:1) in 2025/26** During the period of this report 16 library service projects were completed. Examples of these include:
+## Annex C - Libraries Improvement Fund
 
-* Sefton - Bootle Library has a new children’s library indoor activity space, funded through LIF. The imaginative space features an equipment trolley for sustainable materials used in popular sessions like Squish and other young family activities. Warmth and colour have been brought to the area to provide a welcoming environment for all ages. Outside the garden areas have been made more accessible with new awnings meaning the patio is usable even on rainy days.
-* Dudley - a £145,000 investment from LIF has enabled the transformation of Lye Library. This has included installing VR headsets, improving the seating and creating more flexible communal space with moveable shelving and new flooring. The extensive makeover has breathed new life into the space which now offers a bright and welcoming venue that has something for everyone.
-* Middlesbrough - £220,000 LIF investment has transformed the library services digital offer. Seven IT areas have been refurbished across the service, with the introduction of loanable laptops, and the installation of new self-service machines at four venues. At Thorntree Community Hub and Library, the IT area has been redesigned to create a modern and vibrant space. A dedicated seating area has been created for customers wishing to bring their own devices into the Community Hub and Library with the ability to plug in and charge up using new USB connections. WiFi connectivity has been improved throughout the Hub, enabling customers to access the internet and use the new WiFi printing service. The LIF Funding has also enabled the replacement of public computers with a range of 21in and 24in monitors across the service, alongside the introduction of surge-protected power points and USB charging facilities.
+**Completed projects[^1] in 2025/26**
+
+During the period of this report 16 library service projects were completed. Examples of these include:
+
+- Sefton - Bootle Library has a new children’s library indoor activity space, funded through LIF. The imaginative space features an equipment trolley for sustainable materials used in popular sessions like Squish and other young family activities. Warmth and colour have been brought to the area to provide a welcoming environment for all ages. Outside the garden areas have been made more accessible with new awnings meaning the patio is usable even on rainy days.
+- Dudley - a £145,000 investment from LIF has enabled the transformation of Lye Library. This has included installing VR headsets, improving the seating and creating more flexible communal space with moveable shelving and new flooring. The extensive makeover has breathed new life into the space which now offers a bright and welcoming venue that has something for everyone.
+- Middlesbrough - £220,000 LIF investment has transformed the library services digital offer. Seven IT areas have been refurbished across the service, with the introduction of loanable laptops, and the installation of new self-service machines at four venues. At Thorntree Community Hub and Library, the IT area has been redesigned to create a modern and vibrant space. A dedicated seating area has been created for customers wishing to bring their own devices into the Community Hub and Library with the ability to plug in and charge up using new USB connections. WiFi connectivity has been improved throughout the Hub, enabling customers to access the internet and use the new WiFi printing service. The LIF Funding has also enabled the replacement of public computers with a range of 21in and 24in monitors across the service, alongside the introduction of surge-protected power points and USB charging facilities.
+
+## Footnotes
+
+[^1]: Completed means ACE has made the final payment in relation to the project

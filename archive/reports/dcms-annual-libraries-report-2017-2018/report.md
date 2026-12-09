@@ -35,7 +35,7 @@ topics:
 
 A report presented to Parliament pursuant to Section 17 of the Public Libraries and Museums Act 1964
 
-October 2018.
+*October 2018*
 
 <!-- PAGE: 2 -->
 
@@ -53,11 +53,11 @@ Where we have identified any third party copyright information you will need to 
 
 Any enquiries regarding this document should be sent to us at enquiries@culture.gov.uk
 
-This document is also available from our website at www.gov.uk/dcms.
+This document is also available from our website at [www.gov.uk/dcms](http://www.gov.uk/dcms)
 
 <!-- PAGE: 3 -->
 
-## Foreword
+## FOREWORD
 
 I was appointed as Minister for Arts, Heritage and Tourism with responsibility for public libraries policy in England in January 2018. Between then and the end of March 2018, I was pleased to visit a range of public libraries and see their importance to the communities they serve. These include Abington, Cambridge Central, Coventry, Northampton, Woolwich where I attended a meeting of the Libraries Taskforce, and the new Oxfordshire County Library in Oxford which I was delighted to help formally open.
 
@@ -71,14 +71,13 @@ During the period covered by this report, DCMS has worked with the Libraries Tas
 
 I am determined that, together with local authorities and the libraries sector, we will continue to support the delivery of strong and sustainable library services for local people.
 
-**Michael Ellis MP**
-Minister for Arts, Heritage and Tourism.
+**Michael Ellis MP - Minister for Arts, Heritage and Tourism**
 
 <!-- PAGE: 4 -->
 
 ## Introduction
 
-This report covers the period January 2017 to March 2018. This means that for the future it will align with the annual reporting periods for other relevant libraries sector organisations and bodies, including the Libraries Taskforce, Arts Council England and the British Library.
+This report covers the period January 2017 to March 2018. This means that for the future it will align with the the annual reporting periods for other relevant libraries sector organisations and bodies, including the Libraries Taskforce, Arts Council England and the British Library.
 
 This report should therefore also be read alongside the progress reports published every six months by the Libraries Taskforce, about the range of activities undertaken by the Taskforce and by its individual member organisations.
 
@@ -100,53 +99,74 @@ DCMS officials continued to meet regularly with public library sector partners a
 
 The Public Libraries and Museum Act 1964 (1964 Act) places a duty on local authorities to provide a comprehensive and efficient library service. Public libraries are funded and run by local authorities and they remain best placed to assess the needs of their local communities and design library services to meet these needs, within the requirements of their statutory duty to deliver a comprehensive and efficient library service.
 
-The 1964 Act also places a duty on the Secretary of State for Digital, Culture, Media and Sport to superintend and promote the improvement of the public library service provided by local authorities in England and to secure the proper discharge of the statutory duties on local authorities. Under the 1964 Act the Secretary of State has the power to make a remedial order against a library authority following a local inquiry - which can be commenced either on receipt of a complaint about whether a library service may be failing to meet its statutory duty, or of the Secretary of State’s own motion. In determining whether to order an inquiry, the Secretary of State will consider whether there is a prima facie case that a library authority is in breach of its statutory duty.
+The 1964 Act also places a duty on the Secretary of State for Digital, Culture, Media and Sport to superintend and promote the improvement of the public library service provided by local authorities in England and to secure the proper discharge of the statutory duties on local authorities. Under the 1964 Act the Secretary of State has the power to make a remedial order against a library authority following a local inquiry - which can be commenced either on receipt of a complaint about whether a library service may be failing to meet its statutory duty, or of the Secretary of State’s own motion. In determining whether to order an inquiry the Secretary of State carefully considers the relevant facts on a case-by-case basis.
 
-DCMS takes its statutory responsibilities seriously and officials monitor and keep under review proposals by library authorities to make changes to their library service provision, providing advice to ministers accordingly. DCMS also considers any representations or complaints made to the department about whether an individual library authority may be failing to meet its statutory duty on a case-by-case basis. Further information about the statutory duties on local authorities and the Secretary of State, and the department’s consideration of formal complaints under the 1964 Act is available on GOV.UK.
+DCMS takes the statutory responsibilities seriously and officials monitor and keep under review proposals by library authorities to make changes to their library service provision, providing advice to Ministers accordingly. Further information about the statutory duties on local authorities and the Secretary of State, and the Department’s consideration of formal complaints under the 1964 Act are available on GOV.UK.
 
-The process of consideration of a complaint includes ministers making a decision indicating whether the Secretary of State is ‘minded to’ order a local inquiry, and inviting further representations before a final decision is made. Over the period of this report, ministers issued ‘minded to’ and final decision letters on formal complaints to DCMS about library services in Lancashire, Swindon, Darlington, and Northamptonshire. These letters are published online.
+The process to consider a complaint includes Ministers making a decision indicating whether the Secretary of State is ‘minded to’ order a local inquiry, and inviting further representations before a final decision is made. Over the period of this report, Ministers issued ‘minded to’ decision letters on formal complaints to DCMS about library services in Lancashire County Council and the London Borough of Barnet. In addition, following representations made to the Department raising concerns about changes to library services in Swindon, Darlington, Bedford and Northamptonshire, Ministers wrote to the respective Councils to confirm that the Department is treating the representations received about each as formal complaints under the 1964 Act. Officials are gathering and analysing information to consider these complaints.
 
-## Other public libraries developments and advocacy
+Following elections in May 2017, the previous Minister, John Glen, wrote to newly elected Members of Parliament and to the directly elected Mayors of Combined Authorities, to highlight the important contribution of libraries in their local areas and ensure awareness of the statutory requirement for library services to provide library services.
 
-DCMS provided around £42,000 to enable the Chartered Institute of Public Finance and Accountancy (CIPFA) to develop and publish a set of comparative profile reports for library authorities in England for 2016 to 2017. These reports enable a local authority to compare its service with a group of similar authorities, to allow it to consider like-with-like, and pinpoint areas where it could improve performance. These reports are publicly available through the CIPFA website.
+## Libraries Taskforce
 
-CIPFA also published its annual library statistics for 2016-17 in December 2017, using data provided by library services. This indicated that library services in England had total net expenditure of £643.0 million, with 200.7 million visits to, and 169.6 million book loans from, libraries in England and that at 31 March 2017, the total number of net library service points open 10 or more hours per week in England (including mobiles) was 2,900.
-
-DCMS also worked with Arts Council England, Society of Chief Librarians and other sector colleagues on work to explore options around a core basic dataset for public libraries, which could be collected regularly and openly from library services in a consistent format.
-
-The Libraries Taskforce is developing an evaluation strategy to support public libraries in England. This will set out how we capture the value and impact of the public library service to create a strong and coherent narrative around the contribution public libraries make to society and to local communities.
+The Leadership for Libraries Taskforce was set up jointly by DCMS and the Local Government Association (LGA) in March 2015 in response to recommendations in William Sieghart’s Independent Library Report. The Taskforce’s role is to enable the delivery of the recommendations from the Independent Library Report and to build upon, and add value to existing good practice, partnerships and other activities that are supporting public libraries. It also promotes libraries to national and local government and to potential funders, and seeks to create a strong and coherent narrative around the contribution public libraries make to society and to local communities.
 
 <!-- PAGE: 6 -->
 
-### Delivery models
+The Taskforce reports to Ministers, via DCMS, and to the LGA and publishes six monthly progress reports. It published its fourth in June 2017, fifth in October 2017 and sixth in April 2018. These highlight detail about the work, activities and achievements of the Taskforce and its individual member organisations.
 
-As part of their statutory duty, local authorities are responsible for determining how their library service can most effectively and efficiently be delivered. DCMS and the Libraries Taskforce has encouraged councils to explore alternative delivery models such as trusts or public service mutuals (organisations that have 'spun out' of the public sector and continue to deliver public services with a high degree of staff control). During the period of this report, a new public service mutual, Explore York, was established to run library services in York. This is in addition to the public service mutuals that were established in Devon (Libraries Unlimited) and in Suffolk (Suffolk Libraries), which also run library services on behalf of the respective local authorities.
+The Taskforce has provided practical support to the public libraries sector in England, including through masterclasses and publishing toolkits and other data and research. The Taskforce also worked with DCMS to advocate about what libraries offer to central and local government. The Taskforce published an updated action plan to March 2020.
 
-To support this, the Libraries Taskforce published a toolkit to help library services consider whether an alternative delivery model would be right for them. In addition, the Taskforce organised two masterclasses to help library services learn about other delivery models and explore the practicalities of making the transition. DCMS and the Libraries Taskforce continue to provide assistance to library services to explore alternative delivery options, including through DCMS’s further Mutuals Support Programme.
+The Government also supported and worked closely with a number of the Taskforce member organisations to help develop and improve the sector. They included Arts Council England, the Society of Chief Librarians, British Library, and The Reading Agency, with examples of the work of these organisations provided at Annexes A to D.
 
-### Local investment
+## Libraries: Opportunities for Everyone fund
+
+In March 2017, DCMS and the Arts Council announced 30 successful bids would receive £3.9m to deliver libraries innovation projects in April 2017 to March 2018. A total of 46 local authorities benefited from this funding (around a third of the total number of library authorities in England) which aimed to help disadvantaged communities, including by promoting literacy and developing digital skills. DCMS and the Libraries Taskforce commissioned and funded the Office for Public Management (OPM) to undertake an independent evaluation of the Libraries: Opportunities for Everyone programme. This will be published in October 2018.
+
+## Alternative Delivery Models for Library Services
+
+The Government is committed to supporting development of new governance models within the public sector, including public service mutuals. Four existing library service mutuals, plus Mutual Ventures, formed a consortium (Optimo) to bid for a DCMS contract to provide peer support for library authorities who wanted to explore alternative delivery options.
+
+DCMS and the Libraries Taskforce commissioned the Optimo partnership to develop a toolkit to support library services, council commissioners and others to consider the desirability, viability and feasibility of alternative delivery model options for their library services. The toolkit, published in March 2017, helps councils undertake robust, objective and evidence-based analysis of the various options for moving to a different delivery model for their library services. In addition, DCMS and the Libraries Taskforce commissioned Optimo to run three masterclasses (24 and 28 March, and 12 December 2017) to share detailed information and advice about exploring alternative delivery models, including how they had made the most of the opportunities, and addressed the challenges, of becoming a public service mutual.
+
+DCMS also established a Mutuals Interim Support Fund offering grants of up to £25,000 to organisations to purchase professional advice and support to help them consider, develop or grow a public service mutual. A number of library services successfully bid for grants for technical support and practical help in undertaking options appraisals. DCMS and the Taskforce continue to provide assistance to library services to explore alternative delivery options, including through DCMS’s further Mutuals Support Programme.
+
+<!-- PAGE: 7 -->
+
+## Chartered Institute of Public Finance and Accountancy (CIPFA) comparative profile library reports and annual library statistics
+
+For a fifth consecutive year, DCMS provided funding (£47,000) to enable CIPFA to develop and publish a set of benchmark reports for library authorities in England for April 2016 to March 2017. The reports enable a local authority library service to be compared with a group of similar authorities, to allow them to consider like-with-like and pinpoint areas where they could improve performance. These reports are publicly available from the CIPFA website.
+
+CIPFA also published its annual library statistics for April 2016 to March 2017 in December 2017, using data provided by library services. This indicated that in this period, library services in England had total net expenditure of £643m, with 204 million visits to and 165 million book loans from libraries in England.
+
+## Community Libraries
+
+DCMS and the Libraries Taskforce commissioned SERIO, an applied research unit at Plymouth University, to conduct a national research project to understand more about how community-managed libraries operate, and what lessons or examples can be learnt and shared about their effectiveness, efficiency and sustainability. The results of the project were published in September 2017.
+
+## Other Public Libraries Developments
 
 Local authorities in England continue to invest in their library service with net expenditure in 2016-17 totalling £643m. In addition, there are numerous examples of local authorities investing in new libraries and the refurbishment of others to provide modern services and facilities. Some examples include:
+
 - **Halifax Central Library and Archives (Calderdale)** - Officially opened in September 2017, the new library is next to the Calderdale Industrial museum and refurbished Piece Hall, which all together create a vibrant cultural, heritage and learning quarter for the area. The Piece Hall development and new Central Library and Archives have been recognised in the Royal Institute of British Architects (RIBA) National Awards for 2018.
-- **Storyhouse in Chester (Cheshire West and Chester)** - This £37m development opened in May 2017 (with a formal opening in June 2018 by Her Majesty the Queen, accompanied by the Duchess of Sussex). At the site of an former art deco cinema, Storyhouse includes a theatre, library, and cinema and arts space, with library book shelving incorporated throughout the building. In its first year since opening it has been successful as a cultural and community venue, with over one million visits, and has been recognised in the RIBA National Awards for 2018.
-- **Colliers Wood (Merton)** - Opened in February 2018, the three floor library was designed in consultation with the public and by working with the Alzheimer’s Society <!-- PAGE: 7 --> to make it one of the first dementia-friendly libraries in the country. Library staff and volunteers are trained as "Dementia Friends". Following the opening it has seen a <!-- PAGE: 8 --> significant increase in visits and book borrowing compared to when the previous library for the area was open in 2015.
+- **Storyhouse in Chester (Cheshire West and Cheshire)** - This £37m development opened in May 2017 (with a formal opening in June 2018 by Her Majesty the Queen, accompanied by the Duchess of Sussex). At the site of an former art deco cinema, Storyhouse includes a theatre, library, and cinema and arts space, with library book shelving incorporated throughout the building. In its first year since opening it has been successful as a cultural and community venue, with over one million visits, and has been recognised in the RIBA National Awards for 2018.
+- **Colliers Wood (Merton)** - Opened in February 2018, the three floor library was designed in consultation with the public and by working with the Alzheimer’s Society to make it one of the first dementia-friendly libraries in the country. Library staff and volunteers are trained as "Dementia Friends". Following the opening it has seen a <!-- PAGE: 8 --> significant increase in visits and book borrowing compared to when the previous library for the area was open in 2015.
 - **Beeston Library (Nottinghamshire)** - The library reopened in August 2017 following a £1m refurbishment, with extensive improvements including a new entrance and roof, and internally new flooring and heating as well as exhibition and meeting spaces.
 
-### National Libraries Week
+## National Libraries Week
 
 Libraries Week (9 to 14 October 2017) was led by CILIP (The Library and Information Association), with support from the Libraries Taskforce, DCMS, the Society of Chief Librarians, and partner organisations across the country. Many public libraries across England took part - as well as academic, school, and prison libraries - providing a range of diverse activities around the call for local people to “discover something new”.
 
 During Libraries Week, the Minister, John Glen, visited Pimlico Library as part of the Worlds of Possibilities festival at libraries in London. This was led by the Association of London Chief Librarians, with Arts Council funding, to showcase arts and culture activities in libraries.
 
-### Public Lending Right (PLR) Scheme
+## Public Lending Right (PLR) Scheme
 
-#### Rate per Loan
+### Rate per Loan
 
 Following a recommendation from the British Library, which delivers the PLR Scheme, and a public consultation undertaken by DCMS towards the end of 2016, the PLR payment rate to authors for each loan of their books or audiobooks by public libraries in the UK was increased in February 2017 from 7.67 pence to 7.82 pence.
 
 In Autumn 2017, the British Library Board recommended to Government a further increase in the rate per loan. The recommendation was subject to a 4 week consultation with authors, libraries and others with an interest. This closed on 24 November 2017 and following consideration of the consultation responses and ministerial approval, the revised rate per loan of 8.20p was implemented in February 2018 by way of a statutory instrument.
 
-#### Extension of PLR to include remote e-lending
+### Extension of PLR to include remote e-lending
 
 The Government committed to ensuring that authors are recognised for e-lending by public libraries. In April 2017, DCMS secured, through the Digital Economy Act 2017, a provision to extend the PLR to include remote e-lending, so that when brought into force, authors of e-books and e-audiobooks lent remotely by public libraries would be eligible to receive payments from the PLR fund as they can for lending of physical books and audiobooks.
 
@@ -159,6 +179,7 @@ During January 2017 to March 2018, DCMS worked with the British Library, and con
 ### Arts Council England
 
 Arts Council England (the Arts Council) is the development agency for public libraries in England and is funded by DCMS. It carries out this function by collaborating with others to advocate, invest and develop. The Arts Council development support is framed by its strategy, ‘Great art and culture for everyone’ and the research project undertaken in 2012 to 2013, ‘Envisioning the library of the future’. All of the activity undertaken by the Arts Council that benefits libraries is based on the four priorities that emerged from this research:
+
 - Place the library as the hub of the community
 - Make the most of digital technology and creative media
 - Ensure that libraries are resilient and sustainable
@@ -178,10 +199,21 @@ The Grants for the Arts Libraries fund invested National Lottery money in projec
 
 The Arts Council has funded a range of library and support development activities, including:
 
-- **Living Knowledge Network:** The Arts Council provided funding to the British Library for a two-year pilot to develop and support the Living Knowledge Network. This is a nationwide partnership between the British <!-- PAGE: 10 --> Library and major libraries in UK cities and towns, including National Library of Wales and National Library of Scotland. The Network combines local expertise and national organising power to share knowledge, resources and activities. See Annex C for further details.
-- **Single Digital Presence (SDP):** A recommendation of the Independent Library Report for England was to develop a single digital presence for libraries. It was announced in August 2017 that with funding from Arts Council and the Carnegie UK Trust, the British Library would lead an 18-month scoping project to establish the demand for and possible shape of a single digital presence for UK public libraries. See Annex C for further details.
-- **Rhyme-time programme on parental mental health and well-being:** The Arts Council provided a second year of funding to enable Shared Intelligence, in collaboration with Essex Libraries, to work with Association of Senior Children’s and Education Librarians (ASCEL) to conclude the project that began in 2016 and to produce recommendations from the findings. Rhyme times for babies and toddlers are offered in almost every public library in the country. They are usually free and are delivered by library staff, volunteers and partners. They may include other activities but generally involve parents, grandparents, carers and very young children learning, singing and sharing rhymes and sometimes simple stories together.
-- **Public Library Skills Strategy:** CILIP and the Society of Chief Librarians received funding from the Arts Council to develop a Public Library Skills Strategy, which was launched in July 2017. The strategy has been created to support the development of the public library workforce in England, ensuring they continue to meet the changing needs of today’s audiences.
+##### Living Knowledge Network
+
+The Arts Council provided funding to the British Library for a two-year pilot to develop and support the Living Knowledge Network. This is a nationwide partnership between the British <!-- PAGE: 10 --> Library and major libraries in UK cities and towns, including National Library of Wales and National Library of Scotland. The Network combines local expertise and national organising power to share knowledge, resources and activities. See Annex C for further details.
+
+##### Single Digital Presence (SDP)
+
+A recommendation of the Independent Library Report for England was to develop a single digital presence for libraries. It was announced in August 2017 that with funding from Arts Council and the Carnegie UK Trust, the British Library would lead an 18-month scoping project to establish the demand for and possible shape of a single digital presence for UK public libraries. See Annex C for further details.
+
+##### Rhyme-time programme on parental mental health and well-being
+
+The Arts Council provided a second year of funding to enable Shared Intelligence, in collaboration with Essex Libraries, to work with Association of Senior Children’s and Education Librarians (ASCEL) to conclude the project that began in 2016 and to produce recommendations from the findings. Rhyme times for babies and toddlers are offered in almost every public library in the country. They are usually free and are delivered by library staff, volunteers and partners. They may include other activities but generally involve parents, grandparents, carers and very young children learning, singing and sharing rhymes and sometimes simple stories together.
+
+##### Public Library Skills Strategy
+
+CILIP and the the Society of Chief Librarians received funding from the Arts Council to develop a Public Library Skills Strategy 2017 to 2030, which was published in July 2017. The strategy has been created to support the development of the public library workforce in England, ensuring they continue to meet the changing needs of today’s audiences.
 
 <!-- PAGE: 11 -->
 
@@ -241,7 +273,7 @@ During 2017, SCL promoted the Six Steps Promise, for providing library services 
 
 ### The British Library
 
-The British Library (BL) is the national library of the UK and is an executive non-departmental public body sponsored by DCMS. It serves business and enterprise, academics, and research and scientific communities and offers unparalleled access to the world's largest and most comprehensive research collection. As a legal deposit library, it receives copies of all books published in the United Kingdom and Ireland.
+The British Library (BL) is the national library of the United Kingdom and one of the world's greatest research libraries. It is an arm’s length body of DCMS, from which it receives grant-in-aid funding. BL provides world class information services to the academic, business, research and scientific communities and offers unparalleled access to the world's largest and most comprehensive research collection. As a legal deposit library, it receives copies of all books published in the United Kingdom and Ireland.
 
 BL’s Living Knowledge vision is to make the nation’s intellectual heritage accessible to everyone, for research, inspiration and enjoyment. A key part of delivering this vision is the work BL does in collaboration with the public library sector, principally:
 
@@ -255,7 +287,7 @@ The Harry Potter: A History of Magic exhibition provided a major opportunity for
 
 #### British Library Business & IP Centre network
 
-In 2017 BL’s Business & IP Centre continued to work with the network of Business & IP Centres in 11 public libraries across England, delivering support services to entrepreneurs and SMEs across the country. In April 2016 to March 2017 the Network supported 16,500 individuals, 59% of service users were women and 35% identified themselves as BAME. In 2017, new Centres opened in Northampton, Hull and Norwich, adding to those already in London, Birmingham, Exeter, Leeds, Liverpool, Manchester, Newcastle, and Sheffield.
+In 2017 BL’s Business & IP Centre continued to work with the network of Business & IP Centres in 11 public libraries across England, delivering support services to entrepreneurs and SMEs across the country. In April 2016 to March 2017 the Network supported 16,500 individuals, 59% of service users were women and 35% identified themselves as BAME. In 2017, new Centres opened in Northampton, Hull and Norwich, adding to those those already in London, Birmingham, Exeter, Leeds, Liverpool, Manchester, Newcastle, and Sheffield.
 
 BL’s ambition is to extend the network to cover 20 cities outside London by 2020. It has a particular focus on supporting start-ups to survive and thrive, creating a pipeline to growth <!-- PAGE: 14 --> and supporting the next generation of innovative scale-ups. In September 2017 the Network ran a national ‘Start-up Day’ campaign, delivering over 170 workshops and events on one day to over 2,000 individuals across the UK. In the first half of the 2017-18 financial year the Network supported 9,825 individuals - 68% being start-ups or early stage businesses.
 
@@ -278,6 +310,7 @@ In June 2017, BL wrote to 25,000 PLR registered authors and stakeholders outlini
 ### The Reading Agency
 
 The Reading Agency (TRA) is a registered charity which successfully bid to retain its status as an Arts Council National Portfolio Organisation in 2017. It delivers reading programmes across the whole of the UK for people of all ages, who:
+
 - are dealing with mental health issues;
 - struggle with reading or who have lost interest in it;
 - are isolated and lonely;
@@ -328,5 +361,7 @@ New Quick Reads lists were launched in February 2017 and 2018. These are books s
 <!-- PAGE: 17 -->
 
 4th Floor, 100 Parliament Street
+
 London SW1A 2BQ
-www.gov.uk/dcms.
+
+www.gov.uk/dcms

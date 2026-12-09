@@ -85,13 +85,11 @@ The desk based review consistently pointed towards the requirement for greater c
 
 > #### Recommendation
 >
->
 > It is recommended that ongoing engagement between local authorities and CLs is encouraged. This could be supported by the increased promotion of existing support materials, such as the ‘Stronger co-ordination and partnership working’ section of the ‘Libraries Deliver: Ambition’ document, by the LGA to its members, and by existing CL peer networks, for example [Community Managed Libraries Peer Support Network](https://communitylibrariesnetwork.wordpress.com).
 
 CLs are also treated differently by local authorities across England, with some CLs being part of the statutory service and other CLs not being aware if they are part of the statutory service or not. Increased clarity of communications at a local level between CLs and local authorities could be supported by additional national guidance for local authorities on when to view CLs as potentially providing a statutory service. It could also provide example service level agreements (SLA’s) or memorandum of understanding (MoU’s) for local authorities to use in setting out clear expectations for delivery by existing and new CLs. This guidance should be provided by DCMS and consideration should be given about whether it could take a similar format as that produced by the Welsh Government in their publication [Guidance on Community Managed Libraries and the Statutory Provision of Public Library Services in Wales](http://gov.wales/docs/drah/publications/150522community-managed-libraries-en.pdf).
 
 > #### Recommendation
->
 >
 > It is recommended that additional national guidance for local authorities is provided byDCMS. This guidance should set out when a CL should, or should not, be viewed as potentially providing a statutory service and also provide examples of SLA’s and/or MoU’s templates that can be used by local authorities to set out expectations for CL delivery of services. This guidance could take the form as that produced by the Welsh Government in their publication ‘Guidance on Community Managed Libraries and the Statutory Provision of Public Library Services in Wales’.
 
@@ -100,7 +98,6 @@ CLs are also treated differently by local authorities across England, with some 
 CLs cited their wish to see increased cohesion and learning developed through a nationwide peer support group that, separate to engagement with local authorities, aimed to share learning and good practice across specific issues that CLs face; a view that was echoed by stakeholders interviewed. The shared learning and knowledge created by the networks would encourage self-ownership by CLs of the challenges within the sector, and provide a route for local authorities to engage with CLs in a different manner. Peer networking could therefore take a more prominent role in catalysing development and enhancing the communication process between CLs, local authorities and other relevant stakeholders.
 
 > #### Recommendation
->
 >
 > It is recommended that existing networking arrangements, such as the [Community Knowledge Hub](http://libraries.communityknowledgehub.org.uk/content/community-knowledge-hub) and Community Libraries Peer Support Network, are supported, developed and promoted for further dissemination by the Taskforce and its members (particularly the LGA) to relevant stakeholders, local authorities and CLs.
 
@@ -118,7 +115,6 @@ The dependency on volunteers is particularly important, with CLs citing voluntee
 
 > #### Recommendation
 >
->
 > It is recommended that additional information and support on how to increase volunteer recruitment and improve succession planning and retention is provided by local authorities and (such as the Taskforce and peer support networks) to CLs. This could include increasing connections with national partners such as the National Citizen Service (NCS), or exploring corporate volunteering opportunities. Learning and good practice developed through this support, and areas of further research into how to attract and retain volunteers of all ages with the right skills, (as outlined in point 1 of [Recommended areas of further research](#further-research)) should be incorporated into the ‘Community managed libraries: good practice toolkit and receive additional promotion by CL peer networks, such as the Community Libraries Peer Support Network.
 
 #### Effectiveness
@@ -135,13 +131,11 @@ CLs identified limited sources of funding and building restrictions as major bar
 
 > #### Recommendation
 >
->
 > It is recommended that further information and support is provided to CLs to identify, prepare and apply for local and national grant funding sources. This information and support could be provided through ‘Community managed libraries: good practice toolkit’, the CommunityLibraries Peer Support Network or by local authorities assisting CLs by providing access to information and training, ensuring that CLs are able to benefit from any funding streams that become available.
 
 A regular theme identified by CLs is the value of ongoing ad-hoc or targeted support from local authorities that does not necessarily relate to direct funding, for example, informal advice, support with accessing local volunteer networks, and combined training sessions. This support has enabled CLs a window of opportunity to consolidate their volunteer base, ensure effective service delivery and, in particularly in the case of CMLs, develop new enhanced or income generating services that have contributed to their long-term sustainability.
 
 > #### Recommendation
->
 >
 > Local authorities should be encouraged to provide on-going ‘non-financial’ and ‘provision of expertise’ support to CLs, such as informal advice, or free/discounted access to library management systems and IT, combined training sessions or preferential lease rates. This continuing support is particularly valuable to CLs in the short to medium term period (Years 1 to 3) of consolidation required to ensure their sustainable development.
 
@@ -169,7 +163,12 @@ To assess how far community managed libraries successfully and sustainably suppo
 2. Whether the service level / quality matches expectations prior to switching to a community managed library model
 3. Any evidence around whether some community managed library models deliver against expectations more effectively than others
 4. What could be done (at local and national level) to help them be more effective
-5. Whether community managed libraries are sustainable over the longer-term in terms of both finances and other resources (for example staff / volunteers), including:     * whether they are sustainable at all * whether they are more or less sustainable than other library delivery models * whether some community managed library models appear to be more sustainable than others * what could be done to maximise the likelihood of long-term sustainability * how efficient community managed libraries appear to be compared to other delivery models (including any value for money assessments readily available), in particular how the efficiencies delivered by community managed models compare to what stakeholders expected when switching to this model of library provision
+5. Whether community managed libraries are sustainable over the longer-term in terms of both finances and other resources (for example staff / volunteers), including:
+   - whether they are sustainable at all
+   - whether they are more or less sustainable than other library delivery models
+   - whether some community managed library models appear to be more sustainable than others
+   - what could be done to maximise the likelihood of long-term sustainability
+   - how efficient community managed libraries appear to be compared to other delivery models (including any value for money assessments readily available), in particular how the efficiencies delivered by community managed models compare to what stakeholders expected when switching to this model of library provision
 
 ## 3. Summary of research methods
 
@@ -199,10 +198,10 @@ Community libraries responding to the online baseline survey were asked to provi
 
 Ten local authority stakeholders from each of the 9 regions in England were identified and invited to take part in an interview lasting approximately 1 hour to explore the following major themes:
 
-* the library service history and provision of statutory services in the region; including if and how the local authority have been involved with community managed libraries
-* where regional library services have adapted to include community managed libraries, what expectations were regarding their delivery; and perceptions of how efficiently community managed libraries perform
-* opinions on the benefits or drawbacks of community managed libraries compared to pre-community managed models, particularly highlighting where community managed models have exceeded or under-performed against expectations
-* views on the future direction and sustainability of library services, in the context of both local authority and community managed library models
+- the library service history and provision of statutory services in the region; including if and how the local authority have been involved with community managed libraries
+- where regional library services have adapted to include community managed libraries, what expectations were regarding their delivery; and perceptions of how efficiently community managed libraries perform
+- opinions on the benefits or drawbacks of community managed libraries compared to pre-community managed models, particularly highlighting where community managed models have exceeded or under-performed against expectations
+- views on the future direction and sustainability of library services, in the context of both local authority and community managed library models
 
 ## 4. Desk review of the sustainability and effectiveness of community managed libraries
 
@@ -212,7 +211,7 @@ The desk review of the sustainability and effectiveness of community managed lib
 
 Public libraries within England have connected communities and individuals over the last 150 years or so, providing a safe, neutral space for members of the community to use.
 
-[Involving the community in supporting and delivering library services is not a new concept](http://locality.org.uk/wp-content/uploads/Community-Libraries-Guiding-Principles.pdf), and groups such as ‘Friends of …’ have helped to raise funds and support the continued existence of libraries for many years. In addition, the [use of community volunteers has formed part of local library provision for decades](http://locality.org.uk/wp-content/uploads/Community-Libraries-Guiding-Principles.pdf) and, from the 1950s up until the 1980s, community managed libraries in the form of networks of local volunteers delivered much of rural Britain’s public library service[[footnote 1]](#fn:1).
+[Involving the community in supporting and delivering library services is not a new concept](http://locality.org.uk/wp-content/uploads/Community-Libraries-Guiding-Principles.pdf), and groups such as ‘Friends of …’ have helped to raise funds and support the continued existence of libraries for many years. In addition, the [use of community volunteers has formed part of local library provision for decades](http://locality.org.uk/wp-content/uploads/Community-Libraries-Guiding-Principles.pdf) and, from the 1950s up until the 1980s, community managed libraries in the form of networks of local volunteers delivered much of rural Britain’s public library service[^1].
 
 However, with the recent resource challenges public sector organisations across England have faced, there is an increasing focus on the role communities can play in shaping and delivering their local library service. Managing resources effectively and in a sustainable manner is fundamental and, [if properly supported, community managed libraries can contribute to the adaptability and innovation required to deliver an efficient library service](https://www.gov.uk/government/publications/community-libraries-good-practice-toolkit/community-libraries-good-practice-toolkit#community-library-models-1).
 
@@ -238,21 +237,21 @@ Libraries are operating in a changing landscape characterised by declining publi
 
 In [Locality’s review](http://locality.org.uk/wp-content/uploads/Community-Libraries-Guiding-Principles.pdf) of current and potential library enterprise activities, 5 important areas of opportunity for income generation were identified:
 
-* non-library service public contracts
-* private sector service contracts
-* direct trading through the sale of complementary products
-* charges for services, and
-* new / emergent ICT services
+- non-library service public contracts
+- private sector service contracts
+- direct trading through the sale of complementary products
+- charges for services, and
+- new / emergent ICT services
 
 A [pilot programme](http://locality.org.uk/resources/income-generation-public-libraries-learning-case-studies-national/) explored the potential of various income-generating activities for libraries, establishing a learning base to build upon. The programme report detailed several important themes to be taken into account if income generation within public libraries was to be increased. Among them was the need for significant organisational transformation to occur and for staff attitudes to embrace service transformation. Critical elements included a need for:
 
-* staff to buy into the vision, mission and values of the service
-* staff to be duly recognised for their efforts
-* for an environment to be fostered that encourages participation and innovation
+- staff to buy into the vision, mission and values of the service
+- staff to be duly recognised for their efforts
+- for an environment to be fostered that encourages participation and innovation
 
 Other themes included the need for libraries to consider the scope, scale and form of their service offerings, for example engaging in multi-authority partnerships to achieve greater financial returns; and considering the sale of specialist resources or assets.
 
-However, despite these efforts, in the past 5 years the total income raised from library services has remained relatively unchanged, at [around 8% of total expenditure](http://locality.org.uk/resources/income-generation-public-libraries-learning-case-studies-national/)[[footnote 2]](#fn:2).
+However, despite these efforts, in the past 5 years the total income raised from library services has remained relatively unchanged, at [around 8% of total expenditure](http://locality.org.uk/resources/income-generation-public-libraries-learning-case-studies-national/)[^2].
 
 For existing CLs, the [ownership of assets](http://libraries.communityknowledgehub.org.uk/sites/default/files/community_manage_libraries_report_-_mla.pdf) was not originally a part of transfer agreements, but in relation to the development of sustainable CLs, it is beginning to play an important role. Transferring library buildings into the ownership of legally constituted community groups can open up a range of possibilities that can result in improvements to the layout and fabric of buildings. [A community asset transfer](http://locality.org.uk/wp-content/uploads/Community-Libraries-Guiding-Principles.pdf) can be an essential factor in increasing the prospects for future financial sustainability, with a rising number of local authorities recognising that this can form an important part of their strategic asset management. However, transferring library buildings into community ownership is not always viable, and each individual case needs consideration on its own merits. Nevertheless, [in recent years](http://locality.org.uk/wp-content/uploads/Community-Libraries-Guiding-Principles.pdf), the majority of local authorities in England have started to consider the process of transferring assets to communities.
 
@@ -260,7 +259,7 @@ For existing CLs, the [ownership of assets](http://libraries.communityknowledgeh
 
 There are no national performance standards or frameworks extant in the English public library sector that local authorities can assess CLs against to evidence whether they are providing effective services. Previous frameworks such as [Public Library Standards](http://webarchive.nationalarchives.gov.uk/20081007154433/http://www.culture.gov.uk/reference_library/publications/3662.aspx) and [Public Library Impact Measures](http://www.cipfastats.net/news/newsstory.asp?content=8544) were removed in 2008.
 
-Cavanagh also noted that there was little guidance available to enable robust evaluation of CL services[[footnote 1]](#fn:1). Therefore, in the absence of clear criteria for assessing library effectiveness, Cavanagh invited 2 groups of library staff to complete an online survey, reporting on the services their library provided and the degree of importance they placed on certain aspects of library provision. He compared the responses of CL leader volunteers (volunteers, n=36) with those from leading traditional libraries (librarians, n=34). Due to the small sample size of the Cavanagh research, the findings associated with the work should be considered indicative rather than representative.
+Cavanagh also noted that there was little guidance available to enable robust evaluation of CL services[^1]. Therefore, in the absence of clear criteria for assessing library effectiveness, Cavanagh invited 2 groups of library staff to complete an online survey, reporting on the services their library provided and the degree of importance they placed on certain aspects of library provision. He compared the responses of CL leader volunteers (volunteers, n=36) with those from leading traditional libraries (librarians, n=34). Due to the small sample size of the Cavanagh research, the findings associated with the work should be considered indicative rather than representative.
 
 Although noting that there was no baseline to compare service provision prior to the CLs becoming volunteer-managed, Cavanagh observed that CLs offered a narrowed yet diversified service when compared to traditional libraries. They were less likely to be open in the evening, provide newspapers or magazines, or offer e-books; but were more likely to offer unique services such as a café or film nights. Librarians in traditional libraries tended to report that they felt CLs would do less well compared to when the library was professionally staffed; whilst volunteers tended to report that their CL was performing better than when the library was professionally staffed. Regarding the importance of training, librarians in traditional libraries were found to perceive various areas of training as essential, such as Equality and Diversity, Data Protection, Freedom of Information, and Customer Care, whereas volunteers were less likely to perceive training as important. Further to this, both volunteers and librarians reported undertaking less training than that perceived as being needed. For example, 100% of librarians and 46% of volunteers perceived that training in Customer Care was essential, but only 43% of librarians and 29% of volunteers reported that they had received such training.
 
@@ -294,7 +293,7 @@ Responding libraries were located across 30 local authority areas and were compr
 
 ![Chart 1b](assets/s960-chart-1b.jpg)
 
-2 pie charts showing the online survey respondents with the CL model type and legal status
+*2 pie charts showing the online survey respondents with the CL model type and legal status*
 
 Due to the low base number of ILs, any statistical comparisons drawn between the models will be limited to CSLs and CMLs.
 
@@ -308,12 +307,12 @@ Over half of CMLs (56%, 18 libraries) reported that they were part of their coun
 
 #### Core library services
 
-The online baseline survey listed 9 core services that CLs may be expected to deliver as part of the statutory network membership - a list of core services can be found in [Annex 1](#annex-1). Of the libraries who were part of their council’s statutory library network, 86% (16 CSLs and 14 CMLs) reported that some of their services are provided as a result of their statutory network membership; the most commonly offered services included[[footnote 3]](#fn:3):
+The online baseline survey listed 9 core services that CLs may be expected to deliver as part of the statutory network membership - a list of core services can be found in [Annex 1](#annex-1). Of the libraries who were part of their council’s statutory library network, 86% (16 CSLs and 14 CMLs) reported that some of their services are provided as a result of their statutory network membership; the most commonly offered services included[^3]:
 
-* book loans / reservations (63%, 8 CSLs and 11 CMLs)
-* wifi (40%, 4 CSLs and 8 CMLs)
-* inter-library loans (30%, 3 CSLs and 6 CMLs)
-* access to computers (26%, 3 CSLs and 5 CMLs)
+- book loans / reservations (63%, 8 CSLs and 11 CMLs)
+- wifi (40%, 4 CSLs and 8 CMLs)
+- inter-library loans (30%, 3 CSLs and 6 CMLs)
+- access to computers (26%, 3 CSLs and 5 CMLs)
 
 Responses also indicated a greater appetite to engage further with their local authority with regards to providing statutory services:
 
@@ -325,18 +324,18 @@ Of those who offer computer access, just under two thirds (60%, 15 CSLs, 9 CMLs,
 
 ![Chart 2](assets/s960-chart-2.jpg)
 
-Bar chart showing the core services provided by community-supported, community-managed, and independent libraries
+*Bar chart showing the core services provided by community-supported, community-managed, and independent libraries*
 
 Base: 61 (with exception of book loans n=60; newspapers/ magazines n=60; library service for schools n=58; inter-library loan service n=59; DVD/ CD loans n=59; wifi n=60)
 
 A large majority of community libraries reported that they receive financial and/or in-kind support from their local authority to deliver the core services they provide, including:
 
-* inter-library loan service (95%, 19 CSLs and 20 CMLs)
-* national programmes such as the Summer Reading Challenge, Quick Reads, Books on Prescription (90%, 21 CSLs and 26 CMLs)
-* book loans (89%, 24 CSLs and 26 CMLs)
-* computer access (80%, 20 CSLs and 24 CMLs)
-* DVD/CD loans (74%, 14 CSLs and 15 CMLs)
-* wifi (72%, 17 CSLs and 22 CMLs)
+- inter-library loan service (95%, 19 CSLs and 20 CMLs)
+- national programmes such as the Summer Reading Challenge, Quick Reads, Books on Prescription (90%, 21 CSLs and 26 CMLs)
+- book loans (89%, 24 CSLs and 26 CMLs)
+- computer access (80%, 20 CSLs and 24 CMLs)
+- DVD/CD loans (74%, 14 CSLs and 15 CMLs)
+- wifi (72%, 17 CSLs and 22 CMLs)
 
 Libraries were less likely to report that they received local authority support to provide newspapers/ magazines (30%, 9 CSLs and 3 CMLs), and library service for schools (26%, 6 CSLs and 3 CMLs).
 
@@ -346,9 +345,9 @@ The online baseline survey highlighted variation in the types of enhanced librar
 
 As shown in Chart 3, a large proportion of libraries reported offering community events and parent and baby groups 87% (19 CSLs, 30 CMLs and 3 ILs) and 85% (20 CSLs, 26 CMLs and 3 ILs) respectively. Similarly, around two thirds of libraries reported that they offer:
 
-* reading groups (64%, 15 CSLs, 21 CMLs and 2 ILs)
-* local history archive (64%, 16 CSLs, 20 CMLs and 1 IL)
-* ebook loans (63%, 18 CSLs and 18 CMLs)
+- reading groups (64%, 15 CSLs, 21 CMLs and 2 ILs)
+- local history archive (64%, 16 CSLs, 20 CMLs and 1 IL)
+- ebook loans (63%, 18 CSLs and 18 CMLs)
 
 This is supported by comments provided by CLs within the survey:
 
@@ -358,9 +357,9 @@ This is supported by comments provided by CLs within the survey:
 
 Around half the libraries surveyed reported that they offer:
 
-* creative groups (55%, 10 CSLs, 19 CMLs and 3 ILs)
-* e-magazines (53%, 15 CSLs and 13 CMLs)
-* digital skills classes or training (48%, 8 CSLs, 18 CMLs and 2 ILs)
+- creative groups (55%, 10 CSLs, 19 CMLs and 3 ILs)
+- e-magazines (53%, 15 CSLs and 13 CMLs)
+- digital skills classes or training (48%, 8 CSLs, 18 CMLs and 2 ILs)
 
 Less than a quarter of libraries currently offer children and young people’s groups, or health groups (23%, 7 CSLs, 4 CMLs and 2 ILs; and 18%, 2 CSLs, 6 CMLs and 2 ILs respectively).
 
@@ -370,19 +369,19 @@ Similarly, business advice, laptop or tablet loan, and healthy eating/ cooking s
 
 ![Chart 3](assets/s960-chart-3.jpg)
 
-Bar chart showing the enhanced services provided by community-supported, community-managed, and independent libraries
+*Bar chart showing the enhanced services provided by community-supported, community-managed, and independent libraries*
 
 Base: 60 (except reading groups n=59; digital skills classes or training n=58; creative groups n=58; parent and baby groups n=58; local history archive n=58; healthy eating / cooking sessions n=57; job clubs n=57; e-book loans n=57; laptop or tablet loan n=56; business advice n=56; children and young people’s groups n=56; language / conversation classes n=56; health groups n=55; toy library n=54; e-magazines / newspapers n=53)
 
 Overall, CLs reported receiving less support from their local authority to deliver enhanced services, when compared to core services. For example, the majority of libraries reported that they do not receive any form of financial or in-kind support from their local authority to deliver:
 
-* creative groups (97%, 8 CSLs, 17 CMLs and 3 ILs)
-* community events (94%, 17 CSLs, 25 CMLs and 3 ILs)
-* children and young people’s groups (92%, 6 CSLs, 4 CMLs and 2 ILs)
-* parent and baby groups (89%, 15 CSLs, 22 CMLs and 3 ILs)
-* digital skills classes (80%, 4 CSLs, 14 CMLs and 2 ILs)
-* reading groups (66%, 11 CSLs, 10 CMLs and 2 ILs)
-* local history archive (57%, 10 CSLs, 9 CMLs and 1 IL)
+- creative groups (97%, 8 CSLs, 17 CMLs and 3 ILs)
+- community events (94%, 17 CSLs, 25 CMLs and 3 ILs)
+- children and young people’s groups (92%, 6 CSLs, 4 CMLs and 2 ILs)
+- parent and baby groups (89%, 15 CSLs, 22 CMLs and 3 ILs)
+- digital skills classes (80%, 4 CSLs, 14 CMLs and 2 ILs)
+- reading groups (66%, 11 CSLs, 10 CMLs and 2 ILs)
+- local history archive (57%, 10 CSLs, 9 CMLs and 1 IL)
 
 The exceptions to this were e-book loans, and e-magazines/newspapers, which were reported as supported by local authorities in 100% (16 CSLs and 16 CMLs) and 96% (13 CSLs and 13 CMLs) of cases respectively.
 
@@ -394,40 +393,40 @@ Of the 11 CLs (6 CSLs and 5 CMLs) who reported that they do not currently provid
 
 Around half the libraries surveyed reported that they provide:
 
-* document laminating (51%, 11 CSLs, 17 CMLs and 1 IL)
-* craft sales (46%, 6 CSLs, 18 CMLs and 2 ILs); and
-* exhibition areas (44%, 7 CSLs, 16 CMLs and 1 IL)
+- document laminating (51%, 11 CSLs, 17 CMLs and 1 IL)
+- craft sales (46%, 6 CSLs, 18 CMLs and 2 ILs); and
+- exhibition areas (44%, 7 CSLs, 16 CMLs and 1 IL)
 
 A third said they provide database research (31%, 6 CSLs and 11 CMLs) and a quarter offer selling/ advertising space (25%, 5 CSLs, 8 CMLs and 1 IL); and a café (25%, 5 CSLs, 7 CMLs and 2 ILs); whilst one fifth provide a shop (20%, 4 CSLs, 6 CMLs and 1 IL).
 
 Parcel collection was not offered by any of the CLs surveyed. In addition:
 
-* 2 libraries deliver front desk services for public services (4%, 1 CSL and 1 CML)
-* 5 offer a vending machine (9%, 1 CSL, 3 CMLs and 1 IL)
-* 6 provide organised trips (11%, 4 CMLs and 2 ILs) and
-* 8 provide sponsorship opportunities (15%, 3 CSLs, 2 CMLs and 3 ILs)
+- 2 libraries deliver front desk services for public services (4%, 1 CSL and 1 CML)
+- 5 offer a vending machine (9%, 1 CSL, 3 CMLs and 1 IL)
+- 6 provide organised trips (11%, 4 CMLs and 2 ILs) and
+- 8 provide sponsorship opportunities (15%, 3 CSLs, 2 CMLs and 3 ILs)
 
 Although CSL and CML libraries reported providing a number of similar income raising services, there were some notable differences. For example, a higher proportion of CMLs reported providing craft sales (52%, compared to 29% of CSLs); database research (42%, compared to 29% of CSLs); and exhibition areas (56%, compared to 33% of CSLs). This may be somewhat related to the nature of CMLs, and their increased reliance on additional, sustainable sources of funding.
 
 ![Chart 4](assets/s960-chart-4.jpg)
 
-Bar chart showing the income raising services provided by community-supported, community-managed, and independent libraries
+*Bar chart showing the income raising services provided by community-supported, community-managed, and independent libraries*
 
 Base: 59 (except craft sales n=57; document laminating n=57; café n=55; shop n=55; selling / providing advertising space n=55; exhibition areas n=55; vending machines n=54; providing sponsorship opportunities n=54; parcel collection n=54; database research n=54; delivering front desk services for public services n=53; organised trips n=53)
 
 Overall, the majority of CLs reported that they did not receive any financial or in-kind local authority support for delivering income-raising services, including:
 
-* document laminating (100%, 10 CSLs, 17 CMLs and 1 IL)
-* exhibition areas (100%, 6 CSLs, 13 CMLs and 1 IL)
-* sponsorship activities (100%, 1 CSL, 2 CMLs and 3 ILs)
-* front desk services for public services (100%, 1 CSL and 1 CML)
-* organised trips (100%, 4 CMLs and 2 ILs)
-* meeting room/ work space hire (94%, 12 CSLs, 19 CMLs and 2 ILs)
-* café (92%, 3 CSLs, 7 CMLs and 2 ILs)
-* advertising space (92%, 4 CSLs, 6 CMLs and 1 IL)
-* craft sales (91%, 5 CSLs, 14 CMLs and 2 ILs)
-* shop (90%, 2 CSLs, 6 CMLs and 1 IL)
-* vending machines (80%, 1 CSL, 2 CMLs and 1 IL)
+- document laminating (100%, 10 CSLs, 17 CMLs and 1 IL)
+- exhibition areas (100%, 6 CSLs, 13 CMLs and 1 IL)
+- sponsorship activities (100%, 1 CSL, 2 CMLs and 3 ILs)
+- front desk services for public services (100%, 1 CSL and 1 CML)
+- organised trips (100%, 4 CMLs and 2 ILs)
+- meeting room/ work space hire (94%, 12 CSLs, 19 CMLs and 2 ILs)
+- café (92%, 3 CSLs, 7 CMLs and 2 ILs)
+- advertising space (92%, 4 CSLs, 6 CMLs and 1 IL)
+- craft sales (91%, 5 CSLs, 14 CMLs and 2 ILs)
+- shop (90%, 2 CSLs, 6 CMLs and 1 IL)
+- vending machines (80%, 1 CSL, 2 CMLs and 1 IL)
 
 The exception to this was the delivery of database research, for which 62% (4 CSLs and 6 CMLs) reported receiving financial and/ or in-kind support from their local authority.
 
@@ -441,40 +440,40 @@ Almost two thirds (63%, 15 CSLs, 21 CMLs and 1 IL) reported that they were ‘qu
 
 ### 6.2 Effectiveness of core, enhanced and income-raising services
 
-The majority of libraries reported that each of their core services was running effectively. As shown in Chart 5, the book loans service was rated as being most effective with 98% of libraries (21 CSLs, 30 CMLs and 3 ILs) who provide this service rating it as being very or quite effective[[footnote 4]](#fn:4). Similarly, CLs rated the following services as very or quite effective:
+The majority of libraries reported that each of their core services was running effectively. As shown in Chart 5, the book loans service was rated as being most effective with 98% of libraries (21 CSLs, 30 CMLs and 3 ILs) who provide this service rating it as being very or quite effective[^4]. Similarly, CLs rated the following services as very or quite effective:
 
-* computer access 94% (19 CSLs, 29 CMLs and 3 ILs)
-* photocopying/ printing 91% (17 CSLs, 29 CMLs and 3 ILs)
-* wifi 90% (20 CSLs, 26 CMLs and 3 ILs)
-* national programmes 90% (18 CSLs, 27 CMLs and 2 ILs)
+- computer access 94% (19 CSLs, 29 CMLs and 3 ILs)
+- photocopying/ printing 91% (17 CSLs, 29 CMLs and 3 ILs)
+- wifi 90% (20 CSLs, 26 CMLs and 3 ILs)
+- national programmes 90% (18 CSLs, 27 CMLs and 2 ILs)
 
 The least effective core service reported overall was DVD/CD loans with 13% (2 CSLs and 3 CMLs) rating their service as quite or very ineffective.
 
 The enhanced services that most libraries rated as being very or quite effective overall, included:
 
-* parent and baby groups (92%, 5 CSLs, 4 CMLs and 2 ILs)
-* community events (87%, 14 CSLs, 23 CMLs and 3 ILs)
-* reading groups (77%, 11 CSLs, 17 CMLs and 2 ILs)
-* creative groups (73%, 8 CSLs, 14 CMLs and 2 ILs)
-* e-magazines/ newspapers (68%, 9 CSLs and 8 CMLs)
-* e-book loans (61%, 11 CSLs and 8 CMLs)
+- parent and baby groups (92%, 5 CSLs, 4 CMLs and 2 ILs)
+- community events (87%, 14 CSLs, 23 CMLs and 3 ILs)
+- reading groups (77%, 11 CSLs, 17 CMLs and 2 ILs)
+- creative groups (73%, 8 CSLs, 14 CMLs and 2 ILs)
+- e-magazines/ newspapers (68%, 9 CSLs and 8 CMLs)
+- e-book loans (61%, 11 CSLs and 8 CMLs)
 
 Overall, income raising services were similarly rated as effective by the majority of libraries. For example, the income raising services rated as very or quite effective by the highest proportion of libraries were:
 
-* craft sales (83%, 4 CSLs, 13 CMLs and 2 ILs)
-* selling/ providing advertising space (83%, 3 CSLs, 6 CMLs and 1 IL)
-* shop (82%, 3 CSLs, 5 CMLs and 1 IL)
-* meeting room/ work space hire (80%, 8 CSLs, 18 CMLs and 2 ILs)
-* café (79%, 4 CSLs, 6 CMLs and 1 IL)
-* document laminating (78%, 7 CSLs, 13 CMLs and 1 IL)
-* exhibition areas (71%, 5 CSLs, 9 CMLs and 1 IL); and
-* database research (58%, 3 CSLs and 4 CMLs)
+- craft sales (83%, 4 CSLs, 13 CMLs and 2 ILs)
+- selling/ providing advertising space (83%, 3 CSLs, 6 CMLs and 1 IL)
+- shop (82%, 3 CSLs, 5 CMLs and 1 IL)
+- meeting room/ work space hire (80%, 8 CSLs, 18 CMLs and 2 ILs)
+- café (79%, 4 CSLs, 6 CMLs and 1 IL)
+- document laminating (78%, 7 CSLs, 13 CMLs and 1 IL)
+- exhibition areas (71%, 5 CSLs, 9 CMLs and 1 IL); and
+- database research (58%, 3 CSLs and 4 CMLs)
 
 ![Chart 5](assets/s960-chart-5.jpg)
 
-Bar chart showing the effectiveness of core, enhanced and income raising services as rated by community supported, community managed, and independent libraries
+*Bar chart showing the effectiveness of core, enhanced and income raising services as rated by community supported, community managed, and independent libraries*
 
-Base: 56 (except photocopying/ printing n=54; computer access n=54; wifi n=54; national programmes n=52; inter-library loan service n=42; library service for schools n=42; N=newspapers/ magazines available in library n=39; DVD / CD loans n=40; parent and baby groups n=12; community events n=46; reading groups n=39; creative groups n=33; e-magazines / newspapers n=25; e-book loans n=31; craft sales n=23; shop n=11; café n=14; meeting room / work space hire n=35; document laminating n=27; database research n=12; exhibition areas n-21; selling / providing advertising space n=12)[[footnote 5]](#fn:5)
+Base: 56 (except photocopying/ printing n=54; computer access n=54; wifi n=54; national programmes n=52; inter-library loan service n=42; library service for schools n=42; N=newspapers/ magazines available in library n=39; DVD / CD loans n=40; parent and baby groups n=12; community events n=46; reading groups n=39; creative groups n=33; e-magazines / newspapers n=25; e-book loans n=31; craft sales n=23; shop n=11; café n=14; meeting room / work space hire n=35; document laminating n=27; database research n=12; exhibition areas n-21; selling / providing advertising space n=12)[^5]
 
 Some libraries provided additional comments regarding the provision and efficacy of their services. For example, some noted that they had received positive user feedback since becoming a CL and others reported providing, or planning to provide, a greater range of services.
 
@@ -496,34 +495,34 @@ DVD/CD loans was rated as the core service that libraries perceived users would 
 
 The enhanced services that most libraries reported that users would be very or quite satisfied with were:
 
-* creative groups (96%, 9 CSLs, 14 CMLs and 2 ILs)
-* parent and baby groups (96%, 18 CSLs, 21 CMLs and 3 ILs)
-* children and young people’s groups (91%, 7 CSLs, 2 CMLs and 1 IL)
-* reading groups (89%, 12 CSLs, 17 CMLs and 2 ILs)
-* dgital skills classes/ training (89%, 7 CSLs, 15 CMLs and 2 ILs); and
-* community events (88%, 16 CSLs, 23 CMLs and 3 ILs)
+- creative groups (96%, 9 CSLs, 14 CMLs and 2 ILs)
+- parent and baby groups (96%, 18 CSLs, 21 CMLs and 3 ILs)
+- children and young people’s groups (91%, 7 CSLs, 2 CMLs and 1 IL)
+- reading groups (89%, 12 CSLs, 17 CMLs and 2 ILs)
+- dgital skills classes/ training (89%, 7 CSLs, 15 CMLs and 2 ILs); and
+- community events (88%, 16 CSLs, 23 CMLs and 3 ILs)
 
 The income-raising services that libraries were most likely to report that users were very or quite satisfied with, were:
 
-* meeting room/ work space hire (85%, 9 CSLs, 17 CMLs and 2 ILs)
-* database research (83%, 5 CSLs and 5 CMLs)
-* shop (80%, 3 CSLs, 4 CMLs and 1 IL)
-* craft sales (76%, 3 CSLs, 11 CMLs and 2 ILs)
-* café (62%, 4 CSLs, 3 CMLs and 1 IL)
+- meeting room/ work space hire (85%, 9 CSLs, 17 CMLs and 2 ILs)
+- database research (83%, 5 CSLs and 5 CMLs)
+- shop (80%, 3 CSLs, 4 CMLs and 1 IL)
+- craft sales (76%, 3 CSLs, 11 CMLs and 2 ILs)
+- café (62%, 4 CSLs, 3 CMLs and 1 IL)
 
 ![Chart 6](assets/s960-chart-6.jpg)
 
-Bar chart showing user satisfaction of core, enhanced and income raising services as rated by community supported, community managed and independent libraries
+*Bar chart showing user satisfaction of core, enhanced and income raising services as rated by community supported, community managed and independent libraries*
 
-Base: 55 (except national programmes n=52 ; photocopying / printing n=53; wifi n=54; inter-library loan service n=42; library service for schools n=42; newspapers / magazines available in library n=37; DVD / CD loans n=39; children and young people’s groups n=11; creative groups n=26; community events n=48; parent and baby groups n=44; reading groups n=35; digital skills classes / training n=27; local history archive n=35; e-magazines / newspapers n=22; e-book loans n=29; database research n=12; craft sales n=21; meeting room / work space hire n=33; shop n=10; café n=13; document laminating n=27; exhibition areas n=21; selling / providing advertising space n=13)[[footnote 6]](#fn:6)
+Base: 55 (except national programmes n=52 ; photocopying / printing n=53; wifi n=54; inter-library loan service n=42; library service for schools n=42; newspapers / magazines available in library n=37; DVD / CD loans n=39; children and young people’s groups n=11; creative groups n=26; community events n=48; parent and baby groups n=44; reading groups n=35; digital skills classes / training n=27; local history archive n=35; e-magazines / newspapers n=22; e-book loans n=29; database research n=12; craft sales n=21; meeting room / work space hire n=33; shop n=10; café n=13; document laminating n=27; exhibition areas n=21; selling / providing advertising space n=13)[^6]
 
 ### 6.4 Barriers to growth
 
 Libraries were asked to identify the main barriers to their library’s growth and/or services. The most commonly reported barriers reported by both CSLs and CMLs, as shown in Chart 7, included:
 
-* volunteer availability, cited by 66% (16 CSLs, 22 CMLs and 2 ILs)
-* funding 56% (12 CSLs, 20 CMLs and 2 ILs)
-* building restrictions 43% (9 CSLs, 15 CMLs and 2 ILs)
+- volunteer availability, cited by 66% (16 CSLs, 22 CMLs and 2 ILs)
+- funding 56% (12 CSLs, 20 CMLs and 2 ILs)
+- building restrictions 43% (9 CSLs, 15 CMLs and 2 ILs)
 
 The library’s relationship with the local council was cited as a barrier by 18% (3 CSLs, 7 CMLs and 1 IL); and staff availability by 8% (2 CSLs and 3 CMLs). Only one library (a CML) reported that they do not have any barriers to growth.
 
@@ -537,7 +536,7 @@ The library’s relationship with the local council was cited as a barrier by 18
 
 ![Chart 7](assets/s960-chart-7.jpg)
 
-Bar chart showing barriers to growth reported by community supported, community managed, and independent libraries
+*Bar chart showing barriers to growth reported by community supported, community managed, and independent libraries*
 
 Base: 58 (except volunteer availability n=55; and relationship with local council n=55)
 
@@ -563,8 +562,8 @@ By contrast, only 2 libraries (3%, both CML) reported that their volunteers are 
 
 The majority of respondents reported that they perceive the volunteers and paid staff at their library to be generally satisfied with their role:
 
-* 95% (20 CSLs, 32 CMLs and 3 ILs) felt that volunteers were either very or quite satisfied
-* 92% (4 CSLs, 6 CMLs and 1 IL) felt that paid staff were either very or quite satisfied
+- 95% (20 CSLs, 32 CMLs and 3 ILs) felt that volunteers were either very or quite satisfied
+- 92% (4 CSLs, 6 CMLs and 1 IL) felt that paid staff were either very or quite satisfied
 
 No libraries reported that they felt volunteers were dissatisfied with their role, and only one library (a CSL) noted that paid staff may be quite dissatisfied.
 
@@ -574,21 +573,21 @@ Of the libraries who have volunteers, a large majority (98%, 20 CSLs, 29 CMLs an
 
 As shown in Chart 8, training on the library management system was the most commonly reported form of training provided by CLs, by 92% of respondents (21 CSLs, 30 CMLs and 3 ILs). Other training for volunteers commonly provided by libraries included:
 
-* health and safety (70%, 14 CSLs, 24 CMLs and 3 ILs)
-* data protection and copyrighting (59%, 14 CSLs, 17 CMLs and 3 ILs)
-* customer care (53%, 14 CSLs, 15 CMLs and 2 ILs)
+- health and safety (70%, 14 CSLs, 24 CMLs and 3 ILs)
+- data protection and copyrighting (59%, 14 CSLs, 17 CMLs and 3 ILs)
+- customer care (53%, 14 CSLs, 15 CMLs and 2 ILs)
 
 Lastly, around a third of libraries also reported providing:
 
-* basic IT training (37%, 6 CSLs, 15 CMLs and 1 IL)
-* use of internet resources (37%, 7 CSLs, 14 CMLs and 1 IL)
-* information / database control (36%, 3 CSLs, 16 CMLs and 2 ILs)
+- basic IT training (37%, 6 CSLs, 15 CMLs and 1 IL)
+- use of internet resources (37%, 7 CSLs, 14 CMLs and 1 IL)
+- information / database control (36%, 3 CSLs, 16 CMLs and 2 ILs)
 
 CMLs were proportionally more likely than CSLs to provide training on use of internet resources (44% of CMLs, compared to 29% of CSLs).
 
 ![Chart 8](assets/s960-chart-8.jpg)
 
-Bar chart showing types of training provided for volunteers reported by community support, community managed, and independent libraries
+*Bar chart showing types of training provided for volunteers reported by community support, community managed, and independent libraries*
 
 Base: 59
 
@@ -600,45 +599,45 @@ Of the 13 libraries with paid staff who responded, 62% (2 CSLs, 5 CMLs and 1 IL)
 
 Except for ILs, most libraries surveyed reported that they receive some form of financial and/ or in-kind support from their local authority. Unsurprisingly, CSLs were most likely to report that they receive core/ majority funding from their local authority (24 libraries; 96% of CSLs in total sample); most CMLs reported that they receive in-kind support (19 libraries; 61% of CMLs). As expected, all 3 responding ILs confirmed that they do not receive any funding or in-kind support from their local authority.
 
-The most common forms of in-kind support provided by the local authority included[[footnote 7]](#fn:7):
+The most common forms of in-kind support provided by the local authority included[^7]:
 
-* connection to the library management system (1 CSL and 8 CMLs)
-* provision of new books (8 CMLs)
-* provision of computers (7 CMLs)
-* support and advice helpline (6 CMLs)
-* professional library staff (5 CMLs)
-* inter-library loan transfers/ returns (5 CMLs)
+- connection to the library management system (1 CSL and 8 CMLs)
+- provision of new books (8 CMLs)
+- provision of computers (7 CMLs)
+- support and advice helpline (6 CMLs)
+- professional library staff (5 CMLs)
+- inter-library loan transfers/ returns (5 CMLs)
 
 Around two thirds of respondents (66%, 14 CSLs, 23 CMLs and 1 IL) reported that they receive financial and/ or in-kind support from sources other than their local authority.
 
-Of these, 32 libraries provided further details regarding the nature of this support. The most common sources included financial and/or in-kind support from their Parish Council (1 CSL and 10 CMLs); grants/ donations (2 CSLs and 5 CMLs); and fundraising/ earned income (2 CSLs and 4 CMLs)[[footnote 8]](#fn:8).
+Of these, 32 libraries provided further details regarding the nature of this support. The most common sources included financial and/or in-kind support from their Parish Council (1 CSL and 10 CMLs); grants/ donations (2 CSLs and 5 CMLs); and fundraising/ earned income (2 CSLs and 4 CMLs)[^8].
 
 When asked about their income-generating activities, libraries tended to report a range of activities. As shown in Chart 9, the most common forms of activity cited by libraries were:
 
-* paid for services (61%, 8 CSLs, 12 CMLs and 1 IL)
-* fundraising / crowdfunding (55%, 6 CSLs, 12 CMLs and 1 IL)
-* charities / trust donations (42%, 6 CSLs, 9 CMLs and 1 IL)
-* precepts from parish and town councils (42%, 5 CSLs and 11 CMLs)
-* direct trading and retail (34%, 6 CSLs, 6 CMLs and 1 IL)
+- paid for services (61%, 8 CSLs, 12 CMLs and 1 IL)
+- fundraising / crowdfunding (55%, 6 CSLs, 12 CMLs and 1 IL)
+- charities / trust donations (42%, 6 CSLs, 9 CMLs and 1 IL)
+- precepts from parish and town councils (42%, 5 CSLs and 11 CMLs)
+- direct trading and retail (34%, 6 CSLs, 6 CMLs and 1 IL)
 
 Less commonly cited activities included:
 
-* community infrastructure levy / section 106 agreements
-* non-library service public contracts
-* private sector service contracts / partnerships
-* digital services
+- community infrastructure levy / section 106 agreements
+- non-library service public contracts
+- private sector service contracts / partnerships
+- digital services
 
 The most common paid for services that libraries reported providing were:
 
-* room hire
-* computer use
-* printing / photocopying
+- room hire
+- computer use
+- printing / photocopying
 
 In addition, ‘Friends of’ fundraising events were commonly reported; as were donations or grants from national charities/ organisations.
 
 ![Chart 9](assets/s960-chart-9.jpg)
 
-Bar chart showing the types of income generating activities or marketing reported by community supported, community managed, and independent libraries
+*Bar chart showing the types of income generating activities or marketing reported by community supported, community managed, and independent libraries*
 
 Base: 38
 
@@ -654,7 +653,7 @@ In addition, some CLs reported they plan to generate income from direct trading 
 
 ![Chart 10](assets/s960-chart-10.jpg)
 
-Bar chart showing the types of planned income generating activities or marketing reported
+*Bar chart showing the types of planned income generating activities or marketing reported*
 
 Base: 39
 
@@ -678,12 +677,12 @@ Most respondents were aged 55 years and over (84%, 135 out of 161), with the rem
 
 When asked how often they visit the library, respondents reported:
 
-* 46% (74 out of 161) reported that they visit ‘once or twice a week’
-* 32% (51 out of 161) visit the library ‘every couple of weeks’
-* 10% (16 out of 161) visit ‘once a month’
-* 7% (12 out of 161) visit ‘every day or almost every day’
-* 4% (7 out of 161) visit ‘every few months’
-* 1 user visits their library ‘once or twice a year’
+- 46% (74 out of 161) reported that they visit ‘once or twice a week’
+- 32% (51 out of 161) visit the library ‘every couple of weeks’
+- 10% (16 out of 161) visit ‘once a month’
+- 7% (12 out of 161) visit ‘every day or almost every day’
+- 4% (7 out of 161) visit ‘every few months’
+- 1 user visits their library ‘once or twice a year’
 
 Library users were asked why they used their community library and, as may be expected, (shown in Chart 11) a large proportion of respondents reported ‘taking out books / DVDs or CDs’ (88%, 142 out of 161) as one of their main reasons for using the library.
 
@@ -693,7 +692,7 @@ Furthermore, around one fifth of respondents reported that they used the library
 
 ![Chart 11](assets/s960-chart-11.jpg)
 
-Bar chart showing the frequency of library use by service amongst respondents
+*Bar chart showing the frequency of library use by service amongst respondents*
 
 Base: 161 (multiple response question)
 
@@ -711,7 +710,7 @@ The vast majority of libraries also offered additional core services, including 
 
 > Accessible books for all ages, especially important for those who cannot travel to libraries farther away. A welcoming space, where people are known, and care and attention is paid to the services being delivered.
 
-Chart 12 provides a comprehensive view of the range of services that library users most commonly accessed[[footnote 9]](#fn:9). The most commonly used service was ‘book loans’ (87%, 140), and over half of the users reported accessing ‘inter-library loans’ and ‘book sales’ (56%, 22 out of 39, 52%, 49 out of 95 respectively).
+Chart 12 provides a comprehensive view of the range of services that library users most commonly accessed[^9]. The most commonly used service was ‘book loans’ (87%, 140), and over half of the users reported accessing ‘inter-library loans’ and ‘book sales’ (56%, 22 out of 39, 52%, 49 out of 95 respectively).
 
 Just under half of respondents currently use ‘newspapers/ magazines’ (44%, 66 out of 150) and over a third use ‘photocopying/printing facilities’ (36%, 58 out of 161). Similarly, just over a third also ‘access computers’ (34%, 54 out of 161).
 
@@ -755,7 +754,7 @@ Specifically, as Chart 13 shows, 28% (44 out of 160) reported that efficiency wa
 
 ![Chart 13](assets/s960-chart-13.jpg)
 
-Pie chart showing the user importance rating of efficiency of library services
+*Pie chart showing the user importance rating of efficiency of library services*
 
 Base: 160
 
@@ -765,25 +764,25 @@ Library users were asked how satisfied they were with the services that were off
 
 Chart 14 illustrates that the majority of respondents were ‘very satisfied’ with the majority of core and some enhanced services, for example:
 
-* book sales (81%, 17 out of 21)
-* book loans (78%, 113 out of 145)
-* community events (75%, 49 out of 65)
-* inter-library loan service (71%, 47 out of 66)
-* photocopying/printing (70%, 66 out of 94)
-* local events information (67%, 4 out of 6)
-* computer access (65%, 59 out of 91)
-* creative groups (63%, 12 out of 17)
-* wifi (59%, 41 out of 69)
-* meeting room hire (53%, 16 out of 30)
-* access to newspapers/magazines (50%, 52 out of 104)
+- book sales (81%, 17 out of 21)
+- book loans (78%, 113 out of 145)
+- community events (75%, 49 out of 65)
+- inter-library loan service (71%, 47 out of 66)
+- photocopying/printing (70%, 66 out of 94)
+- local events information (67%, 4 out of 6)
+- computer access (65%, 59 out of 91)
+- creative groups (63%, 12 out of 17)
+- wifi (59%, 41 out of 69)
+- meeting room hire (53%, 16 out of 30)
+- access to newspapers/magazines (50%, 52 out of 104)
 
 There was very little or no dissatisfaction with any of the library services available across all of the libraries surveyed, demonstrating the ability of the CLs within the survey to deliver services to a generally high standard from a user perspective.
 
 ![Chart 14](assets/s960-chart-14.jpg)
 
-Bar chart showing the user satisfaction regarding library services
+*Bar chart showing the user satisfaction regarding library services*
 
-Base: 161 (except; book loans=144, photocopying / printing=92, computer access=91, newspapers / magazines=105, community events=62, inter-library loan service= 66, wifi=65, local history archive=43, national programmes=46, book sale=23, meeting room hire=30, DVD / CD loans=47, parent baby groups=33, creative groups=17, exhibition areas=22, health groups=17, Christmas readings=16, café=22, digital skills classes=22, craft sales=16)[[footnote 10]](#fn:10)
+Base: 161 (except; book loans=144, photocopying / printing=92, computer access=91, newspapers / magazines=105, community events=62, inter-library loan service= 66, wifi=65, local history archive=43, national programmes=46, book sale=23, meeting room hire=30, DVD / CD loans=47, parent baby groups=33, creative groups=17, exhibition areas=22, health groups=17, Christmas readings=16, café=22, digital skills classes=22, craft sales=16)[^10]
 
 For the ‘reading groups’ and ‘shop’ services, the response rate was lower than 10% (16 out of 160) although these are often referred to in the case studies, and therefore are of interest regarding satisfaction levels. The majority of respondents reported that they were either ‘very satisfied’ or ‘quite satisfied’ with ‘reading groups’ and ‘shop’ services (60% 9 out of 15, 75% 9 out of 12 respectively). No respondents reported being dissatisfied with these specific services.
 
@@ -799,12 +798,12 @@ It is not possible to comment on whether the community libraries sampled will be
 
 ### 10.1 Purpose
 
-As part of this research, a total of 10 local council stakeholders representing between them all the 9 regions in England were identified and invited to take part in an interview lasting approximately 1 hour[[footnote 11]](#fn:11). In the interview they explored the following major themes:
+As part of this research, a total of 10 local council stakeholders representing between them all the 9 regions in England were identified and invited to take part in an interview lasting approximately 1 hour[^11]. In the interview they explored the following major themes:
 
-* the library service history and provision of statutory services in the region; including if and how the local authority have been involved with community managed libraries
-* where regional library services have adapted to include community managed libraries, what expectations were regarding their delivery; and perceptions of how efficiently community managed libraries perform
-* opinions on the benefits or drawbacks of community managed libraries compared to pre-community managed models, particularly highlighting where community managed models have exceeded or under-performed against expectations
-* views on the future direction and sustainability of library services, in the context of both local authority and community managed library models
+- the library service history and provision of statutory services in the region; including if and how the local authority have been involved with community managed libraries
+- where regional library services have adapted to include community managed libraries, what expectations were regarding their delivery; and perceptions of how efficiently community managed libraries perform
+- opinions on the benefits or drawbacks of community managed libraries compared to pre-community managed models, particularly highlighting where community managed models have exceeded or under-performed against expectations
+- views on the future direction and sustainability of library services, in the context of both local authority and community managed library models
 
 Stakeholders were identified through the online baseline survey, interviews with library staff and volunteers, and consultation with the Libraries Taskforce and DCMS. They were sampled to triangulate the data and perceptions collected from other aspects of the research to provide a holistic view of the effectiveness and sustainability of CLs.
 
@@ -844,11 +843,11 @@ In terms of CMLs delivering services more effectively than previous local author
 
 These successes were attributed to community cohesion; something which several stakeholders felt local authority run libraries were lacking in. However, 3 stakeholders could not identify any areas in which CMLs deliver more effectively than local authority run libraries. Indeed, 8 stakeholders highlighted examples of CMLs delivering less effectively than local authority run libraries, which were primarily due to factors such as:
 
-* the smaller size of the library
-* being in close proximity to larger local authority run library
-* lack of support from the local authority
-* having little or no responsibility to the local authority
-* having a limited range of services
+- the smaller size of the library
+- being in close proximity to larger local authority run library
+- lack of support from the local authority
+- having little or no responsibility to the local authority
+- having a limited range of services
 
 With regard to the most successful aspects and benefits of running a CML, the majority of stakeholders commented on the success of community cohesion; 2 of these suggested that this enabled libraries to tailor services to the needs of individual communities.
 
@@ -860,10 +859,10 @@ With regard to the most successful aspects and benefits of running a CML, the ma
 
 A further 5 stakeholders stressed that simply keeping the library open and maintaining a service which would not be there had it not been for the community, was a huge triumph and achievement. Other less tangible benefits highlighted by 2 stakeholders included how CMLs:
 
-* provide opportunities for volunteering which improve job prospects
-* act as a learning tool for local authorities in some instances
-* address social exclusion and isolation
-* improve the wellbeing of volunteers
+- provide opportunities for volunteering which improve job prospects
+- act as a learning tool for local authorities in some instances
+- address social exclusion and isolation
+- improve the wellbeing of volunteers
 
 However, 1 stakeholder commented they felt local authorities provided CMLs with much more than they received in return.
 
@@ -879,9 +878,9 @@ Regarding stakeholder perceptions of CMLs’ ability to deliver against the 7 Ou
 
 ![Chart 15](assets/s960-chart-15.jpg)
 
-Bar chart showing stakeholder perceptions of CMLs ability to deliver against the '7 Outcomes'
+*Bar chart showing stakeholder perceptions of CMLs ability to deliver against the '7 Outcomes'*
 
-Base: n=10, except communities and economic growth where n=9 [[footnote 12]](#fn:12).
+Base: n=10, except communities and economic growth where n=9 [^12].
 
 ### 10.6 Future direction
 
@@ -921,7 +920,7 @@ The purpose of the case studies is to provide greater depth and understanding ab
 
 Developing the case studies involved telephone and in-person interviews with library service managers, staff, volunteers, and other relevant stakeholders. Semi-structured interviews were used to enable an in-depth exploration of topics covered in the baseline survey as well as open discussion regarding the issues pertinent to each respondent.
 
-Please see [PDF](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/630076/Charts_for_Research_and_Analysis_to_Explore_the_Service_Effectiveness_and_Sustainability_of_Community_Managed_Libraries_in_England_-_May_2017.pdf) for Chart 16: Case study location, typology, demographics and library model type[[footnote 13]](#fn:13).
+Please see [PDF](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/630076/Charts_for_Research_and_Analysis_to_Explore_the_Service_Effectiveness_and_Sustainability_of_Community_Managed_Libraries_in_England_-_May_2017.pdf) for Chart 16: Case study location, typology, demographics and library model type[^13].
 
 ### 11.1 Summary of case study findings
 
@@ -949,7 +948,7 @@ CLs responding to the online baseline survey were also asked for consent to be c
 
 ![Chart 17](assets/s960-chart-17.jpg)
 
-Chart showing the annual income against expenditure 2015/16 by community library model
+*Chart showing the annual income against expenditure 2015/16 by community library model*
 
 Base: 32
 
@@ -993,7 +992,7 @@ Secondly, when comparing the CML models to the CSL model, the CSL has a neutral 
 
 ![Chart 18](assets/s960-chart-18.jpg)
 
-Bar chart showing the sustainable growth rate (%) by community model type and years in operation
+*Bar chart showing the sustainable growth rate (%) by community model type and years in operation*
 
 (n=6)
 
@@ -1013,7 +1012,7 @@ This entrepreneurial requirement is a point that has been validated by CMLs in t
 
 ![Chart 19](assets/s960-chart-19.jpg)
 
-Chart showing the average pricing index by community model type and years in operation
+*Chart showing the average pricing index by community model type and years in operation*
 
 (n=9)
 
@@ -1027,7 +1026,7 @@ The one exception is the CML operating for 5 years, which reported a far higher 
 
 ![Chart 20](assets/s960-chart-20.jpg)
 
-Bar chart showing the average operating expense control ratio against community library model and years in operation
+*Bar chart showing the average operating expense control ratio against community library model and years in operation*
 
 (n=9)
 
@@ -1043,7 +1042,7 @@ Therefore, CLs are highly sensitive to factors affecting gross and net profit ma
 
 ![Chart 21](assets/s960-chart-21.jpg)
 
-Bar chart showing the average gross and net profit margin (%) by community library model type and years in operation
+*Bar chart showing the average gross and net profit margin (%) by community library model type and years in operation*
 
 (n=8)
 
@@ -1069,7 +1068,7 @@ Considering the 2 CMLs and CSL* mentioned previously, the remaining CLs indicate
 
 ![Chart 22](assets/s960-chart-22.jpg)
 
-Chart showing the net cash flow growth / decline (£s) by community library model and years in operation
+*Chart showing the net cash flow growth / decline (£s) by community library model and years in operation*
 
 (n=9)
 
@@ -1077,13 +1076,13 @@ Chart showing the net cash flow growth / decline (£s) by community library mode
 
 Employee productivity (sometimes referred to as workforce productivity) is an assessment of the efficiency of a worker or group of workers. Productivity is evaluated in terms of the output per employee and provides an indication of the efficiency of workers to generate profit for the organisation. In the case of CLs, this refers to the financial value each volunteer generates for the CL based on overall profits generated, for example the profit remaining after total revenue minus the cost of goods sold and overheads are accounted for. The productivity ratio is a function of overhead expense and profit generated, for example the cost associated with staffing and running of the library against the profit generated, and can be thought of as a multiplier of additional value created by each volunteer for each pound invested, such as a productivity ratio result of 1.50, indicates that for each pound invested in the running of the library and its volunteers, 50 pence is created in terms of profit.
 
-As can be seen from Chart 23, there is significant variation across the different CL models with regards to productivity ratio and average profit contribution by volunteers. There is no apparent correlation between CL model type and productivity levels, however, certain CLs have highly productive volunteers, the highest raising £6.49 of profit for every £1 invested[[footnote 14]](#fn:14).
+As can be seen from Chart 23, there is significant variation across the different CL models with regards to productivity ratio and average profit contribution by volunteers. There is no apparent correlation between CL model type and productivity levels, however, certain CLs have highly productive volunteers, the highest raising £6.49 of profit for every £1 invested[^14].
 
 Except for one CSL, who reported they had no overhead costs due to core funding from their local authority, all CLs demonstrated that volunteer productivity and contribution to overall profit is positive. This highlights the importance of attracting and maintaining volunteer numbers and efficiency to maintain sustainability. This is echoed in the case studies, where CLs expressed the importance of volunteers. Of note is the baseline survey analysis which cited the availability of volunteers as the greatest barrier to the continued operation of CLs. Combined with their importance for generating revenue and subsequently profit, it is suggested that further research is undertaken regarding volunteer recruitment, satisfaction and retention.
 
 ![Chart 23](assets/s960-chart-23.jpg)
 
-Chart showing the staff / volunteer productivity ratio by community library model and years in operation
+*Chart showing the staff / volunteer productivity ratio by community library model and years in operation*
 
 #### Concluding points
 
@@ -1144,6 +1143,7 @@ However, these same CLs indicated that their core revenue streams will still be 
 As shown by the analysis in section 12.0, the sustainable growth experienced by the CLs should be considered fragile based upon the various financial indicators investigated. Despite all CL models indicating generally positive growth and the ambition to establish the library for the longer term, they indicate a high dependency on volunteer performance and availability, in addition to a level of sensitivity to additional financial burden, for example increases in the cost of goods sold or overhead expenses.
 
 Excluding ILs, both CSLs and CMLs are broadly similar in terms of financial and resource sustainability. However, CMLs tend to provide a greater range of enhanced, or income generating services and demonstrate greater ambition in terms of the services they wish to provide. CMLs are in financial terms, broadly comparable with CSLs in terms of their stage of development and need support to consolidate their financial position in the short to medium term (Years 1 to 3).
+
 All CLs reported that they felt they were delivering efficient and effective services for the majority of those that they offer, a view that was confirmed by the user survey. Stakeholders also supported this view, with most indicating they felt that CLs had exceeded expectations on specific outputs such as financial savings; increased opening hours, visitor counts and book issues; and that user satisfaction was in some instances higher than local authority run libraries, due to the dedication of the volunteers and greater engagement with their communities.
 
 ### 13.4 Stakeholder perceptions
@@ -1170,45 +1170,39 @@ Throughout the research, significant findings have been developed to provide rec
 
 Due to the variable nature of the CL models, it is challenging to recommend a set of support mechanisms that will address all the issues that CLs face. However, the research did provide 6 clearly identifiable themes of support that CLs and local authorities can benefit from in the short to medium term:
 
-1) Consistently throughout the research, the theme of increased communication and sharing of good practice and learning between local authorities and CLs was cited by both CLs and stakeholders as a significant area of continued support. Of note was CLs desire to change the nature of the relationship, to that of both groups working on a more equal basis; with greater recognition of the role that CLs play.
+**1)** Consistently throughout the research, the theme of increased communication and sharing of good practice and learning between local authorities and CLs was cited by both CLs and stakeholders as a significant area of continued support. Of note was CLs desire to change the nature of the relationship, to that of both groups working on a more equal basis; with greater recognition of the role that CLs play.
 
 > #### Recommendation
->
 >
 > It is recommended that ongoing engagement between local authorities and CLs is encouraged. This could be supported by the increased promotion of existing support materials, such as the ‘Stronger co-ordination and partnership working’ section of ‘Libraries Deliver: Ambition for Public Libraries in England 2016-2021’, by the LGA to its members, and by existing CL peer networks, such as the Community Libraries Peer Support Network.
 
-2) CLs are also treated differently by local authorities across England, with some CLs being part of the statutory service and other CLs not being aware if they are part of the statutory service or not. Increased clarity of communications at a local level between CLs and local authorities could be supported by additional national guidance for local authorities on when to view CLs as potentially providing a statutory service. It could also provide example service level agreements (SLAs) or memorandum of understanding (MoUs) for local authorities to use in setting out clear expectations for delivery by existing and new CLs. This guidance should be provided by DCMS and consideration should be given about whether it could take a similar format as that produced by the Welsh Government in their publication ‘Guidance on Community Managed Libraries and the Statutory Provision of Public Library Services in Wales’.
+**2)** CLs are also treated differently by local authorities across England, with some CLs being part of the statutory service and other CLs not being aware if they are part of the statutory service or not. Increased clarity of communications at a local level between CLs and local authorities could be supported by additional national guidance for local authorities on when to view CLs as potentially providing a statutory service. It could also provide example service level agreements (SLAs) or memorandum of understanding (MoUs) for local authorities to use in setting out clear expectations for delivery by existing and new CLs. This guidance should be provided by DCMS and consideration should be given about whether it could take a similar format as that produced by the Welsh Government in their publication ‘Guidance on Community Managed Libraries and the Statutory Provision of Public Library Services in Wales’.
 
 > #### Recommendation
->
 >
 > It is recommended that additional national guidance for local authorities is provided by DCMS. This guidance should set out when a CL should, or should not, be viewed as potentially providing a statutory service and also provide examples of SLAs and/or MoUs templates that can be used by local authorities to set out expectations for CL delivery of services. This guidance could take the form as that produced by the Welsh Government in their publication ‘Guidance on Community Managed Libraries and the Statutory Provision of Public Library Services in Wales’.
 
-3) CLs consistently identified limited sources of funding and building restrictions as major barriers. Tackling these barriers is challenging given that solutions are limited by external factors, such as the availability of localised funding and the physical building constraints that libraries operate within. Income generation activities are critical to CLs long-term sustainability, allied with ongoing support from local authorities, for example, through contributions to core funding (especially in the early years), free/discounted access to library management systems and IT, and reduced business rates and preferential lease rates. Both CLs and local authorities recognise there is a need for more funding opportunities to be made available for CLs, ranging from minor support to more substantial grant funding.
+**3)** CLs consistently identified limited sources of funding and building restrictions as major barriers. Tackling these barriers is challenging given that solutions are limited by external factors, such as the availability of localised funding and the physical building constraints that libraries operate within. Income generation activities are critical to CLs long-term sustainability, allied with ongoing support from local authorities, for example, through contributions to core funding (especially in the early years), free/discounted access to library management systems and IT, and reduced business rates and preferential lease rates. Both CLs and local authorities recognise there is a need for more funding opportunities to be made available for CLs, ranging from minor support to more substantial grant funding.
 
 > #### Recommendation
->
 >
 > It is recommended that further information and support is provided to CLs to identify, prepare and apply for local and national grant funding sources. This information and support could be provided through ‘Community managed libraries: good practice toolkit’, the ‘Community Libraries Peer Support Network’ or by local authorities assisting CLs by providing access to information and training, ensuring that CLs are able to benefit from any funding streams that become available.
 
-4) A regular theme identified by CLs is the value of ongoing ad-hoc or targeted support from local authorities that does not necessarily relate to direct funding, for example, informal advice, support with accessing local volunteer networks, and combined training sessions. This support has enabled CLs a window of opportunity to consolidate their volunteer base, ensure effective service delivery and, in particularly in the case of CMLs, develop new enhanced or income generating services that have contributed to their long-term sustainability
+**4)** A regular theme identified by CLs is the value of ongoing ad-hoc or targeted support from local authorities that does not necessarily relate to direct funding, for example, informal advice, support with accessing local volunteer networks, and combined training sessions. This support has enabled CLs a window of opportunity to consolidate their volunteer base, ensure effective service delivery and, in particularly in the case of CMLs, develop new enhanced or income generating services that have contributed to their long-term sustainability
 
 > #### Recommendation
->
 >
 > Local authorities should be encouraged to provide on-going ‘non-financial’ and ‘provision of expertise’ support to CLs, such as informal advice, or free/discounted access to library management systems and IT, combined training sessions or preferential lease rates. This continuing support is particularly valuable to CLs in the short to medium term period (Years 1 to 3) of consolidation required to ensure their sustainable development.
 
-5) Current CL library models demonstrate a high dependency on volunteer performance and availability, and a high level of sensitivity to additional financial burden, such as increasing overhead costs. The dependency on volunteers is particularly important, with CLs citing volunteer availability and capability as a significant barrier. Volunteers represent a critical resource for revenue generation and future development, however CLs raised concerns regarding the gap in volunteer availability becoming greater as the number of older volunteers providing their time reduced or ceased.
+**5)** Current CL library models demonstrate a high dependency on volunteer performance and availability, and a high level of sensitivity to additional financial burden, such as increasing overhead costs. The dependency on volunteers is particularly important, with CLs citing volunteer availability and capability as a significant barrier. Volunteers represent a critical resource for revenue generation and future development, however CLs raised concerns regarding the gap in volunteer availability becoming greater as the number of older volunteers providing their time reduced or ceased.
 
 > #### Recommendation
->
 >
 > It is recommended that additional information and support on how to increase volunteer recruitment and improve succession planning and retention is provided by local authorities and national organisations (such as the Taskforce and peer support networks) to CLs. This could include increasing connections with national partners such as the National Citizen Service (NCS), or exploring corporate volunteering opportunities. Learning and good practice developed through this support, and areas of further research into how to attract and retain volunteers of all ages with the right skills - as outlined in point 1 of [recommended areas of further research](#further-research) - should be incorporated into the [Community managed libraries: good practice toolkit](https://www.gov.uk/government/publications/community-libraries-good-practice-toolkit/community-libraries-good-practice-toolkit#community-library-models-1) and receive additional promotion by CL peer networks, such as ‘Community Libraries Peer Support Network’.
 
-6) CLs cited their wish to see increased cohesion and learning developed through a nationwide peer support group that, separate to engagement with their local library service, shared learning and good practice across specific issues that CLs face; a view that was echoed by stakeholders interviewed. The shared learning and knowledge created by stronger networking would encourage self-ownership by CLs of the challenges within the sector, and provide a route local authorities to engage with CLs in a different manner. Peer networking could therefore play a more prominent role in catalysing development and enhancing the communication process between CLs, local authorities and other relevant stakeholders.
+**6)** CLs cited their wish to see increased cohesion and learning developed through a nationwide peer support group that, separate to engagement with their local library service, shared learning and good practice across specific issues that CLs face; a view that was echoed by stakeholders interviewed. The shared learning and knowledge created by stronger networking would encourage self-ownership by CLs of the challenges within the sector, and provide a route local authorities to engage with CLs in a different manner. Peer networking could therefore play a more prominent role in catalysing development and enhancing the communication process between CLs, local authorities and other relevant stakeholders.
 
 > #### Recommendation
->
 >
 > It is recommended that the public profile of existing networks, such as the Community Knowledge Hub8 and ‘Community Libraries Peer Support Network’, are supported, developed and promoted for further dissemination by the Taskforce and its members (particularly the LGA) to relevant stakeholders, local authorities and CLs.
 
@@ -1296,76 +1290,78 @@ Literacytrust.org.uk. (2017). [Literacy Hubs](http://www.literacytrust.org.uk/co
 
 ### Core library services offered
 
-* book loans
-* newspapers/magazines available in library
-* library service for schools including providing book collections or hosting class visits
-* inter-library loan service
-* national programmes such as the Summer Reading Challenge, Quick Reads, Books on Prescription
-* DVD / CD loans
-* photocopying/printing
-* wifi
-* computer access
-* other
+- book loans
+- newspapers/magazines available in library
+- library service for schools including providing book collections or hosting class visits
+- inter-library loan service
+- national programmes such as the Summer Reading Challenge, Quick Reads, Books on Prescription
+- DVD / CD loans
+- photocopying/printing
+- wifi
+- computer access
+- other
 
-#### Enhanced library services offered
+### Enhanced library services offered
 
-* laptop or tablet loan
-* digital skills classes or training
-* business advice
-* health groups, for example Macmillan cancer support or dementia / carer’s
-* healthy eating / cooking sessions
-* creative groups
-* reading groups
-* parent and baby groups, for example rhyme time
-* children and young people’s groups, for example homework clubs, code clubs, Minecraft
-* job clubs
-* language / conversation classes
-* ebook loans
-* e-magazines / newspapers
-* local history archive
-* community events
-* toy library
-* other
+- laptop or tablet loan
+- digital skills classes or training
+- business advice
+- health groups, for example Macmillan cancer support or dementia / carer’s
+- healthy eating / cooking sessions
+- creative groups
+- reading groups
+- parent and baby groups, for example rhyme time
+- children and young people’s groups, for example homework clubs, code clubs, Minecraft
+- job clubs
+- language / conversation classes
+- ebook loans
+- e-magazines / newspapers
+- local history archive
+- community events
+- toy library
+- other
 
-#### Income generating library services offered
+### Income generating library services offered
 
-* craft sales
-* café
-* shop
-* vending machines
-* providing sponsorship opportunities
-* selling / providing advertising space
-* parcel collection
-* delivering front desk services for public services (for example the local police, parking services)
-* database research
-* document laminating
-* meeting room / work space hire
-* exhibition areas
-* organised trips
+- craft sales
+- café
+- shop
+- vending machines
+- providing sponsorship opportunities
+- selling / providing advertising space
+- parcel collection
+- delivering front desk services for public services (for example the local police, parking services)
+- database research
+- document laminating
+- meeting room / work space hire
+- exhibition areas
+- organised trips
 
 ## 16. Annex 2: case studies
 
-* case study 1: [Alford library, Lincolnshire, East Midlands](https://www.gov.uk/government/case-studies/community-managed-libraries-alford-library-lincolnshire-east-midlands)
-* case study 2: [Jesmond library, Newcastle, North East](https://www.gov.uk/government/case-studies/community-managed-libraries-jesmond-library-newcastle-north-east)
-* case study 3: [Castle Vale library, Birmingham, West Midlands](https://www.gov.uk/government/case-studies/community-managed-libraries-castle-vale-library-birmingham-west-midlands)
-* case study 4: [a library, Surrey, South East](https://www.gov.uk/government/case-studies/community-managed-libraries-a-library-surrey-south-east) Libraries were given the option of keeping their identity anonymous. This one chose to do so.
-* case study 5: [South Chingford Library, Waltham Forest, London](https://www.gov.uk/government/case-studies/community-managed-libraries-south-chingford-library-waltham-forest-london)
-* case study 6: [Gargrave and Malhamdale Library, North Yorkshire, Yorkshire and Humber](https://www.gov.uk/government/case-studies/community-managed-libraries-gargrave-and-malhamdale-library-north-yorkshire)
-* case study 7: [Somersham library, Cambridgeshire, East](https://www.gov.uk/government/case-studies/community-managed-libraries-somersham-library-cambridgeshire-east)
-* case study 8: [Delph library, Oldham, North West](https://www.gov.uk/government/case-studies/community-managed-libraries-delph-library-oldham-north-west)
-* case study 9: [Mitcheldean library, Gloucestershire, South West](https://www.gov.uk/government/case-studies/community-managed-libraries-mitcheldean-library-gloucestershire-south-west)
+- case study 1: [Alford library, Lincolnshire, East Midlands](https://www.gov.uk/government/case-studies/community-managed-libraries-alford-library-lincolnshire-east-midlands)
+- case study 2: [Jesmond library, Newcastle, North East](https://www.gov.uk/government/case-studies/community-managed-libraries-jesmond-library-newcastle-north-east)
+- case study 3: [Castle Vale library, Birmingham, West Midlands](https://www.gov.uk/government/case-studies/community-managed-libraries-castle-vale-library-birmingham-west-midlands)
+- case study 4: [a library, Surrey, South East](https://www.gov.uk/government/case-studies/community-managed-libraries-a-library-surrey-south-east) Libraries were given the option of keeping their identity anonymous. This one chose to do so.
+- case study 5: [South Chingford Library, Waltham Forest, London](https://www.gov.uk/government/case-studies/community-managed-libraries-south-chingford-library-waltham-forest-london)
+- case study 6: [Gargrave and Malhamdale Library, North Yorkshire, Yorkshire and Humber](https://www.gov.uk/government/case-studies/community-managed-libraries-gargrave-and-malhamdale-library-north-yorkshire)
+- case study 7: [Somersham library, Cambridgeshire, East](https://www.gov.uk/government/case-studies/community-managed-libraries-somersham-library-cambridgeshire-east)
+- case study 8: [Delph library, Oldham, North West](https://www.gov.uk/government/case-studies/community-managed-libraries-delph-library-oldham-north-west)
+- case study 9: [Mitcheldean library, Gloucestershire, South West](https://www.gov.uk/government/case-studies/community-managed-libraries-mitcheldean-library-gloucestershire-south-west)
 
-1. Cavanagh, M. (2014). [Are Community Managed Libraries Effective?](https://leonslibraryblog.com/2014/05/20/are-community-managed-libraries-effective/) Summary Report [↩](#fnref:1) [↩2](#fnref:1:1)
-2. CIPFA (2014) as cited in [Locality](http://locality.org.uk/resources/income-generation-public-libraries-learning-case-studies-national/) (2015) [↩](#fnref:2)
-3. Not all libraries provided a full list of services they provide as a result of their statutory library network membership [↩](#fnref:3)
-4. Core, enhanced and income raising services listed by the highest proportion of respondents rating each service as very or quite effective. [↩](#fnref:4)
-5. The income raising services of ‘shop’, ‘café’, ‘database research’, and ‘providing advertising space’ that were rated as very or quite effective by the highest proportion of libraries are derived from a low base number of responses. Therefore, these findings should be interpreted as indicative rather than representative. [↩](#fnref:5)
-6. The income-raising services of ‘shop’, ‘café’, and ‘database research’ that libraries were most likely to report that users were very or quite satisfied with are derived from a low base number of responses. Therefore, these findings should be interpreted as indicative rather than representative. [↩](#fnref:6)
-7. Percentage of CL responses is not available, as response numbers were derived from coded qualitative comments. [↩](#fnref:7)
-8. Percentage of CL responses is not available, as response numbers were derived from coded qualitative comments [↩](#fnref:8)
-9. Services listed received at least a 10% response rate of total library user respondents [↩](#fnref:9)
-10. The core and enhanced services of ‘local events information’, ‘creative groups’, ‘book sales’, and ‘meeting room hire’ that the majority of respondents were ‘very satisfied’ with are derived from a low base number of responses. Therefore, these findings should be interpreted as indicative rather than representative. [↩](#fnref:10)
-11. Two stakeholders from the same region participated in an interview [↩](#fnref:11)
-12. The base for ‘Stakeholder perceptions of CMLs ability to deliver against the ‘7 Outcomes’ is low. Therefore, these findings should be interpreted as indicative rather than representative. [↩](#fnref:12)
-13. Office for National Statistics - Neighbourhood Statistics, 2017 and Ordnance Survey - Election Maps, 2017 [↩](#fnref:13)
-14. Comparing average profit contribution per volunteer in Chart 23 indicates a contradictory position, where lower productivity ratio indicates a higher average profit contribution per volunteer overall, and vice versa for the highest productivity ratio. This is explained by the number of volunteers working at the library. In the case of the highest and lowest productive volunteers, the highest productive library has a lower overall profit and number of volunteers, so even though these volunteers are highly productive the proportional value of the overall profit contribution by volunteer is less. In contrast, the lowest productive library has a higher number of volunteers and profit level, so even though volunteers are less productive overall, the proportional value of profit contribution per volunteer overall is greater. [↩](#fnref:14)
+## Footnotes
+
+[^1]: Cavanagh, M. (2014). [Are Community Managed Libraries Effective?](https://leonslibraryblog.com/2014/05/20/are-community-managed-libraries-effective/) Summary Report
+[^2]: CIPFA (2014) as cited in [Locality](http://locality.org.uk/resources/income-generation-public-libraries-learning-case-studies-national/) (2015)
+[^3]: Not all libraries provided a full list of services they provide as a result of their statutory library network membership
+[^4]: Core, enhanced and income raising services listed by the highest proportion of respondents rating each service as very or quite effective.
+[^5]: The income raising services of ‘shop’, ‘café’, ‘database research’, and ‘providing advertising space’ that were rated as very or quite effective by the highest proportion of libraries are derived from a low base number of responses. Therefore, these findings should be interpreted as indicative rather than representative.
+[^6]: The income-raising services of ‘shop’, ‘café’, and ‘database research’ that libraries were most likely to report that users were very or quite satisfied with are derived from a low base number of responses. Therefore, these findings should be interpreted as indicative rather than representative.
+[^7]: Percentage of CL responses is not available, as response numbers were derived from coded qualitative comments.
+[^8]: Percentage of CL responses is not available, as response numbers were derived from coded qualitative comments
+[^9]: Services listed received at least a 10% response rate of total library user respondents
+[^10]: The core and enhanced services of ‘local events information’, ‘creative groups’, ‘book sales’, and ‘meeting room hire’ that the majority of respondents were ‘very satisfied’ with are derived from a low base number of responses. Therefore, these findings should be interpreted as indicative rather than representative.
+[^11]: Two stakeholders from the same region participated in an interview
+[^12]: The base for ‘Stakeholder perceptions of CMLs ability to deliver against the ‘7 Outcomes’ is low. Therefore, these findings should be interpreted as indicative rather than representative.
+[^13]: Office for National Statistics - Neighbourhood Statistics, 2017 and Ordnance Survey - Election Maps, 2017
+[^14]: Comparing average profit contribution per volunteer in Chart 23 indicates a contradictory position, where lower productivity ratio indicates a higher average profit contribution per volunteer overall, and vice versa for the highest productivity ratio. This is explained by the number of volunteers working at the library. In the case of the highest and lowest productive volunteers, the highest productive library has a lower overall profit and number of volunteers, so even though these volunteers are highly productive the proportional value of the overall profit contribution by volunteer is less. In contrast, the lowest productive library has a higher number of volunteers and profit level, so even though volunteers are less productive overall, the proportional value of profit contribution per volunteer overall is greater.

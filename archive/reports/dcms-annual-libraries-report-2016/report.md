@@ -222,7 +222,9 @@ Following the successful first phase of the fund, a second phase was launched in
 
 #### Libraries Development Funding - £984,000
 
-The Arts Council has funded a range of development activities in the past year, focusing closely on developing the resilience of the sector, supporting the activities of the Leadership for Libraries Task Force and delivery of the Society of Chief Librarians (SCL) Universal Offers. This includes: <!-- PAGE: 12 -->
+The Arts Council has funded a range of development activities in the past year, focusing closely on developing the resilience of the sector, supporting the activities of the Leadership for Libraries Task Force and delivery of the Society of Chief Librarians (SCL) Universal Offers. This includes:
+
+<!-- PAGE: 12 -->
 
 #### Building evidence of best practice and innovation
 
@@ -252,7 +254,7 @@ Funding of £100,000 was provided in 2015/16 to the Taskforce to fund the second
 
 SCL is a key partner to the Government and the Leadership for Libraries Taskforce and it continues to work in partnership with the Arts Council, The Reading Agency, the BBC and the Wellcome Trust to develop its five Universal Offers for public libraries. Arts Council England has provided funding of over £360K in 2016 to enable the development of the offers. The development of the Offers is led by a member of the SCL Executive with some project management or consultancy support.
 
-#### Universal Learning Offer
+### Universal Learning Offer
 
 The Offer was launched at the end of 2015 and was followed by “Cracking the Code”, a learning and showcase event for public library staff that was held in Clapham Library in March 2016. The event was aimed at library professionals with an interest in developing digital making services. A second event took place at Manchester Central Library on 8 November.
 
@@ -328,7 +330,7 @@ SCL are also working with the Publishers Association to recruit frontline librar
 
 SCL received £95,500 from the Arts Council’s Grants for the Arts programme towards library celebrations to mark Shakespeare’s 400th anniversary. The project aimed to introduce younger children to Shakespeare in a fun way, to interest teenagers and encourage adults to revisit his works with a fresh eye.
 
-SCL worked with a number of high-profile partners to ensure maximum reach and impact: the Shakespeare Birthplace Trust, ASCEL, The British Library and the Royal Shakespeare Company.
+SCL worked with a number of high-profile partners to ensure maximum reach and impact: the Shakespeare Birthplace Trust, ASCEL, The Reading Agency, CILIP, BBC Learning, Booksellers’ Association, British Library and the Royal Shakespeare Company.
 
 Nearly 12,000 people attended Shakespeare Week activities and Selfie Saturday generated more than 6,000 tweets to #shakespeare16. More than 700 libraries ran exciting and varied programmes of Shakespeare-themed arts events through to the end of November.
 

@@ -32,7 +32,7 @@ topics:
 
 # Report pursuant to Section 17 of the Public Libraries and Museums Act 1964 for 2020/21
 
-July 2021.
+*July 2021*
 
 <!-- PAGE: 2 -->
 
@@ -50,7 +50,7 @@ Where we have identified any third party copyright information you will need to 
 
 Any enquiries regarding this document should be sent to us at enquiries@dcms.gov.uk
 
-This document is also available from our website at www.gov.uk/dcms.
+This document is also available from our website at [www.gov.uk/dcms](https://www.gov.uk/dcms)
 
 <!-- PAGE: 3 -->
 
@@ -69,7 +69,8 @@ Throughout the pandemic the DCMS libraries team has also continued to support me
 I hope that library services can continue to build on the successes of this extraordinary year, and reflect positively upon the lessons we have all have learned about how best to meet changing user demands and plan for the future. Libraries are vital to the national recovery, and a treasured asset to celebrate.
 
 **Caroline Dinenage MP**
-Minister of State for Digital and Culture.
+
+*Minister of State for Digital and Culture*
 
 <!-- PAGE: 4 -->
 
@@ -81,7 +82,9 @@ This report is on the exercise of the Department’s statutory functions under t
 
 The DCMS Libraries team supports the Secretary of State by assisting him in his statutory duty under the Public Libraries and Museums Act 1964 to superintend and promote the improvement of local authorities’ provision of public library services in England. Additionally, we work with the Minister for Digital and Culture to support the Secretary of State with those duties. The team also leads on policy areas including the Public Lending Right Scheme, and sponsorship responsibility for the British Library. We work across government departments, on behalf of the libraries sector, to promote libraries’ contributions to a range of important agendas and to seek a “libraries first” approach to government projects and policies.
 
-The COVID-19 pandemic curtailed the number of visits to libraries and personal engagement with library stakeholder events that would typically be undertaken by the Minister for Digital and Culture, Caroline Dinenage. However the Minister made two visits - the first to Bournemouth Central Library on 28 September 2020 and the second to the British Library on 16 October 2020 to preview the 'Unfinished Business' exhibition and to support the launch of the 'Reset.Restart' programme. The Minister also spoke at and took part in a question and answer session at the Libraries Connected virtual annual seminar on 2 December 2020. The focus of her speech was the reopening / restoration of the library sector in England; the government vision for libraries; and government support for libraries. This was received extremely positively by the sector.
+The COVID-19 pandemic curtailed the number of visits to libraries and personal engagement with library stakeholder events that would typically be undertaken by the Minister for Digital and Culture, Caroline Dinenage. However the Minister made two visits - the first to Bournemouth Central Library on 28 September 2020 and the second to the British Library on 16 October 2020 to preview the 'Unfinished Business' exhibition and to support the launch of the 'Reset.Restart' programme.
+
+The Minister also spoke at and took part in a question and answer session at the Libraries Connected virtual annual seminar on 2 December 2020. The focus of her speech was the reopening / restoration of the library sector in England; the government vision for libraries; and government support for libraries. This was received extremely positively by the sector.
 
 The Minister provided a video message to the Association of Senior Children's and Education Librarians virtual annual conference on 3 November to reinforce support for this part of the sector and to recognise the hard work of library staff who have continued to provide library services during the pandemic. The Minister also showed her support for the Summer Reading Challenge, contributing to the Reading Agency’s article marking the launch of the 2020 challenge: "The Summer Reading Challenge is a brilliant opportunity for young people to find their favourite stories, learn more about themselves and their world, and share their new favourite stories with loved ones."
 
@@ -97,63 +100,69 @@ DCMS officials monitor and keep under review any proposals by library authoritie
 
 Local authorities are encouraged to engage with the DCMS libraries team at an early stage about proposals to make significant changes to library services. This provides the opportunity for local authorities to inform the libraries team about changes to their service provision; raise concerns they may have about their service provision; or to learn about best practice from other library services. It also provides the opportunity for the DCMS libraries team to gather insight about libraries policies, to follow-up on media stories or public correspondence about changes to their library service and to remind local authorities of the guidance documents that are available.
 
-In this reporting period DCMS directly engaged with 30 local authorities, involving 51 conversations to discuss their library service provision. In addition, DCMS presented at three regional Libraries Connected meetings about the department’s duty of superintendence (which were attended by around 50 local authority representatives in total) and the CILIP / Libraries Connected annual Public Library Authorities conference.
+In this reporting period DCMS directly engaged with 30 local authorities, involving 51 conversations to discuss their library service provision. In addition, DCMS presented at a Libraries Connected webinar on 15 February on Navigating Budget Setting, to explain superintendence and the purpose and benefit of the informal engagement on offer from the department.
 
 ### Formal complaints
 
-Superintendence also involves the consideration of formal complaints. Any representations received by DCMS that a local authority may be failing to meet its statutory duty are carefully considered on a case-by-case basis. Information about the statutory duties on local authorities and the Secretary of State, and how the department will consider formal complaints under the 1964 Act is published on GOV.UK.
+Superintendence also involves the consideration of formal complaints. Any representations received by DCMS that a local authority may be failing to meet its statutory duty are carefully considered on a case-by-case basis. We publish information about the statutory duties on local authorities and the Secretary of State, and how the department will consider formal complaints under the 1964 Act on GOV.UK.
 
-The process of consideration of a complaint is in two stages. The first stage is a thorough analysis of the background and evidence relating to a complaint that the local authority is not meeting its statutory duty to deliver a comprehensive and efficient library service. The analysis will consider the representations submitted by the complainant, including the specific issues which they believe makes the library service provision not comprehensive and efficient and the local authority not delivering its statutory duty under the Act. The analysis also involves consideration of detail provided by the local authority relating to these issues. Following this the DCMS libraries team puts advice and recommendations to ministers, resulting in a ministerial “minded to” letter; this indicates whether or not the Minister is minded to order an inquiry on the basis of the evidence considered. <!-- PAGE: 6 --> This is sent to the council and the complainant, and published on GOV.UK. It gives the opportunity for anyone to make further representations to support the complaint.
+The process of consideration of a complaint is in two stages. The first stage is a thorough analysis of the background and evidence relating to a complaint that the local authority is not meeting its statutory duty to deliver a comprehensive and efficient library service. The analysis will consider the representations submitted by the complainant, including the specific issues which they believe makes the library service provision not comprehensive and efficient and the local authority not delivering its statutory duty under the Act. The analysis also involves consideration of detail provided by the local authority relating to the agreed changes to the library service provision. Following this the libraries team put advice and recommendations to ministers, resulting in a Ministerial “minded to” letter; this indicates whether or not the Minister is minded to order an inquiry on the basis of the evidence considered. <!-- PAGE: 6 --> This is sent to the council and the complainant, and published on GOV.UK. It gives the opportunity for anyone to make further representations to support the complaint.
 
-The second stage follows careful consideration of any further representations from library users or other interested persons (which are new and or additional or bring up to date previous detail submitted in relation to the complaint) before a final ministerial decision letter is issued. All decision letters are published on the libraries pages on GOV.UK.
+The second stage follows careful consideration of any further representations from library users or other interested persons (which are new and or additional or bring up to date previous detail submitted in relation to the complaint) before a final Ministerial decision letter is issued.
 
-DCMS issued two final decision letters during this reporting period:
-- Swindon Borough Council on 4 June 2020; and
-- London Borough of Lambeth on 3 June 2020.
+Over the period of this annual report, Ministers issued final decision letters on complaints regarding Swindon, Lambeth and Southampton, as well as both “minded to” and final decision letters in respect of Bedford. All decision letters are published on the libraries pages on GOV.UK.
 
-The Secretary of State decided not to order a local inquiry in both cases.
+### Public libraries during the COVID-19 pandemic
 
-### Public libraries during the coronavirus (COVID-19) pandemic
+The DCMS libraries team moved rapidly at the start of the pandemic to amend the guidance “Libraries as a statutory service”, to reflect DCMS’s approach to superintendence in light of revised government restrictions during the pandemic. This approach to superintendence was also supported by the issuing of a joint letter on 16 July by the Minister for Digital and Culture and the Chair of the Local Government Association Culture, Tourism and Sport Board to Leaders and Chief Executives of Local Authorities in England. The letter noted the exceptional circumstances and challenges of delivering library services during the COVID-19 pandemic. It also reminded recipients of the Secretary of State’s statutory duty to superintend, and promote the improvement of, the public library service provided by local authorities in England, and to secure the proper discharge by local authorities of the functions in relation to libraries conferred on them as library authorities. The letter asked local authorities to share their plans for the restoration of their library service from July 2020 onwards. Of the 150 local authorities in England, 149 responded to this request.
 
-In response to the unprecedented challenges posed by the COVID-19 pandemic, DCMS set up and chaired a regular virtual Public Library Services Working Group, to bring the sector together to share information and to develop guidance to support libraries to safely reopen their doors and restore services to their local communities. The Group first met in May 2020, with membership drawn from across the sector (Annex A). The working group was set up to work closely with the libraries sector to:
-- develop a service recovery toolkit, which included guidance on how to safely reopen library services in line with government and public health guidance, as national restrictions were relaxed; and
-- identify and address any other operational and policy issues around COVID-19 which would impact on libraries.
+In May 2020, DCMS established a Cultural Renewal Taskforce to develop guidance for the safe reopening of DCMS sectors, with sub-groups to look at requirements for specific sectors. The Library Services Working Group was established to represent the sector and consider the specific requirements that were needed for public libraries to continue providing services safely. A list of the organisations represented on the working group is at Annex A.
 
-DCMS also worked closely with Public Health England (PHE) and the Health and Safety Executive (HSE) to ensure the toolkit reflected up to date government and practitioner requirements. <!-- PAGE: 7 --> The group continued to meet on a periodic basis to discuss library service recovery and issues relating to COVID-19 regulations and national restrictions. It also held thematic meetings, for example to discuss the role of libraries in economic recovery.
+The first meeting of the Library Services Working Group was on 27 May 2020. Its responsibilities included:
 
-In support of this work, and to highlight the range of services libraries continued to provide safely during the pandemic, the Libraries team worked closely with Libraries Connected to support the development and launch of their ‘Libraries From Home’ campaign. In addition, the team worked with the Reading Agency and Arts Council England to secure £3.5 million from the Treasury’s £750 million Community Match Challenge scheme, which was distributed via the Reading Agency to expand their Reading Friends and Reading Well schemes across England.
+- supporting Libraries Connected (the sector support organisation) to draft and publish a guidance toolkit for the restoration of public library services,
+- reviewing the guidance document and identifying any issues/gaps and identifying and resolving practical, sector-specific guidance-related issues, and
+- raising specific questions that need to be answered by the government or Public Health England, so the toolkit could meet both government and practitioner requirements.
 
-DCMS also contributed to a range of cross-government recovery initiatives to highlight the positive impact that libraries can have in communities, for example the Cabinet Office work on digital inclusion and the government’s plan for jobs, highlighting the role of the British Library’s Business and IP Centres.
+<!-- PAGE: 7 -->
+
+The group continued to meet on a periodic basis to discuss library service recovery and issues relating to COVID-19 regulations and national restrictions. It also held some themed meetings; on economic recovery, digital inclusion, and place and community engagement. A list of the meetings during this period is included at Annex A.
+
+From the start of the pandemic in March 2020 the sector pivoted rapidly to providing virtual access to services. Many provided online events such as rhyme times and book groups that achieved significant reach; for example Kingston Libraries had events that swiftly experienced 10,000 views. The sector also saw a marked rise in people registering to use online loans (e-books, e-audio and newspapers and magazines) - up to 600% in some areas.
+
+Working through the DCMS libraries team, the sector also achieved important exceptions to restrictions on physical services. Even during full national restrictions, libraries were able to provide some physical services such as access to their public computers to help people to use essential services, order-and-collect loan services, and school and home library services. Many services also made regular welfare calls to their most vulnerable users; and many members of library staff were redeployed to assist with other critical COVID-19 work by councils, such as shielding and test and trace work, based on their community connection skills and knowledge.
+
+The first sector toolkit, drawn up by library practitioners, was published by Libraries Connected in June 2020. It was endorsed by Public Health England and the Health and Safety Executive. The Toolkit was updated frequently during this period to reflect changes in COVID-19 regulations, and was also used by libraries outside the public libraries sector, for example school and academic libraries. In line with overall government guidance the Toolkit laid a strong emphasis on library operations being planned in the light of robust risk assessments, to ensure the safety of both users and people providing library services.
+
+Libraries Connected also ran numerous well-received webinars for the sector and its members through the year, both to assist library services in meeting the challenges of the pandemic and also to start thinking through public libraries’ potential contribution to post-covid recovery.
+
+On 11 January the Libraries Minister issued a letter confirming that library staff were regarded as key workers by the government. This provided help for those delivering these important frontline services during lockdown to take advantage of school provision for children of key workers at that point; and also clarified to those charged with enforcing the regulations that people travelling to operate these services were doing so legitimately.
 
 ### Public Lending Right Scheme
 
 The Public Lending Right Act 1979 provides a right for authors, known as the “public lending right”, to receive payments from a central fund in respect of such of their books (physical books, e-books and audiobooks, as well as the remote lending of e-books and e-audiobooks) that are lent out to the public by local library authorities in the United Kingdom. The central fund is provided from government grant-in-aid, <!-- PAGE: 8 --> and the PLR Scheme is administered for DCMS by the British Library.
 
-The PLR Scheme sets out a rate per loan used to calculate the payments that registered authors are entitled to receive. The rate per loan for the 2019 to 2020 PLR scheme year was 9.55 pence (up from 9.03 pence the previous year). A total of £5.96 million was distributed to 20,911 authors (up from 20,776 the previous year).
+The PLR Scheme sets out a rate per loan used to calculate the payments that authors can expect to receive. The rate per loan was revised upwards in December 2020 to 9.55 pence from 9.03 pence in 2019, and came into force on 11 January 2021. This followed a recommendation from the British Library; a public consultation undertaken by DCMS that closed on 27 October 2020; and subsequent ministerial approval. Payments were distributed to 20,911 authors and contributors in January 2021 for the 2019/20 Scheme year.
 
-As in previous years, thriller and crime writers featured strongly on the list of most borrowed authors. James Patterson topped the list of most borrowed adult authors. Roald Dahl was the most borrowed author of children’s books, and Daisy Meadows’ books were the most borrowed titles. In addition, six authors or illustrators were awarded an MBE in the Queen’s Birthday Honours 2020.
+In 2019-20 remote e-books were included in the Scheme for the first time, and 2020-21 was the first time the British Library published tables for the most borrowed e-books. Top of the list was Elinor Oliphant is Completely Fine by Gail Honeyman, with other popular e-book titles including Circe by Madeleine Miller and Normal People by Sally Rooney.
 
-DCMS worked closely with the British Library to transition into service a new operating platform for the PLR scheme. This was successfully completed and went live in May 2021, and feedback to date has been extremely positive with users praising the improved user experience and the intuitive user interface.
+In 2020 the British Library introduced simpler registration for authors and other rights holders, along with a simpler system for registering titles. The COVID-19 pandemic has seen more people using PLR online to register, access and maintain their accounts, and the PLR team continues to work on service improvements to support this in coming years.
 
-## Other public libraries developments and advocacy
+## Other public libraries developments
 
-DCMS continues to work with other government departments to encourage a ‘libraries first’ mindset and embed public libraries in their policy thinking. Examples include:
-- £3.5 million to expand the Reading Agency’s Reading Friends and Reading Well programmes to tackle loneliness and support mental health during the pandemic.
-- £4 million funding from the Department for Work and Pensions to the Good Things Foundation to establish a network of Digital Inclusion hubs, including in public libraries, to help people gain essential digital skills.
-- Working with the Department for Education to support the delivery of the National Tutoring Programme through public libraries.
-- Working with the Ministry of Housing, Communities and Local Government (MHCLG) on their Welcome Back Fund, which provided £56 million to councils to boost high streets and support community recovery, including through libraries.
-- Launching the £5 million Libraries Improvement Fund (LIF) as part of the Cultural Investment Fund (CIF).
+### Funding
 
-### Tackling loneliness and social isolation
+#### Tackling loneliness
 
-To assist public libraries to support their local communities to tackle loneliness and mental health, DCMS provided £3.5 million of funding to The Reading Agency. This delivered:
-- 100,000 ‘Reading Well’ collection books, distributed across every library service in England.
-- 50,000 free digital downloads through local library services. E-lending between January to 4 May totalled nearly 60,000.
-- Supporting The Reading Agency to establish Reading Friends groups in 102 library authorities. Rather than the 16,000 befriending interactions which had been anticipated, engagements for the period 28 January to 4 May totalled nearly 60,000.
+DCMS has continued to focus on loneliness. Libraries have an important role to play in tackling loneliness through events and activities, offering space to meet and supporting volunteering in communities. In June 2020 Carol Stump, President of Libraries Connected and Chief Librarian at Kirklees Council, was appointed to represent Libraries Connected on the government’s Tackling Loneliness Network, enabling the voice and experience of libraries to be fed into this vital work.
+
+Additionally, in December 2020, DCMS announced £3.5m for 2020/21 to support programmes tackling loneliness and the impact of loneliness. It enabled national provision of The Reading Agency’s Reading Well: Books on Prescription mental health collections (for adults, young people and children) to all library branches in England. Book collections were distributed to library services over March and April 2021 and the programme will measure digital book interactions and loans up to the week ending 6 June.
+
+In addition, the funding supported The Reading Agency to establish Reading Friends groups initially in 75 library authorities, extending to 102 due to overwhelming demand. This has meant that, rather than the 16,000 befriending interactions which had been anticipated, engagements for the period 28 January to 4 May totalled nearly 60,000.
 
 <!-- PAGE: 9 -->
 
-### Libraries data
+#### Libraries data
 
 DCMS provided £20,000 for the Chartered Institute of Public Finance and Accountancy (CIPFA) to formulate library data, provided by local authorities, into an interactive spreadsheet to enable local authorities to compare and benchmark against other services. The report is publicly available through the CIPFA website.
 
@@ -192,7 +201,7 @@ Local authorities in England continued to invest in their library services. Ther
 
 Representatives of other government departments attended where themes were relevant to their work, for example the Department for Education (DfE) and the Department for Business, Energy and Industrial Strategy (BEIS).
 
-#### Dates of meetings
+### Dates of meetings
 
 - 27 May 2020 (with Minister)
 - 2 June 2020 (with Minister)
@@ -213,13 +222,14 @@ Representatives of other government departments attended where themes were relev
 
 Organisations with which DCMS engage regularly and that undertake activities to support the public libraries sector include: Arts Council England, Libraries Connected, Local Government Association, CILIP, The Reading Agency and the British Library. A summary of activities of some of these organisations, during the year, is as follows.
 
-### Arts Council England
+#### Arts Council England
 
 Arts Council England (ACE), is the development agency for libraries in England and invests in public libraries, through strategic and other funding programmes.
 
 Reflecting their strategy, Let’s Create and in their role as national development agency, ACE supports libraries as venues where arts and culture happen through their national portfolio funding, project grant funding and a grant in aid budget.
 
 Examples of work undertaken by ACE during this year include:
+
 - ACE awarded £302,000 to library authorities through 2 grants to supplement e-book and e-audio collections, to help provide digital loan material during the pandemic in response to user demand
 - Working with Good Things Foundation, Communities Lottery Fund and other stakeholders to consider some of the issues contributing to the digital divide (e.g. geographic signal gaps and digital device poverty) and support the development of solutions
 - Mobilising the Arts Council Digital Tech Champions network to deliver seminars and support individual library services with activities such as social media training
@@ -230,9 +240,9 @@ Examples of work undertaken by ACE during this year include:
 - supporting programmes such as 100 Novels that Shaped the World and Libraries Improvement Fund (LIF)
 - Following on from the Libraries Taskforce, ACE has continued in a leadership role and, with 1 year financial support from DCMS, successfully established the English Public Library Group to deliver ongoing support for developments in the sector.
 
-ACE Grant in Aid budget also supports research and development. Examples include work on: public library accreditation; staff skills; international work; <!-- PAGE: 12 --> Single Digital Presence; peer challenges (with LGA) including recovery and renewal panels providing a framework and process for peers to help councils to reflect on their learning to date from managing the COVID-19 crisis and support financial resilience and commercial enterprise; evaluation of the Summer Reading Challenge; the impact of public libraries on individuals' employability.
+ACE Grant in Aid budget also supports research and development. Examples include work on: public library accreditation; staff skills; international work; Single <!-- PAGE: 12 --> Digital Presence; peer challenges (with LGA) including recovery and renewal panels providing a framework and process for peers to help councils to reflect on their learning to date from managing the COVID-19 crisis and support financial resilience and commercial enterprise; evaluation of the Summer Reading Challenge; the impact of public libraries on individuals' employability.
 
-### The British Library
+#### The British Library
 
 The British Library is a non-departmental public body sponsored by DCMS.
 
@@ -240,7 +250,9 @@ As a legal deposit library, the British Library is required by law to receive, p
 
 Although British Library is not governed by the Secretary of State’s library superintendence under the 1964 Act, it plays an important and active role across the public libraries sector. Its network of Business and Intellectual Property Centres based in libraries across the country, provides entrepreneurs and SMEs across the UK with free access to databases, market research, journals, directories and reports. This year, the network adapted quickly to the pandemic by delivering services online, with over 26,000 entrepreneurs supported via webinars, one-to-one sessions and networking events.
 
-With support from DCMS, the Library also launched a new programme called Reset.Restart, a series of ten webinars designed to support small businesses to respond to the unprecedented challenges of the pandemic; covering subjects ranging from product and service innovation, to marketing, finance and adapting business models. The expansion of the BIPC national network to 20 regional hubs and 90 local hubs across England was also supported by £13 million of government funding announced in the March 2020 budget. New regional centres began work in Cambridgeshire, Greater Manchester and Worcestershire, alongside the expansion of services across the existing network, with plans in place to launch further centres across the UK over the coming year.
+With support from DCMS, the Library also launched a new programme called Reset.Restart, a series of ten webinars designed to support small businesses to respond to the unprecedented challenges of the pandemic; covering subjects ranging from product and service innovation, to marketing, finance and adapting business models. The expansion of the BIPC national network continued despite the restrictions in place over most of the year. With Treasury funding, the aim is to have 20 regional centres and 90 local centres by 2023. New pilot sites in Worcestershire, Brighton and Hove, and Kent were established, and the other 13 existing cities were supported to expand their service to libraries within their region, reaching more high streets and communities across the UK.
+
+DCMS also supports the British Library in its work (funded by ACE and Carnegie UK) to scope the potential for a single digital presence for UK libraries. The Library published a recommendations paper in June 2019, Digital Transformations for UK Public Libraries: five approaches to a ‘Single Digital Presence’, which sets out what a national online platform (or “single digital presence”) for public libraries could look like. Since then, the Library has completed a discovery phase and an alpha phase of development and conducted extensive user research. It is hoped this will form the basis of a major new phase of work with public libraries across the UK over the coming year.
 
 <!-- PAGE: 13 -->
 
@@ -248,7 +260,7 @@ In April 2019, following a two-year pilot, the British Library and its library p
 
 From April 2020 and continuing throughout the pandemic, the Network opened up to all UK library authorities to support library professionals across the country working hard to respond to the challenges of the pandemic. Meanwhile, Network partners delivered panel exhibitions across the country in conjunction with the Library’s Unfinished Business: The Fight for Women’s Rights exhibition, programming local events and using local collections to interpret the national exhibition in a local way. Examples included Warwickshire Libraries focusing on the experience of women in the Land Army in WWII and Norfolk Libraries who profiled local figures in the Women’s Liberation Movement. The Library also made a wide range of digital content available through a new Living Knowledge Network player, sharing British Library events to over 15,300 public library users across the country.
 
-### Libraries Connected
+#### Libraries Connected
 
 Libraries Connected is a membership organisation and charity open to heads of every library service in England, Wales and Northern Ireland. It is primarily funded by Arts Council England (ACE) as a National Portfolio Organisation, commissioned to work as a Sector Support Organisation for libraries.
 
@@ -257,6 +269,7 @@ Throughout 2020/21 Libraries Connected’s main focus was on providing support f
 Libraries Connected has continued delivering Public Library Skills Strategy (PLSS) activity by its Leading Libraries programme to foster confident and diverse leadership, and the roll out of their library apprenticeship scheme. There has been significant progress with other areas of the PLSS, including expanded take up of the library apprenticeship scheme, and ongoing delivery of the Leading Libraries programme to foster confident and diverse library leadership.
 
 Libraries Connected also tested a potential model of support for libraries at a regional and local level through 5 development projects, and provision of bespoke expertise. Support was provided to 5 regional networks, and 3 individual library services. This resulted in 3 new toolkits:
+
 - Evaluation Toolkit, designed to enable public libraries to evaluate their service
 - Partnership Toolkit, designed to enable public libraries to develop and embed partnership development work
 - Developing a communications and engagement plan, to be used by any library service looking for guidance on developing a more strategic approach <!-- PAGE: 14 --> to communication and engagement for the wider sector.
@@ -272,5 +285,7 @@ Libraries Connected continued the BBC Novels that Changed the World programme su
 <!-- PAGE: 15 -->
 
 4th Floor, 100 Parliament Street
+
 London SW1A 2BQ
-www.gov.uk/dcms.
+
+[www.gov.uk/dcms](https://www.gov.uk/dcms)

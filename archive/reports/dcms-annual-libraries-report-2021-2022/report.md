@@ -153,6 +153,7 @@ In June 2021, DCMS laid legislation in Parliament to extend the PLR Scheme to in
 ## Other public libraries developments and advocacy
 
 During this year DCMS has worked with colleagues at the Department for Education (DfE) on a range of issues;- these included:
+
 - Inserting reference to libraries and particularly the investment in Reading Well and Reading Friends projects into the COVID-19 mental health and wellbeing recovery action plan - GOV.UK (April 2021).
 - Securing reference to the role of libraries in the Office for Students Graduate employment and skills guide (May 2021).
 - Exploring ways to highlight both the potential use of libraries’ resources (e.g. virtual rhymetimes and storytimes during pandemic) to complement more formal early years channels, and also how public libraries provision can complement the work undertaken in the school setting.
@@ -259,6 +260,7 @@ Reflecting its strategy, Let’s Create and in its role as national development 
 ACE continued its leadership role, chairing its English Public Library Group (EPL) to deliver support for developments in the sector. The EPL has developed two sounding boards (for Heads of Library Service, and Councillors) to support its work.
 
 Examples of work undertaken by ACE during this year include:
+
 - A £1,000 grant to each library service in England, to be used to celebrate the Queen’s Platinum Jubilee.
 - Working with sector leadership bodies and its internal data team to produce the basic data set for libraries in England. In addition, ACE worked in collaboration with partners to develop an Assessment Strategy for the sector. This presents a vision of how robust and trustworthy data can be used to provide evidence to support advocacy for the sector.
 - Continuing to integrate libraries in ACE’s work on place and cross-cutting agendas e.g. health, well-being and social justice. Including contributing to work on the loneliness agenda, with the National Academy for Social Prescribing. Signing a compact with Health Education England and sector stakeholders to develop health literacy.

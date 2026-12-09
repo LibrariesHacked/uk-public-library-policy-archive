@@ -4,9 +4,7 @@ title: Final decision letter on public library provision in Calderdale
 subtitle: Letter from Minister for Arts and Heritage stating the Secretary of State's
   decision not to hold a local inquiry into Calderdale Council's library provision
 creators:
-- '![Lord Parkinson of Whitley Bay Signature](assets/signature-lord-parkinson.png)
-
-  Lord Parkinson of Whitley Bay'
+- Lord Parkinson of Whitley Bay
 - Department for Culture, Media and Sport
 publisher: Department for Culture, Media and Sport
 publication_date: '2023-12-21'
@@ -28,8 +26,6 @@ topics:
 ---
 
 <!-- PAGE: 1 -->
-
-![Lord Parkinson of Whitley Bay Signature](assets/signature-lord-parkinson.png)
 
 Lord Parkinson of Whitley Bay
 Minister for Arts & Heritage

@@ -32,7 +32,7 @@ topics:
 
 Presented to Parliament pursuant to Section 17 of the Public Libraries and Museums Act 1964
 
-July 2023.
+*July 2023*
 
 <!-- PAGE: 2 -->
 
@@ -54,8 +54,9 @@ This publication is available at www.gov.uk/official-documents.
 
 Any enquiries regarding this publication should be sent to us at enquiries@dcms.gov.uk
 
-ISBN 978-1-5286-4378-8
-E02932501.
+*ISBN 978-1-5286-4378-8*
+
+*E02932501*
 
 <!-- PAGE: 4 -->
 
@@ -78,7 +79,8 @@ I was also thrilled to see a further 27 successful projects benefiting from £4.
 Throughout this period, the DCMS libraries team has continued to help me as I support the Secretary of State in her role to superintend and promote the improvement of public library services provided by local authorities in England. During this period the team has spoken to numerous councils to assist and provide guidance on issues such as local authority restructuring and its implications for library services, public consultations, new library openings, or potential new local strategies for public libraries provision. These conversations are invaluable to help the Department continue to provide the support needed, and I would encourage library services to keep us informed of their work. This report describes what we have done this year.
 
 **Lord Parkinson of Whitley Bay**
-Minister for Arts and Heritage.
+
+**Minister for Arts and Heritage**
 
 <!-- PAGE: 6 -->
 
@@ -137,6 +139,7 @@ During this year DCMS has worked with colleagues across government on a wide ran
 StoryTrails. Part of UNBOXED, StoryTrails was a national library-based touring experience delivered in 2022 across 15 UK libraries and constituted the UK’s largest immersive storytelling project to date. It took library visitors on a magical virtual and augmented reality immersion into the hidden histories of those 15 places. Reaching 1.5 million people across the UK, StoryTrails saw library spaces become multidimensional sites for creative development, community collaboration and innovative exhibition.
 
 The team worked with and across several other government departments:
+
 - with the Department for Business, Energy & Industrial Strategy (later Department for Energy Security and Net Zero to understand the impact on libraries of increasing energy prices. Libraries and archives are one of the sectors now eligible for additional support under the Energy Bills Discount Scheme, which was launched in April 2023.
 - with the Department for Education on issues such as getting library involvement in their Reading Framework guidance and with the ”Hungry Little Minds”/ learning environment campaign.
 - with the Department for Environment, Food & Rural Affairs officials and its Rural Stakeholder Forum to highlight the role of library services in supporting rural communities.
@@ -148,7 +151,11 @@ The Know your neighbourhood fund was launched by DCMS on 13 January 2023. The fu
 
 ### New Libraries Strategy
 
-In September 2022 the Government appointed Baroness Sanderson of Welton to chair an independent panel to help inform a new Government libraries strategy and to help generate new ideas to improve library service and provision. She visited a number of library services across the country during Libraries Week in October 2022 to find out about their work, and has had numerous discussions with the libraries sector, plus partners and others with an interest in their work. <!-- PAGE: 10 --> Baroness Sanderson has also undertaken a series of deep-dive discussion sessions at libraries around the country, themed on different aspects of library services. The sessions undertaken during the report year covered culture and creativity, health and wellbeing, resilient communities, digital access and inclusion, learning, prosperity. Further sessions on reading and literacy as well as exploring governance and blue-sky thinking were completed in June 2023.
+In September 2022 the Government appointed Baroness Sanderson of Welton to chair an independent panel to help inform a new Government libraries strategy and to help generate new ideas to improve library service and provision. She visited a number of library services across the country during Libraries Week in October 2022 to find out about their work, and has had numerous discussions with the libraries sector, plus partners and others with an interest in their work.
+
+<!-- PAGE: 10 -->
+
+Baroness Sanderson has also undertaken a series of deep-dive discussion sessions at libraries around the country, themed on different aspects of library services. The sessions undertaken during the report year covered culture and creativity, health and wellbeing, resilient communities, digital access and inclusion, learning, prosperity. Further sessions on reading and literacy as well as exploring governance and blue-sky thinking were completed in June 2023.
 
 ### Libraries data
 
@@ -162,7 +169,7 @@ Libraries and libraries stakeholders (including DCMS) need robust and timely dat
 
 ## Annex A
 
-### New Year’s and HM The Queen\'s Birthday Honours list
+### New Year’s and HM The Queen's Birthday Honours list
 
 Congratulations to the following library sector people on being awarded Honours during this reporting year in recognition of their contribution to libraries:
 
@@ -236,7 +243,7 @@ ACE continued chairing its English Public Library Group (EPL) to deliver leaders
 Examples of work include:
 
 - Announced results for the National Portfolio investment programme on 4 November 2022, with an additional 10 library services joining the portfolio for 2023-26 - bringing the total to 16 (over 10% of all library services in England);
-- Gave grants to all library services in England for preparations to celebrate the King\'s Coronation;
+- Gave grants to all library services in England for preparations to celebrate the King's Coronation;
 - Agreed a framework for, and explored capacity to deliver, an Accreditation scheme;
 - Administered National Lottery Project Grants, with its bespoke tailoring to the four Universal Library Offers, continues to fund significant library projects, such as Ask for a Book or World of Stories; and strategic funded projects focussing on stimulating reading for pleasure, from Reading Sparks to The Big Jubilee Read;
 - Consolidated, refreshed and published the Basic Data set for Libraries on 27 July 2022;
@@ -298,8 +305,11 @@ Libraries Connected’s other major development programmes included:
 <!-- PAGE: 19 -->
 
 4th Floor, 100 Parliament Street
+
 London SW1A 2BQ
+
 www.gov.uk/dcms
 
 E02932501
+
 ISBN 978-1-5286-4378-8

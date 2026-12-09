@@ -169,8 +169,7 @@ In addition, their traditional roles in support of literacy, reading and persona
 
 - Identify the people who are socially excluded and their distribution; engage them and establish their needs;
 - Assess and review current practice;
-- Develop strategic objectives and prioritise resources;
-<!-- PAGE: 8 -->
+- Develop strategic objectives and prioritise resources; <!-- PAGE: 8 -->
 - Develop the services, and train the staff to provide them;
 - Implement the services and publicise them;
 - Evaluate success, review and improve.
