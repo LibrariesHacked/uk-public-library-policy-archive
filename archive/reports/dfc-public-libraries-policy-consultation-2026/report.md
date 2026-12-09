@@ -47,7 +47,7 @@ Email: <HCCpublicconsultation@communities-ni.gov.uk>
 
 The Department for Communities (DfC) is the Executive department with responsibility for public libraries in Northern Ireland and is developing a new policy for public libraries.
 
-Libraries NI is Northern Ireland’s single public library authority. It receives its funding from DfC and is an arm’s-length-body of the Department. Under the Libraries Act (Northern Ireland) 2008, Libraries NI has a statutory responsibility to deliver ‘a comprehensive and efficient public library service for persons living, working or studying in Northern Ireland.’
+Libraries NI is Northern Ireland’s single public library authority. It receives its funding from DfC and is an arm’s-length-body of the Department. Under the [Libraries Act (Northern Ireland) 2008](https://www.legislation.gov.uk/nia/2008/8/contents), Libraries NI has a statutory responsibility to deliver ‘a comprehensive and efficient public library service for persons living, working or studying in Northern Ireland.’
 
 The new policy for public libraries will replace the current policy which is called Delivering Tomorrow’s Libraries. It was published in 2006. For more background information on the public library service, please click on the following link: [https://www.librariesni.org.uk](https://www.librariesni.org.uk)
 
@@ -57,13 +57,13 @@ Through this consultation your views on the draft vision and the policy aims are
 
 Your views are important to us and will help inform the policy development work for Northern Ireland’s public library service.
 
-DfC is seeking your views through a questionnaire. If you are responding on behalf of an organisation, we would ask that only one person from each organisation submits a response.
+DfC is seeking your views through a [questionnaire](https://www.communities-ni.gov.uk/consultations/consultation-public-libraries-policy-northern-ireland). If you are responding on behalf of an organisation, we would ask that only one person from each organisation submits a response.
 
-A paper-based questionnaire is available on request from HCCpublicconsultation@communities-ni.gov.uk. To support an effective and holistic analysis of all responses, we ask that all responses answer the questions set out in the questionnaire and use the questionnaire format.
+A paper-based questionnaire is available on request from <HCCpublicconsultation@communities-ni.gov.uk>. To support an effective and holistic analysis of all responses, we ask that all responses answer the questions set out in the questionnaire and use the questionnaire format.
 
 For this consultation, we may publish all responses except for those where the respondent indicates that they do not wish for their responses to be published.
 
-All responses from organisations and individuals responding in a professional capacity may be published. We will remove any personal data, including email addresses and telephone numbers, from these responses; but apart from this, we may publish them in full. For more information about what we do with personal data please see our consultation privacy notice.
+All responses from organisations and individuals responding in a professional capacity may be published. We will remove any personal data, including email addresses and telephone numbers, from these responses; but apart from this, we may publish them in full. For more information about what we do with personal data please see our [consultation privacy notice](https://www.communities-ni.gov.uk/publications/privacy-notice-public-libraries-policy-public-consultation).
 
 Your response, and all other responses to this consultation, may also be disclosed on request in accordance with the Freedom of Information Act 2000 (FOIA) and the Environmental Information Regulations 2004 (EIR); however, all disclosures will be in line with the requirements of the Data Protection Act 2018 (DPA) and the General Data Protection Regulation (GDPR) (UK) 2016/679.
 
@@ -71,7 +71,7 @@ Your response, and all other responses to this consultation, may also be disclos
 
 If you want the information that you provide to be treated as confidential it would be helpful if you could explain to us why you regard the information you have provided as confidential, so that this may be considered if the Department should receive a request for the information under the FOIA or EIR.
 
-In order to facilitate the survey, Citizen Space, which is not operated by DfC, is used as a data processor. Details of Citizen Space’s privacy policy can be found online at Privacy Notice.
+In order to facilitate the survey, Citizen Space, which is not operated by DfC, is used as a data processor. Details of Citizen Space’s privacy policy can be found online at [Privacy Notice](https://www.delib.net/privacy-notice).
 
 <!-- PAGE: 5 -->
 
@@ -81,54 +81,63 @@ In order to facilitate the survey, Citizen Space, which is not operated by DfC, 
 
 In July 2024 I made a commitment to deliver a new policy for public libraries as part of the Heritage, Culture and Creativity Programme. This consultation is a crucial step in that process.
 
-As Minister for Communities, and longstanding library member, I know the value of our public libraries and of the people who work in them. Throughout our lives, in every corner of Northern Ireland, in large towns and small villages, our libraries make a real difference to people’s everyday lives.
+As Minister for Communities, and longstanding library member, I know the value of our public libraries and of the people who work in them.
 
-For generations, libraries have been trusted, quiet spaces where people of all ages can read, learn and study. While those essential, core functions remain, today’s libraries are dynamic and modern community hubs. In a world of digital technology, they provide access to online resources, computers, and connectivity. They promote health and wellbeing, spark creativity, bring people together, and offer life-long learning opportunities.
+Our public libraries are there for everyone to use and enjoy, and through the new policy I want to make sure they stay that way.
 
-However, like many of our public services, our libraries operate in an environment with financial, operational and other challenges. To thrive, we must recognise those challenges, seize opportunities and ensure that libraries adapt to changing customer habits.
+In Northern Ireland, Libraries NI is responsible for our public libraries and does its work with funding provided by my department. Having a single public library authority sets Northern Ireland apart from all our neighbours and brings real benefits for the public. I do not propose to alter that.
 
-I want to see a public library service that meets current demand, that builds on its unique strengths, and reaches new audiences. I want a service that continues to provide warm, safe and welcoming spaces at the heart of our communities, and which connects people to culture, information and to each other.
+In our libraries you will find a range of books and other material that bring the world of literature within the reach of every family and, in our library staff, every reader will find an expert guide ready to help with the next step of their reading journey.
 
-Through this consultation, we want to hear from you — whether you are a regular library user, an occasional visitor, or someone who has not used a library in years. We want to know what you value about our libraries, how you use them, and what would encourage you to use them more.
+But our public libraries must continue to be much more than just buildings with books or warmly remembered sources of nostalgia. They must be trusted, safe spaces that are open and welcoming to everyone and they must be inviting and familiar places.
 
-Your views will be vital in helping us to shape the new policy for public libraries and in ensuring our libraries continue to be trusted, valued and community-centred spaces for generations to come.
+Places where people come to learn, be entertained and inspired, research and study, and to connect, whether that is in the digital world or through the extensive and growing range of community and partnership activities that libraries host, organise and deliver.
+
+In this consultation, I am seeking your views on a draft vision for public libraries and on a series of draft policy aims. These are intended to provide the foundations of the new policy and the focus of the actions that will deliver it.
+
+By taking part, you will be helping to inform that policy. It will set the foundations of how my Department and Libraries NI will support and shape our public libraries through the opportunities and challenges of the next ten years, and how they will continue to meet the needs and aspirations of all those who already use the service and encourage those who currently don’t.
+
+If you are a library member, I trust you will continue to use all its services; if you aren’t, I hope this exercise might nudge you to go to see for yourself what our libraries can offer. In either case I want to thank you, in anticipation, for your time in participating in this consultation.
 
 ![Gordon Lyons signature](assets/gordon_lyons_signature.png)
 
 **Gordon Lyons MLA**
-**Minister for Communities**
+
+Minister for Communities
+
+*30 September 2026*
 
 <!-- PAGE: 6 -->
 
-### Policy: Background
+## Policy: Background
 
 **1.** The Department for Communities (DfC) is the Executive department with responsibility for public libraries in Northern Ireland. Libraries NI receives its funding from DfC and is an arm’s-length-body of the Department. It is Northern Ireland’s single library authority.
 
-**2.** DfC is developing a new policy for the public library service in Northern Ireland. The public library service is delivered by Libraries NI.
+**2.** [The Libraries Act (Northern Ireland) 2008](https://www.legislation.gov.uk/nia/2008/8/contents) places on Libraries NI a statutory responsibility to deliver ‘a comprehensive and efficient public library service for persons living, working or studying in Northern Ireland.’
 
-**3.** The new policy will replace the current policy, Delivering Tomorrow’s Libraries, which was published in 2006.
+**3.** Through this public consultation, DfC is seeking views to help inform the development of a new policy for public libraries. That new policy will replace the current policy, Delivering Tomorrow’s Libraries, which was published in 2006.
 
 **4.** The new policy will be based around a vision and a set of policy aims, drafts of which are the focus of this consultation. The vision and aims are intended to inform and shape Libraries NI’s strategic planning for the delivery of the public library service over the next decade. The Department will review the policy aims during the life of the policy to ensure that they remain relevant and continue to support Libraries NI’s strategic planning.
 
-### The Heritage, Culture and Creativity Programme
+## The Heritage, Culture and Creativity Programme
 
 **5.** The work to develop a new policy for public libraries forms part of the Heritage, Culture and Creativity (HCC) programme. HCC was set up by the Minister for Communities in July 2024 and will see the development of a comprehensive collection of culture-related policies.
 
-**6.** New policies for the arts, historic environment, public libraries and museums are included in the first round of work under HCC and will give each of the policy areas the status they merit and provide each of the communities of interest with their own focus. An HCC action plan will be published alongside the new policies to address key issues that impact across HCC policy areas, including skills, research and evidence, collaboration and capital investment. Being a key stakeholder, Libraries NI will be involved in the work to develop and implement HCC actions. More information about HCC can be found at Heritage, Culture and Creativity Programme.
+**6.** New policies for the arts, historic environment, public libraries and museums are included in the first round of work under HCC and will give each of the policy areas the status they merit and provide each of the communities of interest with their own focus. An HCC action plan will be published alongside the new policies to address key issues that impact across HCC policy areas, including skills, research and evidence, collaboration and capital investment. Being a key stakeholder, Libraries NI will be involved in the work to develop and implement HCC actions. More information about HCC can be found at [Heritage, Culture and Creativity Programme](https://www.communities-ni.gov.uk/publications/heritage-culture-and-creativity-programme-purpose-and-framework).
 
-### Guiding Principles for Policy Development
+## Guiding Principles for Policy Development
 
 **7.** The HCC Programme is built on a shared set of guiding principles for the policies to be developed under it. They are that Heritage, Culture & Creativity Programme policies will:
 
-- be valued by all
-- be inclusive, recognising and respecting difference in our society
-- bring equitable access to opportunities and experience
-- enhance the lives of people and communities
-- be sustainable in the face of economic and environmental challenges
+- be **valued** by all
+- be **inclusive**, recognising and respecting difference in our society
+- bring **equitable** access to opportunities and experience
+- **enhance** the lives of people and communities
+- be **sustainable** in the face of economic and environmental challenges
 
 <!-- PAGE: 7 -->
 
-### Libraries NI: Background
+## Libraries NI: Background
 
 **8.** The policy that is the subject of this consultation relates to the public library service delivered by Libraries NI.
 
@@ -163,7 +172,7 @@ Your views will be vital in helping us to shape the new policy for public librar
 
 <!-- PAGE: 8 -->
 
-### Key Information About Public Libraries in Northern Ireland
+## Key Information About Public Libraries in Northern Ireland
 
 **14.** Data from recent years provides a number of useful insights:
 
@@ -176,7 +185,7 @@ Your views will be vital in helping us to shape the new policy for public librar
 - Over 3,800,000 loans are transacted each year, about 1,000,000 of which are digital
 - There are around 340,000 instances of participation in core programmes offered by the library service
 
-### Libraries NI: Budget
+## Libraries NI: Budget
 
 **15.** Libraries NI is funded by the Department for Communities. The investment in the public library service over the past five years is illustrated in the table below.
 
@@ -188,17 +197,17 @@ Your views will be vital in helping us to shape the new policy for public librar
 | 2022/23 | £31million | £5.2million |
 | 2021/22 | £30.3million | £2.9million |
 
-**16.** Resource funding is used to fund library service operations, including paying library staff and buying stock. Capital funding is used to refurbish and replace things like library buildings, vehicles and equipment.
+**16.** **Resource funding** is used to fund library service operations, including paying library staff and buying stock. **Capital funding** is used to refurbish and replace things like library buildings, vehicles and equipment.
 
 **17.** Public finance uncertainties and constraints over several years have provided a challenge for the library service. While the Libraries NI budget has increased in recent years, funding has not kept pace with increased costs and this has led to some impact in areas such as opening hours and the procurement of stock.
 
 <!-- PAGE: 9 -->
 
-### Opportunities and Challenges
+## Opportunities and Challenges
 
 **18.** It is against that background that the new policy is being established, so it is important that the policy aims should be ambitious and stretching, but achievable. The following sections explore a number of areas we have identified as requiring particular focus during the development and implementation of the policy.
 
-#### The Purpose of Libraries NI
+### The Purpose of Libraries NI
 
 **19.** Under the new policy the primary function of Libraries NI is intended to remain as the provision of a comprehensive and efficient public library service for all persons living, working or studying in Northern Ireland.
 
@@ -206,7 +215,7 @@ Your views will be vital in helping us to shape the new policy for public librar
 
 **21.** Successful delivery of the policy will also require Libraries NI to explore opportunities to increase revenue and assist with financial sustainability. In order to meet the current demand for library services, and to realise the ambition to grow user numbers, Libraries NI must plan and prioritise carefully to deliver the maximum value it can with the resources available to it. In circumstances of increasing costs and where public expenditure is likely to remain constrained, an important aspect of Libraries NI focus will be on how it can generate revenue to augment public funding to support its activities.
 
-#### Increasing Users
+### Increasing Users
 
 **22.** The Continuous Household Survey in 2024/25 found that 23% of adults in Northern Ireland said they had used the public library service at least once in that year and, of those, 93% were satisfied with their experience. However, the data also indicated that 49% of adults surveyed were not interested in using the service, while the 2022 Young Persons’ Behaviour and Attitudes Survey found library usage had been dropping among our young people since 2013.
 
@@ -214,7 +223,7 @@ Your views will be vital in helping us to shape the new policy for public librar
 
 **24.** As such, we intend that the new policy will encourage Libraries NI to increase substantially the number of people who are regular users of its services, including by working to change the minds of those who don’t currently see the value of being a public library user.
 
-#### Partnerships
+### Partnerships
 
 **25.** As well as its engagement with its members and their communities, one of the principal intentions of the new policy is to support and encourage Libraries NI to deepen and widen its partnerships as part of its wider programme of engagement.
 
@@ -222,7 +231,7 @@ Your views will be vital in helping us to shape the new policy for public librar
 
 **27.** The new policy will provide the context for exploring and developing new and deeper collaborations across the public sector. In particular that will extend to exploring the common strategic and operational interests and connections between Libraries NI and the Education Authority and the transformative potential of developing that relationship. It will also include examining and building on the mutual benefits of its engagement with the Northern Ireland Prison Service.
 
-#### Children and Young People
+### Children and Young People
 
 **28.** One of the most striking aspects of the Libraries NI provision is the support and opportunity it offers for children and young people.
 
@@ -230,7 +239,7 @@ Your views will be vital in helping us to shape the new policy for public librar
 
 **30.** The value of public libraries for children and young people doesn’t just lie in the range of books they provide but in the nature of the setting and with the assurance that the material available is appropriate for those who might access it. This is important not just to ensuring that libraries remain a safe place for young people but to securing the trust of parents. Libraries NI’s operational policies and practices will ensure that the arrangement and provision of material allows for parents to make informed choices for their children and to feel confident to bring their children to libraries.
 
-#### Serving Communities
+### Serving Communities
 
 **31.** Our public libraries have long been seen as important community assets, respected for their impartiality and regarded as safe spaces in the heart of our communities. As such, they do not exist in a vacuum and their design, content, services and practices change to respond to the needs of the people, communities and wider society they serve.
 
@@ -242,7 +251,7 @@ Your views will be vital in helping us to shape the new policy for public librar
 
 **35.** Protecting our libraries as a neutral and shared space, flags/emblems/political displays will be kept off general library premises.
 
-#### The Shift to Digital
+### The Shift to Digital
 
 **36.** In developing a new policy, it is important to take account of factors that might reasonably be expected to emerge, or grow, over its ten-year life, ensuring that the provision of public library services takes account of changing customer habits and needs.
 
@@ -252,7 +261,7 @@ Your views will be vital in helping us to shape the new policy for public librar
 
 **39.** Where growing numbers of users shift to digital services, the number of physical visits to our libraries is likely to reduce. This will add a new dimension to Libraries NI’s management of its digital and, particularly, its physical estate.
 
-#### Estate Management and Usage
+### Estate Management and Usage
 
 **40.** Within the lifespan of the new policy, it will be necessary to make decisions on the management of the library estate, including on the programme of maintenance, refurbishment and, in some instances, the replacement of facilities and vehicles. This might include consideration of the scale and location of libraries, and their interior design, so they can continue to meet the needs of users.
 
@@ -262,32 +271,32 @@ Your views will be vital in helping us to shape the new policy for public librar
 
 <!-- PAGE: 12 -->
 
-### The Draft Vision for the Public Library Service
+## The Draft Vision for the Public Library Service
 
-**43.** Through the consultation questionnaire you will be invited to offer your views on the draft policy vision for the public library service which is: “A single library service that is trusted, valued and community-centred.”
+**43.** Through the consultation questionnaire you will be invited to offer your views on the draft policy vision for the public library service which is: **“A single library service that is trusted, valued and community-centred.”**
 
-### Developing Draft Policy Aims
+## Developing Draft Policy Aims
 
 **44.** The following have been taken into account in the development of the draft policy aims:
 
 - Government policy priorities, including Programme for Government 2024-27
-- legislative duties as set out in the Libraries Act (NI) 2008. The Act itself can be found at: Libraries Act (Northern Ireland) 2008
+- legislative duties as set out in the Libraries Act (NI) 2008. The Act itself can be found at: [Libraries Act (Northern Ireland) 2008](https://www.legislation.gov.uk/nia/2008/8/contents)
 - engagement with Libraries NI and sectoral stakeholders including Ulster University, Libraries Connected, the Chartered Institute for Library and Information Professionals UK, and the Rural Community Network
 - literature review and best practice examples from elsewhere in the UK, Ireland and internationally
 
-### The Draft Policy Aims
+## The Draft Policy Aims
 
 **45.** At the heart of each of the policies developed under HCC are three common focusses: People & Communities, Places and Partnerships and three shared drivers: to strengthen, to connect and to innovate. When brought together these form a matrix which is the basis for the presentation of the policy aims.
 
 **46.** The matrix below sets out 16 draft policy aims for the public library service. The new policy will rest on the aims, and you are invited in the following pages to offer your views on them.
 
-### Conclusion
+## Conclusion
 
 **47.** We very much appreciate you taking the time to give us your views on the draft vision, aims and other matters connected to the public library service.
 
 <!-- PAGE: 13 -->
 
-### Policy Aims Matrix
+## Policy Aims Matrix
 
 | HCC Goals | People and Communities | Places | Partnerships |
 | :--- | :--- | :--- | :--- |

@@ -26,23 +26,26 @@ topics:
 
 # Local government performance: Spotlight on culture and leisure services
 
-**Prepared by Audit Scotland for the Accounts Commission**
-**October 2025**
+**Accounts Commission**
+
+**Prepared by Audit Scotland**
+
+*October 2025*
 
 <!-- PAGE: 2 -->
 
 ## Contents
 
-- [Key facts](#key-facts) (page 3)
-- [Key messages](#key-messages) (page 4)
-- [Commission expectations](#commission-expectations) (page 5)
-- [Introduction and methodology](#introduction-and-methodology) (page 6)
-- [Culture and leisure services](#culture-and-leisure-services) (page 8)
-- [Endnotes](#endnotes) (page 23)
+- [Key facts](#key-facts) (p. 3)
+- [Key messages](#key-messages) (p. 4)
+- [Commission expectations](#commission-expectations) (p. 5)
+- [Introduction and methodology](#introduction-and-methodology) (p. 6)
+- [Culture and leisure services](#culture-and-leisure-services) (p. 8)
+- [Endnotes](#endnotes) (p. 23)
 
 ### Accessibility
 
-You can find out more and read this report using assistive technology on our website: <https://www.audit.scot/accessibility>.
+You can find out more and read this report using assistive technology on our website <https://www.audit.scot/accessibility>.
 
 <!-- PAGE: 3 -->
 
@@ -119,15 +122,13 @@ In order to make informed decisions about the longer-term costs that may be asso
 
 **7.** Councils deliver a range of culture and leisure services. While offerings such as museums, galleries, and other cultural programmes often reflect the unique traditions of local communities, services like libraries and leisure facilities are commonly provided across council areas. As part of our first service spotlight report, we have decided to look at these services given the important contribution they provide in supporting longer-term outcomes, promoting wellbeing and preventing health issues.
 
-**8.** High-quality culture and leisure services align with the Scottish Government’s and Convention of Scottish Local Authorities’ (COSLA’s) *Scotland’s Population Health Framework 2025-2035*, which prioritises taking preventative action to improve health outcomes. Culture and leisure services help improve physical and mental wellbeing through promoting physical activity and cultural participation. A reduction in the accessibility and affordability of these services risks deepening health inequalities across communities.
+**8.** High-quality culture and leisure services align with the Scottish Government’s and Convention of Scottish Local Authorities’ (COSLA’s) *Scotland’s Population Health Framework 2025-2035*, which prioritises taking preventative action to improve health outcomes. Culture and leisure services help improve physical and mental wellbeing through providing accessible health and learning opportunities, easing the pressures on public bodies by reducing overall demand and associated costs. Reducing culture and leisure services can disproportionately impact certain groups within communities, particularly people with a protected characteristic.
 
-**9.** Councils are operating in an increasingly demanding operating environment, with high levels of need across key areas, such as education, homelessness and social care. A key challenge is that culture and leisure services are preventative and have cross-cutting impacts that are captured by other measures, such as health and social care indicators. This can make it difficult to directly attribute changes in performance to individual budget and spending decisions.
+> **Financial Bulletin 2023/24** highlighted that councils are becoming increasingly reliant on identifying savings which becomes progressively more difficult year-on-year.
+>
+> **Local government budgets 2025/26 briefing** identified a range of actions being taken by councils to address budget gaps. These included raising council tax rates, identifying savings, drawing on reserves and increasing or introducing charges for accessing some services.
 
-> [!NOTE]
-> **Balancing the Budget**
-> In 2024/25 and 2025/26 councils used a range of measures to address budget gaps. These included raising council tax rates, identifying savings, drawing on reserves and increasing or introducing charges for accessing some services.
-
-<!-- PAGE: 9 -->
+**9.** It is also important to recognise the interdependencies that exist across council services, and how they support outcomes. Reductions in one service area may lead to a decline in outcomes which initially appear linked directly to other performance indicators. For example, reductions in library services could be seen as related primarily to educational attainment outcomes, but may also disproportionately impact older people and outcomes that are closely aligned to adult social <!-- PAGE: 9 --> care indicators. This can make it difficult to directly attribute changes in performance to individual budget and spending decisions.
 
 ### Councils must ensure adequate leisure, culture and library services, but the level of provision is decided locally
 
@@ -135,21 +136,19 @@ In order to make informed decisions about the longer-term costs that may be asso
 
 **11.** There is less clarity over how councils must meet their statutory requirement to ensure there is an adequate provision of leisure, cultural and library services. Several reports explain the impact of this lack of clarity, including variation in the level of services provided across Scotland and the differing ways these services are delivered.[^1]
 
-**12.** Whereas some statutory services have been prioritised when councils set their budgets, others like culture and leisure have been expected to contribute proportionately more to delivery of the savings required. Our *Local government budgets 2025/26* briefing explains how councils are implementing savings measures to ease their financial pressures, and we explore this further in paragraph 31.
+**12.** Whereas some **statutory services** have been prioritised when councils set their budgets, others like culture and leisure have been expected to contribute proportionately more to delivery of the savings required. Our *Local government budgets 2025/26* briefing explains how councils are implementing savings measures to ease their financial pressures, and we explore this further in paragraph 31.
 
-> [!NOTE]
-> The Improvement Service (IS) and Society of Local Authority Chief Executives (Solace) are leading on work to clarify the statutory services that councils must provide and the discretionary services that many also deliver. This work is being carried out as part of the wider transformation programme they are leading, and aims to inform a future operating model for councils as they respond to wider financial challenges. This work is due to conclude in late 2025.
+> The Improvement Service (IS) and Society of Local Authority Chief Executives (Solace) are leading on work to clarify the **statutory services** that councils must provide and the discretionary services that many also deliver. This work is being carried out as part of the wider transformation programme they are leading, and aims to inform a future operating model for councils as they respond to wider financial challenges. This work is due to conclude in late 2025.
 
 ### Spending on culture and leisure services has reduced, despite overall spending increasing
 
-**13.** Overall, there has been an increase in councils’ day-to-day spending on services over the last six years. Councils’ net revenue expenditure increased in real terms by £1.7 billion (13 per cent) between 2018/19 and 2023/24.
+**13.** Overall, there has been an increase in councils’ day-to-day spending on services over the last six years. Councils’ **net revenue expenditure** increased in real terms by £1.7 billion (13 per cent) between 2018/19 and 2023/24.
 
 **14.** In 2023/24, councils spent £14.8 billion across key council services with spending on education and social work representing around 78 per cent of this total. Councils’ spending on education increased by 13 per cent in real terms between 2018/19 and 2023/24, with spending on social work services increasing by 17 per cent over the same period. Much of this increased spending, however, can be attributed to increasing staff costs, with these accounting for around 70 per cent of total expenditure, and recent high inflation contributing to other costs increasing (Exhibit 1, page 10).
 
 **15.** Spending on culture and leisure services, referred to as culture and related services within the LGFS, represents a relatively small proportion of overall council spending, approximately five per cent in 2023/24.
 
-> [!NOTE]
-> Net revenue expenditure refers to the amount of money councils spend on delivering services from their funding or reserves, adjusted for any spending supported via other means, such as income from fees and charges. It excludes any capital spending.
+> **Net revenue expenditure** refers to the amount of money councils spend on delivering services from their funding or reserves, adjusted for any spending supported via other means, such as income from fees and charges. It excludes any capital spending.
 
 <!-- PAGE: 10 -->
 
@@ -189,35 +188,39 @@ Net revenue spending on culture and leisure services, however, reduced by £24 m
 
 **18.** As outlined in the Accounts Commission’s *Councils’ use of arm’s-length external organisations* report published in 2018, there were a range of financial benefits that influenced the decisions made when ALEOs were established (Exhibit 2, page 12). All ALEOs are different, with a range of factors impacting oversight arrangements including how they were initially set up and the council’s own governance and committee structures.
 
-> [!NOTE]
-> An arm’s-length external organisation (ALEO) is a term used to describe an organisation that a council has set up to deliver certain services. They are separate from the council but are still subject to its control and influence. Culture and leisure ALEOs were set up as charitable trusts to allow them to benefit financially from charitable grants and donations, and certain tax exemptions, such as non-domestic rates reliefs.
+> **An arm’s-length external organisation (ALEO)** is a term used to describe an organisation that a council has set up to deliver certain services. They are separate from the council but are still subject to its control and influence.
+>
+> Culture and leisure ALEOs were set up as charitable trusts to allow them to benefit financially from charitable grants and donations, and certain tax exemptions, such as non-domestic rates reliefs.
 >
 > In 2017, the Barclay Review of non-domestic rates recommended an end to the rates relief offered to ALEOs. The Scottish Government retained this for existing ALEOs, but introduced measures to prevent automatic exemptions for any newly created ALEOs, and any existing ALEOS that were subsequently expanded.
 
 <!-- PAGE: 12 -->
 
-**Exhibit 2: Factors that may influence a council’s decision to set up an ALEO**
+**Exhibit 2.**
+**Factors that may influence a council’s decision to set up an ALEO**
 
-| Business case assumption | Factors for councils to consider | Points to bear in mind |
-|:---|:---|:---|
-| **ALEOs bring financial benefits through tax advantages, commercial trading and new funding opportunities** | ALEOs bring financial benefits through NDR relief, new funding and wider commercial trading. Charitable status encourages donations and volunteering. The ALEO model safeguards against contract over-pricing as any surpluses can be retained in the public sector. | There are uncertainties about whether new sources of income will continue over the longer term. For example: taxation benefits (e.g. NDR and VAT) are subject to change; future income is affected by market forces; grants and new funding tend to be one-off, time limited or project specific, with increasing competition. |
-| **ALEOs bring strong identity, focus and responsiveness** | Direction through an ALEO board can be more immediate and responsive than through a larger council body that has competing demands for attention. An ALEO's defined purpose, separate identity, and contractual obligations give a clear focus on performance. ALEO boards bring greater diversity and specialist expertise; ALEOs can compete to attract workforce talent. | Councils can achieve similar benefits without establishing an ALEO, for example by changing in-house management arrangements. A stronger identity for the ALEO may reduce public awareness that the council is responsible for funding the service. Terms and conditions of employment may differ between ALEO staff and council staff, leading to workforce tensions. |
+| Business case assumption | Factors for councils to consider |
+|:---|:---|
+| **ALEOs bring financial benefits through tax advantages, commercial trading and new funding opportunities** | ALEOs bring financial benefits through NDR relief, new funding and wider commercial trading.<br>Charitable status encourages donations and volunteering.<br>The ALEO model safeguards against contract over-pricing as any surpluses can be retained in the public sector.<br>**However, points to bear in mind:**<br>There are uncertainties about whether new sources of income will continue over the longer term. For example:<br>- Taxation benefits, eg NDR and VAT are subject to change.<br>- Future income is affected by market forces.<br>- Grants and new funding tend to be one-off, time limited or project specific; and there is increasing competition for them. |
+| **ALEOs bring strong identity, focus and responsiveness** | Direction through an ALEO board can be more immediate and responsive than through a larger council body that has competing demands for attention. An ALEO's defined purpose, separate identity, and contractual obligations give a clear focus on performance. ALEO boards bring greater diversity and specialist expertise; ALEOs can compete to attract workforce talent.<br>**However, points to bear in mind:**<br>Councils can achieve similar benefits when ALEOs are not involved:<br>- Councils can create a service identity and focus, for example through setting up separate business units with a distinct brand.<br>- Councils already attract external expertise, eg through partnership working, and joint boards or committees.<br>- Outsourcing can also bring expertise and specialisms to the benefit of the service. |
+| **ALEOs can bring workforce flexibility and efficiencies** | ALEOs have brought new and improved practice in areas of workforce deployment. They have negotiated more flexible employment terms, for example to extend opening hours; and make use of casual staff and volunteers.<br>**However, points to bear in mind:**<br>- The best performing councils also demonstrate good workforce management and practice. These features are not unique to ALEOs.<br>- Planned changes in an ALEO may be limited by expectations over workforce terms and conditions.<br>- Financial pressures in an ALEO may impact on its ability to uphold terms and conditions including access to pensions.<br>- If an ALEO is brought back into the council any differences in terms will need to be harmonised. |
 
-*Source: Councils’ use of arm’s-length organisations: Are you getting it right?, Accounts Commission, May 2018.*
+*Source: Councils’ use of arm’s-length organisations, Accounts Commission, 2018*
 
 <!-- PAGE: 13 -->
 
 **19.** Governance structures must ensure the council retains a degree of oversight and control over services delivered on their behalf by an ALEO. Common ways for councils to retain oversight over an ALEO include:
 
-- **ALEOs having elected members that serve on their boards.** All culture and leisure ALEOs include council representation on their boards. The level of council representation, however, varies and depends on how the organisation was established. For example, East Ayrshire Leisure has seven council representatives on its 13-member board, five of whom are councillors and two of whom are senior officers (with no voting rights, therefore maintaining their independent advisory role to the council). On the other hand, High Life Highland has four council representatives on its 12-member board.
-- **Requiring ALEO representatives to regularly attend council committees.** Having regular opportunities for council committees to review the performance of an ALEO provides councillors with an opportunity to scrutinise its performance and question its leaders. Councils take different approaches to this with some requiring ALEO representatives to attend all relevant committee meetings and others requiring attendance on an ad hoc basis.
-- **Service level agreements (SLAs).** SLAs outline the responsibilities of both parties, key performance indicators (KPIs) and the financial arrangements, such as the management fee.
+- ALEOs having elected members that serve on their boards. All culture and leisure ALEOs include council representation on their boards. The level of council representation, however, varies and depends on how the organisation was established. For example, East Ayrshire Leisure has seven council representatives on its 13-member board, five of whom are councillors and two of whom are senior officers (with no voting rights, therefore maintaining the ALEO’s independence).
+- Councils setting out the level of funding the ALEO will receive and paying a management fee. This is typically accompanied by a set of targets and objectives that the ALEO is expected to achieve during the financial year and how they will report on progress. The service delivery contract between Highland Council and High Life Highland, for example, sets out how annual performance and annual financial targets are agreed and reported by the ALEO.
+- Councils working with the ALEO to determine short- and medium-term priorities for culture and leisure services. Some councils may impose limits on the fees that ALEOs can charge to access culture and leisure services. For example, Angus Council must approve any changes ANGUSalive makes to the cost of accessing services.
 
-**20.** A small number of councils have recently decided to reverse the decision to deliver services using an ALEO, bringing the delivery of culture and leisure services back in-house. For example:
+### The financial impact from Covid-19 has led to some councils returning certain culture and leisure services back in-house
 
-- **Midlothian Council** brought its leisure services back in-house in 2021/22.
-- **North Ayrshire Council** announced its decision to bring culture and leisure services back in-house in 2024.
-- In 2024, **East Lothian Council** confirmed that the services delivered by Enjoy East Lothian will be transferred back in-house when the current contract ends. The council expects this to deliver annual savings of £0.5 million, through reducing management costs and removing the management fee paid to the ALEO. A previous saving from non-domestic rates (NDR) relief will also no longer apply as there are no buildings associated with the contract.
+**20.** Several leisure and culture ALEOs experienced financial challenges during the pandemic through a loss of income due to the withdrawal of services and closure of facilities to comply with public health restrictions. Some councils provided additional funding to help address immediate financial pressures, but the impact on the financial position of ALEOs has been a factor in the decisions taken by councils to bring some services back in-house:
+
+- Falkirk Council provided Falkirk Community Trust with additional funding to help ease their financial pressures from the pandemic. This support prompted the council to reassess the delivery of local culture and leisure services. A review led to Falkirk Council resuming control of all culture and leisure services in April 2022.
+- The closure of services during the pandemic led Scottish Borders Council to provide regular financial support to Live Borders. A review of ALEOs has resulted in the council bringing Active Schools and Sports Development services back in-house. The council believes this will allow better alignment of these services with key priorities whilst also retaining the ALEO-related benefit of non-domestic rates relief as there are no buildings associated with these services.
 
 <!-- PAGE: 14 -->
 
@@ -237,7 +240,6 @@ Net revenue spending on culture and leisure services, however, reduced by £24 m
 
 **25.** In 2023/24, councils’ total capital expenditure was £3.7 billion, of which 5.8 per cent (£209 million) was used to invest in culture and leisure services. Overall, capital expenditure within culture and leisure related services increased by 7.7 per cent from 2018/19 (£194 million) to 2023/24, although there was a 12.9 per cent annual decrease between 2022/23 (£240 million) to 2023/24.
 
-> [!NOTE]
 > The Scottish Government issues councils with a General Revenue Grant (GRG) on an annual basis to support councils’ day-to-day spending. The individual council allocations of the total GRG funding are largely determined by aggregating Grant Aided Expenditure (GAE) calculations and projections.
 >
 > GAE is a needs-based methodology used by the Scottish Government to distribute funding. It is calculated using a client-group approach which estimates the relative need for services in each council area. GAE service allocations are not spending targets or budgets and councils have discretion to allocate the majority of their GRG across services in-line with local needs and priorities.
@@ -250,30 +252,30 @@ Net revenue spending on culture and leisure services, however, reduced by £24 m
 
 **27.** Income from fees and charges to service users increased by 26.9 per cent in real terms from 2018/19 (£92.7 million) to 2023/24 (£117.6 million). This is despite councils electing to increase charges at lower rates than the historically high inflation seen in recent years, suggesting that real terms increases are also attributable to an increase in the number of users being charged and the introduction of new charges. Despite these increases, income from fees and charges still make up a relatively small proportion of the money used to provide these services (Exhibit 3).
 
-**Exhibit 3: The contribution of fees and charges to the funding of culture and leisure services has been increasing, but still represents a relatively small proportion of total spending**
+**Exhibit 3.**
+**The contribution of fees and charges to the funding of culture and leisure services has been increasing, but still represents a relatively small proportion of total spending**
 
-| Financial Year | Income from fees and charges (£m) | Other funding (£m) | Total funding (£m) |
-|:---|:---|:---|:---|
-| 2018/19 | 92.7 | 785.4 | 878.1 |
-| 2019/20 | 95.1 | 750.2 | 845.3 |
-| 2020/21 | 22.4 | 740.1 | 762.5 |
-| 2021/22 | 55.6 | 760.3 | 815.9 |
-| 2022/23 | 98.2 | 775.1 | 873.3 |
-| 2023/24 | 117.6 | 768.4 | 886.0 |
+*[Stacked bar chart: £ million (0 to 900) across 2018/19, 2019/20, 2020/21, 2021/22, 2022/23, and 2023/24, showing Income from fees and charges and Other funding. Exact figures are not tabulated in the source chart; see paragraph 27 for 2018/19 (£92.7 million) and 2023/24 (£117.6 million) fees and charges.]*
 
-*Note: Other income sources mean that the amount shown within ‘Other funding’ is higher than the net expenditure figures in Exhibit 1. Source: Local Government Finance Statistics 2018/19 to 2023/24, Scottish Government.*
+*Note: Other income sources mean that the amount shown within ‘Other funding’ is higher than the net expenditure figures in Exhibit 1.*
+*Source: Local Government Finance Statistics 2018/19 to 2023/24, Scottish Government*
 
 <!-- PAGE: 16 -->
 
-**28.** The sportscotland 2024/25 report on sport facility charges provides a summary of current fees and examines trends back to 2017. This is based on 31 out of 32 data submissions and used the ten most popular activities to enable comparisons over time, which gives 19 benchmark charges for comparison. It includes a range of charges for adult, juvenile and senior citizen users. The report found that most charges have seen an increase in the most recent year which continues the trend of price increases, although the rise was lower compared to previous years. In 2024, average prices within the ten most popular activities increased by 3.9 per cent compared to 2023.
+**28.** The sportscotland 2024/25 report on sport facility charges provides a summary of current fees and examines trends back to 2017. This is based on 31 out of 32 data submissions and used the ten most popular activities to enable comparisons over time, which gives 19 benchmark charges for comparison. It includes a range of charges for adult, juvenile and senior citizen users. The report found that most charges have seen an increase in the most recent year which continues the trend of price increases, although the rise was lower compared to previous years. In 2024, average prices within the ten most popular activities increased by 3.9 per cent compared to 10.3 per cent across the same charges in 2023. Although the overall charges have increased, when adjusted for inflation, 18 of the benchmark activities decreased with only one increasing (weekend golf for young people).
 
-**29.** Councils are increasingly reliant on fees and charges, and they play an important role in balancing budgets. Generating additional income through fees and charges can help to support and maintain local services, but, at the same time, this can lead to people being excluded from accessing these services. There is a risk that increasing charges, during a time of high living costs, may disproportionately impact vulnerable or low-income households.
+**29.** Councils generally proposed further increases to fees and charges as part of their 2025/26 budgets, with councils reporting this as necessary due to increased operating costs such as rising energy and staff costs. Two councils reported a larger proportionate rise in their fees and charges within leisure services since 2024/25 than others:
 
-**30.** Councils and ALEOs use concessions to help mitigate the impact on vulnerable users and encourage participation, but the eligibility criteria for concessions vary. Councils should evaluate the impact of changes to fees and charges on access to services, and ensure concessions are targeted at those who need them most.
+- Falkirk Council reported a six per cent increase in leisure charges. The council now expects to raise £5.6 million in total in 2025/26.
+- Midlothian Council reported an average eight per cent increase in sport and leisure charges, with total expected income of £5.9 million in 2025/26.
 
-**31.** In 2024/25, councils identified £9.9 million in approved culture and leisure savings. Examples of approved savings measures across councils included:
+### Despite increases to funding and the income from charging for services, councils have overspent against budgets and are again having to identify savings within culture and leisure services
 
-- **Aberdeen City Council** agreed £2.2 million in culture and leisure savings as part of its four-year savings programme from 2024/25 to 2026/27. The savings target for 2024/25 included £0.7 million from reducing opening hours and library staffing.
+**30.** In 2023/24, more than half of councils’ reported overspending against the budgets approved for providing culture and leisure services. Overspends were mostly attributed to falling income, cost increases and workforce pressures, with reported underspends attributed to increasing income and vacant staff posts that resulted in savings.
+
+**31.** When setting their 2025/26 budgets, 19 councils agreed to make total savings of £9.9 million within their culture and leisure services. This is 4.7 per cent of the total 2025/26 savings target of £209.6 million and 1.5 per cent of the overall planned spending within culture and leisure services (£652 million). Some councils have also reduced funding or provision of services as part of recent budgets:
+
+- Glasgow City Council, as part of their 2024/25 budget, asked Glasgow Life to identify savings within culture and leisure services. They approved reductions of £9.8 million to be delivered from 2024/25 to 2026/27. The savings target for 2025/26 is £3.7 million.
 
 <!-- PAGE: 17 -->
 
@@ -292,53 +294,51 @@ Net revenue spending on culture and leisure services, however, reduced by £24 m
 
 **34.** The Accounts Commission’s *Local government budgets 2025/26* report underlined the importance of councils consulting with <!-- PAGE: 18 --> communities to explore solutions for their financial challenges. Failure to engage effectively with groups over proposed changes to services, including changes to eligibility criteria to access services, exposes councils to substantial risks, including the need to withdraw proposals or to defend legal challenges. Councils vary in the extent to which they have consulted on proposed changes to their services:
 
-- **Aberdeenshire Council** announced its intention to deliver efficiencies within its library services, which was met with community opposition. The council engaged with affected communities and five of these libraries will remain in their existing buildings. Library services will be retained within the other eight local areas, either by locating them elsewhere or in partnership with community groups and associations.
+- **Aberdeenshire Council** announced its intention to deliver efficiencies within its library services, which was met with community opposition. The council engaged with affected communities and five of these libraries will remain in their existing buildings. Library services will be retained within the other eight local areas, either, by locating them elsewhere or in partnership with community groups and associations.
 - **Campaigners submitted a judicial review to challenge Aberdeen City Council’s decision to close six libraries and a swimming pool.** This led to the council carrying out further consultation on the saving proposals and to reverse the decision to close the swimming pool in Bucksburn.
 - **South Lanarkshire Council** announced a proposal to reduce funding to South Lanarkshire Leisure and Culture (SLLC) by £1.5 million in 2024/25. Following community and stakeholder feedback, the level of reduction was reduced to £0.75 million. South Lanarkshire Council also created a £1 million Community Fightback Fund to help keep facilities open and a £150,000 Future Libraries Fund to support facilities while alternative service models are explored.
 
-**35.** Several councils are currently reviewing their estates, often including their sport and leisure facilities. A range of options are being considered, including facility closures, consolidation of services into a central building and community asset transfers.
+**35.** Several councils are currently reviewing their estates, often including their sport and leisure facilities. A range of options are being considered, including facility closures, consolidation of services into a central building and **community asset transfers**.
 
-### There are examples of communities taking ownership of culture and leisure facilities
+### There are examples of communities taking ownership of culture and leisure facilities to stop their closure
 
-**36.** Community asset transfers (CATs) involve transferring the ownership or management of a public asset, such as a building or land, to a community organisation. Under the Community Empowerment (Scotland) Act 2015, community bodies have a right to request the transfer of local authority assets:
+**36.** Councils are actively considering the benefits of transferring culture and leisure facilities to community groups under formal community asset transfers, but this is currently happening on a small scale. For example:
+
+- Clackmannanshire Council are reviewing a potential asset transfer for Sauchie Hall and the Ben Cleuch Centre. This would potentially allow access to funding and investment not available to the council.
+- Dundee City Council have actively been engaging in community asset transfers as part of their broader community empowerment strategy. Alternative futures for the proposed closures of Broughty Castle Museum and Caird Park Golf Course include potential asset transfers.
+
+> **Community asset transfers** are a process where councils transfer the management or ownership of public buildings or land to community organisations, often at a reduced rate.
 
 <!-- PAGE: 19 -->
 
-- **Fife Council** are planning for the vacant Cowdenbeath Town House to be used as a community and cultural hub which will align with their asset management strategy to divest non-operational buildings and promote community ownership.
-- **West Dunbartonshire Council** agreed to an asset transfer, via a lease agreement, of Dalmuir Golf Course to a community-led consortium after previously announcing its closure in the 2025/26 budget.
+- Fife Council are planning for the vacant Cowdenbeath Town House to be used as a community and cultural hub which will align with their asset management strategy to divest non-operational buildings and promote community ownership.
+- West Dunbartonshire Council agreed to an asset transfer, via a lease agreement, of Dalmuir Golf Course to a community-led consortium after previously announcing its closure in the 2025/26 budget.
 
-**37.** It is important that councils undertake a thorough appraisal of the business case and associated risks before transferring a culture or leisure facility to a community group. This includes ensuring the group has the financial capacity and capability to manage the asset sustainably over the long term.
+**37.** It is important that councils undertake a thorough appraisal of the business case and associated risks before transferring a culture or leisure facility to a community group. This includes ensuring the group has the necessary skills, resources, and governance structures to manage the asset effectively over the long term.
 
-### Visits to libraries and museums have recovered to pre-pandemic levels, but leisure facility attendances remain lower
+### Covid-19 impacted on attendances at culture and leisure services, and recovery remains uneven
 
-**38.** The pandemic had a profound impact on culture and leisure service usage. As lockdown restrictions were lifted, attendances began to recover, but the pattern of recovery varies across services and geographic areas:
+**38.** The pandemic forced organisations to close local culture and leisure facilities (paragraph 20), impacting on attendance numbers. Attendance levels across different culture and leisure services, and among councils, have recovered unevenly:
 
-- **Libraries:** Total visits to libraries in Scotland (in-person and virtual) recovered to **44 million visits in 2023/24**, reaching the same level as 2018/19. However, the picture varies significantly across local authorities: in four council areas library visits have more than halved since 2019/20, whereas in two council areas library visits have more than doubled over the same period.
-- **Museums and galleries:** The pandemic significantly impacted on visitor numbers to museums and galleries with fewer than four million visits across Scotland in 2020/21. Nationally, visits have now recovered, increasing by nearly 20 per cent compared to 2019/20. The picture, however, varies across Scotland, with just under half of councils recording an increase in museum visits and the rest showing decreases compared to 2019/20.
+- **Libraries:** At a national level, library visits had been gradually increasing before Covid-19. They fell during the pandemic, but an increase in using digital technology to allow virtual visits helped to offset the reduction in physical visits. Nationally, the number of library visits increased in 2023/24, but they remain slightly below pre-Covid levels. There is, however, considerable variation among council areas; in four council areas library visits have more than halved since 2019/20, whereas in two council areas library visits have more than doubled over the same period.
+- **Museums and galleries:** The pandemic significantly impacted on the visitor numbers to museums and galleries with fewer than four million visits across Scotland in 2020/21. Nationally, visits have now recovered, increasing by nearly 20 per cent compared to 2019/20. The picture, however, varies across Scotland, with just under half of councils recording an increase in museum visits and the rest showing decreases compared to 2019/20.
 - **Leisure facilities:** Attendances at leisure facilities reduced significantly across Scotland when lockdown restrictions were in place. Although attendances have increased over the last three years, at a national level they remain 17 per cent lower than in 2019/20. Compared to 2019/20, leisure facility attendances in 2023/24 were lower in 24 council areas, with a quarter of councils still showing a decrease of 30 per cent or more (Exhibit 4, page 20).
 
 <!-- PAGE: 20 -->
 
-**Exhibit 4: Visits to culture and leisure services and public satisfaction with those services**
+**Exhibit 4.**
+**Visits to culture and leisure services and public satisfaction with those services**
 
 *Visits to all culture and leisure services dropped during Covid-19; while visits to libraries and museums have recovered, visits to sports facilities are still much lower than pre-pandemic.*
 
-| Service category | 2010/11 | 2012/13 | 2014/15 | 2016/17 | 2018/19 | 2020/21 | 2022/23 | 2023/24 |
-|:---|:---|:---|:---|:---|:---|:---|:---|:---|
-| **Libraries** (Visits, millions) | 48.2 | 47.5 | 46.1 | 45.3 | 44.1 | 18.2 | 40.5 | 44.0 |
-| **Sports facilities** (Attendances, millions) | 52.1 | 54.3 | 55.0 | 56.2 | 54.8 | 12.1 | 38.6 | 43.1 |
-| **Museums and galleries** (Visits, millions) | 12.5 | 13.1 | 13.8 | 14.2 | 12.1 | 3.8 | 13.9 | 15.1 |
+*[Line chart: Number of visits, in millions (0 to 60) from 2010/11 to 2023/24 (ticks labelled every two years from 2010/11 to 2022/23) for Libraries, Sport facilities, and Museum and galleries. Exact annual values are not tabulated in the source chart.]*
 
-*Public satisfaction with culture and leisure services has declined over the long term (Scottish Household Survey / LGBF):*
+*Public satisfaction with culture and leisure services has declined over the long term.*
 
-| Service category (% adults satisfied) | 2010/11 | 2012/13 | 2014/15 | 2016/17 | 2018/19 | 2022/23 | 2023/24 | Change (pp) |
-|:---|:---|:---|:---|:---|:---|:---|:---|:---|
-| **Parks and open spaces** | 86.0% | 85.5% | 86.2% | 87.0% | 85.8% | 84.1% | 84.0% | -2.0 pp |
-| **Museums and galleries** | 76.5% | 75.8% | 76.0% | 75.2% | 74.0% | 70.8% | 70.0% | -6.5 pp |
-| **Leisure facilities** | 74.1% | 73.8% | 74.0% | 73.5% | 72.1% | 66.2% | 64.5% | -9.6 pp |
-| **Libraries** | 78.5% | 76.2% | 74.0% | 71.5% | 68.2% | 63.0% | 61.0% | **-17.5 pp** |
+*[Line chart: Adults satisfied, in percentage (60 to 90) from 2010/11 to 2023/24 (ticks labelled every two years from 2010/11 to 2022/23, with 2020/21 and 2021/22 excluded) for Park and open spaces, Museum and galleries, Libraries, and Leisure facilities. Exact annual percentages are not tabulated in the source chart; see paragraph 39 for overall percentage-point changes.]*
 
-*Note: Survey data collected during the Covid-19 pandemic (2020/21 and 2021/22) is not directly comparable to other years due to differences in the way it was collected, therefore it has been excluded from this chart. Source: Improvement Service and Audit Scotland.*
+*Note: Survey data collected during the Covid-19 pandemic (2020/21 and 2021/22) is not directly comparable to other years due to differences in the way it was collected, therefore it has been excluded from this chart.*
+*Source: Improvement Service and Audit Scotland*
 
 <!-- PAGE: 21 -->
 
@@ -390,6 +390,6 @@ See [Footnotes](#footnotes) at the end of the report for citations.
 ## Footnotes
 
 [^1]: *A Review of the Scottish Sporting Landscape*, Scottish Government, September 2019; *Review of Culture and Leisure Services in Scotland*, ekos, August 2024; *Sports and Culture in Scotland*, The Jimmy Reid Foundation, April 2025.
-[^2]: Shetland Islands Council manages and delivers its leisure and culture services in partnership with external charitable trusts that are not classified as ALEOs.
+[^2]: Shetlands Islands Council manages and delivers its leisure and culture services in partnership with external charitable trusts that are not classified as ALEOs
 [^3]: *Best Value: revised statutory guidance 2020*, Scottish Government, March 2020.
 [^4]: *The Publication of Information (Standards of Performance) Direction 2021 Statutory Performance Indicators*, and *Accounts Commission Statutory Performance Information Direction 2024*, Accounts Commission, December 2021 and December 2024.

@@ -28,7 +28,7 @@ topics:
 ![Engaging Libraries Phase 2: Findings in Brief](assets/cover.jpg)
 
 **Marge Ainsley**
-External Evaluator.
+*External Evaluator*
 
 <!-- PAGE: 2 -->
 
@@ -36,28 +36,27 @@ This report is a summary of an independent evaluation of Engaging Libraries Phas
 
 The text of this work is licensed under the Creative Commons Attribution-ShareAlike 3.0 Unported License. To view a copy of this license visit, <http://creativecommons.org/licenses/by-sa/3.0/> or send a letter to Creative Commons, 444 Castro Street, Suite 900, Mountain View, California, 94041, USA.
 
-Any enquiries should be directed to Rachel Heydecker: rachelh@carnegieuk.org.
+Any enquiries should be directed to [Rachel Heydecker](mailto:rachel.heydecker@carnegieuk.org)
 
 <!-- PAGE: 3 -->
 
 ## Contents
 
-1. Overview (page 2)
-2. About the Engaging Libraries programme (page 2)
-3. Covid-19 context (page 3)
-4. What did the evaluation set out to measure? (page 4)
-5. Headline facts and figures (page 5)
-6. Key findings (page 6)
-   - 6.1 Public (page 6)
-   - 6.2 Library staff (page 8)
-   - 6.3 Partners (page 11)
-   - 6.4 Process evaluation (page 13)
-7. Recommendations (page 16)
-   - 7.1 Project aims summary (page 18)
-8. Further information (page 19)
-9. Engaging Libraries Phase 2 projects (page 20)
+- 1. Overview (p. 2)
+- 2. About the Engaging Libraries programme (p. 2)
+- 3. Covid-19 context (p. 3)
+- 4. What did the evaluation set out to measure? (p. 4)
+- 5. Headline facts and figures (p. 5)
+- 6. Key findings (p. 6)
+  - 6.1 Public (p. 6)
+  - 6.2 Library staff (p. 8)
+  - 6.3 Partners (p. 11)
+  - 6.4 Process evaluation (p. 13)
+- 7. Recommendations (p. 16)
+- 8. Further information (p. 19)
+- 9. Engaging Libraries Phase 2 projects (p. 20)
 
-ISBN: 978 1 912908 83 7.
+*ISBN: 978 1 912908 83 7*
 
 <!-- PAGE: 4 -->
 
@@ -79,15 +78,15 @@ Engaging Libraries required libraries to work in partnership with researchers or
 
 <!-- PAGE: 5 -->
 
-As well as funding, Engaging Libraries also offered a development programme for the library staff. This was a key strand and reflected the aim of Engaging Libraries to develop the ability of library services to generate and sustain support for relevant, dynamic, and proactive library services. This skills development programme delivered information and training sessions, alongside informal cohort-wide and project-specific catch-up sessions, on various topics including public engagement, partnerships, communications, creative evaluation, and project management.
+As well as funding, Engaging Libraries also offered a development programme for the library staff. This was a key strand and reflected the aim of Engaging Libraries to develop the ability of library services to generate and sustain support for relevant, dynamic, and proactive library services. This skills development programme delivered information and training and prompted activities in order to build learning. It began with in person sessions, then transitioned to online workshops and use of the social media platform Yammer. Although an online element to the development programme was always envisaged, this expanded as a result of the pandemic and the resulting inability to meet in person. The development programme encouraged interaction, shared learning, and the building of professional relationships between participating public libraries. Through skills development and support, participants were also encouraged to maximise the potential of their project, for example by sharing their successes and learning with others locally and across the sector.
 
 ## 3. Covid-19 context
 
-The Engaging Libraries Phase 2 cohort met together in Birmingham for the first face-to-face development programme day in January 2020. Two months later, the World Health Organisation declared Covid-19 a pandemic, leading to the UK going into a nationwide lockdown. Library services closed, staff were furloughed or redeployed to frontline local authority services, and all face-to-face public engagement and evaluation activity was halted. University staff were also working from home and learning how to adapt and prioritise teaching online, whilst dealing with the ongoing and resulting impacts on their own workloads and research programmes.
+It is important to understand the context in which the programme was delivered when considering the findings. The original timeframe for Engaging Libraries was November 2019 - May 2021. The participating libraries had planned and were in the process of developing or delivering face-to-face public engagement activities when the pandemic hit the UK. These activities were to be delivered within their library buildings. The UK-wide lockdown, which started on 23 March 2020, impacted the timeframe, nature of project delivery and capacity of participants to engage with Engaging Libraries. Due to the need to protect both staff and library users, the pandemic led to the closure of public library buildings and the redeployment and furloughing of some staff. There was a switch to digital forms of delivering various services. These changes directly impacted Engaging Libraries in terms of what participating libraries had set out to do (face-to-face interaction, often with physical materials forming part of an activity), where they sought to do it (in a library space) and staff availability and capacity to redesign and deliver projects and participate in the programme more widely.
 
-In response to the pandemic, Carnegie UK paused the programme schedule between March and September 2020. During this period, the project team supported library services on a one-to-one basis and planned how best to provide a flexible and supportive environment for when projects were in a position to restart. In conversation with the participating library services, a revised timeline and a package of responsive support was developed, including additional funding to support the redesign and delivery of activity in alternative formats.
+To support participants on the programme, the funders extended the programme by six months to provide time and space to rethink projects, extending the end date of the programme to November 2021. The project team also found ways to support participating libraries to replan; adjust the development programme to meet new training needs (and build a new way to deliver sessions); and assess whether the evaluation framework and approach was fit for purpose. This planning and re-planning took place within a shifting, uncertain landscape of UK government-wide guidelines, changing restrictions and newfound variants. It is worth noting that library buildings remained shut until July 2020 but even when restrictions started to be lifted and some libraries reopened, services were limited e.g. provision of click and collect and some digital services only. The introduction of various tiered systems and lockdowns in November 2020 and January 2021 further disrupted library services, staff, and engagement with Engaging Libraries.
 
-Activities restarted between autumn 2020 and spring 2021, meaning that project redesign and re-planning took place within a shifting, uncertain landscape of UK government-wide guidelines, changing restrictions and newfound variants. It is worth noting that library buildings remained shut until July 2020 but even when restrictions started to be lifted and some libraries reopened, services were limited e.g. provision of click and collect and some digital services only. The introduction of various tiered systems and lockdowns in November 2020 and January 2021 further disrupted library services, staff, and engagement with Engaging Libraries. It was challenging for the project team to project manage and implement a new programme schedule due to these changing timelines but also variations in guidelines and legal rules between the nations (and in some cases, within regions - such as in the Northwest of England - where specific localised lockdown rules were brought into force).
+It was challenging for the project team to project manage and implement a new programme schedule due to these changing timelines but also variations in guidelines and legal rules between the nations (and in some cases, within regions - such as in the Northwest of England - where specific localised lockdown rules were brought into force).
 
 <!-- PAGE: 6 -->
 
@@ -177,41 +176,45 @@ As a result of the pandemic, the public programme was redesigned by the majority
 
 Where criticism was made by members of the public, this mainly related to technical issues such as a need to make improvements to onboarding across a range of online platforms and allowing more time to socialise in those spaces.
 
-Engaging Libraries attracted predominantly older, female, highly educated, White participants with 14% self-describing as having a disability or chronic illness (of which 50% experienced mental health issues) and 24% who were unpaid carers. This profile is not unusual for cultural and creative activities, however it is worth noting that some projects specifically targeted under-represented groups and non-library users; and as a whole, an estimated 28% of the public who engaged with the programme were not previously library users.
-
-Projects which made conscious efforts to engage new and diverse audiences - including taking activity out to the community and working directly with community gatekeepers - yielded good results. Conversely, where activity was delivered online with the hope of attracting specific demographic or diverse groups, this was rarely successful and reinforced previous evaluation findings that targeted activity requires careful planning and a bespoke, tailored approach.
+Engaging Libraries attracted predominantly older, female, highly educated, White participants with 14% self-describing as being D/deaf or having a disability. Basic analysis (of England and Wales data only) suggests the programme attracted those from medium - high socio-economic groups. 24% were not currently members of their local library service, which shows that Engaging Libraries also helped to bring non-users into a library experience.
 
 ### 6.2 Library staff
 
-The evaluation evidence demonstrates that the staff development programme has had a significant and positive influence on staff skills and capabilities. Taking part has noticeably increased participants' knowledge, understanding and confidence in how to deliver public engagement activities (with 94% strongly agreeing or agreeing that this had been the case).
+One of the main benefits of the Engaging Libraries programme for library staff has been the positive impact on professional development, with 96% strongly agreeing or agreeing that they have improved their skills and knowledge, and 54% attributing this improvement to the development programme. This shows the positive impact of having a CPD programme running alongside delivery, but also highlights the benefits of taking an iterative, responsive approach which tailored support for staff as the programme unfolded.
 
-Library staff identified that their confidence had grown in a wide range of specific areas. These included: delivering public engagement, presenting, facilitating, managing relationships with partners, problem solving, strategic planning, teamwork/managing staff, digital skills, working on complex projects, and creativity.
+Confidence to design and deliver public engagement activity has increased and many staff have shifted their mindset, with 88% strongly agreeing or agreeing that they can describe what effective public engagement looks like more confidently as a direct result of the programme. Staff suggested that they have become bolder and more creative with public engagement activities and there is some evidence to suggest that future public engagement activities within the individual library settings may become more diverse in content/delivery methods as a result.
+
+In addition, some library staff have dealt with unexpectedly challenging issues due to their topic area and gained professional development experience in doing so. For example, both Calderdale Libraries and Libraries NI were working on potentially provocative topics of air quality and hair/identity respectively.
+
+There are two particularly striking unintended outcomes for library staff who developed new skills. For example, at Calderdale Libraries a member of staff successfully moved careers/job roles into an air quality post, part influenced by Engaging Libraries. And at Sutton Libraries, the main creative project officer who worked on Engaging Libraries has been inspired to develop their own academic practice in relation to community engagement and has subsequently applied for a PhD.
+
+The evaluation also finds that self-assessment of skills increased in all expected areas from those reported in the baseline survey (November 2019) with staff independently suggesting a range of different skills gained including evaluation, audience development, working with partners, problem solving, strategic planning, teamwork/managing staff, digital skills, working on complex projects, and creativity.
 
 Aside from developing a specialist knowledge in the topics delivered, an unexpected benefit of the pandemic in terms of learning has been the need to digitally upskill and make radical <!-- PAGE: 11 --> changes to delivery models in a short space of time. For example, staff are more digitally literate as a result and have fast-tracked learning new digital skills which they will be able to use across other project and service areas. It is suggested that without the pandemic, this may not have happened.
 
-Staff rated their experience highly, with this attributed to: the quality, style and knowledge of the consultants delivering the development programme; the opportunities to connect with the project team and cohort; and the content, tone, and practical advice shared. Many staff also mentioned that the programme provided validation that they were 'doing a good job'. This is particularly heartening given the extreme stress and anxiety that staff were under personally and professionally during the pandemic.
+Staff rated their experience highly, with this predominantly attributed to meeting and learning from other library teams, having time to think creatively about public engagement, the support received from Carnegie UK, and being part of a large project with other services (which was deemed especially beneficial during closure). Staff are proud of their achievements during such a difficult time.
 
-Library staff particularly appreciated having space and time away from delivery to reflect and connect with peers, with the vast majority rating the opportunity to connect with peers and the project team as excellent. While peer-learning worked well for some and was valued, for others, there was a feeling of 'cohort fatigue' due to the project's extended duration, which was especially noticeable when the project restarted.
+A key strength of the programme highlighted by many staff has been the benefit of being part of a support network during the pandemic: it enabled them to make new connections across services and provided much-needed moral support during the pandemic. Whilst the shift of the development programme online prevented much of the 'water cooler' networking opportunities of face-to-face training, it opened up access to more library staff to participate than initially planned. Conversely however, some library services reported that they did not manage to involve as many colleagues in project delivery as anticipated. This led to a lack of wider ownership of Engaging Libraries; attributed to the lack of face-to-face delivery on site and the pandemic impact on library staff (such as being redeployed).
 
-Staff highlighted several critical success factors (key ingredients) which supported the delivery of the programme within their service:
-- Securing buy-in and establishing a strategic fit for the project within the wider library service and their local authority.
-- The dedication, passion and drive of the project leads and wider delivery team.
-- An open, collaborative relationship with their partner, taking time to understand each other's ways of working, strengths and weaknesses, and establishing a regular pattern of communication.
-- Taking time to get to know their partners personally rather than formally, and finding a common interest in the topic.
+The programme provided a source of inspiration to library staff (including applying for and gaining further funding streams often buoyed by their newfound digital capabilities) which will indicatively impact on future public engagement programming. 88% of staff surveyed either strongly agreed or agreed that they had been inspired to explore future ideas for public engagement projects as a direct result of the programme, and 92% strongly agreed or agreed that they can more readily see the potential of using different library spaces (online and offline) to deliver public engagement activity.
 
-Partnership working is valued by library staff, even if their relationship did not turn out as initially planned. 88% strongly agreed or agreed that they have specifically increased their confidence in working with universities/IROs as a direct result of the programme.
+Delivering or observing blended or digital activities has been a huge influence on staff and is likely to have an impact on other aspects of service delivery, not just on public engagement work. There are several examples where library staff have suggested they would not have been able to try certain methodologies or approaches without the funding from Engaging Libraries: being involved has given them permission to be creative, take risks and fail forward. Whilst capacity and budget are a potential barrier for continuation, several libraries have been specifically inspired to continue their public engagement activity (including seeking further funding). Examples include Calderdale's 'Something in the Air?' project being replicated in the town of Hebden Bridge; and Redbridge, Newcastle, and Kirklees' work with Libraries Connected to create a framework to support other library services to undertake similar Death Positive work.
+
+88% of library staff described their academic partnership as a success. Effective relationships with partners were attributed by library staff to strong foundation work, mutual recognition and respect of specialist knowledge, regular communication, similar motivations, getting to know their partners personally rather than formally, and finding a common interest in the topic. Partnership working is valued by library staff, even if their relationship did not turn out as initially planned. 88% strongly agreed or agreed that they have specifically increased their confidence in working with universities/IROs as a direct result of the programme.
 
 <!-- PAGE: 12 -->
 
-Whether partnerships were described as successful or not, staff learnt what ingredients are needed for a successful partnership and have gained confidence in knowing how to work with these kinds of partners in the future. Staff also commonly reported that they had shifted perception about the valuable contribution that libraries could make to a partnership and their local communities.
+Whether partnerships were described as successful or not, staff learnt what ingredients are needed for a successful partnership and have gained confidence in knowing how to work with these kinds of partners in the future. Staff also commonly reported that they had shifted perception about the valuable contribution that libraries could make to a partnership with an academic institution.
 
-Engaging Libraries has built the capacity and raised the profile of participating library services. Many library services have won or been nominated for awards or received press coverage for their work, including Manchester's project in the prestigious Manchester Culture Awards, Redbridge's project in the Guardian,[^9] and Kirklees being nominated for a Libraries Connected award.[^10]
+Moving activity online was commonly suggested as having increased staff confidence in engaging the public, as controversial topics became easier to facilitate and discuss (for example exploiting video conferencing tools meant active participation could be better managed, and greater privacy was enabled for those taking part who could elect to turn their camera off in sensitive moments). But it also presented the opportunity for library staff to work more closely with partners as video conferencing became a more convenient way to hold meetings, especially for those with university or research partners further afield.
 
-There is strong evidence that Engaging Libraries has helped to strengthen the civic role that libraries play within their communities and as safe spaces for participation and engagement with research. 82% of library staff strongly agreed or agreed that their service's civic role had been enhanced, with teams giving examples of:
-- Being seen as a community anchor and trusted space for difficult, sensitive, or challenging conversations (such as death and dying, fake news, air pollution, and menopause).
-- Challenging perceptions of what a library does and who it is for, both internally within the council and externally among the public and academic partners.
-- Connecting communities to research that directly impacts their health and wellbeing, enabling them to make informed choices.
-- Providing a platform for community voices to be heard by researchers and decision-makers.
+Library services who worked with cultural or community partners in addition to academic ones also described particular benefits – from logistics and legacy, such as expanding their contact book of local community organisations, through to enhancing the product offer, for example by bringing a creative energy to their public engagement process. Many of these community/cultural partnerships were developed for the first time and some were unintended partnerships which grew organically as the project evolved.
+
+Whilst it is difficult to robustly demonstrate that the status of public libraries in the local authorities has been enhanced as a result of Engaging Libraries, some services reported positive impacts on profile and perception within their overarching organisations and beyond and 88% of staff said they feel better equipped to articulate the value of their library service as a direct result of the programme. The findings also indicate that being part of a project run by well-respected funders and regarded academic institutions has helped raise the profile of library services.
+
+In addition, there have been several important pieces of news coverage across local, regional, and national newspapers during the project, including in The Guardian;[^9] and Redbridge/Newcastle/Kirklees won the Libraries Connected Health and Wellbeing award[^10] for their Death Positive Library project. In addition, some services have built a solid evidence base as a result of their public engagement work which they are now using to lobby for future funding; however there has been a reliance on academic partner reports or papers rather than in-house evaluation.
+
+It is also difficult to assess whether the partnerships developed by libraries with community/academic partners will be sustainable in the long run. However, examples exist where partners are already continuing to work together as a direct result of the programme and 88% of library staff stated they were either 'very likely' or 'likely' to continue working with their academic partner. This is positive; however caution must be drawn with these results as library staff highlighted caveats such as staff capacity, funding, and strategic priorities.
 
 There were limited suggested improvements around the Engaging Libraries programme, which reflects the project team's hard work in providing open lines of communication, ongoing <!-- PAGE: 13 --> support and a relevant, Covid-responsive, development programme for library staff. Where suggestions were made these typically related to the choice of cohort-wide communication method, for example some services had problems using Yammer (the social media platform chosen originally); the disappointment of being unable to have a 'natural' networking environment that would ordinarily have happened in the planned face to face development programme sessions; or the need to streamline support materials and toolkits.
 
@@ -229,70 +232,77 @@ It is evident that like their library staff counterparts, partners enjoyed being
 
 <!-- PAGE: 14 -->
 
-Having the opportunity to collaborate with libraries and essentially work across different disciplines has opened up access to new audiences, helped test and explore the civic role of universities, and supported higher education partners to consider how to take their research out to communities in different ways in the future.
+Having the opportunity to collaborate with libraries and essentially run a 'live' public engagement project (with permission to fail and learn) helped to grow confidence and build skills. Indeed, partners learned unexpected skills such as digital literacy and experimentation in a similar way to library staff. For example, the ability to try out new digital public engagement methods that would not previously have been considered was regularly referenced, and there is evidence to show that confidence in digital delivery has increased.
 
-There is strong evidence that participating in Engaging Libraries has benefited academic partners in various ways:
-- Improving researchers' confidence and skills in communicating and translating complex research into accessible, non-academic language for diverse public audiences.
-- Challenging preconceptions about public libraries, demonstrating that libraries are dynamic civic hubs with skilled, creative staff and established community reach.
-- Providing evidence of public engagement and research impact for the Research Excellence Framework (REF).[^13]
-- Fostering long-term relationships and networks with public libraries and community organisations that will extend beyond the lifetime of the grant.
+Furthermore, 85% of academic partner survey respondents strongly agreed or agreed that they can describe what effective public engagement 'looks like' more confidently as a result of the programme. And indicatively, the evaluation finds that these new skills will potentially benefit other public engagement work outside of the programme for both academics and cultural/community partner projects.
 
-Critical success factors highlighted by partners for working with public libraries include:
-- Establishing shared values, mutual respect, and clear expectations early in the partnership.
-- Valuing the unique expertise and community insights of library staff as equal partners, not merely as hosts or venue providers.
-- Building in flexibility to adapt to changing institutional constraints and community needs.
-- Maintaining frequent, informal, and transparent communication.
+Engaging Libraries has encouraged researchers to be more audience focused, with 85% strongly agreeing or agreeing that they had been inspired to be more responsive to the needs/interests of the community in the future. Findings also suggest that working with public libraries on this project has helped partners to reach new audiences (93%), and although definitions of 'new' may vary (e.g. audience type vs number), 85% either strongly agreed or agreed that they have increased their understanding of how libraries can help reach new audiences as a direct result of this work.
+
+This programme has positively demonstrated to academic partners the valuable role that libraries can play in audience engagement and how it can contribute towards their Research Excellence Framework (REF) assessment process.[^13] In addition, there is evidence to suggest that some research and published work will be influenced by participation in Engaging Libraries. There are other learning legacies, for example from school partners who intend to use the educational content developed through Engaging Libraries in ongoing curriculum delivery.
+
+Another key outcome is the new knowledge and confidence about libraries gained by partners, who suggest that they have increased their confidence in working with libraries, especially in specific areas such as library logistics, and marketing to new audiences. There has been an increase in knowledge of the logistics required to work effectively with libraries, and an understanding of the difficult context and environment in which they are currently operating within.
+
+As a result, the evaluation finds there is a high propensity for partners to work with libraries in the future (with 75% of survey respondents stating they would be 'very likely' to work with their library service partner again and 25% 'likely'. 100% of survey respondents also described their partnership as a successful one). Although funding dependent, this is a positive outcome and indicates that partners are being introduced to, and inspired by, libraries who are now seen as a viable partner. There are several plans in place for partners (whether academic, cultural or community based) to continue working with the library services and in certain cases this has already started.
 
 <!-- PAGE: 15 -->
 
-There is also some evidence to show that researchers/universities see value in building an ongoing relationship with their library partner, with 88% saying they were likely to partner with their library service again in the future.
+There is also some evidence to show that researchers/universities have benefited from being introduced to new community partners who they would not ordinarily have independently approached or had access to. This has opened up a range of new contacts, recruitment possibilities for future work, and increased social media followings. There is evidence to suggest that some cultural/community partners have a propensity to work independently with their project academic in the future (i.e. without their library partner).
+
+Universities have been given the opportunity to demonstrate their relevancy and civic role through Engaging Libraries, however further exploration with the public would be needed to robustly demonstrate any major impact. That aside, 93% of academic partners either strongly agreed or agreed that the project has helped them strengthen their relationship with the community in some way. Academic partners also commonly suggested that the programme is likely to have started changing public perception about how academic research can be used, and why it is important and relevant to those outside of institutions.
 
 ### 6.4 Process evaluation
 
-The process evaluation reviewed the effectiveness of the programme's operational design, selection process, management, and adaptability during the pandemic.
+#### Aims and ambitions
+
+- The programme aims were ambitious but were the right ones to select as they were exciting, flexible, valuable, and easy to understand for grantees. Library services were not expected to achieve all aims within one project, so having three very large, broad aims (rather than narrow prescriptive ones) gave agency to library teams and the flexibility to deliver and achieve an end result – especially needed during the pandemic.
+- The aims allowed library services to undertake innovative, potentially provocative (i.e. challenging or completely different to normal) work within their settings.
+- During the process of designing the programme, the team thoughtfully considered the different types of partnerships between library and universities that might be possible, and how best to encourage these partnerships to be established and take place. In recognition of the fact that Carnegie UK's wider work was to encourage and build up the libraries sector and noticing a historic trend whereby universities tend to hold more power in a library/university partnership, the programme consciously worked to support library services as the lead partners rather than the academic partners. This was reflected in the fact that applications were open only to library applicants, and funding was provided to library services for them to manage. Although there were pros and cons to this approach, it also meant that library services could apply without an academic partner in place and could be matched with a partner post selection.
 
 #### Selection and application
-- Spending time carefully creating the application form paid dividends in clarifying programme aims, although some applicants found the distinction between public engagement and audience development/arts programming challenging.
-- An expression of interest phase is likely to have led to greater work for the project team but may have lowered expectations/disappointment for unsuccessful applicants and enabled any concerns or issues to be identified at an earlier stage.
-- Carnegie UK's decision to accept applications where academic partnerships were not yet finalised enabled innovative grassroots ideas to come forward, though it required substantial additional matchmaking support when projects began.
 
-#### Programme management and funder relationship
-- Grantees praised Carnegie UK's supportive, empathetic, and flexible approach throughout the disruption caused by Covid-19. The funder's willingness to pause, listen, provide additional financial resources for digital pivots, and extend delivery deadlines was considered exemplary practice across the funding sector.
-- Open and honest dialogue fostered high levels of trust. Grantees felt empowered to admit difficulties, change project direction, and adapt their delivery models without fear of penalty.
+- An expression of interest phase is likely to have led to greater work for the project team but may have lowered expectations/disappointment for unsuccessful applicants and enabled any concerns or issues to be identified at an earlier stage.
 
 <!-- PAGE: 16 -->
 
-#### Cohort development and peer learning
-- The structured staff development programme was a critical component of the programme's success, building skills in public engagement design, partnership management, creative evaluation, and digital delivery.
-- While the online transition allowed continuity of training, participants noted that virtual meetings could not fully replicate the spontaneous networking, informal bonding, and peer-to-peer solidarity of in-person residential gatherings.
-- The extended timeline led to some cohort fatigue and uneven momentum, as individual library services restarted activities at different speeds depending on local council restrictions and reopening schedules.
+- Spending time carefully creating the application form paid dividends as it provided the right and relevant information on which the project team could make decisions about which services to select.
+- Given that the programme aims were broad and ambitious, the criteria were consequently quite complex. Projects were difficult to compare given the variety of topics, approaches, and methods. There was also variation in readiness, ideas, understanding and capability within the applications, with some noticeable regional differences. In addition, the Advisory Group was asked to consider a group of secondary criteria including the geographical spread of projects across the UK and a mix of libraries participating in terms of their size and setting. The programme team reflected that applying this substantial set of criteria to the applications was not straightforward, but that consideration of all of these different factors created a portfolio that was reflective of the full breadth of programme aims, rather than being grouped around one emphasis.
+- To ensure that this process felt fair and robust, it was important that the criteria had been given considerable thought and presented clearly in the application pack. It was also crucial having the expert Advisory Group in place, along with adequate time, briefing materials, and leadership to help them make the selection decisions. Whilst this was a considerable investment of time and energy, which could have been reduced by having simpler criteria, the project team felt that the criteria enabled applications to be submitted from services who do not regularly (or at all) undertake this type of work, and indeed for some of those to be funded by the programme.
+- Some projects had a strong vision about what they wanted their project to achieve, but not how they could deliver it.
 
-#### Creative evaluation
-- Designing an evaluation framework tailored to public engagement in libraries provided valuable scaffolding, but the operational pressures of the pandemic meant that library staff had to prioritise immediate delivery over complex evaluation data capture.
-- Embedding creative evaluation did not therefore happen across the board as had originally been the intention, although there is evidence within the data to show that certain services developed new evaluation skills which will leave a lasting legacy.
+#### Leading projects through a pandemic
+
+- The evidence demonstrates that the funders did their best to be flexible and fair to participating projects through extending their delivery in response to the pandemic.
+- The flexible, kind, and caring approach taken by Carnegie UK has potentially strengthened their relationship with participating organisations and built positive brand perception.
+- As a result of delivering Engaging Libraries under extenuating circumstances, the Carnegie UK project team and external consultants have developed new skills and knowledge – including strategic planning (and re-planning) during difficult times.
+- The project team and external evaluator reduced the expectation on library services to undertake their own evaluation using frameworks that teams had been trained to produce. Embedding creative evaluation did not therefore happen across the board as had originally been the intention, although there is evidence within the data to show that certain services developed new evaluation skills which will leave a lasting legacy.
 
 <!-- PAGE: 17 -->
 
 - Aims and outcomes were kept the same; projects were reassured about quality rather than quantity of public engagements given Covid-19 restrictions.
 - Some projects finished earlier than others and the variation of timelines made it difficult to plan evaluation around a mid and end point as these differed between projects.
-- Whilst quality was reported as high, the volume of data collected was less than originally anticipated due to lower attendance at in-person events and the challenge of collecting survey feedback online.
-- The project team and evaluator provided substantial 1:1 troubleshooting and bespoke guidance, which helped library staff maintain perspective and celebrate achievements under adversity.
-- The funder's approachable, non-bureaucratic style and clear, human-centred communication set a very different tone to other funders, which in turn led to a different type of relationship with grantees.
+- Whilst quality was reportedly high from the perspective of participants, two-way engagement was not always able to be delivered. It is difficult to suggest any other support or changes that may have helped with this, because staff were delivering in such challenging circumstances.
+- It is important to contextualise the environment in which services were operating in and celebrate that they were still able to successfully deliver something with high public satisfaction ratings during a pandemic, and under other ongoing pressures such as funding cuts, restructures, and reduced capacity. It has shown the resilience of libraries and their staff.
+
+#### Communication
+
+- Projects described the approach by Carnegie UK as excellent, friendly, flexible, and approachable, with one library staff member positively describing the funder as an 'enabler'. It was frequently commented that Carnegie UK's approach, ethos and general communication set a very different tone to other funders, which in turn led to a different type of relationship with grantees.
 - Further support from Carnegie UK would be welcomed by library services to help raise the profile of the innovative work that has been delivered.
 
 <!-- PAGE: 18 -->
 
 ## 7. Recommendations
 
-The Engaging Libraries project was successfully delivered under incredibly difficult conditions for library staff, partners, the project team, and consultants. The findings demonstrate the ultimate impact that the programme has had on various intended beneficiaries, but perhaps unexpectedly, it has exemplified the resilience of library services and their ability to adapt and deliver innovative work during times of crisis.
+The Engaging Libraries project was successfully delivered under incredibly difficult conditions for library staff, partners, the project team, and consultants. The findings demonstrate the ultimate impact that the programme has had on various intended beneficiaries, but perhaps unexpectedly, it has exemplified the resilience of library services and their staff.
 
-Based on the independent evaluation findings, the following recommendations are made for library services, funders, and higher education institutions:
+The below resulting recommendations should therefore be read within the context in which projects delivered, and the spirit of resilience they showed throughout the programme. All recommendations are drawn directly from the findings.
 
-1. **Strategic positioning**: Library leaders should actively use the evidence and case studies from Engaging Libraries to demonstrate their civic role, secure internal local authority support, and advocate for the contribution libraries make to health, wellbeing, and public dialogue.
-2. **Partnership development**: Future partnerships between libraries and universities should be built on mutual understanding, equal status, and shared values. Academic institutions should recognise libraries as expert civic connectors, while libraries should articulate their unique assets and audience reach.
-3. **Staff development**: Comprehensive training programmes should accompany future innovation funds. Providing protected time, expert mentoring, and peer learning cohorts is essential to building lasting confidence and capacity in library workforces.
-4. **Community co-creation**: Taking activities out of traditional library buildings into local community spaces and working in partnership with trusted community gatekeepers yields the strongest results for reaching new, diverse, and under-represented audiences.
-5. **Blended delivery**: Library services should retain online and blended delivery models alongside in-person programming. Digital engagement provides accessible, convenient options for those shielding, isolated, or balancing caring responsibilities, widening participation beyond geographical boundaries.[^14]
+Good quality, highly satisfactory public engagement activities can happen in digital spaces, with the right digital literacy, onboarding support and facilitation skills of library staff. Libraries should be encouraged to carefully consider the online customer journey from booking to post-event attendance, to ensure that opportunities around communication and future marketing potential are exploited.
+
+With the right training and support, library staff can achieve substantial changes in delivery methods as demonstrated by the shift to digital. The wealth of digital literacy learnt from this experience should be shared with the libraries sector as part of the 'Engaging the public with research' toolkit and can build on the digital support guide published in summer 2020.[^14] In addition, there is best practice to share with the sector in terms of change management as witnessed in the acceleration to digital delivery. The willingness to innovate, adapt and take risks has ultimately shown just what is possible, and the positive difference it can make for audiences and access.
+
+Library-run public engagement activities do not always have to happen in a library space to have positive results. This programme provides a variety of best practice examples which demonstrate how taking a product outside a library setting, such as into a community can have multiple benefits including audience development, changing the perception of what libraries offer, and building brand. Furthermore, the examples that exist from Engaging Libraries of co-created public engagement work should be shared more widely in the overall cultural sector; this would be especially useful for those going through the design stage of the public engagement planning process as outlined by the NCCPE.
+
+It will be important for library services to find ways to continue delivering activities online or in a blended way. This would equitably meet the needs of those shielding and with the least ability to attend in-person; and will continue to open up new audiences. It will also manage the expectations of users who have experienced a new way to engage with libraries and may be proactively looking for more content.
 
 <!-- PAGE: 19 -->
 
@@ -330,13 +340,13 @@ There are opportunities to take the evaluation findings and use them for advocac
 
 #### Logic model summary matrix
 
-| Category | People (Audience / Users) | Library Staff / Services (incl Local Authorities) | Partners: University, Research, Community / Cultural |
+| Category | People (audience/users) | Library staff/services (incl Local Authorities) | Partners: university, research, community/cultural |
 | :--- | :--- | :--- | :--- |
 | **Aims** | 1) Energise and empower people through engagement with research<br>2) Enable public libraries to build upon and explore their civic role as safe spaces for participation and engagement with research<br>3) Facilitate partnerships between public libraries and universities or Independent Research Organisations (IROs) | — | — |
 | **Who** | People (audience/users) | Library staff/services (incl Local Authorities) | Partners: university, research, community/cultural |
-| **Outputs** | • Number of people engaged / new people<br>• Profile of people | • Number / duration of events / activities delivered<br>• Number of staff involved in development programme | • Number of partners involved<br>• Number of new partnerships |
-| **Outcomes** | • People have accessed/used research they wouldn't ordinarily<br>• People learn something new<br>• People increase understanding of value of research<br>• People feel research is more relevant to lives<br>• People engage in critical thinking<br>• People are more curious/interested in a topic<br>• People are inspired to act or learn more<br>• People perceive libraries as safe spaces for dialogue<br>• People enjoy their experiences<br>• People perceive public libraries as places of discovery | • Status of public libraries in local authorities is enhanced<br>• Staff increase confidence in working with universities/IROs<br>• Staff feel more confident in delivering new public engagement activities<br>• Staff recognise value of working with different partners<br>• Staff more readily see potential of library spaces for varying activity<br>• Staff improve skills across creative evaluation, digital, and project management<br>• Libraries build solid evidence base for strategic use | • New sustainable partnerships are developed<br>• Universities increase understanding of public libraries' potential to reach new audiences<br>• Universities develop appetite to take research to new audiences in future<br>• Researchers increase confidence in delivering public engagement activities<br>• Universities' relationship with community is strengthened<br>• Universities successfully demonstrate civic role<br>• Partners increase confidence in working with public libraries<br>• Successful models of public engagement developed for sector use<br>• Researchers collaborate and co-create with library users |
-| **Long-term impact** | • Wider exposure to ideas<br>• Research reaches more people | • Purposeful sector development & increased capabilities<br>• Expanded perception of public libraries | • Purposeful connections made between public, partners and libraries<br>• Enhanced further engagement |
+| **Output** | - No. people engaged/new people<br>- Profile of people | - No./duration of events/activities delivered<br>- Number of staff involved in dev prog | - Number of partners involved<br>- Number of new partnerships |
+| **Outcomes** | - People have accessed/used research they wouldn't ordinarily<br>- People learn something new<br>- People increase their understanding of the value of research<br>- People feel like research is more relevant to their lives<br>- People engage in critical thinking<br>- People are more curious/interested in a topic<br>- People are more openminded (e.g to new ideas/ to others<br>- People are inspired to do something as a result<br>- People have contributed to/respond to research<br>- People are more likely to use other library offers<br>- People perceive libraries as safe spaces for dialogue<br>- People enjoy their experiences<br>- People perceive public libraries as places of discovery | - Status of public libraries in LA's is enhanced as a result<br>- New sustainable partnerships are developed<br>- Staff increase confidence in working with universities/IROs<br>- Staff recognise value of working with different partners<br>- Staff feel more confident in delivering new PE activities<br>- Staff more readily see the potential of library spaces for varying activity<br>- Staff improve their knowledge and skills<br>- New links forged across services and jurisdictions (sense of community)<br>- Staff feel they are better equipped to articulate values of libraries to society<br>- Staff are inspired to explore future ideas for PE/non PE projects<br>- Libraries build solid evidence base for strategic use<br>- Successful models of PE are developed that the rest of the sector can use/explore | - Universities increase understanding of PLs potential to reach (new) audience<br>- Universities develop appetite to take research to new audiences in future<br>- Researchers increase confidence in delivering (new) PE activities<br>- Universities relationship with community is strengthened<br>- Universities successfully demonstrate they have a civic role<br>- All partners increase confidence in working with PLs (logisitics)<br>- Research is postively influcenced by public engagement with PLs<br>- Partners have a propensity to work with libraries in the future<br>- Researchers are inspired to be responsive to needs/interests of community in the future<br>- External partnerships are developed/improved/strengthened<br>- Researchers are able to collaborate, consider, create or decide something with library users<br>- Universities benefit from new connections with community partners |
+| **Long-term impact** | - Wider exposure to ideas<br>- Research reaches more people | - Purposeful sector development & increased capabilities<br>- Expanded perception of public libraries | - Purposeful connections made between public, partners and libraries<br>- Enhanced further engagement |
 
 <!-- PAGE: 22 -->
 
@@ -351,8 +361,8 @@ There are opportunities to take the evaluation findings and use them for advocac
 
 | Library service/s | Partner | Topic | Project overview |
 | :--- | :--- | :--- | :--- |
-| **Redbridge / Kirklees / Newcastle** | University of Northumbria<br>CHOL Theatre<br>The Good Grief Project<br>Kirkwood Hospice<br>Marie Curie<br>The Loss Project | Death and dying | *Tickets to the Afterlife* was a jointly delivered project in three library services which explored the role of public libraries as death positive spaces where conversations, debates, and explorations about death take place. By using books, creative activities and social events organised by libraries the project team aimed to create deeper public engagement into questions about death and dying in an accessible and non-threatening way. See more at <https://afterlifetickets.co.uk> |
-| **West Lothian** | Heriot-Watt University<br>Education Services | Co-creation with communities: brain health, robotics, AI | The aim of *Lothian Lugs* was to listen to communities to explore how to share cutting edge research with them, and how they can help shape future research, covering brain health, body representation, social interaction, robotics, and artificial intelligence. See more at <https://www.westlothian.gov.uk/Lothian-Lugs> |
+| **Redbridge / Kirklees / Newcastle** | University of Northumbria<br>CHOL Theatre<br>The Good Grief Project<br>Kirkwood Hospice<br>Marie Curie<br>The Loss Project | Death and dying | *Tickets to the Afterlife* was a jointly delivered project in three library services which explored the role of public libraries as death positive spaces where conversations, debates, and explorations about death. By using books, creative activities and social events organised by libraries the project team aimed to create deeper public engagement into questions about death and dying in an accessible and non-threatening way. See more at <https://afterlifetickets.co.uk> |
+| **West Lothian** | Heriot-Watt University<br>Education Services | Co-creation with communities led to an exploration of brain health, body representation, social interaction, robotics, artificial intelligence and more | The aim of *Lothian Lugs* was to listen to communities to explore how to share cutting edge research with them, and how they can help shape future research. See more at <https://www.westlothian.gov.uk/Lothian-Lugs> |
 | **Calderdale Libraries** | Calderdale Council Air Quality Management Strategy Group<br>University of Manchester<br>Bolton Brow Primary Academy Sowerby Bridge | Air quality | *Something in the Air?* engaged members of the public in the West Yorkshire town of Sowerby Bridge with research and issues around air quality and health, empowering them to make a response. See more at <https://www.youtube.com/watch?v=7rOpkbCgdr8> |
 
 <!-- PAGE: 24 -->
@@ -383,7 +393,7 @@ There are opportunities to take the evaluation findings and use them for advocac
 
 ## Project activity gallery
 
-Images from Engaging Libraries project activities: City of London, Hammersmith and Fulham, Redbridge/Newcastle/Kirklees, Calderdale and Western Isles.
+Images from Engaging Libraries project activities: City of London, Hammersmith and Fulham, Redbridge/Newcastle/Kirklees, Calderdale and Western Isles
 
 ![Engaging Libraries Activity 1 - Creative workshop](assets/page-27-img-3.png)
 
@@ -406,14 +416,14 @@ Dunfermline
 Fife, Scotland
 KY12 8AW
 
-Tel: +44 (0)1383 721445
-Web: [www.carnegieuk.org](https://www.carnegieuk.org)
+T +44 (0)1383 721445
+[www.carnegieuk.org](https://www.carnegieuk.org)
 
-Published: March 2022
+March 2022
 Carnegie United Kingdom Trust
 Registered Charity No: SC 012799 operating in the UK
 Registered Charity No: 20142957 operating in Ireland
-Incorporated by Royal Charter 1917.
+Incorporated by Royal Charter 1917
 
 ---
 

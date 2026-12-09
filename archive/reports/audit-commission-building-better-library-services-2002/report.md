@@ -28,11 +28,11 @@ topics:
 - reading-and-literacy
 ---
 
+<!-- PAGE: 1 -->
+
 # Building Better Library Services
 
 ## Learning from Audit, Inspection and Research.
-
-<!-- PAGE: 1 -->
 
 ![Building Better Library Services Cover](assets/cover.jpg)
 
@@ -233,6 +233,7 @@ People use libraries for many reasons, though their core business remains books 
 **22.** Under the Best Value regime introduced by the Local Government Act 1999, all council services are subject to rigorous inspection by the Audit Commission’s Best Value Inspection Service (BVIS). Between April 2000 and February 2002, 35 public library services in England were inspected.[^6]
 
 **23.** These inspections assessed two key dimensions:
+
 - How good is the service currently provided to local residents? (Rated: Poor / Fair / Good / Excellent).
 - What are the prospects for improvement? (Rated: Unlikely to improve / Uncertain / Promising / Excellent).
 
@@ -279,6 +280,7 @@ People use libraries for many reasons, though their core business remains books 
 **29.** The Best Value inspections revealed that many library authorities remain service-driven or producer-led rather than truly customer-focused. Traditional professional assumptions about what libraries should offer often take precedence over what local communities actually need and desire.
 
 **30.** This lack of user focus manifests across four critical areas:
+
 - Book stock and media selection.
 - Opening hours and accessibility.
 - The physical environment of library buildings.
@@ -537,6 +539,7 @@ Inspection evidence shows that many library BVRs avoid the tough, fundamental qu
 The national study was conducted between October 2001 and February 2002 by the Audit Commission's public services research directorate.
 
 The study team comprised:
+
 - **Irene Bews** (Study Manager)
 - **Matthew Brown**
 - **David Hunter**
@@ -544,6 +547,7 @@ The study team comprised:
 - **Alison Russell**
 
 The study was supported by an external Advisory Group of senior sector professionals and policymakers:
+
 - **David Cracknell** (Chief Education Officer, Cheshire County Council)
 - **Mark Wood** (Chairman, Resource: The Council for Museums, Archives and Libraries)
 - **Chris Heinitz** (Local Government Association)

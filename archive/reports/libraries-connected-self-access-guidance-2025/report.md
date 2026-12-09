@@ -53,7 +53,9 @@ Self Access is a service that gives customers extended, independent access to fu
 
 Self Access technology, also known as Open+ (plus), Open Library, or Extended Access, was first introduced and used in libraries in Scandinavia. The technology is designed to support library buildings to operate with limited human intervention and to complement staffed library hours. It enables libraries to offer extended opening hours or provide additional hours without staff present, supporting libraries to be more accessible and convenient to their residents and communities and extending access to services. The level of service is limited during Self Access hours as staff aren’t available and there are no or very limited events and activities on offer.
 
-It has been implemented in different ways depending on a library service’s particular needs and model, see the case studies below. It supports libraries to have the flexibility to extend access in the way that best meets the needs of their community and their individual buildings and spaces. Access can be provided to an entire library or only part of it, and can support customers to borrow, return and renew books, to access study facilities, IT, printing, photocopying, and Wi-Fi. It can be used in a range of libraries, whether they are in an urban or rural setting. It can also provide a mechanism to allow communities to use library spaces in evenings and weekends for events and activities and to keep a library open when, due to unplanned circumstances, staff are not available or the service is running a staff event or delivering staff training.
+It has been implemented in different ways depending on a library service’s particular needs and model, see the case studies below. It supports libraries to have the flexibility to extend access in the way that best meets the needs of their community and their individual buildings and spaces.
+
+Access can be provided to an entire library or only part of it, and can support customers to borrow, return and renew books, to access study facilities, IT, printing, photocopying, and Wi-Fi. It can be used in a range of libraries, whether they are in an urban or rural setting. It can also provide a mechanism to allow communities to use library spaces in evenings and weekends for events and activities and to keep a library open when, due to unplanned circumstances, staff are not available or the service is running a staff event or delivering staff training.
 
 <!-- PAGE: 4 -->
 
@@ -131,7 +133,9 @@ A review of the current library terms and conditions may be needed. Some authori
 
 #### Induction and training
 
-Induction and training should relate to both staff and customers. New protocols and procedures will need to be produced for staff switching buildings into Self Access mode. Building staff training and confidence in the new systems and process and providing reassurance are important. Consider how you will register and induct customers wishing to use Self Access sessions. Some library services automatically register new customers when they join, others offer an opt in choice to using the service, existing customers need to register and access induction materials. Some library services offer a one to one induction with library staff before access is given, other library services use an online induction process or provide written induction materials. Think carefully about your induction process and consider automating it as much as possible.
+Induction and training should relate to both staff and customers. New protocols and procedures will need to be produced for staff switching buildings into Self Access mode. Building staff training and confidence in the new systems and process and providing reassurance are important.
+
+Consider how you will register and induct customers wishing to use Self Access sessions. Some library services automatically register new customers when they join, others offer an opt in choice to using the service, existing customers need to register and access induction materials. Some library services offer a one to one induction with library staff before access is given, other library services use an online induction process or provide written induction materials. Think carefully about your induction process and consider automating it as much as possible.
 
 #### Operational procedures
 
@@ -217,7 +221,7 @@ The Out of Hours Service is enabled by technology which works with our existing 
 Adults register as an Out of Hours member and following a short induction/safety briefing they can access the library when in Out of Hours mode using their PIN and library card. To get into the library they use an access point at the front door. CCTV cameras record who is coming in and out and staff view this video the following day to ensure customers are working within agreed terms and conditions.
 
 A short video explaining more about the service can be found online:
-`https://www.librariesni.org.uk/libraries/out-of-hours-service/`
+<https://www.librariesni.org.uk/libraries/out-of-hours-service/>
 
 Promotion of the service is done at a local and corporate level, with marketing collateral available for customers and stakeholders alike.
 

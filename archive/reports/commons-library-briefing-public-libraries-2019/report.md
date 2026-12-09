@@ -22,6 +22,7 @@ topics:
 # Public Libraries
 
 **House of Commons Library**
+
 **Briefing Paper Number 5875, 20 June 2019**
 
 By **John Woodhouse** & **Yago Zayed**
@@ -132,12 +133,14 @@ Under section 10 of the Act, the Secretary of State can order a local inquiry wh
 - whether the local authority appears to be acting in a careless or unreasonable way;
 - whether the decision is or may be outside the proper bounds of the local authority’s discretion, such as a capricious decision to stop serving a particularly vulnerable group in the local community;
 - whether the local authority appears to have failed to consult affected individuals or to carry out significant research into the effects of its proposals;
-- whether the local authority has failed to explain, analyse or <!-- PAGE: 6 --> properly justify its proposals;
+- whether the local authority has failed to explain, analyse or properly justify its proposals;
 - whether the local proposals are likely to lead to a breach of national library policy;
 - the advantages of local decision making by expert and democratically accountable local representatives;
 - whether there is any further good reason why a local inquiry should be ordered.[^7]
 
 Decision letters in relation to complaints about library services are published on Gov.UK.
+
+<!-- PAGE: 6 -->
 
 The power to order a local inquiry has only been used once – in April 2009, when the Secretary of State ordered an inquiry into the library services provided by Wirral Metropolitan Borough Council.[^8]
 
@@ -304,6 +307,7 @@ The Chartered Institute of Library & Information Professionals (CILIP) challenge
 In August 2018, the DCMS published a report analysing public library trends in England. It also assessed the reliability and limitations of CIPFA’s statistics. The report’s “key takeaways” were that:
 
 **1.** Overall, the CIPFA data shows a continuing decline in public library use (both in visits and book issues) in England. But:
+
 - a. The downward trend may be slowing;
 - b. The overall trend masks significant variations across and within library services.
 
@@ -313,9 +317,7 @@ In August 2018, the DCMS published a report analysing public library trends in E
 
 **4.** Analysis of the arguments pointed at underlying (unmeasured) variables which distinguish the “high-performers” from the rest, namely forward-thinking leadership alongside the political support and purchasing flexibility needed to innovate in response to structural changes.
 
-<!-- PAGE: 13 -->
-
-**5.** The second half of the report comments on the limitations of the data collected by CIPFA. The CIPFA statistics sheets were not designed to be a dataset and have only been used as such due to the lack of any alternative national figures. The statistics sheets have significant flaws that undermine their ability to be used as a definitive and authoritative source of data on trends in public library usage over time. The flaws fit into 5 broad categories: issues with structure, consistency, accuracy, standardisation, and variable selection and measurement.
+**5.** The second half of the report comments on the limitations of the data collected by CIPFA. The CIPFA statistics sheets were not designed to be a dataset and have only been used as such due to <!-- PAGE: 13 --> the lack of any alternative national figures. The statistics sheets have significant flaws that undermine their ability to be used as a definitive and authoritative source of data on trends in public library usage over time. The flaws fit into 5 broad categories: issues with structure, consistency, accuracy, standardisation, and variable selection and measurement.
 
 **6.** The flaws in the data impair our ability to understand trends at the national level in a comprehensive way. It may be possible to remedy this if all library services contribute in the future to a consistent and comprehensive open dataset, along the lines of the work currently being led by the Taskforce Team on implementing the collation and publication of the Core Dataset previously agreed by the sector.[^34]
 
@@ -347,9 +349,7 @@ Between 2004/05 and 2009/10, visitor numbers had decreased by 5%. During the per
 | 2016/17 | 243 |
 | 2017/18 | 233 |
 
-<!-- PAGE: 15 -->
-
-The DCMS sponsored taskforce analysis of the CIPFA data has noted that over the ten years up to 2016/17 only a 100 of a 151 library services in England have reported visit data throughout the decade which:
+The DCMS sponsored taskforce analysis of the CIPFA data has noted that over the ten years up to 2016/17 only a 100 of a 151 library <!-- PAGE: 15 --> services in England have reported visit data throughout the decade which:
 
 > As a result, total visits are hundreds of thousands below the aggregate numbers reported by CIPFA. However, the trend line demonstrated is more likely to be accurate, as it measures directly like against like.[^36]
 
@@ -391,13 +391,15 @@ Aside from being a service purely dedicated to the storing and loaning of books 
 
 At 31 March 2005 there were a total of 36,302 terminals with library catalogue and internet access. This figure increased year on year until 2011/12 when the number of terminals was reduced to 42,039 from 42,125 the previous year (0.2% lower). Since then terminal numbers have declined in each subsequent year. At 31 March 2018 there were 38,383 computer terminals with catalogue and internet access – 9% lower than in 2010 although an increase of 6% on 2005.
 
-The number of terminals with access to Wi-Fi as at 31 March 2012 <!-- PAGE: 19 --> stood at 1,183. By 31 March 2018 this figure was 3,300 – a 179% increase on 2012.
+The number of terminals with access to Wi-Fi as at 31 March 2012 stood at 1,183. By 31 March 2018 this figure was 3,300 – a 179% increase on 2012.
 
 ### Employees and volunteers
 
 As at 31 March 2005 there were 25,777 full-time equivalent (FTE) employees working in public libraries across England, Wales and Scotland. At the same time in 2018 this figure was 15,483, representing a reduction of 40%. Since 2007 the number of people employed by public libraries decreased year on year. Between 2010 and 2018 the number of employees decreased by 7,528 (-33%).
 
 While employee numbers were decreasing over the period in question, the number of volunteers working in libraries increased. At 31 March 2008 there were 15,008 volunteers. By 2018 this figure had increased to 51,394 – a 242% increase.
+
+<!-- PAGE: 19 -->
 
 ### Expenditure
 

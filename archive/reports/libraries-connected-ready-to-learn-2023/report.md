@@ -55,7 +55,11 @@ As under-fives continue to feel the effects of lockdowns (those starting school 
 - By September 2021 more than three-quarters of schools felt children starting Reception in the last year needed more support than those in previous cohorts (Bowyer-Crane et al., 2021).
 - Library rhyme times can improve maternal mental health, one of the strongest predictors of wellbeing in the early years (Boulton et al, 2018).
 
-*Image: Nicola Tree. For full references, see page 8.*
+*For full references, see page 8.*
+
+![Child and adult holding a library card at a public library](assets/page-2-img-1.jpg)
+
+*Image: Nicola Tree.*
 
 <!-- PAGE: 3 -->
 
@@ -69,7 +73,9 @@ As under-fives continue to feel the effects of lockdowns (those starting school 
 
 As our poll and case studies demonstrate, public libraries already play an important role in supporting young children and their families as they prepare to start school. But there is more to be done to ensure this support reaches the right families at the right time and in the most effective way.
 
-### What Do Teachers Say?
+## What Do Teachers Say?
+
+![Primary school teacher and pupils raising hands in a classroom](assets/page-3-img-1.jpg)
 
 We commissioned Survation to poll primary school teachers on their view of public libraries and their role in preparing children for school. The results show that primary school teachers are overwhelmingly positive about libraries and firmly believe that they can help children make the transition to formal education.
 
@@ -82,7 +88,7 @@ Our poll revealed that:
 - **92%** would support a national programme to give preschool children automatic membership of their local library;
 - **87%** believe libraries should work with other services, such as health visiting teams or children’s centres, to help young children transition to school.
 
-#### Teachers’ Comments
+### Teachers’ Comments
 
 > “Visiting libraries exposes children to literature in all forms: speaking, listening and reading. It also promotes a love of reading and reading for pleasure.”
 
@@ -90,7 +96,7 @@ Our poll revealed that:
 
 > “Our local library offers wonderful story telling sessions, not only does it help them build a love of books and familiarity with stories they may read it helps them to learn to sit in a quiet environment with others, experience phonic sounds and learn to take turns in offering opinions.”
 
-*Poll conducted by Survation on behalf of Libraries Connected. Methodology: online interviews of primary school teachers. Fieldwork: 25th April to 1st May 2023. Sample size: 522.*
+*Poll conducted by Survation on behalf of Libraries Connected. Methodology: online interviews of primary school teachers. Fieldwork: 25th April to 1st May 2023. Sample size: 522. Full data tables are available at librariesconnected.org.uk*
 
 <!-- PAGE: 4 -->
 
@@ -116,15 +122,19 @@ Many library services run programmes to reach audiences, particularly children a
 
 The Summer Reading Challenge and the Winter Mini Challenge, run by The Reading Agency, encourage children to read for pleasure. Children join the Challenge at their local library and receive a collector folder, stickers and other special incentives, with library staff and volunteers on hand to help them choose books. The Challenge is open to children of all ages; in 2021, over 38,000 children aged 0 to 3 took part.
 
+![Adult and young child reading Five Bears together in a library](assets/page-4-img-1.jpg)
+
 *Image: Nicola Tree.*
 
 <!-- PAGE: 5 -->
 
-## Case Studies: London Borough of Newham & St Helens
+## Case Studies
 
-### London Borough of Newham
+### Case Study: London Borough of Newham
 
 ![Newham library school readiness session](assets/page-5-img-1.jpg)
+
+*Watch the Newham school readiness video at <https://youtu.be/RK85GXs3qVo>*
 
 The school readiness programme in the London Borough of Newham is delivered by health visitors and libraries. Now in its second year, its aim is to support the parents of children who missed, or had concerns raised at, their two year health review. The programme was conceived following concerns that many children starting school in reception were not considered school ready.
 
@@ -134,7 +144,7 @@ Clinical leads in each area are responsible for contacting parents and inviting 
 
 The story time and craft activities are opportunities for health visitors to observe the children working independently and their ability to problem solve. During the craft activity, families attend a private meeting with a health visitor to discuss any concerns and how they can help their child prepare for starting school. Each child leaves with a take home pack including a toothbrush and Healthy Start vitamins.
 
-### St Helens
+### Case Study: St Helens
 
 ![St Helens library rhyme time and Start Well Wheel](assets/page-5-img-2.jpg)
 
@@ -148,9 +158,7 @@ The library service’s strong track record in delivering speech, language and c
 
 <!-- PAGE: 6 -->
 
-## Case Studies: Leeds & Cheshire East
-
-### Leeds
+### Case Study: Leeds
 
 ![Leeds Libraries Story Bus](assets/page-6-img-1.jpg)
 
@@ -166,7 +174,7 @@ The Story Buses provide a creative, friendly environment with books and story-re
 
 Leeds has also recently added Playboxes to its range of services for under-5s. These brightly-coloured boxes, now available in every Leeds library, contain games and activities which encourage early speech, language, communication and numeracy and which families can easily recreate at home.
 
-### Cheshire East
+### Case Study: Cheshire East
 
 ![Cheshire East Let's Get Ready for School book bag](assets/page-6-img-2.jpg)
 
@@ -182,9 +190,7 @@ Let’s Get Ready for School harnesses the power of books to develop language sk
 
 <!-- PAGE: 7 -->
 
-## Case Studies: North Yorkshire & Bradford
-
-### North Yorkshire
+### Case Study: North Yorkshire
 
 ![North Yorkshire Grow and Learn initiative](assets/page-7-img-1.jpg)
 
@@ -196,7 +202,7 @@ A key element of the initiative is working with the county registration service 
 
 Working on Grow and Learn has opened opportunities for training and development. As well as joint training with the early years team and bespoke workshops on speech and language development, the library service has delivered two conferences to library staff and volunteers on the theme of “childhood futures” with speakers and workshops delivered by the wider school readiness team. This has helped raise understanding of the important role libraries play in supporting children’s development and wellbeing and improving their life chances.
 
-### Bradford
+### Case Study: Bradford
 
 ![Bradford Libraries Rhyme Challenge](assets/page-7-img-2.jpg)
 
@@ -213,6 +219,8 @@ Meanwhile, families with children starting reception in September can borrow a G
 <!-- PAGE: 8 -->
 
 ## Further Reading
+
+![Young children in school uniform sitting on a classroom rug with a boy raising his hand](assets/page-8-img-1.jpg)
 
 - BookTrust (2022). *BookTrust Storytime: Summary of key lessons from first year of pilot*.
 - Boulton, C., Granville, G., Hayden, C., Lee, B., & Musyoki, E. (2018). *Library Rhyme Times and Maternal Mental Health: Results of an Action Research Project*. Shared Intelligence and Essex County Council.

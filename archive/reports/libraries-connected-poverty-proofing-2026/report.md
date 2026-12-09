@@ -40,27 +40,28 @@ topics:
 ## Findings and Framework
 
 **Children North East**
+
 *In partnership with Libraries Connected, thanks to funding from Arts Council England*
 
 <!-- PAGE: 2 -->
 
 ## Contents
 
-* Executive Summary (Page 1)
-* How Poverty Affects Libraries (Page 6)
-* Impact and Changes (Page 7)
-* The Framework Executive Summary (Page 7)
-* Poverty Proofing Libraries – the process (Page 8)
-* Findings (Page 11)
-  * What works (Page 12)
-  * Common barriers (Page 15)
-* Examples of changes made (Page 22)
-* Principles of a poverty informed service (Page 23)
-* Framework – self assessment tool (Page 24)
-* Conclusion (Page 35)
-* Call to Action (Page 36)
-* About the organisations (Page 37)
-* Acknowledgements (Page 38)
+- Executive Summary (p. 1)
+- How Poverty Affects Libraries (p. 6)
+- Impact and Changes (p. 7)
+- The Framework Executive Summary (p. 7)
+- Poverty Proofing Libraries – the process (p. 8)
+- Findings (p. 11)
+  - What works (p. 12)
+  - Common barriers (p. 15)
+- Examples of changes made (p. 22)
+- Principles of a poverty informed service (p. 23)
+- Framework – self assessment tool (p. 24)
+- Conclusion (p. 35)
+- Call to Action (p. 36)
+- About the organisations (p. 37)
+- Acknowledgements (p. 38)
 
 <!-- PAGE: 3 -->
 
@@ -100,22 +101,22 @@ The root causes of poverty are structural. What structural changes can we make a
 
 ## How Poverty Affects Libraries
 
-* In England, **36% of adults** used a public library service at least once in the previous 12 months.[^1]
-* Communities in the most deprived deciles were **four times more likely** to have lost a publicly-funded library since 2016.[^2]
-* **23%** of library users access free Wi-Fi, computers, or printing facilities.
-* **19%** of library users access a free, safe study space.
-* **60%** of library users access browsing and borrowing free books/media.
+- In England, **36% of adults** used a public library service at least once in the previous 12 months.[^1]
+- Communities in the most deprived deciles were **four times more likely** to have lost a publicly-funded library since 2016.[^2]
+- **23%** of library users access free Wi-Fi, computers, or printing facilities.
+- **19%** of library users access a free, safe study space.
+- **60%** of library users access browsing and borrowing free books/media.
 
 The research identified several strengths within library services. Positive staff interactions, welcoming environments and a strong sense of belonging were consistently highlighted as critical enablers of engagement. Access to free or low-cost IT services, clear navigation within library spaces and the availability of community activities also play a vital role in supporting people on low incomes.
 
 However, a number of common barriers were identified:
 
-* Concerns on costs – fines, printing, cost of food and drink, parking. Unintentional financial pressure and exclusion due to hidden costs.
-* Concerns about behaviour expectations (e.g. silence) and lack of confidence can deter new users.
-* Insufficient activities for certain age groups, particularly teenagers, and limited cultural representation reduce engagement.
-* Transport difficulties, parking costs and poor external signage can make libraries physically hard to access.
-* Limited or unclear promotion of services, particularly offline; many families are unaware of available support and activities.
-* Limited engagement with underserved communities and low awareness of existing services reduce understanding of community needs and opportunities for service improvement.
+- Concerns on costs – fines, printing, cost of food and drink, parking. Unintentional financial pressure and exclusion due to hidden costs.
+- Concerns about behaviour expectations (e.g. silence) and lack of confidence can deter new users.
+- Insufficient activities for certain age groups, particularly teenagers, and limited cultural representation reduce engagement.
+- Transport difficulties, parking costs and poor external signage can make libraries physically hard to access.
+- Limited or unclear promotion of services, particularly offline; many families are unaware of available support and activities.
+- Limited engagement with underserved communities and low awareness of existing services reduce understanding of community needs and opportunities for service improvement.
 
 <!-- PAGE: 6 -->
 
@@ -127,13 +128,13 @@ Participating libraries have already begun implementing changes, including impro
 
 The document introduces a practical Poverty Proofing framework to support libraries in embedding inclusive practice. It provides a structured self-assessment tool across key areas:
 
-* Cost transparency
-* Communication
-* Accessibility
-* Representation
-* Transparency
-* Outreach
-* Belonging
+- Cost transparency
+- Communication
+- Accessibility
+- Representation
+- Transparency
+- Outreach
+- Belonging
 
 A red–amber–green scoring system enables libraries to identify gaps and prioritise action.
 
@@ -155,11 +156,11 @@ The Library services that took part in this pilot project were: **Gateshead**, *
 
 ### Pilot Engagement Statistics
 
-* **150** library staff trained
-* **42** staff consulted
-* **573** community members consulted
-* **149** universal training participants
-* **3** library services involved
+- **150** library staff trained
+- **42** staff consulted
+- **573** community members consulted
+- **149** universal training participants
+- **3** library services involved
 
 <!-- PAGE: 8 -->
 
@@ -521,20 +522,20 @@ The library services who engaged with this programme have all received a report 
 
 ### Cost Transparency
 
-* Clearer signage of café costs, menu and prices
-* Increased visibility of printing costs, online and in-branch
-* Warmer, less formal language in fee and reminder letters
-* Clearer guidance for staff supporting people with no money for printing
+- Clearer signage of café costs, menu and prices
+- Increased visibility of printing costs, online and in-branch
+- Warmer, less formal language in fee and reminder letters
+- Clearer guidance for staff supporting people with no money for printing
 
 ### Voice & Access
 
-* Bi-annual feedback weeks introduced, covering both general library use and activities
-* Trialling evening opening hours
+- Bi-annual feedback weeks introduced, covering both general library use and activities
+- Trialling evening opening hours
 
 ### Reach & Programming
 
-* New teen/young person working group launched
-* Increased outreach through the mobile library, taster sessions, and school and group visits
+- New teen/young person working group launched
+- Increased outreach through the mobile library, taster sessions, and school and group visits
 
 <!-- PAGE: 21 -->
 
@@ -578,9 +579,9 @@ A poverty aware approach should always be place-based and be led by those experi
 
 ### Scoring Key
 
-* **Red:** Not in place / significant gaps
-* **Amber:** Partially in place / inconsistent
-* **Green:** Fully in place / embedded practice
+- **Red:** Not in place / significant gaps
+- **Amber:** Partially in place / inconsistent
+- **Green:** Fully in place / embedded practice
 
 <!-- PAGE: 23 -->
 
@@ -728,18 +729,18 @@ Libraries are uniquely positioned to act as anchors within their communities. By
 
 To build on the momentum of this work and maximise impact, all library services are encouraged to:
 
-* **Adopt the Poverty Proofing framework** as a practical tool to assess current provision, identify gaps and prioritise actions.
-* **Review and remove financial and perceived cost barriers**, making it clear that libraries are free, safe spaces where no spending is required.
-* **Invest in inclusive and representative programming**, with a focus on underserved groups, including teenagers and diverse communities.
-* **Embed a culture of continuous listening**, ensuring that the voices of children, young people and families experiencing poverty are regularly heard and acted upon.
-* **Strengthen communication and outreach**, particularly through non-digital channels, to ensure services reach those who may benefit most.
-* **Work collaboratively with partners**, including schools, community organisations and local services, to extend reach and build trust within communities.
+- **Adopt the Poverty Proofing framework** as a practical tool to assess current provision, identify gaps and prioritise actions.
+- **Review and remove financial and perceived cost barriers**, making it clear that libraries are free, safe spaces where no spending is required.
+- **Invest in inclusive and representative programming**, with a focus on underserved groups, including teenagers and diverse communities.
+- **Embed a culture of continuous listening**, ensuring that the voices of children, young people and families experiencing poverty are regularly heard and acted upon.
+- **Strengthen communication and outreach**, particularly through non-digital channels, to ensure services reach those who may benefit most.
+- **Work collaboratively with partners**, including schools, community organisations and local services, to extend reach and build trust within communities.
 
 National partners, funders and sector bodies are also encouraged to continue supporting this work by investing in training, sharing learning and championing a poverty-informed approach across the cultural sector.
 
 By taking these steps, libraries can further strengthen their role as vital, inclusive spaces – helping to reduce inequalities and ensure that everyone, regardless of their financial circumstances, can access the opportunities, support and sense of belonging that libraries provide.
 
-*If your library service would be interested in undertaking a Poverty Proofing approach, delivered by Children North East you can find out more and make an enquiry here: `https://children-ne.org.uk/how-we-can-help/poverty-proofing-services/`*
+*If your library service would be interested in undertaking a Poverty Proofing approach, delivered by Children North East you can find out more and make an enquiry here: <https://children-ne.org.uk/how-we-can-help/poverty-proofing-services/>*
 
 <!-- PAGE: 35 -->
 
@@ -769,31 +770,33 @@ Alongside providing practical support, training and advice, Libraries Connected 
 
 This report was compiled with support from:
 
-* **Luke Burton** – Arts Council England
-* **Sophie Lancaster** – Arts Council England
-* **Sue Elwell** – Arts Council England
-* **Paul Evered** – Cornwall Libraries
-* **Steph Housman** – Cornwall Libraries
-* **Rachel Ridley** – Gateshead Libraries
-* **Ed Jewell** – Jersey Library
-* **Sarah Mears** – Libraries Connected
-* **Lauren O’Kill** – Libraries Connected
-* **Tabitha Witherick-Macaulay** – Libraries Rising
-* **Jessica Dunnicliff** – Warwickshire Libraries & Libraries Rising
-* **Subnum Hariff-Khan** – Oldham Heritage, Libraries and Arts
-* **Jacqueline Widdowson** – Oldham Heritage, Libraries and Arts
-* **Martin Roberts** – Stockport Libraries
-* **Lorna Nicoll** – Children North East
-* **Chloe Maclellan** – Children North East
-* **Molly Taylor** – Children North East
-* **Tearlach Duncanson** – Children North East
+- **Luke Burton** – Arts Council England
+- **Sophie Lancaster** – Arts Council England
+- **Sue Elwell** – Arts Council England
+- **Paul Evered** – Cornwall Libraries
+- **Steph Housman** – Cornwall Libraries
+- **Rachel Ridley** – Gateshead Libraries
+- **Ed Jewell** – Jersey Library
+- **Sarah Mears** – Libraries Connected
+- **Lauren O’Kill** – Libraries Connected
+- **Tabitha Witherick-Macaulay** – Libraries Rising
+- **Jessica Dunnicliff** – Warwickshire Libraries & Libraries Rising
+- **Subnum Hariff-Khan** – Oldham Heritage, Libraries and Arts
+- **Jacqueline Widdowson** – Oldham Heritage, Libraries and Arts
+- **Martin Roberts** – Stockport Libraries
+- **Lorna Nicoll** – Children North East
+- **Chloe Maclellan** – Children North East
+- **Molly Taylor** – Children North East
+- **Tearlach Duncanson** – Children North East
 
 <!-- PAGE: 37 -->
 
 ## Contact
 
 **Children North East**
+
 Website: `children-ne.org.uk`
+
 Charity number: 222041
 
 ---

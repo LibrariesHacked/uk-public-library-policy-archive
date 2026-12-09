@@ -25,6 +25,7 @@ topics:
 # Insights from the Apprenticeships in Public Libraries Survey
 
 **Becky Scott**
+
 **November 2026**
 
 <!-- PAGE: 2 -->
@@ -52,13 +53,6 @@ topics:
   - [Summary](#summary-1) (page 18)
 - [Wider perspectives on workforce development](#wider-perspectives-on-workforce-development) (page 19)
 - [Additional support needs](#additional-support-needs) (page 20)
-- [Key findings and implications](#key-findings-and-implications) (page 22)
-  - [Apprenticeship adoption remains uneven](#key-findings-and-implications) (page 22)
-  - [Apprenticeships support recruitment and workforce development](#key-findings-and-implications) (page 22)
-  - [Capacity and funding constraints limit growth](#key-findings-and-implications) (page 23)
-  - [Practical support, collaboration and strategic action are needed](#key-findings-and-implications) (page 23)
-- [Recommendations](#recommendations) (page 24)
-- [References](#references) (page 27)
 
 ### Image credits
 
@@ -73,6 +67,21 @@ topics:
 
 <!-- PAGE: 3 -->
 
+- [Key findings and implications](#key-findings-and-implications) (page 22)
+  - [Apprenticeship adoption remains uneven](#apprenticeship-adoption-remains-uneven-1) (page 22)
+  - [Apprenticeships support recruitment and workforce development](#apprenticeships-support-recruitment-and-workforce-development) (page 22)
+  - [Capacity and funding constraints limit growth](#capacity-and-funding-constraints-limit-growth) (page 23)
+  - [Practical support, collaboration and strategic action are needed](#practical-support-collaboration-and-strategic-action-are-needed-1) (page 23)
+- [Recommendations](#recommendations) (page 24)
+  - [1. Facilitate peer learning and the sharing of effective practice](#1-facilitate-peer-learning-and-the-sharing-of-effective-practice) (page 24)
+  - [2. Strengthen connections between library services, apprenticeship providers and local authority workforce teams](#2-strengthen-connections-between-library-services-apprenticeship-providers-and-local-authority-workforce-teams) (page 24)
+  - [3. Establish a peer network for library apprentices](#3-establish-a-peer-network-for-library-apprentices) (page 24)
+  - [5. Explore opportunities for sector-led apprenticeship delivery](#5-explore-opportunities-for-sector-led-apprenticeship-delivery) (page 25)
+  - [6. Advocate for sustainable workforce investment in public libraries](#6-advocate-for-sustainable-workforce-investment-in-public-libraries) (page 25)
+- [References](#references) (page 27)
+
+<!-- PAGE: 4 -->
+
 ## Executive summary
 
 Apprenticeships are considered an important route into skilled employment. Within the library sector, the introduction of the Library, Information and Archive Services (LIAS) Assistant apprenticeship standard created a dedicated Level 3 pathway into library, information and archive careers. Despite this, relatively little is known about how apprenticeships are being used across public library services. To address this evidence gap, Libraries Connected surveyed library services in England and Wales during June and July 2026. The survey received 55 valid responses from library services across England and Wales.
@@ -80,8 +89,6 @@ Apprenticeships are considered an important route into skilled employment. Withi
 ### Apprenticeship adoption remains uneven
 
 More than half of responding library services (58%) reported recruiting apprentices during the previous five years. However, uptake varied considerably across the sector. 42% of respondents reported no apprenticeship recruitment during this period, while almost half of those that had recruited apprentices (15 of 32 services) reported recruiting only one or two apprentices. By contrast, four services had recruited more than ten apprentices over the same period. These findings suggest that apprenticeships are established within some services but have not yet become embedded across the sector.
-
-<!-- PAGE: 4 -->
 
 ### Apprenticeships support both recruitment and workforce development
 
@@ -91,11 +98,11 @@ Across the 55 responding library services, respondents reported recruiting a tot
 
 More than half of services that had recruited apprentices (17 of 32, 53%) reported three or more benefits arising from apprenticeship provision. These included workforce development, service improvement, increased skills capacity, and the introduction of new ideas and perspectives. Apprenticeships were also seen as creating opportunities for existing staff to develop mentoring, coaching and supervisory skills.
 
+<!-- PAGE: 5 -->
+
 ### Funding and capacity remain significant barriers
 
 More than half of all respondents reported funding constraints (31 responses, 56%) and staffing capacity for supervision (30 responses, 55%) as barriers to apprenticeship provision. Multiple barriers were common, with 55% of respondents identifying three or more constraints. While many library services recognise the value of apprenticeships, concerns about short-term funding, workforce capacity and organisational stability are likely to continue to limit their use.
-
-<!-- PAGE: 5 -->
 
 ### Practical support, collaboration and strategic action are needed
 
@@ -133,6 +140,7 @@ The wider policy environment has also increased the focus on apprenticeships as 
 The survey was open to Libraries Connected member services and received 55 valid responses, of which 32 (58%) had recruited apprentices during the previous five years. This report presents the findings from the survey, examining the extent to which apprenticeships are used across public library services, the apprenticeship standards that have been adopted, and the experiences of library services. Together, the findings provide a snapshot of apprenticeship provision in public libraries over the last five years and identify opportunities and challenges for future development.
 
 ![Shape Youth Festival, Gateshead Libraries](assets/gateshead_libraries_youth_festival.jpg)
+
 *Shape Youth Festival, Gateshead Libraries, image by Mark Savage*
 
 ### Limitations
@@ -162,11 +170,11 @@ The survey responses suggest that apprenticeship adoption varies considerably ac
 | Number of apprentices recruited | Number of library services | Percentage of sample ($n = 55$) |
 |:---|:---|:---|
 | 0 | 23 | 41.8% |
-| 1–4 | 26 | 47.3% |
-| 5–9 | 2 | 3.6% |
+| 1–4 | 23 | 41.8% |
+| 5–9 | 5 | 9.1% |
 | 10–14 | 1 | 1.8% |
 | 15–19 | 1 | 1.8% |
-| 20–24 | 0 | 0.0% |
+| 20–24 | 1 | 1.8% |
 | 25–29 | 0 | 0.0% |
 | 30–34 | 0 | 0.0% |
 | 35–40 (Outlier: 36) | 1 | 1.8% |
@@ -195,7 +203,7 @@ Respondents were asked to identify the backgrounds and characteristics of indivi
 | People with disabilities or long-term health conditions | 4 |
 | Individuals with English as an additional language | 4 |
 | People returning to work after a break | 2 |
-| Other | 6 |
+| Other | 4 |
 
 Several respondents highlighted the role of apprenticeships in attracting people from the local community, with eight services reporting that apprentices had been recruited from within easy travelling distance of the library. There was also some evidence that apprenticeships may be helping public libraries attract applicants from a wider range of backgrounds. Respondents reported recruiting people from ethnically diverse backgrounds (7 responses), lower socio-economic backgrounds (4 responses), people with disabilities or long-term health conditions (4 responses), <!-- PAGE: 10 --> individuals with English as an additional language (4 responses), those new to the labour market (4 responses), and people returning to work following a career break (2 responses).
 
@@ -252,6 +260,7 @@ Of the 32 services that had recruited apprentices, 24 (75%) reported using a sin
 <!-- PAGE: 12 -->
 
 ![This Is Engineering](assets/engineering_study.jpg)
+
 *This Is Engineering, Pexels*
 
 These findings suggest that public library services primarily make use of the sector-specific LIAS apprenticeship standard. However, some are also drawing on broader apprenticeship standards, which may reflect the diverse skills and knowledge needed within the modern public library workforce. For example, three respondents reported using the Team Leader apprenticeship. Funding for this apprenticeship was withdrawn in England in September 2026 (Department for Education, 2026b). As a result, opportunities for library services to use apprenticeship funding to support the development of management and supervisory staff may become more limited.
@@ -280,9 +289,9 @@ As shown in Figure 4, the most frequently reported benefits included enabling ex
 | Stronger progression pathways | 8 | 25.0% |
 | Improved recruitment into entry-level roles | 7 | 21.9% |
 | Improved accessibility of library careers for under-represented groups | 5 | 15.6% |
-| Improved succession planning | 4 | 12.5% |
+| Improved succession planning | 5 | 15.6% |
 | Increased recruitment of local residents (within easy travel distance of library) | 3 | 9.4% |
-| Limited or no measurable benefits | 1 | 3.1% |
+| Limited or no measurable benefits | 2 | 6.3% |
 
 At the end of the survey, library services were asked: “Is there anything else you would like to share with us about apprenticeships in public libraries?” One respondent outlined the positive contribution that apprenticeships had made to service development:
 
@@ -296,9 +305,6 @@ These responses suggest that the benefits of apprenticeships extend beyond the d
 
 <!-- PAGE: 14 -->
 
-![Nicola Tree for Libraries Connected](assets/nicola_tree_libraries_connected_1.jpg)
-*Nicola Tree for Libraries Connected*
-
 Respondents also identified benefits relating to recruitment and career development. Stronger progression pathways were selected as a benefit by eight services, while seven reported that apprenticeships had improved recruitment into entry-level roles. Benefits relating to workforce diversity and inclusion were also identified. Five respondents indicated that apprenticeships had improved the accessibility of library careers for under-represented groups, while three reported increased recruitment of local residents.
 
 Although reported less frequently, these findings suggest that apprenticeships may offer a mechanism for widening access to public library careers and supporting broader workforce ambitions around inclusion and representation.
@@ -306,6 +312,14 @@ Although reported less frequently, these findings suggest that apprenticeships m
 ### Summary
 
 Overall, the findings suggest that apprenticeships can deliver a wide range of benefits for public library services. Respondents highlighted benefits relating to workforce development, service improvement, organisational capacity and the introduction of new ideas and perspectives. Existing staff also benefited through opportunities to mentor and support apprentices. Although some benefits were reported less frequently than others, the findings indicate that apprenticeship programmes can contribute to multiple aspects of workforce and service development.
+
+![Nicola Tree for Libraries Connected](assets/nicola_tree_libraries_connected_1.jpg)
+
+*Nicola Tree for Libraries Connected*
+
+![Nicola Tree for Libraries Connected](assets/nicola_tree_libraries_connected_2.jpg)
+
+*Nicola Tree for Libraries Connected*
 
 <!-- PAGE: 15 -->
 
@@ -319,19 +333,19 @@ All respondents were asked about the barriers that had limited their ability to 
 
 | Barriers reported by library services | Previous five years | Next five years |
 |:---|:---|:---|
-| Funding constraints | 31 (56.4%) | 34 (61.8%) |
-| Staffing capacity for supervision | 30 (54.5%) | 32 (58.2%) |
-| Unable to guarantee permanent positions for apprentices | 18 (32.7%) | 22 (40.0%) |
-| Service restructure | 17 (30.9%) | 19 (34.5%) |
+| Funding constraints | 31 (56.4%) | 33 (60.0%) |
+| Staffing capacity for supervision | 30 (54.5%) | 35 (63.6%) |
+| Unable to guarantee permanent positions for apprentices | 18 (32.7%) | 21 (38.2%) |
+| Service restructure | 17 (30.9%) | 14 (25.5%) |
 | Perceived burden of supporting apprentices | 12 (21.8%) | 16 (29.1%) |
-| Recruitment freeze | 11 (20.0%) | 15 (27.3%) |
-| HR / organisational processes | 9 (16.4%) | 11 (20.0%) |
-| Complexity of the apprenticeship system | 8 (14.5%) | 9 (16.4%) |
+| Recruitment freeze | 11 (20.0%) | 14 (25.5%) |
+| HR / organisational processes | 8 (14.5%) | 8 (14.5%) |
+| Complexity of the apprenticeship system | 7 (12.7%) | 7 (12.7%) |
 | No significant barriers | 6 (10.9%) | 1 (1.8%) |
-| Uncertainty about outcomes | 4 (7.3%) | 8 (14.5%) |
+| Other | 5 (9.1%) | 7 (12.7%) |
+| Uncertainty about outcomes | 4 (7.3%) | 7 (12.7%) |
 | Short-term funding or insecure posts | 3 (5.5%) | 13 (23.6%) |
 | Difficult to recruit to posts | 3 (5.5%) | 4 (7.3%) |
-| Other | 5 (9.1%) | 6 (10.9%) |
 
 Multiple barriers were common, with 30 services (55% of respondents) identifying three or more barriers to offering apprenticeships. Despite this, ten of these services had successfully recruited apprentices, suggesting that barriers can make apprenticeship provision more difficult but do not necessarily prevent it.
 
@@ -453,9 +467,9 @@ All respondents were asked what additional support would help them to offer or e
 | Learning more about innovative approaches to recruitment | 14 | 25.5% |
 | Promotional materials about library careers | 13 | 23.6% |
 | Support for marketing and advertising to diverse candidates | 12 | 21.8% |
-| None / existing support is sufficient | 3 | 5.5% |
-| Don’t know | 2 | 3.6% |
-| Other | 4 | 7.3% |
+| None / existing support is sufficient | 6 | 10.9% |
+| Don’t know | 4 | 7.3% |
+| Other | 3 | 5.5% |
 
 Respondents also identified a strong appetite for peer learning and networking. Sixteen respondents (29%) selected opportunities for apprentices to connect and share learning, while 14 (25%) selected opportunities for managers to share good practice and examples of successful apprenticeship models. This finding is notable because apprentices participating in the focus groups also expressed a desire for peer networks and opportunities to connect with fellow apprentices. This suggests that it would be beneficial to create opportunities to share learning and good practice among both apprentices and library services.
 
@@ -472,11 +486,13 @@ In response to the final open-ended survey question, another library service hig
 Overall, the findings suggest that library services are seeking practical guidance, clearer information about funding arrangements and opportunities to learn from the experiences of others. They also indicate that wider adoption of apprenticeships may depend on support beyond library teams themselves, including engagement with HR colleagues and others involved in workforce development. These themes are explored further in the key findings and implications section.
 
 ![Mizuno Kozuki](assets/mizuno_kozuki_study.jpg)
+
 *Mizuno Kozuki, Pexels*
 
 <!-- PAGE: 22 -->
 
 ![David Lindsay for LibraryOn](assets/david_lindsay_libraryon_1.jpg)
+
 *David Lindsay for LibraryOn © British Library*
 
 ## Key findings and implications
@@ -492,6 +508,7 @@ The findings demonstrate that apprenticeships are serving more than one purpose 
 <!-- PAGE: 23 -->
 
 ![David Lindsay for LibraryOn](assets/david_lindsay_libraryon_2.jpg)
+
 *David Lindsay for LibraryOn © British Library*
 
 ### Capacity and funding constraints limit growth
@@ -525,6 +542,7 @@ Funding constraints were the most frequently reported barrier to apprenticeship 
 <!-- PAGE: 25 -->
 
 ![Edmond Dantès](assets/edmond_dantes_pexels.jpg)
+
 *Edmond Dantès, Pexels*
 
 ### 5. Explore opportunities for sector-led apprenticeship delivery
@@ -538,6 +556,7 @@ The findings indicate that funding pressures, workforce capacity and organisatio
 <!-- PAGE: 26 -->
 
 ![This Is Engineering](assets/this_is_engineering_pexels.jpg)
+
 *This Is Engineering, Pexels*
 
 <!-- PAGE: 27 -->

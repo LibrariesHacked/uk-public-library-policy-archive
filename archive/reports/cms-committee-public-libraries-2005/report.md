@@ -22,13 +22,16 @@ topics:
 <!-- PAGE: 1 -->
 
 ![Cover: Public Libraries (House of Commons Culture, Media and Sport Committee)](assets/cover.jpg)
+
 House of Commons
 Culture, Media and Sport Committee
 
 # Public Libraries
 
 **Third Report of Session 2004–05**
+
 **Volume I**
+
 Report, together with formal minutes.
 
 Ordered by The House of Commons to be printed 24 February 2005.
@@ -38,22 +41,27 @@ Ordered by The House of Commons to be printed 24 February 2005.
 <!-- PAGE: 2 -->
 
 <!-- PAGE: 3 -->
+
 House of Commons
 Culture, Media and Sport Committee
 
 ## Public Libraries
 
 **Third Report of Session 2004–05**
+
 **Volume I**
+
 Report, together with formal minutes.
 
 Ordered by The House of Commons to be printed 24 February 2005.
 
 **HC 81-I.**
+
 Published on 10 March 2005 by authority of the House of Commons.
 London: The Stationery Office Limited.
 
 <!-- PAGE: 4 -->
+
 ## The Culture, Media and Sport Committee
 
 The Culture, Media and Sport Committee is appointed by the House of Commons to examine the expenditure, administration, and policy of the Department for Culture, Media and Sport and its associated public bodies.
@@ -93,44 +101,44 @@ All correspondence should be addressed to the Clerk of the Culture, Media and Sp
 <!-- PAGE: 6 -->
 
 <!-- PAGE: 7 -->
+
 ## Contents
 
-| Section | Page |
-|:---|---:|
-| Summary | 3 |
-| 1 Introduction | 5 |
-| 2 Background and context | 6 |
-| History | 6 |
-| Recent developments | 7 |
-| Trends | 10 |
-| British Library | 14 |
-| Public Lending Right | 14 |
-| 3 Role of libraries | 16 |
-| Reading initiatives | 21 |
-| Libraries’ wider policy goals | 21 |
-| 4 Strategic framework | 22 |
-| Government departments | 22 |
-| Standards of provision | 24 |
-| Remedial action | 28 |
-| A New Act? | 29 |
-| 5 Funding | 30 |
-| Value for money | 30 |
-| The physical infrastructure | 31 |
-| 6 Accessibility | 33 |
-| Opening hours | 33 |
-| The People’s Network | 34 |
-| Access and Accessibility for people with disabilities | 37 |
-| 7 Recruitment and staffing | 39 |
-| 8 School library services | 40 |
-| Devolved and delegated funding | 40 |
-| Conclusions and recommendations | 44 |
-| Witnesses | 53 |
-| List of written evidence | 54 |
-| Reports from the Committee since 2001 | 56 |
+- Summary (p. 3)
+- 1 Introduction (p. 5)
+- 2 Background and context (p. 6)
+  - History (p. 6)
+  - Recent developments (p. 7)
+  - Trends (p. 10)
+  - British Library (p. 14)
+  - Public Lending Right (p. 14)
+- 3 Role of libraries (p. 16)
+  - Reading initiatives (p. 21)
+  - Libraries’ wider policy goals (p. 21)
+- 4 Strategic framework (p. 22)
+  - Government departments (p. 22)
+  - Standards of provision (p. 24)
+  - Remedial action (p. 28)
+  - A New Act? (p. 29)
+- 5 Funding (p. 30)
+  - Value for money (p. 30)
+  - The physical infrastructure (p. 31)
+- 6 Accessibility (p. 33)
+  - Opening hours (p. 33)
+  - The People’s Network (p. 34)
+  - Access and Accessibility for people with disabilities (p. 37)
+- 7 Recruitment and staffing (p. 39)
+- 8 School library services (p. 40)
+  - Devolved and delegated funding (p. 40)
+- Conclusions and recommendations (p. 44)
+- Witnesses (p. 53)
+- List of written evidence (p. 54)
+- Reports from the Committee since 2001 (p. 56)
 
 <!-- PAGE: 8 -->
 
 <!-- PAGE: 9 -->
+
 ## Summary
 
 Public libraries are an important national resource with a vital role to play in establishing, nurturing and nourishing people’s love of reading. Libraries also play an important part in life-long and informal learning providing access to books as well as other reading material whether on paper or, via the People’s Network, in digital form. Libraries, together with their staff, are a trusted civic amenity—highly valued, safe public spaces and storehouses of advice, information and knowledge—without which the citizens of Britain would be very much the poorer.
@@ -144,31 +152,26 @@ Our key recommendations are designed to focus attention on libraries’ fundamen
 <!-- PAGE: 10 -->
 
 <!-- PAGE: 11 -->
+
 ## 1 Introduction
 
 **1.** The Culture, Media and Sport Committee last held a full-scale inquiry into public libraries in 2000.[^1] The Government’s target for the provision of internet access in public libraries, via “the People’s Network”, was examined in 2004.[^2] In view of the importance of the public library system, and the £1 billion worth of public money involved, we considered it worthwhile to return to the subject now that the Government’s ten year national strategy for the service has had an opportunity to settle in[^3] and the People’s Network has reached every public library in the country.
 
 **2.** In October 2004 we issued a call for evidence outlining our main terms of reference under the following broad headings:
 
-i. accessibility;
-
-ii. funding;
-
-iii. new models of provision and new policy demands;
-
-iv. the legislative, strategic and administrative framework;
-
-v. recruitment and training of library staff;
-
-vi. the role of institutional and specialist libraries; and
-
-vii. the performance and maintenance of the People’s Network.
+- i. accessibility;
+- ii. funding;
+- iii. new models of provision and new policy demands;
+- iv. the legislative, strategic and administrative framework;
+- v. recruitment and training of library staff;
+- vi. the role of institutional and specialist libraries; and
+- vii. the performance and maintenance of the People’s Network.
 
 **3.** As in the previous Committee’s inquiry, we received a large number of written submissions from the principal national organisations, professional representative groups, local authorities, user groups, charities and individuals. The Committee was grateful for all contributions made to it during the course of this inquiry and has published the written memoranda received in Volume II of this Report.
 
 **4.** In November 2004, in response to the Committee’s invitation to submit evidence, the DCMS laid a Report to Parliament on Public Library Matters before the House which set out recent developments and future plans; aiming to give “an overview on how libraries will develop to meet the needs of 21st Century users.”[^4] This text has been included as an appendix to this Report for ease of reference.
 
-**5.** Oral evidence was taken in November and December 2004. The Committee heard initially from a panel of experts: Mr Tim Coates, library consultant and former Managing Director of Waterstone’s book shops; Ms Miranda McKearney, a Director of the Reading Agency; Mr John Holden, Head of Culture at the think tank, Demos; and Ms Heather Wills, Idea Store Programme Director, London Borough of Tower Hamlets. We also <!-- PAGE: 12 --> took evidence from representatives of: the Chartered Institute of Library and Information Professionals (CILIP) (the professional body for librarians, formerly known as the Library Association); the Society of Chief Librarians (SCL); the Audit Commission; the Advisory Council on Libraries (ACL) (the statutory advisory body for Ministers); The Museums, Libraries and Archives Council (MLA) (the relevant non- departmental public body for libraries); the Local Government Association (LGA); Jacqueline Wilson (the nation’s most borrowed author); and three Ministers: Rt Hon Lord McIntosh, Department of Culture, Media and Sport (DCMS); Mr Stephen Twigg MP, Department for Education and Skills (DfES); and Rt Hon Nick Raynsford MP, Office of the Deputy Prime Minister (ODPM).
+**5.** Oral evidence was taken in November and December 2004. The Committee heard initially from a panel of experts: Mr Tim Coates, library consultant and former Managing Director of Waterstone’s book shops; Ms Miranda McKearney, a Director of the Reading Agency; Mr John Holden, Head of Culture at the think tank, Demos; and Ms Heather Wills, Idea Store Programme Director, London Borough of Tower Hamlets. We also <!-- PAGE: 12 --> took evidence from representatives of: the Chartered Institute of Library and Information Professionals (CILIP) (the professional body for librarians, formerly known as the Library Association); the Society of Chief Librarians (SCL); the Audit Commission; the Advisory Council on Libraries (ACL) (the statutory advisory body for Ministers); The Museums, Libraries and Archives Council (MLA) (the relevant non-departmental public body for libraries); the Local Government Association (LGA); Jacqueline Wilson (the nation’s most borrowed author); and three Ministers: Rt Hon Lord McIntosh, Department of Culture, Media and Sport (DCMS); Mr Stephen Twigg MP, Department for Education and Skills (DfES); and Rt Hon Nick Raynsford MP, Office of the Deputy Prime Minister (ODPM).
 
 **6.** In January 2005 the Committee visited two new public libraries, the “Idea Stores”, at Bow and Chrisp Street in the London Borough of Tower Hamlets. We were most grateful for the hospitality extended to us and for all the efforts made by Ms Wills and her team in facilitating a helpful and informative visit.
 
@@ -188,9 +191,9 @@ vii. the performance and maintenance of the People’s Network.
 
 ### Recent developments
 
-**12.** In 1998 the Government moved to establish national standards for libraries and to put some meat on the bones of the statutory duty to provide a “comprehensive and efficient” service. The Government required all library authorities to submit Annual Library Plans to DCMS.[^17] These plans were to incorporate reviews of past performance <!-- PAGE: 14 --> and set out strategies for the coming years.[^18] In 2001 DCMS launched a set of 26 Public Library Standards the aim of which was to create a clear and widely accepted definition of a library authority’s duty to provide a “comprehensive and efficient service.”[^19] In Standards and Assessment, which sets out the standards, they were described as complementing Annual Library Plans. However, towards the end of 2002, the system of Annual Library Plans was discontinued and replaced by Public Library Position Statements. These Statements were comparatively streamlined documents which were said to be aimed at outlining a local authority’s compliance, or “engagement”, with the Government’s new strategy— Framework for the Future .[^20] This strategy was published in February 2003.
+**12.** In 1998 the Government moved to establish national standards for libraries and to put some meat on the bones of the statutory duty to provide a “comprehensive and efficient” service. The Government required all library authorities to submit Annual Library Plans to DCMS.[^17] These plans were to incorporate reviews of past performance <!-- PAGE: 14 --> and set out strategies for the coming years.[^18] In 2001 DCMS launched a set of 26 Public Library Standards the aim of which was to create a clear and widely accepted definition of a library authority’s duty to provide a “comprehensive and efficient service.”[^19] In Standards and Assessment, which sets out the standards, they were described as complementing Annual Library Plans. However, towards the end of 2002, the system of Annual Library Plans was discontinued and replaced by Public Library Position Statements. These Statements were comparatively streamlined documents which were said to be aimed at outlining a local authority’s compliance, or “engagement”, with the Government’s new strategy—Framework for the Future.[^20] This strategy was published in February 2003.
 
-**13.** In 2004 the original 26 national standards were dropped and a simplified set of ten— the Public Library Service Standards—were announced.[^21] Public Library Position Statements also turned out to be transitional as DCMS then moved towards a system whereby authorities must report on their performance against the ten national standards as part of an annual return to the Chartered Institute of Public Finance and Accountancy (CIPFA) who are sub-contracted to collate the results.[^22]
+**13.** In 2004 the original 26 national standards were dropped and a simplified set of ten—the Public Library Service Standards—were announced.[^21] Public Library Position Statements also turned out to be transitional as DCMS then moved towards a system whereby authorities must report on their performance against the ten national standards as part of an annual return to the Chartered Institute of Public Finance and Accountancy (CIPFA) who are sub-contracted to collate the results.[^22]
 
 **14.** The table below (Table 1) summarises the development of the library service and focuses particularly on those changes introduced in the last seven years.
 
@@ -205,7 +208,8 @@ vii. the performance and maintenance of the People’s Network.
 | 2004 | Public Library Service Standards (10) | Replacing Public Library Position Statements and original 26 Standards |
 
 <!-- PAGE: 15 -->
-**15.** On the release of the top ten standards Lord McIntosh, Parliamentary–Under Secretary of State at the DCMS, stated: “The new standards are fewer in number, but no less stretching. They mean library users will now know what they have a right to expect, and how well their own service is performing compared to others.”[^23] We note, however, that the new standards document, Public Library Service Standards , says that authorities should continue to collect and monitor their performance against the original 26 standards (now dropped or amended); if they thought it “worthwhile”.[^24]
+
+**15.** On the release of the top ten standards Lord McIntosh, Parliamentary–Under Secretary of State at the DCMS, stated: “The new standards are fewer in number, but no less stretching. They mean library users will now know what they have a right to expect, and how well their own service is performing compared to others.”[^23] We note, however, that the new standards document, Public Library Service Standards, says that authorities should continue to collect and monitor their performance against the original 26 standards (now dropped or amended); if they thought it “worthwhile”.[^24]
 
 **16.** Some witnesses, for example Mr Coates,[^25] suggested the Government’s various initiatives had been weak and failed to clarify who was responsible for the performance of the library service. He said that: the DCMS had failed to make Annual Library Plans function as they should have done; the first set of national standards was produced without associated training or guidance; the second set was published without analysis of why the first set failed; and that Framework for the Future was a policy statement without an accompanying management strategy for meeting the needs of the public which, in any case, have never been subject to professional assessment.[^26]
 
@@ -226,6 +230,7 @@ vii. the performance and maintenance of the People’s Network.
 ![Table 2: Public Library Expenditure, England and Wales £m](assets/table-2.png)
 
 <!-- PAGE: 17 -->
+
 #### Table 3: Public Library Expenditure, England and Wales, £m 2003/04 prices
 
 ![Table 3: Public Library Expenditure, England and Wales, £m 2003/04 prices](assets/table-3.png)
@@ -235,6 +240,7 @@ vii. the performance and maintenance of the People’s Network.
 ![Table 4: Millions of books in stock at 31st March, England and Wales](assets/table-4.png)
 
 <!-- PAGE: 18 -->
+
 #### Table 5: Annual addition of books, millions, England and Wales
 
 ![Table 5: Annual addition of books, millions, England and Wales](assets/table-5.png)
@@ -244,6 +250,7 @@ vii. the performance and maintenance of the People’s Network.
 ![Table 6: Staff in post at 31 March, England and Wales](assets/table-6.png)
 
 <!-- PAGE: 19 -->
+
 #### Table 7: Millions of books issued per year, England and Wales
 
 ![Table 7: Millions of books issued per year, England and Wales](assets/table-7.png)
@@ -253,7 +260,8 @@ vii. the performance and maintenance of the People’s Network.
 ![Table 8: Library posts open for more than 10 hours a week, England and Wales](assets/table-8.png)
 
 <!-- PAGE: 20 -->
-**22.** We regard the overall picture to be one of decline—both in provision and usage— especially in the provision of books which many see as a library’s key function. It is difficult to argue that the library service is simply responding to reduced demand from the community when: overall expenditure is rising in real terms; demand for books and information from other sources is also rising; and evidence shows that library improvement and/or refurbishment schemes can boost visits and, in particular, book issues by a significant degree. We believe that a situation in which core performance indicators, and gross throughput, are falling—but overall costs are rising—signals a service in distress.
+
+**22.** We regard the overall picture to be one of decline—both in provision and usage—especially in the provision of books which many see as a library’s key function. It is difficult to argue that the library service is simply responding to reduced demand from the community when: overall expenditure is rising in real terms; demand for books and information from other sources is also rising; and evidence shows that library improvement and/or refurbishment schemes can boost visits and, in particular, book issues by a significant degree. We believe that a situation in which core performance indicators, and gross throughput, are falling—but overall costs are rising—signals a service in distress.
 
 ### British Library
 
@@ -265,7 +273,7 @@ vii. the performance and maintenance of the People’s Network.
 
 **25.** The Public Lending Right Act 1979 confers on authors, and other contributors such as an illustrator, a right to receive payment from central Government for the free lending of their books by public libraries.[^33] The Public Lending Right Scheme (PLR) established in 1982, gives effect to that right. Eligible authors currently number well over 30,000. The amount paid to each author under the PLRS depends on how often their books were taken out but is subject to an annual ceiling (£6,000) and floor (£5). The Registrar of the Scheme makes an assessment on the basis of loans data from a large and rotating sample of some 400 library branches across the country.[^34]
 
-**26.** The PLRS is obviously a pot to be shared by participants rather than being demand- led; for example the “rate per loan” determined in February 2002 was 2.67 pence. Total funding for the Scheme has been increased to £7.4 million for 2004-05.[^35] Overall, £77 <!-- PAGE: 21 --> million has been distributed to eligible authors since the Scheme started.[^36] The importance of the Scheme should not be underestimated and Jacqueline Wilson told us that PLRS payments were a crucial element of income for less well-established authors.[^37]
+**26.** The PLRS is obviously a pot to be shared by participants rather than being demand-led; for example the “rate per loan” determined in February 2002 was 2.67 pence. Total funding for the Scheme has been increased to £7.4 million for 2004-05.[^35] Overall, £77 <!-- PAGE: 21 --> million has been distributed to eligible authors since the Scheme started.[^36] The importance of the Scheme should not be underestimated and Jacqueline Wilson told us that PLRS payments were a crucial element of income for less well-established authors.[^37]
 
 #### Table 9: PLRS resources (1982 vs 2004)
 
@@ -291,6 +299,7 @@ vii. the performance and maintenance of the People’s Network.
 **27.** We support the continuation and development of the Public Lending Right Scheme as a mechanism for encouraging and sustaining writing talent. Furthermore, the PLRS contributes to the development and maintenance of important links between writers and libraries and, through libraries, to readers.
 
 <!-- PAGE: 22 -->
+
 ## 3 Role of libraries
 
 **28.** There has been a long-standing debate over what public libraries are for; and this has been complicated recently by a growth in the perceived importance of information technology and the provision of access to it, including the internet, for the public. From the evidence we have received it is clear that many libraries are no longer simply about lending books and providing a neutral and quiet space for reading and research. Libraries now serve their communities in a number of ways that vary from authority to authority, area to area. Libraries serve variously as: centres of learning for both children and adults; centres of advice on council services (and in some cases their actual provision); sources of support for small businesses; venues for community meetings—including MPs’ surgeries—and the location of a range of other services not traditionally seen as part of a library’s core remit.[^38]
@@ -301,11 +310,11 @@ vii. the performance and maintenance of the People’s Network.
 
 **31.** Mr Coates wrote that: “There has been a fundamental error of approach over the past 20 years wherein the assumption has been made that in order to increase their appeal and use, libraries should diversify. The effect of this has been to reduce the quality of reading material and information on offer and consequently the reputation of the service to the <!-- PAGE: 23 --> public, particularly to new generations of readers…The policy of diversification has been a catastrophe for libraries in this country.”[^44] Mr Bill Macnaught, Chairman of the Government’s Advisory Council on Libraries identified “literature and information” as the core library products but the way that information was delivered had been the subject of a quiet revolution.[^45]
 
-**32.** We recall the Secretary of State’s evidence in 2003 that “the best libraries are undoubtedly the libraries that, when you walk into them, you do not know whether you are walking into a job centre, an Internet café, a juice bar or a library.”[^46] This was likely to have been, at least in part, a reference to the Idea Stores in Tower Hamlets which have precipitated something of a renaissance in Bow. Ms Wills told us that, despite all the improvements in environs, book stocks, facilities and opening hours, if the building still had “library” on the door, “we probably would not have achieved the significant results that we have.”[^47] We recognise and support the importance of listening to the results of consultation with service users—and we were extremely impressed by all the Idea Stores had to offer (inside and out)—but we regret that the word “library” seems to have accreted such negative overtones. We would far prefer to see the re-invigoration of what libraries mean to the public (by improvement of the services) than the re- branding of institutions.
+**32.** We recall the Secretary of State’s evidence in 2003 that “the best libraries are undoubtedly the libraries that, when you walk into them, you do not know whether you are walking into a job centre, an Internet café, a juice bar or a library.”[^46] This was likely to have been, at least in part, a reference to the Idea Stores in Tower Hamlets which have precipitated something of a renaissance in Bow. Ms Wills told us that, despite all the improvements in environs, book stocks, facilities and opening hours, if the building still had “library” on the door, “we probably would not have achieved the significant results that we have.”[^47] We recognise and support the importance of listening to the results of consultation with service users—and we were extremely impressed by all the Idea Stores had to offer (inside and out)—but we regret that the word “library” seems to have accreted such negative overtones. We would far prefer to see the re-invigoration of what libraries mean to the public (by improvement of the services) than the re-branding of institutions.
 
 **33.** The Reading Agency, in their written evidence, summarised a sentiment held by many: “During the last 20 years libraries have spread themselves very thinly, feeling they must be all things to all people.”[^48] It was proposed by one witness that, for libraries, “improvement” should mean “better ranges and collections; modern access to information; more agreeable buildings; more up-to-date customer service and longer opening hours.”[^49] Our predecessor Committee’s Report on public libraries also debated libraries’ role and, in particular, the competition between spending on new technology and on traditional book stocks. The former Committee concluded that: “the challenge for the library sector is to ensure that the development of information technology in libraries broadens library services and does not take place at the expense of books.”[^50]
 
-**34.** The Government has sought to define what should be at the core of libraries’ modern mission in its “ Framework for the Future ” national strategy: “the promotion of reading and informal learning; access to digital skills and services including e-government; measures to tackle social exclusion, the building of community identity and the development of citizenship.”[^51] However, we welcome the statement by Lord McIntosh, <!-- PAGE: 24 --> Minister for Media and Heritage, that the core purpose of libraries, “which is books”, should not be neglected.[^52]
+**34.** The Government has sought to define what should be at the core of libraries’ modern mission in its “Framework for the Future” national strategy: “the promotion of reading and informal learning; access to digital skills and services including e-government; measures to tackle social exclusion, the building of community identity and the development of citizenship.”[^51] However, we welcome the statement by Lord McIntosh, <!-- PAGE: 24 --> Minister for Media and Heritage, that the core purpose of libraries, “which is books”, should not be neglected.[^52]
 
 **35.** We believe that there are, in practice, two key debates which are only confused by conflation. The first is over the core function of public libraries and embraces, but goes beyond, the ‘books versus IT’ question. We are in no doubt that, while libraries are about more than books (and newspapers and journals), these traditional materials must be the bedrock upon which the library services rest no matter how the institution is refreshed or re-branded in the light of local consultation. The explosion of relevant new technologies has to be embraced by institutions but this should be done in the context of their key functions to gather, order, present and disseminate, challenging, as well as relevant, material and information for their local communities. As Catherine Blanshard, President of SCL said: “The issue is around the role of libraries at giving us…knowledge. Books are only one medium…no library service buys the Encyclopaedia Britannica any more because they only publish it electronically.”[^53] In this light, public libraries do appear to be the right home for the People’s Network as a resource allowing access to, literally, a new world of information stored nevertheless in written form.
 
@@ -342,7 +351,8 @@ vii. the performance and maintenance of the People’s Network.
 **49.** Having emphasised the importance of books and reading, we recognise that libraries can offer more to the communities which they serve. Public libraries have always been part of tackling social exclusion (whatever this objective has been called over time) and we would encourage a continuing focus on those areas where libraries have a unique contribution to make to this end.[^69]
 
 <!-- PAGE: 28 -->
-**50.** We believe that there are a number of facets of tackling social exclusion which should justifiably be within a library’s operational sphere, depending on their local circumstances. These are: improving literacy levels of pre-school children and post- school adults; providing the public with new skills such as CV writing and basic computer literacy; offering information on education and skills training; organising homework clubs; seriously addressing opening hours by, for example, opening in the evenings and on Sundays; assisting people whose first language is not English by the provision of material in their mother tongue and by organising English reading classes on the premises.
+
+**50.** We believe that there are a number of facets of tackling social exclusion which should justifiably be within a library’s operational sphere, depending on their local circumstances. These are: improving literacy levels of pre-school children and post-school adults; providing the public with new skills such as CV writing and basic computer literacy; offering information on education and skills training; organising homework clubs; seriously addressing opening hours by, for example, opening in the evenings and on Sundays; assisting people whose first language is not English by the provision of material in their mother tongue and by organising English reading classes on the premises.
 
 ## 4 Strategic framework
 
@@ -361,44 +371,44 @@ vii. the performance and maintenance of the People’s Network.
 **56.** We believe that the debate about which government department has responsibility for the performance of the service as set out in the 1964 Act is largely irrelevant. The key interface is between central government and local authorities. The only benefit of uniting resources and strategic responsibility for policy would be if the funding for the library service was to be in some way ring-fenced and allocations to individual authorities influenced by performance. Such an approach would be very much against the tide of Government policy. The Secretary of State for Culture, Media and Sport, told us in 2003: “I simply do not have the levers to compel local authorities to…observe [library standards]. This is arguably an area where one thrust of policy in relation to local authorities—to free them up from a lot of red tape and the targets and the centrally determined obligations that have been the source of controversy—swims against the policy of my department exercising leverage in relation to libraries.”[^79]
 
 <!-- PAGE: 30 -->
+
 **57.** We note that the Department’s 2004 report on public libraries refers to a power, under the 1964 Act, for the DCMS, on behalf of the Secretary of State, “to intervene in an authority where it has concerns that an authority is in breach of the Act.” The example of unwarranted and disproportionate budget cuts was given as potential grounds for concern but there was no indication of what form such an intervention might take nor whether this power had ever been used. If local authorities are the correct level of government to manage the country’s library services—and we received no evidence to the contrary—then the DCMS is probably best qualified to hold overall policy responsibility and the logical source of strategy, advocacy and targeted resources with which to seek improvements.
 
 **58.** We note the evidence of Ms Lyn Brown, of the Local Government Association and Newham LBC, who pointed to the range of objectives of other departments to which library services contributed and suggested that top of her wish-list would be to “persuade the other departments outside the DCMS of the value of libraries to the outcomes they want”.[^80] She mentioned the Department of Work and Pensions and what libraries do about getting people into employment and helping small businesses; the Home Office and how libraries contribute to tackling anti-social behaviour and truancy; and the DfES and the value libraries add to education programmes and learning for all sections of the community. While we see no case for moving responsibility for libraries to a different department, it is vital that the DCMS raises its game and acts far more effectively as a champion and advocate for libraries across Government. In the absence of levers with which directly to achieve improvements against the statutory criteria for a satisfactory service, the DCMS must establish other means to secure improvements which we discuss below.
 
 ### Standards of provision
 
-Library standards
+#### Library standards
 
 **59.** As we have noted, there is a consensus over the patchy quality of library services around the country with about half being sub-standard to some degree.[^81] It is important that all library services seek to improve their performance towards the standards set by the best. There is of course some tension between local authorities’ responsibility for developing the library service to meet the requirements of their communities and the statutory role of central Government. The setting of common Public Library Service Standards tries to bridge this dichotomy.
 
 **60.** The current top ten Public Library Service Standards with which library authorities must aim to comply relate to:
 
-i. the proportion of households living within a specified distance of a static library;
+- i. the proportion of households living within a specified distance of a static library;
+- ii. aggregate scheduled opening hours;
 
-ii. aggregate scheduled opening hours; <!-- PAGE: 31 --> iii. the percentage of static libraries providing access to electronic information resources connected to the internet;
+<!-- PAGE: 31 -->
 
-iv. the number of electronic workstations with access to the internet and the libraries catalogue;
+- iii. the percentage of static libraries providing access to electronic information resources connected to the internet;
+- iv. the number of electronic workstations with access to the internet and the libraries catalogue;
+- v. dealing with requests;
+- vi. number of library visits;
+- vii. adults’ satisfaction rates;
+- viii. children’s satisfaction rates;
+- ix. number of books and other items acquired annually; and
+- x. time taken to replenish the lending stock.[^82]
 
-v. dealing with requests;
+A Best Value Performance Indicator around compliance with these standards is being piloted currently.
 
-vi. number of library visits;
-
-vii. adults’ satisfaction rates;
-
-viii. children’s satisfaction rates;
-
-ix. number of books and other items acquired annually; and
-
-x. time taken to replenish the lending stock.[^82] A Best Value Performance Indicator around compliance with these standards is being piloted currently.
-
-**61.** Standards which were omitted from this streamlined set, but incorporated in those published in 2001, referred to: book issue periods; the number of books permitted to be borrowed at any one time; the number of visits to library websites; levels of success in finding a specific book or gaining information; and other types of satisfaction rates.83
+**61.** Standards which were omitted from this streamlined set, but incorporated in those published in 2001, referred to: book issue periods; the number of books permitted to be borrowed at any one time; the number of visits to library websites; levels of success in finding a specific book or gaining information; and other types of satisfaction rates.[^83]
 
 **62.** Evidence to the Committee called for a range of revisions and changes to the new standards. CILIP and the Audit Commission for example have requested additional standards which cover free access to the internet (a subject we deal with later in this Report), social inclusion factors, higher standards for children’s satisfaction rates, as well as some for the elderly, and standards covering skills and competencies required of staff.[^84] The DCMS’s evidence suggested that the ten standards were ‘work in progress’ which would continue to be developed and revised over time, especially “as the quality of data is improved”. DCMS indicated that an important factor in setting the standards was the avoidance of additional burdens on local authorities.[^85]
 
 **63.** We have sympathy with those of our witnesses who wished to see the standards strengthened and the list extended. We deal with specific changes as they arise in our discussion of the issues throughout this Report but in summary we believe that the list of standards should be extended and/or revised to include measures of: the number of adult and children’s book loans; the provision of material for users with disabilities; extended opening times; value for money and the three Es (efficiency, effectiveness and economy – including the balance of management and frontline staff); free access to the internet; and the quality of user consultation (and subsequent action).
 
 <!-- PAGE: 32 -->
-### Library impact measures
+
+#### Library impact measures
 
 **64.** A second strand of work is the development of library “impact measures”.[^86] Although these measures are not yet promulgated, they do not appear to have been conceived as tools for the assessment or management of library service outcomes. DCMS wrote that: “These [impact measures] are intended to further raise the profile of library services by highlighting the contribution that they make to corporate and national agendas in the context of shared priorities of local and central government.” The Department added: “Relevance to local needs will be ensured by the linking of measures drawn up by authorities to a community profile.”[^87] We have no idea what this means. We hope, and expect, that the library impact measures, being drawn up by the government and the library sector together, will eventually enable the DCMS and local library authorities to assess the outcomes of library service provision in a specific community, with a view to the improvement of those services and those outcomes.
 
@@ -406,7 +416,9 @@ x. time taken to replenish the lending stock.[^82] A Best Value Performance Indi
 
 **66.** Annual Library Plans and their successors, the Public Library Position Statements, and now the returns required under the latest Public Library Standards regime, were in practice forwarded to CIPFA and copied to DCMS. CIPFA is contracted to compile scores from the returns which are subsequently fed into a local authority’s Comprehensive Performance Assessment (CPA) undertaken by the Audit Commission. However, we understand that the weighting attributed to these scores has not been significant. DCMS on the other hand appears not to react to them at all.
 
-**67.** The right standards, properly reported to Government and triggering remedial action in the event of poor performance are all crucial elements in helping to improve the quality of the service. We recommend that the DCMS reviews its system with this in mind. Comprehensive Performance Assessment (CPA)
+**67.** The right standards, properly reported to Government and triggering remedial action in the event of poor performance are all crucial elements in helping to improve the quality of the service. We recommend that the DCMS reviews its system with this in mind.
+
+#### Comprehensive Performance Assessment (CPA)
 
 **68.** The other available measuring device relies on the Comprehensive Performance Assessment, referred to above, conducted by the Audit Commission and applying to local authority services as a whole. This tool is potentially effective as the Audit Commission is local government’s own public spending watchdog. The Audit Commission itself, however, was careful not to overstate its importance: “I think we <!-- PAGE: 33 --> probably are afforded too much influence over the Library Service. There is often an expectation, for instance, that CPA as a tool of the Audit Commission will in some way contribute to the improvement of the Library Service. The CPA is a very important tool to enable local citizens to know about the state of their services but ultimately it is about weighing the pig, rather than feeding the pig.”[^89]
 
@@ -426,22 +438,20 @@ x. time taken to replenish the lending stock.[^82] A Best Value Performance Indi
 
 **75.** DCMS’s response to the inquiry set out what it was doing in this area:
 
-i. in 2003 the MLA was commissioned by DCMS to develop an Action Plan to achieve the Framework etc. objectives with £1 million per year for implementation over three years; and
-
-ii. in 2004 DCMS announced a supplementary libraries improvement plan with a further £1 million per year over two years including a Peer Review programme to spread best practice, which, as MLA stated, represented a radically new approach to improvement for public libraries.[^95]
+- i. in 2003 the MLA was commissioned by DCMS to develop an Action Plan to achieve the Framework etc. objectives with £1 million per year for implementation over three years; and
+- ii. in 2004 DCMS announced a supplementary libraries improvement plan with a further £1 million per year over two years including a Peer Review programme to spread best practice, which, as MLA stated, represented a radically new approach to improvement for public libraries.[^95]
 
 **76.** Lord McIntosh acknowledged that that there were places where the library services had fallen behind, and said that the improvement programme was designed “specifically to go into those library authorities most in need of help to provide them with peer review assistance from librarians in very good authorities and to provide back up assistance from people outside in such areas as marketing, design, research, book procurement and so on”.[^96]
 
 <!-- PAGE: 35 -->
+
 **77.** This initiative is not unlike the prescription written by Mr Coates which was also based around peer intervention of a roving kind. He recommended to us that:
 
-i. a small project team be created under the leadership of the responsible Minister and Audit Commission with its own staff and resources for “pump priming” reforms;
+- i. a small project team be created under the leadership of the responsible Minister and Audit Commission with its own staff and resources for “pump priming” reforms;
+- ii. this project team should be responsible for remedial action within the public library service, with the aim of helping local authorities to restore it, within three years, to a pattern of increased usage, increased lending of books, increased value for money and improved reputation; and
+- iii. this team would use the powers of intervention in local government available to the Government and take appropriate action, including recommending an effective political and management structure for the national library service to be adopted when remedial work is concluded.[^97]
 
-ii. this project team should be responsible for remedial action within the public library service, with the aim of helping local authorities to restore it, within three years, to a pattern of increased usage, increased lending of books, increased value for money and improved reputation; and
-
-iii. this team would use the powers of intervention in local government available to the Government and take appropriate action, including recommending an effective political and management structure for the national library service to be adopted when remedial work is concluded.[^97]
-
-**78.** We believe that the MLA, the Government’s Peer Review programme and the Library Improvement programme contain the seeds of an effective programme for change and should be considered for significant coordination and expansion. A team, under the auspices of the MLA, should spend time with those working in under- performing libraries understanding their particular problems, reaching a diagnosis and prescribing the solution suitable for local circumstances; including additional resources if necessary. These library services should then be revisited regularly to monitor developments and discuss difficulties; alternatively their returns against the national standards could be flagged for a period for special attention. The MLA should be used as a central database for good practice and as an ongoing contact point for those failing to reach the minimum requirements. Any roving team must be established in such a way that staff at all levels of any service in difficulties would see the team as fellow professionals providing advice, assistance and access to targeted resources, and not as an instrument of central control. We believe this, funded by DCMS, could be the most cost- effective and expeditious way of revolutionising the service.
+**78.** We believe that the MLA, the Government’s Peer Review programme and the Library Improvement programme contain the seeds of an effective programme for change and should be considered for significant coordination and expansion. A team, under the auspices of the MLA, should spend time with those working in under-performing libraries understanding their particular problems, reaching a diagnosis and prescribing the solution suitable for local circumstances; including additional resources if necessary. These library services should then be revisited regularly to monitor developments and discuss difficulties; alternatively their returns against the national standards could be flagged for a period for special attention. The MLA should be used as a central database for good practice and as an ongoing contact point for those failing to reach the minimum requirements. Any roving team must be established in such a way that staff at all levels of any service in difficulties would see the team as fellow professionals providing advice, assistance and access to targeted resources, and not as an instrument of central control. We believe this, funded by DCMS, could be the most cost-effective and expeditious way of revolutionising the service.
 
 ### A New Act?
 
@@ -457,7 +467,7 @@ iii. this team would use the powers of intervention in local government availabl
 
 **82.** It is noticeable that, despite the statutory duty to provide “a comprehensive and efficient” service, none of the library standards encompass value for money or efficiency gains. In oral evidence, Mr David Curtis of the Audit Commission stated: “You might expect the public library standards to be derived in some way from an understanding of what is comprehensive and efficient, but if you look at the public library standards they are neither comprehensive nor do they address issues around efficiency and value for money.”[^102]
 
-**83.** With 149 library authorities across the country, the potential for savings is likely to be significant. In Scotland, consortia of library authorities, reportedly, are well developed and have been driving down costs for some time. There seems to be no bar to authorities in England and Wales acting in the same way. The Audit Commission, and Mr Coates, outlined practices where potential efficiency savings could be made: stock and book <!-- PAGE: 37 --> procurement; training and development; enquiry handling; more staff available for front- line services; systems for lending and cataloguing; performance measuring, management and marketing; property management and library design.[^103]
+**83.** With 149 library authorities across the country, the potential for savings is likely to be significant. In Scotland, consortia of library authorities, reportedly, are well developed and have been driving down costs for some time. There seems to be no bar to authorities in England and Wales acting in the same way. The Audit Commission, and Mr Coates, outlined practices where potential efficiency savings could be made: stock and book <!-- PAGE: 37 --> procurement; training and development; enquiry handling; more staff available for front-line services; systems for lending and cataloguing; performance measuring, management and marketing; property management and library design.[^103]
 
 **84.** The DCMS response to our inquiry referred rather opaquely to a major “library efficiency and procurement study” that was about to get underway. This work was set to look at: the supply of books; procurement issues; and “wider possibilities for improvement in efficient running of library services.”[^104] The Government also refers to a leadership skills and development programme to be rolled out in 2005-06. We believe that these initiatives could be mutually-reinforcing if the development programme included a focus on effective management.
 
@@ -476,6 +486,7 @@ iii. this team would use the powers of intervention in local government availabl
 **90.** Other avenues of funding also exist as was amply demonstrated by Tower Hamlets in putting together the funding for its Idea Stores. In addition to donations, sponsorship and other private money, libraries seem to be an area ripe for Private Finance Initiative (PFI) projects. Eight authorities have already received credit allocations for projects that are wholly or partly public library-based.[^109] In addition, we note that DCMS, in collaboration with ODPM and the Department for Health, has issued guidance for the 2004-05 local authority bidding round in which DCMS has made clear that its priorities are projects promoting the modernisation of public library services and the creation of multi-sport facilities.[^110] We recommend further consideration be given to extending the role of PFI projects in the area of libraries.
 
 <!-- PAGE: 39 -->
+
 **91.** While we agree with Mr Nick Raynsford, Minister of State, that it is not the job of ODPM to dictate what obligations local councils impose on developers,[^111] we would urge local authorities to consider more frequently the possibility of including provision for library development in section 106 agreements with developers.
 
 **92.** In order that libraries reach out most effectively to the communities they serve, it is imperative that libraries be located in the most accessible and convenient venues possible. Unquestionably, the funds do not exist to relocate libraries swiftly to new community hubs but we would support the notion that, where possible, new libraries be co-located with other public services depending on the circumstances of a particular community. Obvious juxtapositions would be near or within shopping centres, schools, hospitals or GP surgeries, community centres, youth facilities and advice service centres, near banks, post offices or council services and certainly in areas of new housing development.[^112] Local authorities need to keep a close eye on the development of their communities to ensure that local libraries remain local and are not left stranded by shifts in population.
@@ -518,14 +529,16 @@ iii. this team would use the powers of intervention in local government availabl
 | Isles of Scilly | Not known |
 | Luton | First 35 minutes free |
 | Milton Keynes | First 30 minutes free |
+
+<!-- PAGE: 42 -->
+
+| Authority | Period of free use |
+|:---|:---|
 | Northamptonshire | First 20 minutes free |
 | North East Lincolnshire | First 30 minutes free |
 | Peterborough | Not known |
 | Rutland | First 30 minutes free |
 | Tameside | First hour free |
-
-<!-- PAGE: 42 -->
-Northamptonshire First 20 minutes free North East Lincolnshire First 30 minutes free Peterborough Not known Rutland First 30 minutes free Tameside First hour free
 
 **101.** We also understand that Lancashire and Trafford will charge from 2005.[^123] Ministers from DCMS and ODPM pointed out that the matter was one for local authority discretion and that there was currently no evidence that, where relatively low charges were imposed, significant reductions in demand for the service occurred. Mr Nick Raynsford, Minister of State at ODPM, pointed out that the Audit Commission was working on new user-focused measures for the revised Comprehensive Performance Assessment system and that these would soon reveal where there was substantial disquiet amongst library users.
 
@@ -537,23 +550,37 @@ Northamptonshire First 20 minutes free North East Lincolnshire First 30 minutes 
 
 ### Access and Accessibility for people with disabilities
 
-Physical access
+#### Physical access
 
 **105.** In common with many other older public buildings, libraries were not always built with easy physical access for the elderly, the infirm or wheelchair-users. An MLA survey on access for people with disabilities (covering museums and archives as well as libraries) in 2001, showed that high performance in access for those with disabilities resulted from a planned approach involving such elements as: a formal access plan for people with disabilities; an access audit; and the provision of relevant training for staff.
 
-**106.** The MLA stated that there is room for many organisations to strengthen their commitment to a planned approach to providing for better access to their facilities and services. The MLA survey, based on a sample of 430 institutions, showed that: • 86% of organisations had equal opportunities policies which mention people with disabilities; • 27% had a disability action plan; • 67% had undertaken audits, of which 31% had implemented all or part of the recommendations; • 54% had provided staff training; and • 56% had included expenditure for disability access in core budgets.
+**106.** The MLA stated that there is room for many organisations to strengthen their commitment to a planned approach to providing for better access to their facilities and services. The MLA survey, based on a sample of 430 institutions, showed that:
+
+- 86% of organisations had equal opportunities policies which mention people with disabilities;
+- 27% had a disability action plan;
+- 67% had undertaken audits, of which 31% had implemented all or part of the recommendations;
+- 54% had provided staff training; and
+- 56% had included expenditure for disability access in core budgets.
 
 **107.** Evidence from Share the Vision—a partnership of the main voluntary sector organisations which produce and loan alternative format reading materials for visually impaired people and the main UK organisation of public library bodies—however, pointed out that the DCMS’s Appraisal of Annual Library Plans 2002: report on key issues stated that only 30% of authorities had responded “at least satisfactorily” to the previous requirement for “local targets for service to people with disabilities”.[^126]
 
-**108.** The entire burden of improvement of access to libraries and the facilities therein for people with disabilities and those with visual impairment cannot be left to charity. Surveys, for example, show that people actually read more after suffering sight impairment than they had done before.[^127] Provision of access to libraries for people <!-- PAGE: 44 --> with disabilities should be a high priority for local authorities and this requires a co- ordinated policy. We recommend that such a policy is drawn up following discussion with the Disability Rights Commission. Accessibility of material
+**108.** The entire burden of improvement of access to libraries and the facilities therein for people with disabilities and those with visual impairment cannot be left to charity. Surveys, for example, show that people actually read more after suffering sight impairment than they had done before.[^127] Provision of access to libraries for people <!-- PAGE: 44 --> with disabilities should be a high priority for local authorities and this requires a co-ordinated policy. We recommend that such a policy is drawn up following discussion with the Disability Rights Commission.
 
-**109.** Libraries exist to provide access to material to the public. This must include those parts of the public who are visually impaired. Share the Vision was “shocked” that Framework for the Future; “the Government’s 10-year vision for public libraries did not even mention disabled people despite the Government’s own social inclusion policies; the Committee’s specific recommendations in 2000 and the DCMS’s response.”[^128] We welcome the lobbying undertaken by Share the Vision to ensure that these omissions were to some extent rectified by consultation and the inclusion in the Framework Action Plan of: • plans to sustain the Revealweb database; • updating and expansion of the Best Practice Manual to cover other disabilities; • provisions for further staff training; and • a feasibility study into the potential for publishers to provide electronic files to bona fide agencies in order to allow new publications to be produced simultaneously in print and alternative formats for people with visual disabilities.
+#### Accessibility of material
+
+**109.** Libraries exist to provide access to material to the public. This must include those parts of the public who are visually impaired. Share the Vision was “shocked” that Framework for the Future; “the Government’s 10-year vision for public libraries did not even mention disabled people despite the Government’s own social inclusion policies; the Committee’s specific recommendations in 2000 and the DCMS’s response.”[^128] We welcome the lobbying undertaken by Share the Vision to ensure that these omissions were to some extent rectified by consultation and the inclusion in the Framework Action Plan of:
+
+- plans to sustain the Revealweb database;
+- updating and expansion of the Best Practice Manual to cover other disabilities;
+- provisions for further staff training; and
+- a feasibility study into the potential for publishers to provide electronic files to bona fide agencies in order to allow new publications to be produced simultaneously in print and alternative formats for people with visual disabilities.
 
 **110.** Revealweb is an important resource which serves as a national database of materials in accessible formats.[^129] This is a multi-functional, state of the art, web-based, freely accessible service which is the cornerstone of an integrated network of services for visually disabled people and is part funded by MLA.[^130] Evidence from the National Library for the Blind[^131] and Share the Vision[^132] raised concerns over the future of the service as funding is only guaranteed up to March 2006. We recommend that secure funding is made available for the maintenance and development of Revealweb over the longer term.
 
 **111.** Research cited by Share the Vision, shortly to be published, shows that only 4.6% of titles published in the UK ever become available in formats accessible to people with disabilities.[^133] We recommend that DCMS takes a lead within Government in securing funding to support the production of a much greater range of material in alternative formats which are accessible to people with disabilities. We believe that the provision of material in such formats should be the subject of a national standard.
 
 <!-- PAGE: 45 -->
+
 ## 7 Recruitment and staffing
 
 **112.** We applaud the many committed and talented people currently in the service who have dealt with ever-increasing demands on them with professionalism and vigour and who continue to transform library services locally. The public library service is a trusted and popular service. A large contributor to the esteem in which the public holds the service is its staff.
@@ -569,6 +596,7 @@ Physical access
 **117.** The library profession must recognise its shortcomings in this area of leadership and advocacy and plan both to train its staff internally and to recruit people with appropriate experience from outside the profession. Library leaders of the future need skills, crucially including management skills, beyond those that come with a professional librarianship qualification.
 
 <!-- PAGE: 46 -->
+
 ## 8 School library services
 
 ### Devolved and delegated funding
@@ -591,6 +619,7 @@ Physical access
 | 2004/2005 | 6,417,000.00 |
 
 <!-- PAGE: 47 -->
+
 #### Table 13: Number of councils with earmarked funding for School Library Services
 
 | Year | Number of Councils |
@@ -614,11 +643,12 @@ Physical access
 | 2004/2005 | 126,000 |
 
 <!-- PAGE: 48 -->
+
 In oral evidence, Lord McIntosh indicated that the proportion of pupils nationwide who are funded by the school library service has declined from 85% to 63%.[^142]
 
 **121.** While we may agree that schools are best placed to determine how their library service needs are met, DfES made the decision in 1999 that school library services for primary and special schools needed protection. We were concerned at the apparent lack of data to ascertain whether or not schools who receive delegated funding for school library services are in fact spending money on such services. We were further concerned at the lack of data to enable outside observers to identify whether school library services are providing a high standard of service delivery and/or whether delegation of funding for these services is having a detrimental effect.
 
-**122.** When asked whether there was a concern that schools were not buying back into school library services, Mr Stephen Twigg, Parliamentary Under-Secretary of State for Schools, said: “If schools are providing alternative ways of ensuring there is a good library service within the school and promoting literacy and the love of books in other ways, I would be more relaxed about it. If they are not providing those alternatives, I would be very concerned about it.”[^143] He continued: “Ofsted has a function there, school-by- school, to determine whether that is happening. I am not convinced there is a widespread issue of schools not promoting good library services and the love of books within the school.”[^144]
+**122.** When asked whether there was a concern that schools were not buying back into school library services, Mr Stephen Twigg, Parliamentary Under-Secretary of State for Schools, said: “If schools are providing alternative ways of ensuring there is a good library service within the school and promoting literacy and the love of books in other ways, I would be more relaxed about it. If they are not providing those alternatives, I would be very concerned about it.”[^143] He continued: “Ofsted has a function there, school-by-school, to determine whether that is happening. I am not convinced there is a widespread issue of schools not promoting good library services and the love of books within the school.”[^144]
 
 **123.** The Office for Standards in Education (Ofsted), however, does not compile data on whether schools are buying back into the school library service or providing appropriate high standard alternatives nor do its reports comment on the relative impacts of the differing approaches. Therefore, there is no way of assessing whether the various arrangements for funding schools’ library services correlate to variations in the relevant standards achieved by the schools.
 
@@ -629,6 +659,7 @@ In oral evidence, Lord McIntosh indicated that the proportion of pupils nationwi
 **126.** We note the Government’s proposals for Building Better Schools for the Future and we commend the Government for including, as one of their exemplar designs for <!-- PAGE: 49 --> Building Schools for the Future, a model providing for the co-location of public libraries with schools.
 
 <!-- PAGE: 50 -->
+
 ## Conclusions and recommendations
 
 **1.** We commend the Government for attempting to establish a national strategy for the provision of library services, and national standards for the quality and performance of those services, in accordance with its statutory responsibilities. We were, however, dismayed by the chopping and changing that has taken place in the process of trying to settle on a set of workable arrangements. We suspect that the overall policy of granting “freedoms and flexibilities” to local authorities may have been applied too liberally by DCMS in this area to the detriment of improvements in library services; not least the 50% of such services that remain persistently below standard. (Paragraph 20)
@@ -660,6 +691,7 @@ In oral evidence, Lord McIntosh indicated that the proportion of pupils nationwi
 **14.** Having emphasised the importance of books and reading, we recognise that libraries can offer more to the communities which they serve. Public libraries have always been part of tackling social exclusion (whatever this objective has been called over time) and we would encourage a continuing focus on those areas where libraries have a unique contribution to make to this end. (Paragraph 49)
 
 <!-- PAGE: 52 -->
+
 **15.** If local authorities are the correct level of government to manage the country’s library services—and we received no evidence to the contrary—then the DCMS is probably best qualified to hold overall policy responsibility and the logical source of strategy, advocacy and targeted resources with which to seek improvements. (Paragraph 57)
 
 **16.** While we see no case for moving responsibility for libraries to a different department, it is vital that the DCMS raises its game and acts far more effectively as a champion and advocate for libraries across Government. In the absence of levers with which directly to achieve improvements against the statutory criteria for a satisfactory service, the DCMS must establish other means to secure improvements which we discuss below. (Paragraph 58)
@@ -677,6 +709,7 @@ In oral evidence, Lord McIntosh indicated that the proportion of pupils nationwi
 **22.** We believe that the MLA, the Government’s Peer Review programme and the Library Improvement programme contain the seeds of an effective programme for change and should be considered for significant coordination and expansion. (Paragraph 78)
 
 <!-- PAGE: 53 -->
+
 **23.** We recommend that the DCMS reviews the case for new legislation to govern public libraries, standards and framework, and report to this Committee on its conclusions in its reply to this Report. (Paragraph 80)
 
 **24.** A long hard look at efficiencies within and across the public library sector—with one eye on the potential for economies of scale (where local responsiveness will not be inhibited)—is well overdue. We recommend a new initiative aimed at inspiring an efficiency drive within libraries and library services generally; including a substantial shift of resources to frontline services. This should be co-ordinated at a national level by DCMS and MLA with the assistance of the Audit Commission. Progress should be driven by the inclusion of a value for money indicator amongst the national library standards. (Paragraph 85)
@@ -718,17 +751,126 @@ In oral evidence, Lord McIntosh indicated that the proportion of pupils nationwi
 **42.** We commend the Government for including, as one of their exemplar designs for Building Schools for the Future, a model providing for the co-location of public libraries with schools. (Paragraph 126)
 
 <!-- PAGE: 56 -->
+
 ## Formal Minutes
 
-Thursday 24 February 2005 Members present: Sir Gerald Kaufman, in the Chair Mr Chris Bryant Alan Keen Mr Frank Doran Rosemary McKenna Michael Fabricant Derek Wyatt The Committee deliberated. Draft Report ( Public Libraries ), proposed by the Chairman, brought up and read. Ordered , That the Chairman’s draft Report be read a second time, paragraph by paragraph. Paragraphs 1 to 31 read and agreed to. Paragraph 32 read, amended and agreed to. Paragraphs 33 to 44 read and agreed to. Paragraph 45 read, amended and agreed to. Paragraphs 46 to 49 read and agreed to. Paragraph 50 read, amended and agreed to. Paragraphs 51 and 52 read and agreed to. Paragraphs 53 and 54 read, amended and agreed to. Paragraphs 55 to 57 read and agreed to. Paragraph 58 read, amended and agreed to. Paragraphs 59 to 70 read and agreed to. Paragraph 71 read, amended and agreed to. Paragraph 72 read and agreed to. Paragraphs 73 and 74 read, amended and agreed to. Paragraphs 75 and 76 read and agreed to. Paragraphs 77 and 78 read, amended and agreed to. Paragraph 79 read and agreed to.
+**Thursday 24 February 2005**
+
+Members present:
+
+Sir Gerald Kaufman, in the Chair
+
+- Mr Chris Bryant
+- Alan Keen
+- Mr Frank Doran
+- Rosemary McKenna
+- Michael Fabricant
+- Derek Wyatt
+
+The Committee deliberated.
+
+Draft Report (Public Libraries), proposed by the Chairman, brought up and read.
+
+Ordered, That the Chairman’s draft Report be read a second time, paragraph by paragraph.
+
+Paragraphs 1 to 31 read and agreed to.
+
+Paragraph 32 read, amended and agreed to.
+
+Paragraphs 33 to 44 read and agreed to.
+
+Paragraph 45 read, amended and agreed to.
+
+Paragraphs 46 to 49 read and agreed to.
+
+Paragraph 50 read, amended and agreed to.
+
+Paragraphs 51 and 52 read and agreed to.
+
+Paragraphs 53 and 54 read, amended and agreed to.
+
+Paragraphs 55 to 57 read and agreed to.
+
+Paragraph 58 read, amended and agreed to.
+
+Paragraphs 59 to 70 read and agreed to.
+
+Paragraph 71 read, amended and agreed to.
+
+Paragraph 72 read and agreed to.
+
+Paragraphs 73 and 74 read, amended and agreed to.
+
+Paragraphs 75 and 76 read and agreed to.
+
+Paragraphs 77 and 78 read, amended and agreed to.
+
+Paragraph 79 read and agreed to.
 
 <!-- PAGE: 57 -->
-Paragraph 80 read, amended and agreed to. Paragraphs 81 to 84 read and agreed to. Paragraphs 85 and 86 read, amended and agreed to. Paragraphs 87 and 88 read and agreed to. Paragraph 89 read, amended and agreed to. Paragraphs 90 and 91 read and agreed to. Paragraph 92 read, amended and agreed to. Paragraphs 93 to 95 read and agreed to. Paragraphs 96 and 97 read, amended and agreed to. Paragraphs 98 and 99 read and agreed to. Paragraph 100 read, amended and agreed to. Paragraph 101 read and agreed to. Paragraphs 102 and 103 read, amended and agreed to. Paragraphs 104 to 106 read and agreed to. Paragraph 107 read, amended and agreed to. Paragraphs 108 to 115 read and agreed to. Paragraph 116 read, amended and agreed to. Paragraphs 117 and 118 read and agreed to. Paragraph 119 read, amended and agreed to. Paragraphs 120 to 122 read and agreed to. Paragraphs 123 and 124 read, amended and agreed to. Paragraphs 125 to 126 read and agreed to. Summary read, amended and agreed to. Resolved , That the Report, as amended, be the Third Report of the Committee to the House. Ordered , That the Chairman do make the Report to the House. Ordered , That the provisions of Standing Order No. 134 (Select Committees (reports)) be applied to the Report. Several papers were ordered to be appended to the Minutes of Evidence.
+
+Paragraph 80 read, amended and agreed to.
+
+Paragraphs 81 to 84 read and agreed to.
+
+Paragraphs 85 and 86 read, amended and agreed to.
+
+Paragraphs 87 and 88 read and agreed to.
+
+Paragraph 89 read, amended and agreed to.
+
+Paragraphs 90 and 91 read and agreed to.
+
+Paragraph 92 read, amended and agreed to.
+
+Paragraphs 93 to 95 read and agreed to.
+
+Paragraphs 96 and 97 read, amended and agreed to.
+
+Paragraphs 98 and 99 read and agreed to.
+
+Paragraph 100 read, amended and agreed to.
+
+Paragraph 101 read and agreed to.
+
+Paragraphs 102 and 103 read, amended and agreed to.
+
+Paragraphs 104 to 106 read and agreed to.
+
+Paragraph 107 read, amended and agreed to.
+
+Paragraphs 108 to 115 read and agreed to.
+
+Paragraph 116 read, amended and agreed to.
+
+Paragraphs 117 and 118 read and agreed to.
+
+Paragraph 119 read, amended and agreed to.
+
+Paragraphs 120 to 122 read and agreed to.
+
+Paragraphs 123 and 124 read, amended and agreed to.
+
+Paragraphs 125 to 126 read and agreed to.
+
+Summary read, amended and agreed to.
+
+Resolved, That the Report, as amended, be the Third Report of the Committee to the House.
+
+Ordered, That the Chairman do make the Report to the House.
+
+Ordered, That the provisions of Standing Order No. 134 (Select Committees (reports)) be applied to the Report.
+
+Several papers were ordered to be appended to the Minutes of Evidence.
 
 <!-- PAGE: 58 -->
-Ordered , That the Appendices to the Minutes of Evidence taken before the Committee be reported to the House. [Adjourned till Wednesday 2 March at 9.15 am]
+
+Ordered, That the Appendices to the Minutes of Evidence taken before the Committee be reported to the House.
+
+[Adjourned till Wednesday 2 March at 9.15 am]
 
 <!-- PAGE: 59 -->
+
 ## Witnesses
 
 | Date | Witnesses | Reference |
@@ -742,6 +884,7 @@ Ordered , That the Appendices to the Minutes of Evidence taken before the Commit
 | Tuesday 14 December 2004 | Rt Hon Lord McIntosh of Haringey, Parliamentary Under–Secretary of State, Department for Culture, Media and Sport; Mr Stephen Twigg MP, Parliamentary Under Secretary of State for Schools, Department for Education and Skills; and Rt Hon Nick Raynsford MP, Minister of State for Local Government and the Regions, Office of the Deputy Prime Minister | Ev 90 |
 
 <!-- PAGE: 60 -->
+
 ## List of written evidence
 
 | No. | Submitter | Evidence Reference |
@@ -827,6 +970,7 @@ Ordered , That the Appendices to the Minutes of Evidence taken before the Commit
 | 74 | West Sussex County Council | Ev 279 |
 
 <!-- PAGE: 62 -->
+
 ## Reports from the Committee since 2001
 
 ### Session 2004–05
@@ -854,25 +998,25 @@ Ordered , That the Appendices to the Minutes of Evidence taken before the Commit
 
 [^2]: Second Report, 2003-04, DCMS Annual Report: work of the Department in 2002-03, HC 74, paragraphs 13-17
 
-[^3]: Framework for the Future: Libraries, Learning and Information in the Next Decade , DCMS, 2003
+[^3]: Framework for the Future: Libraries, Learning and Information in the Next Decade, DCMS, 2003
 
-[^4]: DCMS , 17 November 2004. Hereafter, the “DCMS report”.
+[^4]: DCMS, 17 November 2004. Hereafter, the “DCMS report”.
 
-[^5]: Public Library Trends, Cultural trends , Volume 13(1), No. 49, March 2004, p 28
+[^5]: Public Library Trends, Cultural trends, Volume 13(1), No. 49, March 2004, p 28
 
-[^6]: Ibid , pp 27-57
+[^6]: Ibid, pp 27-57
 
 [^7]: Ibid, pp 28-29
 
 [^8]: Ibid, pp 30-31
 
-[^9]: Ibid , pp 32-39
+[^9]: Ibid, pp 32-39
 
 [^10]: The Public Libraries and Museums Act 1964, Section 1(1) and DCMS Report, paragraph 16
 
 [^11]: Section 7(1)
 
-[^12]: DCMS Report , paragraph 15
+[^12]: DCMS Report, paragraph 15
 
 [^13]: Section 10
 
@@ -896,7 +1040,7 @@ Ordered , That the Appendices to the Minutes of Evidence taken before the Commit
 
 [^23]: DCMS, press release, 138/04, 25 October 2004
 
-[^24]: Introduction to Public Library Service Standards , DCMS, 2003
+[^24]: Introduction to Public Library Service Standards, DCMS, 2003
 
 [^25]: Who’s in charge? Responsibility for the Public Library Service, Tim Coates, April 2004
 
@@ -948,9 +1092,9 @@ Ordered , That the Appendices to the Minutes of Evidence taken before the Commit
 
 [^49]: Ev 2
 
-[^50]: Sixth Report, 1999-2000, Public Libraries , HC 241, paragraph 22
+[^50]: Sixth Report, 1999-2000, Public Libraries, HC 241, paragraph 22
 
-[^51]: Framework for the Future: Libraries, Learning and Information in the Next Decade , DCMS, 2003, p 7
+[^51]: Framework for the Future: Libraries, Learning and Information in the Next Decade, DCMS, 2003, p 7
 
 [^52]: DCMS Report, paragraph 4
 
@@ -980,7 +1124,7 @@ Ordered , That the Appendices to the Minutes of Evidence taken before the Commit
 
 [^65]: Ev 41, Q 69; Ev 6
 
-[^66]: www.bookstart.co.uk
+[^66]: [www.bookstart.co.uk](http://www.bookstart.co.uk)
 
 [^67]: Chancellor of the Exchequer’s Spending Review Statement 12 July 2004, Official Report, col 1139: “Because it is our basic belief that every child should have the opportunities today available only to some, we will extend the Bookstart scheme and – at 9 months, then at 18 months, then at age two, provide free books universally for every child. For almost 2 million children a year, their first introduction to learning – an investment not just in every child but an investment in the future of our country.”
 
@@ -990,9 +1134,9 @@ Ordered , That the Appendices to the Minutes of Evidence taken before the Commit
 
 [^70]: Public Libraries and Museums Act 1964, Section 1
 
-[^71]: MLA website: www.mla.gov.uk
+[^71]: MLA website: [www.mla.gov.uk](http://www.mla.gov.uk)
 
-[^72]: DCMS website: www.culture.gov.uk/libraries_and_communities
+[^72]: DCMS website: [www.culture.gov.uk/libraries_and_communities](http://www.culture.gov.uk/libraries_and_communities)
 
 [^73]: See for examples Ev 20, Q 35; Ev 22, Q 38; Ev 107
 
@@ -1082,7 +1226,7 @@ Ordered , That the Appendices to the Minutes of Evidence taken before the Commit
 
 [^116]: Ev 71
 
-[^117]: www.gatesfoundation.org
+[^117]: [www.gatesfoundation.org](http://www.gatesfoundation.org)
 
 [^118]: Ibid
 

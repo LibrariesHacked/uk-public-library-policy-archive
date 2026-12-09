@@ -36,6 +36,7 @@ topics:
 # Library Loans Review: Report for Libraries Connected
 
 **Independent Mind**
+
 **17 October 2025**
 
 <!-- PAGE: 2 -->
@@ -74,6 +75,7 @@ topics:
 The Libraries Connected Universal Reading Offer Group identified concerning trends around book loans, especially as people return to physical use of libraries post-Covid. Adult ebook and eaudio issues are on a rising trend but e-issues are not replacing book issues proportionately.
 
 Independent Mind was commissioned to better understand how book lending is performing and why. The objectives of the research were to:
+
 * Understand trends and current levels of book loans;
 * Analyse trends in the context of other research and contextual factors;
 * Identify successful practice which has increased loan figures.
@@ -152,6 +154,7 @@ The Libraries Connected Universal Reading Offer Group identified concerning tren
 Independent Mind was commissioned to better understand how book lending is performing and why.
 
 The project objectives are to:
+
 1. Provide robust evidence on current levels and trends of public library book loans in England, Wales and Northern Ireland over the five-year period from 2019–20 to 2024–25;
 2. Examine differences by format (physical books, audiobooks, ebooks, eaudio, epress), genre (fiction vs non-fiction), and audience (adult vs children);
 3. Investigate relationship with wider performance metrics including active borrower numbers, physical visits, and stock purchasing budgets;
@@ -160,6 +163,7 @@ The project objectives are to:
 Library services from across England, Wales and Northern Ireland were invited to participate in the study. 37 library services provided data for the project, however three data returns were not able to be incorporated into the analysis because either they did not have any data for the year 2019–20 or because they did not collect detailed data about their library loans. In total **34 library services** provided data which was used to create this report.
 
 The participating library authorities represent a broad geographical spread:
+
 * **East of England:** Cambridgeshire, Norfolk, Suffolk
 * **East Midlands:** Leicestershire, Nottingham, Nottinghamshire
 * **London:** Barnet, Bexley, Bromley, Camden, Greenwich, Lewisham, Southwark
@@ -202,6 +206,7 @@ For the remainder of the report 2019–20 will operate as 'year zero' in terms o
 #### Overall loans and loans by format
 
 In 2019–20 a total of **52,825,003 items** were loaned across the 34 participating library services. Of these loans:
+
 * **86% (45.5 million)** were physical book loans;
 * **2% (0.9 million)** were physical audiobooks;
 * **3% (1.8 million)** were ebooks;
@@ -231,11 +236,13 @@ In 2019–20, children’s loans made up 37% (19.5 million) of all library loans
 <!-- PAGE: 11 -->
 
 Children's borrowing was overwhelmingly dominated by physical stock and fiction:
+
 * **98%** of children's loans were physical books;
 * **87%** of children's loans were fiction;
 * Only **2%** of children's loans were digital formats.
 
 By contrast, for adult stock:
+
 * **82%** was physical format and **18%** was digital format;
 * **65%** was fiction and **35%** was non-fiction.
 
@@ -271,6 +278,7 @@ At the end of the 2024–25 financial year, total loans had **increased by 14%**
 The data shows that there has been significant change in library loans across formats since 2019–20. While the overall trend shows growth in the total number of loans, analysis of loans by format shows that this growth is primarily driven by digital types.
 
 The greatest move from physical to digital borrowing was in 2020–21, during the COVID-19 lockdowns:
+
 * Physical book borrowing dropped from **45.5 million to 12.1 million** loans (–73%);
 * Audiobook borrowing dropped from **0.9 million to 0.3 million** loans;
 * Conversely, digital borrowing surged from **6.4 million to 14.8 million** loans (+131%).
@@ -287,6 +295,7 @@ The greatest move from physical to digital borrowing was in 2020–21, during th
 <!-- PAGE: 14 -->
 
 All digital formats increased markedly during the pandemic but there were variations in their post-pandemic borrowing levels:
+
 * **eBook borrowing** grew from 3% of all loans in 2019–20 to 16% in 2020–21, before settling at 6% of loans in 2024–25.
 * **eAudio borrowing** grew from 3% to 10% in 2020–21 and has sustained steady growth to 8% (4.7 million loans) in 2024–25.
 * **ePress borrowing** increased from 6% to 28% during 2020–21, and has continued rapid post-pandemic expansion, reaching **12.8 million loans (21% of all library loans)** in 2024–25.
@@ -389,6 +398,7 @@ Over time, adult borrowing has shifted heavily toward non-fiction (driven by dig
 <!-- PAGE: 24 -->
 
 For children’s stock, the preference for fiction has remained rock solid:
+
 * In 2019–20: 87% fiction, 13% non-fiction;
 * In 2024–25: 88% fiction, 12% non-fiction.
 
@@ -436,6 +446,7 @@ In the baseline year of 2019–20 there were **c. 1.6 million active borrowers**
 #### Trends in New Member Registrations
 
 Although active borrowers declined, new member sign-ups recovered rapidly after the pandemic:
+
 * In 2020–21 new member registrations fell by 74%;
 * By 2022–23 registrations were **7% higher** than in 2019–20;
 * In 2023–24 registrations remained 7% above baseline;
@@ -466,6 +477,7 @@ This suggests that people are increasingly using libraries for spaces, study, so
 14 out of 34 library services provided demographic information on members and borrowers. Due to varying definitions and systems, this data is indicative and presented qualitatively.[^7]
 
 Key observations include:
+
 * **Gender:** Women continue to form the majority of library borrowers (c. 60–65%). Men have been slower to return to physical library use and borrowing post-pandemic.
 * **Age profiles:** Families with young children (under 11) have returned strongly to physical library use. Young adults (aged 16–24) show rising interest in library spaces and study areas.
 
@@ -480,6 +492,7 @@ In 2019–20, older adults represented the most prolific borrowing demographic. 
 <!-- PAGE: 33 -->
 
 For example, in one representative library service:
+
 * In 2019–20, adults aged 25–34 borrowed 29,138 physical fiction books, while those aged 70+ borrowed 863,990 books;
 * By 2024–25, loans to adults aged 25–34 rose to 48,652, while loans to adults aged 70+ reduced to 620,889.
 
@@ -490,6 +503,7 @@ This represents a reduction of over 240,000 physical loans among older borrowers
 ### 4.9 Library Services Maintaining High Loans Over Time
 
 Across the sample, **15 of the 34 library services outperformed the average** overall or in specific categories where loans were trending down:
+
 * Sustained growth in loans excluding epress;
 * Resilience in children's physical book loans;
 * Higher recovery in physical fiction and non-fiction.
@@ -503,6 +517,7 @@ Analysis of these 15 outperforming library services reveals that **7 services re
 ### 4.10 Case Study Analysis Overview
 
 The case studies document seven services that successfully maintained or grew loans, visits, and active membership:
+
 1. **Wiltshire Libraries:** Strategic approach to reader development and stock rotation;
 2. **Gloucestershire Libraries:** Capital investment, refurbishment, and NPO cultural programming;
 3. **Norfolk Library Service:** Agile post-Covid service reconfiguration and Open+ self-service;

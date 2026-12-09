@@ -18,6 +18,7 @@ topics:
 ---
 
 <!-- PAGE: 1 -->
+
 ![Cover](assets/cover.jpg)
 
 # Democratising Entrepreneurship 2.0
@@ -34,25 +35,25 @@ topics:
 
 ## Contents
 
-- **3** Introduction
-- **4** Background to the Business & IP Centre National Network
-- **5** Case study: Tas Jennings, founder of Very Craftea, Peterborough
-- **6** Driving economic recovery and growth
-- **8** Case study: BIPC Devon, Bedroom to Business Programme
-- **9** Case study: BIPC National Network, Reset. Restart programme
-- **10** Case study: Suki Pantal, founder of Suki’s Curries and Spices, Worcestershire
-- **11** Case study: Vicky Armitage, founder of Meraki Cacao, Northumberland
-- **14** Dynamic and diverse businesses
-- **15** Case study: Carolynn Bain, founder of Afrori Books, Brighton
-- **16** Purpose-driven businesses
-- **18** Strong and productive businesses
-- **20** Innovation and improved productivity
-- **24** National Network, local reach
-- **25** Case study: BIPC North East
-- **26** Why libraries?
-- **29** Case study: Adeola and Ronke Jane Adelakun, founders of Cultureville, Manchester
-- **30** Case study: Simon Evans, Head of Product, Castrads, Manchester
-- **31** Case study: Natalee Onyeche, founder of Skin Solace, Nottingham
+- Introduction (p. 3)
+- Background to the Business & IP Centre National Network (p. 4)
+- Case study: Tas Jennings, founder of Very Craftea, Peterborough (p. 5)
+- Driving economic recovery and growth (p. 6)
+- Case study: BIPC Devon, Bedroom to Business Programme (p. 8)
+- Case study: BIPC National Network, Reset. Restart programme (p. 9)
+- Case study: Suki Pantal, founder of Suki’s Curries and Spices, Worcestershire (p. 10)
+- Case study: Vicky Armitage, founder of Meraki Cacao, Northumberland (p. 11)
+- Dynamic and diverse businesses (p. 14)
+- Case study: Carolynn Bain, founder of Afrori Books, Brighton (p. 15)
+- Purpose-driven businesses (p. 16)
+- Strong and productive businesses (p. 18)
+- Innovation and improved productivity (p. 20)
+- National Network, local reach (p. 24)
+- Case study: BIPC North East (p. 25)
+- Why libraries? (p. 26)
+- Case study: Adeola and Ronke Jane Adelakun, founders of Cultureville, Manchester (p. 29)
+- Case study: Simon Evans, Head of Product, Castrads, Manchester (p. 30)
+- Case study: Natalee Onyeche, founder of Skin Solace, Nottingham (p. 31)
 
 ---
 
@@ -680,6 +681,8 @@ Of those who started a new business through the BIPC Network:
 **Citation**: British Library Business & IP Centre (2023). *Democratising Entrepreneurship 2.0: Libraries as engines of economic recovery and growth*. Available at: <https://doi.org/10.23636/wbk4-7b32>.
 
 **Source**: ERS Research Services, based on monitoring data and 1,137 responses to an e-survey, conducted between 5 December 2022 and 23 January 2023.
+
+## Footnotes
 
 [^1]: Libraries Connected / Redshift Research (2020), *Libraries in Lockdown: Connecting Communities in Crisis*.
 [^2]: British Library Board, *Living Knowledge: For Everyone and Anyone* (2015–2023 strategic plan).

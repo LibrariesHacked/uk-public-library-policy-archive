@@ -39,12 +39,14 @@ topics:
 ## Public Library Services and Wellbeing: The Illustrated Network
 
 ### Mobile Library
+
 - Learning services for learning communities
 - Rural outreach and mobile stops
 - Tackling geographic isolation
 - Bringing library collections and digital access directly to isolated villages, rural schools, and community venues
 
 ### Library as Social Hub: Tackling Isolation
+
 - Services for older people, homeless people, disabled people
 - Outreach to prisons and care homes
 - Outreach to disadvantaged families
@@ -52,6 +54,7 @@ topics:
 - Services for people suffering domestic abuse
 
 ### Library as Community Hub
+
 - Information about local services
 - Access to public services and assisted digital support
 - Promoting environmental awareness:
@@ -68,6 +71,7 @@ topics:
   - Legal advice and advocacy clinics in the library
 
 ### Library as Cultural Centre
+
 - Promoting literature:
   - Author talks and reading groups
   - Book festivals and literary events
@@ -89,6 +93,7 @@ topics:
   - Rehearsal spaces and community music groups
 
 ### Library as Economic Hub
+
 - Supporting jobseekers:
   - Job clubs, CV writing, and interview coaching
   - Universal Jobmatch and online application support
@@ -154,7 +159,9 @@ Libraries can inspire people through books and literature, music, film and theat
 Libraries are spaces in which people can be creative, where groups can meet to pursue a shared interest in arts and crafts, or where they can explore new ways of communicating, using new technology, music or other art forms. They can be venues for concerts, exhibitions or performances, attracting new audiences. They support self-expression in places where there are no other options. Their local history collections are at the heart of communities defining themselves.
 
 #### Outcomes
+
 Through these activities, libraries help governments achieve goals of:
+
 - Enriching the lives of individuals and communities
 - Placing art and culture at the heart of regeneration
 - Promoting the social and economic role of arts and culture
@@ -171,7 +178,9 @@ Library staff can help people understand and act on information which can make a
 Governments throughout the UK and Ireland are committed to tackling the things which stop people from reaching their full potential — things like illiteracy, lack of skills, and the digital divide. These problems make it harder for people to make the most of their lives, to find work and to enjoy life. They can also increase inequality, for example when people are not able to make the most of opportunities which are only available online, such as cheaper goods and services or access to public services.
 
 #### Outcomes
+
 Libraries play a key role in achieving government outcomes:
+
 - Creating opportunities
 - Tackling disadvantage
 - Creating smarter citizens
@@ -193,7 +202,9 @@ Libraries connect communities and change lives. They provide safe spaces in the 
 They provide a single point of access to a wide range of public services. Mobile libraries help tackle rural isolation and social exclusion, while services to older people in care homes or to people who are housebound provide important social contact. Libraries provide information about health and health services, as well as books on prescription, while acting as safe spaces for voluntary sector organisations to provide health advice.
 
 #### Outcomes
+
 Libraries contribute to government goals of:
+
 - Safer and stronger communities
 - Thriving neighbourhoods
 - A strong, shared community
@@ -211,7 +222,9 @@ Public libraries can be agencies for economic wellbeing in their communities.
 Income and employment are important indicators of wellbeing. Libraries help jobseekers find opportunities and prepare themselves for interview. They offer courses and digital skills training which enable people to seek work. They offer advice and support for the development of small businesses. At the same time, they help people make the most of the income they have. Libraries provide essential assisted digital support for people applying for welfare benefits in the digital future.
 
 #### Outcomes
+
 Libraries help governments achieve goals of:
+
 - Growth and sustainable jobs
 - A wealthier and fairer country
 - Enabling business to create jobs
