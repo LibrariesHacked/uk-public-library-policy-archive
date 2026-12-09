@@ -21,6 +21,7 @@ topics:
 ![Framework for the Future: computer keyboard topped with a stack of library books](assets/figure-001-cover.jpg)
 
 **Department for Culture, Media and Sport**
+
 *February 2003*
 
 <!-- PAGE: 2 -->
@@ -233,7 +234,7 @@ I firmly believe that if we focus on this vision we will deliver a public librar
 - Help forge mutually beneficial links between public libraries and the formal learning sector
 - Help forge partnerships with national agencies with goals that libraries share.
 
-Libraries are such a part of our way of life that it is easy to take them for granted. More people go to libraries than cinemas. Visits to libraries outnumber visits to professional football grounds.
+> Libraries are such a part of our way of life that it is easy to take them for granted. More people go to libraries than cinemas. Visits to libraries outnumber visits to professional football grounds.
 
 ![Supporting early learning](assets/figure-013.jpg)
 
@@ -281,7 +282,7 @@ Libraries are such a part of our way of life that it is easy to take them for gr
 
 *Promoting reading. Courtesy of London Borough of Sutton Library, Heritage and Registration Services.*
 
-**2.4** Third, libraries increasingly provide added- value services, which extend well beyond the loan of books. That is one reason why public libraries are not just publicly funded versions of bookshops. They take on roles bookshops never would.
+**2.4** Third, libraries increasingly provide added-value services, which extend well beyond the loan of books. That is one reason why public libraries are not just publicly funded versions of bookshops. They take on roles bookshops never would.
 
 **2.5** Libraries have always been community centres of learning. Many deliver courses in conjunction with Colleges of Further Education or run homework clubs. Increasingly they are accredited as learndirect centres offering access to equipment, the full range of learndirect courses and staff trained in learner support skills. DCMS, DfES, Resource and learndirect/Ufi are currently developing a programme of online services including taster sessions to help people diagnose their ICT training needs and then receive the training they need. But just as important, libraries allow people to learn informally or at their own pace, without having to study for a qualification. Library services run a wide <!-- PAGE: 16 --> range of programmes designed to encourage reading especially among pre-school children, such as Bookstart, where libraries work with health visitors to provide parents and babies with packs of reading materials. Libraries provide services for local businesses, prisons and young offenders institutions, schools developing reading programmes and social services departments working with young people in care or old people who are housebound. Libraries are not just buildings. They are increasingly vital service centres for a host of information-related needs.
 
@@ -305,7 +306,7 @@ Libraries are such a part of our way of life that it is easy to take them for gr
 
 **2.13** As the hardware of The People's Network is put in place, libraries, jointly and individually, will need to address how that infrastructure should be used, to maximise participation and spread the ability to use it creatively.
 
-We live in a society in which knowledge, skills and information are becoming more important to our lives, economically, socially and as citizens.
+> We live in a society in which knowledge, skills and information are becoming more important to our lives, economically, socially and as citizens.
 
 ### Innovation
 
@@ -401,13 +402,21 @@ We live in a society in which knowledge, skills and information are becoming mor
 
 **3.5** As a consequence, the modern mission for libraries should be based on four main factors:
 
-1) Evolution Libraries have to build upon their distinctive and long-standing capabilities in promoting reading, informal learning and self-help. Libraries' new roles and services should emerge from their traditional core skills.
+**1) Evolution**
 
-2) Public value Libraries should focus on areas where public intervention will deliver large spin-off benefits for the rest of society, such as promoting adult literacy and pre-school learning.
+Libraries have to build upon their distinctive and long-standing capabilities in promoting reading, informal learning and self-help. Libraries' new roles and services should emerge from their traditional core skills.
 
-3) Distinctiveness Libraries should build upon their open, neutral and self-help culture. They should not duplicate the efforts of other public and private sector providers. Libraries need to play to their distinctive strengths but invariably in partnership with others who have different skills.
+**2) Public value**
 
-4) Local interpretations of national national offers must be flexible enough to be adapted to local needs, styles and priorities. The People's Network is a good example of how a national programme to provide people with public access to the internet and digital skills, has been taken up in many different ways locally. Libraries need to devise and deliver more programmes of this kind.
+Libraries should focus on areas where public intervention will deliver large spin-off benefits for the rest of society, such as promoting adult literacy and pre-school learning.
+
+**3) Distinctiveness**
+
+Libraries should build upon their open, neutral and self-help culture. They should not duplicate the efforts of other public and private sector providers. Libraries need to play to their distinctive strengths but invariably in partnership with others who have different skills.
+
+**4) Local interpretations of national programmes**
+
+National programmes must be developed that will attract national partners and funding and thereby raise the profile of the library service as a partner to other public services and among the population at large. These national offers must be flexible enough to be adapted to local needs, styles and priorities. The People's Network is a good example of how a national programme to provide people with public access to the internet and digital skills, has been taken up in many different ways locally. Libraries need to devise and deliver more programmes of this kind.
 
 **3.6** Three main areas fit these four criteria that should guide the libraries in developing their modern mission:
 
@@ -469,7 +478,7 @@ According to consumer surveys the amount of time spent reading has risen. Fifty-
 >
 > All prisons managed by HM Prison Service offer a library service provided by the public library authority. Even the most progressive regimes leave prisoners with a large amount of unoccupied time. As a consequence, reading can be an important leisure activity in prison, especially so when there is an adequate library service to support that need. The Big Book Share is a partnership between Nottingham City Libraries and Information Service, The Reading Agency, HM Prison Nottingham, Marks & Spencer plc's Community Division, East Midlands Arts and 23 children's publishers. Librarians run fortnightly sessions at the prison to help prisoners choose books and support children reading. Prisoners develop reading skills as they read with their children on visits or record a tape of stories for their children to listen to at home.
 
-**4.8** Libraries' approach to reader development is becoming increasingly sophisticated. Library authorities are working together to create new structures enabling programmes to be delivered both regionally and nationally. The Summer Reading Challenge is one example. Until four years ago each library authority developed its own summer reading programme. This is now a national programme, co-ordinated through The Reading Agency (TRA), creating economies of scale and allowing libraries to market their services far more effectively. Another good example occurred in 2002 when The Reading Agency co-ordinated the library contribution to Splash Extra, a government programme of diversionary summer activities for young people at risk of offending. TRA worked with ten English library authorities to deliver its Splash Extra programme, in partnership with local Youth Offending Teams and youth services, which consisted of a varied and largely successful programme of reading- related multimedia arts activities throughout the summer. These reached 2,500 young people within the designated target groups, the majority of whom have never previously set foot in a library, and for whom the world of words, books and reading was unknown, alien or hostile territory.
+**4.8** Libraries' approach to reader development is becoming increasingly sophisticated. Library authorities are working together to create new structures enabling programmes to be delivered both regionally and nationally. The Summer Reading Challenge is one example. Until four years ago each library authority developed its own summer reading programme. This is now a national programme, co-ordinated through The Reading Agency (TRA), creating economies of scale and allowing libraries to market their services far more effectively. Another good example occurred in 2002 when The Reading Agency co-ordinated the library contribution to Splash Extra, a government programme of diversionary summer activities for young people at risk of offending. TRA worked with ten English library authorities to deliver its Splash Extra programme, in partnership with local Youth Offending Teams and youth services, which consisted of a varied and largely successful programme of reading-related multimedia arts activities throughout the summer. These reached 2,500 young people within the designated target groups, the majority of whom have never previously set foot in a library, and for whom the world of words, books and reading was unknown, alien or hostile territory.
 
 > ### Case Study: Northamptonshire Libraries
 >
@@ -740,7 +749,7 @@ Libraries are "learning start up" organisations, they should excel at helping pe
 
 **6.8** All libraries need to work to establish programmes that will engage groups and individuals that are hard to reach by identifying them and establishing what are their particular needs and then by redesigning services when necessary so that there are no barriers to inclusion. Those libraries, which are already successful in this important work, frequently involve the communities themselves in the design and implementation of services.
 
-**6.9** The Government requires local authorities to prepare community strategies for promoting the economic, environmental and social well- being of their areas and so contribute to the achievement of sustainable development in the country. Authorities have been given broad powers to improve and promote local well- being as a means of helping them to implement these strategies. In future Local Cultural Strategies will be subsumed within community strategies. It is important that the library planning process should be linked to community planning so that the contribution of libraries to the broader priorities of local communities is identified and integrated with other service provision.
+**6.9** The Government requires local authorities to prepare community strategies for promoting the economic, environmental and social well-being of their areas and so contribute to the achievement of sustainable development in the country. Authorities have been given broad powers to improve and promote local well-being as a means of helping them to implement these strategies. In future Local Cultural Strategies will be subsumed within community strategies. It is important that the library planning process should be linked to community planning so that the contribution of libraries to the broader priorities of local communities is identified and integrated with other service provision.
 
 **6.10** Community strategies should be prepared in collaboration with the Local Strategic Partnership, which brings together those who deliver different services to decide where common priorities for the improvement of public services lie. LSPs are encouraged to develop 'ownership' of the community strategy for each local area and it is vital that the public library service has effective links with them.
 
@@ -754,7 +763,7 @@ Libraries are "learning start up" organisations, they should excel at helping pe
 
 **6.11** Libraries have a vital role as anchor institutions in our communities: they are among the most basic membership institutions in civil society. For libraries to continue to play this stabilising role in civic life they have to remain relevant to the needs of all within the community and the buildings they operate in should be fit for purpose.
 
-Libraries have a vital role as anchor institutions in our communities: they are among the most basic membership institutions in civil society.
+> Libraries have a vital role as anchor institutions in our communities: they are among the most basic membership institutions in civil society.
 
 ![Cookham Library](assets/figure-042.jpg)
 
@@ -1132,8 +1141,13 @@ The Department for Culture, Media and Sport would also like to thank the followi
 <!-- PAGE: 60 -->
 
 PP496
+
 **Department for Culture, Media and Sport**
+
 2-4 Cockspur Street
+
 London SW1Y 5DH
-www.culture.gov.uk
+
+[www.culture.gov.uk](http://www.culture.gov.uk)
+
 *February 2003*

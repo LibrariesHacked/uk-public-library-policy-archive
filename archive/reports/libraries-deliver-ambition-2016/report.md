@@ -40,7 +40,7 @@ Strong local leadership of libraries, focused on meeting community needs, is vit
 
 This report challenges both central and local government to think and act differently to transform library services. Libraries should be integral to all public service strategies. They must demonstrate their value to service commissioners - promoting themselves as an asset not a cost. In turn, we are urging commissioners to consider a ‘libraries first’ approach when planning services for their communities.
 
-Protecting frontline library services requires radical thinking. Many councils are already working in new and different ways. DCMS will accelerate this - providing advice and support to councils that want to find more effective ways to run their library service - to complement existing sector-led transformation and improvement initiatives led by the LGA.  However where DCMS receives complaints and where local authorities do not appear to be meeting their statutory duties DCMS will investigate and, if necessary, take action under the 1964 Act.
+Protecting frontline library services requires radical thinking. Many councils are already working in new and different ways. DCMS will accelerate this - providing advice and support to councils that want to find more effective ways to run their library service - to complement existing sector-led transformation and improvement initiatives led by the LGA. However where DCMS receives complaints and where local authorities do not appear to be meeting their statutory duties DCMS will investigate and, if necessary, take action under the 1964 Act.
 
 We want libraries to be more resilient and better equipped to weather future challenges - to thrive, not just survive. This document provides a blueprint to do this, building on extensive consultation with the sector and beyond. We welcome this document and fully support and endorse what it proposes.
 
@@ -55,14 +55,21 @@ Chair, Culture, Tourism and Sport Board
 Local Government Association
 
 ![Cllr Ian Stephens](assets/figure-006-ian-stephens.jpg)
+
 ![Signature of Cllr Ian Stephens](assets/figure-007-sig-ian-stephens.png)
+
 **Cllr Ian Stephens**
+
 Chair, Culture, Tourism and Sport Board
+
 Local Government Association.
 
 ![Rob Wilson MP](assets/figure-004-rob-wilson.jpg)
+
 ![Signature of Rob Wilson MP](assets/figure-005-sig-rob-wilson.jpg)
+
 **Rob Wilson MP**
+
 Minister for Civil Society.
 
 <!-- PAGE: 4 -->
@@ -172,13 +179,13 @@ During 2016 to 2017 DCMS will provide dedicated support for library services to 
 
 Longer term, DCMS will also discuss with the sector the benefits of establishing a more permanent support body for public sector mutuals across all sectors at national level to assist shifts to new ways of working; for example, franchising support services to enable economies of scale and speedier spin-out.
 
- [Funding library services in varied and sustainable ways](#funding)
+#### [Funding library services in varied and sustainable ways](#funding)
 
 Councils have historically been the primary funding source for public libraries. But libraries increasingly need to diversify their funding: generating additional income streams to help support existing services and to develop new ones.
 
 Building on the success of the £2.6 million WiFi in Libraries Programme, DCMS and the Taskforce are setting up a £4 million Libraries: Opportunities for Everyone fund to pilot innovative activities in public libraries that will support all parts of society. Funded projects will tackle local needs and priorities, but could particularly support schemes in disadvantaged areas.
 
-We will pilot new ways for libraries to generate income from national government initiatives.  For example Ministry of Justice has already established commuter hubs in some London libraries and is looking to extend these to more areas. From January 2017 we’ll explore ways libraries can be used in relation to the [National Citizen Service](http://www.ncsyes.co.uk/what-is-ncs) programme <!-- PAGE: 9 -->, providing venues for them to work within and supporting young people to participate.
+We will pilot new ways for libraries to generate income from national government initiatives. For example Ministry of Justice has already established commuter hubs in some London libraries and is looking to extend these to more areas. From January 2017 we’ll explore ways libraries can be used in relation to the [National Citizen Service](http://www.ncsyes.co.uk/what-is-ncs) <!-- PAGE: 9 --> programme, providing venues for them to work within and supporting young people to participate.
 
 #### [Defining what an excellent library service looks like](#excellent-service)
 
@@ -228,8 +235,11 @@ Dr Paul Blantern
 Chair, Leadership for Libraries Taskforce
 
 ![Dr Paul Blantern](assets/figure-008-paul-blantern.jpg)
+
 ![Signature of Dr Paul Blantern](assets/figure-009-sig-paul-blantern.jpg)
+
 **Dr Paul Blantern**
+
 Chair, Leadership for Libraries Taskforce.
 
 <!-- PAGE: 11 -->
@@ -425,7 +435,7 @@ Libraries are well placed to extend cultural engagement because of their use by 
 >
 > Award winning project that helps St Helens council deliver its objectives, which includes engaging with the needs of local young people, and supporting neighbourhood development and community cohesion, through creative use of the arts across St. Helens’ libraries.
 
-We’ll encourage libraries to establish themselves as a focal point for community cultural life, hosting and running a range of activities in partnership with amateur and professional groups. As a result, we’d expect to  see increasing attendance and active participation in creative arts by people of all ages and backgrounds.
+We’ll encourage libraries to establish themselves as a focal point for community cultural life, hosting and running a range of activities in partnership with amateur and professional groups. As a result, we’d expect to see increasing attendance and active participation in creative arts by people of all ages and backgrounds.
 
 <!-- PAGE: 24 -->
 
@@ -579,7 +589,7 @@ The public library network in England must comply with the Public Libraries and 
 
 Libraries should co-design and co-create their services with the active support, engagement and participation of their communities so services are accessible and available to all who need them. Library Friends groups (or similar) can help with these conversations. Public services should think ‘libraries first’ when considering how to deliver information and/or services into communities in an effective and value for money way.
 
-####  Focus on public benefit and deliver a high-quality user experience
+#### Focus on public benefit and deliver a high-quality user experience
 
 Library services should be designed to provide a high-quality user experience, based on explicit statements about the public benefit, outcomes and impact that they deliver.
 
@@ -601,7 +611,7 @@ Councils should regularly review how they provide library services so they remai
 
 <!-- PAGE: 34 -->
 
-### 6.2  Planning public library services to meet local needs
+### 6.2 Planning public library services to meet local needs
 
 Councils have a duty to ensure the economic, social and environmental wellbeing of their area; their strategic plans set out how they’ll achieve this. Fully integrating library services into these will help councils fulfil these duties more effectively and efficiently.
 
@@ -663,7 +673,7 @@ Our [toolkit](https://www.gov.uk/government/publications/libraries-shaping-the-f
 >
 > Northamptonshire Library and Information Service, LibraryPlus, moved into a Wellbeing Community Interest Company (CIC) that is majority owned by Northamptonshire County Council (NCC) (51%) and part owned by the NHS (Northamptonshire Health Foundation Trust) and the University of Northampton.
 
-The government has a manifesto commitment to guarantee a ‘right to mutualise’ within the public sector.  It is committed to encouraging and supporting the growth of public service mutuals - organisations that have spun out of the public sector, continue to deliver public services and where employee control plays a significant part in their operation (for example staff share ownership or representation on the board). They can assume a range of legal structures including charities, co-operatives and community interest companies (CICs). A number of library services have already adopted these models, including [York](https://www.exploreyork.org.uk/) (Explore) and [Devon](https://librariesunlimited.org.uk/) (Libraries Unlimited).
+The government has a manifesto commitment to guarantee a ‘right to mutualise’ within the public sector. It is committed to encouraging and supporting the growth of public service mutuals - organisations that have spun out of the public sector, continue to deliver public services and where employee control plays a significant part in their operation (for example staff share ownership or representation on the board). They can assume a range of legal structures including charities, co-operatives and community interest companies (CICs). A number of library services have already adopted these models, including [York](https://www.exploreyork.org.uk/) (Explore) and [Devon](https://librariesunlimited.org.uk/) (Libraries Unlimited).
 
 > ### Case Study: [York Explore](https://www.gov.uk/government/case-studies/explore-york-libraries-and-archives)
 >
@@ -759,16 +769,15 @@ Projects will be shaped based on proposals to tackle local needs and priorities,
 
 Arts Council England, the development agency for libraries in England, also provides additional grant funding for specific projects. Through its Grants for the Arts and Strategic Touring programmes, it invests around £2 million of National Lottery money each year in projects delivered by public libraries or working in partnership with artists and cultural organisations across all art forms. It puts a further £684,000 each year into library development funding, used to support programmes like the formulation of Universal Offers, the British Library’s Enterprising Libraries programme and Living Knowledge Network, The Reading Agency’s work in libraries, and research on libraries’ impact and outcomes.
 
-Following consultation with its sectors, Arts Council England has made some changes to its [investment approach for 2018-22](http://www.artscouncil.org.uk/how-we-invest-public-money/our-investment-2018-22). For the first time, libraries will be eligible to apply for all of its funding programmes, wherever the proposals meet published aims.This means that, in addition to being eligible for its open access [Grants for the Arts (GftA) fund](http://www.artscouncil.org.uk/funding/grants-arts), libraries will now be able to apply for longer term investment as National Portfolio Organisations (NPOs) for museums and libraries activity, and will be eligible for all strategic funds.
+Following consultation with its sectors, Arts Council England has made some changes to its [investment approach for 2018-22](http://www.artscouncil.org.uk/how-we-invest-public-money/our-investment-2018-22). For the first time, libraries will be eligible to apply for all of its funding programmes, wherever the proposals meet published aims. This means that, in addition to being eligible for its open access [Grants for the Arts (GftA) fund](http://www.artscouncil.org.uk/funding/grants-arts), libraries will now be able to apply for longer term investment as National Portfolio Organisations (NPOs) for museums and libraries activity, and will be eligible for all strategic funds.
 
 > **The Taskforce will:**
 >
 > - work alongside the Office for Civil Society and Innovation in DCMS to continue to develop and share best practice on approaches to library service funding, including running masterclasses from early 2017 to explore social investment and alternative funding methods (part of Action 18)
 > - continue to seek opportunities for national funding, partnerships and/or support in kind for existing and new major programmes (Action 5)
 > - ensure that the projects delivered through the £4 million Libraries: Opportunities for Everyone innovation fund:
->
-> - support those people living in the most disadvantaged areas, providing them with opportunities they might not otherwise have access to
-> - are rigorously evaluated to build an evidence base that can be used to capture learning, encourage wider adoption of successful approaches, and secure further investment (Action 12)
+>   - support those people living in the most disadvantaged areas, providing them with opportunities they might not otherwise have access to
+>   - are rigorously evaluated to build an evidence base that can be used to capture learning, encourage wider adoption of successful approaches, and secure further investment (Action 12)
 
 > **We’re challenging local government and library services to:**
 >
@@ -886,7 +895,7 @@ Taskforce members and their organisations will continue to engage with library s
 > - help library services to exploit opportunities for joint working with other councils and/or partners, as well as tackling barriers to doing this (Action 15)
 > - work with local councils to investigate new approaches to procurement including considering where national frameworks can promote consistency and reduce costs and overheads (Action 16)
 > - discuss with suppliers current and future needs in library services to encourage the development of innovative approaches to provision of services (Action 17)
-> explore the feasibility of a shared national digital platform for public libraries in England (Single Library Digital Presence) and then identify ways to develop, operate and fund it (Action 20)
+> - explore the feasibility of a shared national digital platform for public libraries in England (Single Library Digital Presence) and then identify ways to develop, operate and fund it (Action 20)
 > - support the extension of partnership projects such as the BFI Mediatheques and makerspaces (Action 21)
 
 > **Taskforce members and their organisations will:**
@@ -999,7 +1008,7 @@ High-profile library champions can help to get messages out, but all who work in
 
 ### 7.3 Promoting positive messages about libraries in the media
 
-Making the case for libraries  and consistent co-ordinated publicity will be undermined if we don’t pay specific attention to the media.
+Making the case for libraries and consistent co-ordinated publicity will be undermined if we don’t pay specific attention to the media.
 
 They play an important role in shaping perceptions and raising awareness about public libraries and services they provide. Current media attention mainly focuses on stories about changes to library service provision, library closures and the perceived diminishing role of public libraries due to the internet. It would be wrong to deny changes are occurring in the sector, but we need to ensure these stories are balanced with reports of library openings and service improvements and how lives of individuals and communities have been improved through interaction with library services.
 
@@ -1066,8 +1075,6 @@ The Taskforce will:
 > “Libraries store the energy that fuels the imagination. They open up windows to the world and inspire us to explore and achieve, and contribute to improving our quality of life.”
 > — Sidney Sheldon, writer and producer.
 
-Sidney Sheldon, writer and producer
-
 #### Libraries deliver:
 
 - spaces and opportunities for people to do, dream and create
@@ -1082,7 +1089,7 @@ Sidney Sheldon, writer and producer
 - people see libraries as local creative hubs where exploration, experimentation, pursuing of cultural interests, and making are encouraged
 - libraries are seen as active partners with professional and amateur cultural and arts organisations to provide cultural experiences and activities within libraries
 
-#### To measure progress against these ambitions, we’ll look at things like:
+#### #### To measure progress against these ambitions, we’ll look at things like:
 
 - what people say about the role their library plays in enriching their lives and increasing their happiness and wellbeing through developing its cultural offering
 - how libraries have extended or enhanced their partnerships with arts and cultural organisations to increase people’s access to, and participation in, a wider range of cultural events and experiences
@@ -1090,6 +1097,7 @@ Sidney Sheldon, writer and producer
 <!-- PAGE: 60 -->
 
 Libraries are an important part of the cultural sector and contribute to achieving the aims of the government’s [Culture White Paper](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/510798/DCMS_The_Culture_White_Paper__3_.pdf). These include increasing participation and access to culture regardless of background, culture contributing to community transformation, and to improved health and wellbeing.
+
 They are cultural hubs within communities - places for enjoyment, inspiration, research, creativity, education, and economic prosperity. They help people gain a sense of place and take pride in their neighbourhoods and communities through local studies work and projects. By bringing the community together to explore and celebrate local people’s shared and differing culture and heritage, they are a powerful force for social cohesion and integration. And increasing participation in cultural activities contributes to health and wellbeing by reducing social isolation.
 
 Libraries provide access and signposting to wider cultural activities, objects, knowledge and sites to spur inspiration. They encourage individuals’ creativity through activities and promotion: for example through play and rhyme sessions, by running writers’ groups, by promoting local authors and adding self-published authors’ works to the national bibliographic record, hosting [musical activities](http://goscl.com/digital-music-making/), or supporting music groups by lending out performance sets.
@@ -1107,8 +1115,6 @@ The Arts Council, along with other members of the Taskforce such as The Reading 
 > “A public library is the most democratic thing in the world…If you read, you can learn to think for yourself.”
 > — Doris Lessing, novelist, poet, playwright, and librettist.
 
-Doris Lessing, novelist, poet, playwright, and librettist
-
 #### Libraries deliver:
 
 - access to a range of books and reading materials and expert staff
@@ -1122,7 +1128,7 @@ Doris Lessing, novelist, poet, playwright, and librettist
 - all library services offering a range of reading/literacy programmes and activities with an increase in the number of children, young people, adults and families participating (both as readers and volunteers) and, as a result, increased reading for pleasure
 - stronger partnerships between public libraries and local schools
 
-#### To measure progress against these ambitions, we’ll look at things like:
+#### #### To measure progress against these ambitions, we’ll look at things like:
 
 - what people say about the role their library plays in encouraging them to develop their reading, whether to increase literacy skills or their reading for pleasure
 - the extent to which libraries are seen by schools as valued partners in developing reading skills
@@ -1141,16 +1147,14 @@ Libraries ensure everyone has free access to books and literature regardless of 
 
 A 2016 Organisation for Economic Co-operation and Development (OECD) report [highlighted literacy challenges in England](http://www.oecd.org/unitedkingdom/building-skills-for-all-review-of-england.pdf). One in 10 graduates leave university with low levels of numeracy and literacy, and over 40% of unemployed people have low basic literacy skills. Libraries play a crucial role in improving and supporting literacy, partnering with other education and skills providers. [PIRLS](http://timssandpirls.bc.edu/) is an assessment of reading comprehension that has been monitoring trends in student achievement at five-year intervals in countries around the world since 2001. We want to see an improvement between the 2016 and 2021 scores for England, resulting in England leading in Europe. Progress against this will be tracked by the Department for Education.
 
-Initiatives such as the BookTrust’s [Bookstart ](http://www.bookstart.org.uk/)programme, The Reading Agency’s [Summer Reading Challenge](http://summerreadingchallenge.org.uk/), [Reading Hack](https://readingagency.org.uk/young-people/004-get-involved/readinghack-project/), [Reading Ahead](https://readingagency.org.uk/adults/quick-guides/reading-ahead/) and the National Literacy Trust’s [Literacy Hubs](http://www.literacytrust.org.uk/communities/literacy_hubs) support and deliver improvements in both children and adults’ literacy. We want to see their reach extended and participation in them increased.
+Initiatives such as the BookTrust’s [Bookstart](http://www.bookstart.org.uk/) programme, The Reading Agency’s [Summer Reading Challenge](http://summerreadingchallenge.org.uk/), [Reading Hack](https://readingagency.org.uk/young-people/004-get-involved/readinghack-project/), [Reading Ahead](https://readingagency.org.uk/adults/quick-guides/reading-ahead/) and the National Literacy Trust’s [Literacy Hubs](http://www.literacytrust.org.uk/communities/literacy_hubs) support and deliver improvements in both children and adults’ literacy. We want to see their reach extended and participation in them increased.
 
 <!-- PAGE: 63 -->
 
 ### 9.3 Outcome 3: Increased digital access and literacy
 
 > “Being digitally capable can make a significant difference to individuals and organisations day to day. For individuals, this can mean cutting household bills, finding a job, or maintaining contact with distant friends and relatives. For organisations, going online can provide ways to reach more customers and reduce operating costs. The internet also provides broader benefits, by helping to address wider social and economic issues like reducing isolation and supporting economic growth.”
-> — Government Digital Inclusion Strategy[^102].
-
-[Government Digital Inclusion Strategy](https://www.gov.uk/government/publications/government-digital-inclusion-strategy)
+> — [Government Digital Inclusion Strategy](https://www.gov.uk/government/publications/government-digital-inclusion-strategy)[^102].
 
 #### Libraries deliver:
 
@@ -1167,7 +1171,7 @@ Initiatives such as the BookTrust’s [Bookstart ](http://www.bookstart.org.uk/)
 - people perceive public libraries as being places they can go to co-create and share expertise using cutting edge technology, for example, through makerspaces
 - high quality 24/7 online access, seamlessly integrated with physical aspects of public library services, available through a Single Library Digital Presence (SLDP)
 
-#### To measure progress against these ambitions, we’ll look at things like:
+#### #### To measure progress against these ambitions, we’ll look at things like:
 
 - what people say about the role their library plays in supporting their access to digital services and resources, whether through technology provision or training
 - how people are developing and using higher-level digital skills acquired through using their library
@@ -1200,8 +1204,6 @@ The increasing volume of online resources means libraries have a growing role in
 > “Where do you look when you don’t even know what you want to do or what you are relevant for any more? I feel the library is full of options that I wouldn’t think were possible.”
 > — Respondents in Taskforce user research interviews, 2015.
 
-Respondents in Taskforce user research interviews, 2015
-
 #### Libraries deliver:
 
 - improved life chances
@@ -1217,7 +1219,7 @@ Respondents in Taskforce user research interviews, 2015
 - education providers, such as schools and adult education organisations, want to partner with library services to provide extended support (such as homework clubs, ESOL support, class visits, etc)
 - through library support, people have more positive perceptions of their ability to participate in, engage with, and function in, today’s information society
 
-#### To measure progress against these ambitions, we’ll look at things like:
+#### #### To measure progress against these ambitions, we’ll look at things like:
 
 - what people say about the role their library plays in supporting them to achieve their learning goals, formal or informal, and their ability to handle information competently, confidently and safely
 - the extent to which education providers such as schools and adult education services regard, and work with, libraries as valued partners in supporting the formal learning they lead on
@@ -1235,9 +1237,7 @@ Knowledge is increasingly recognised as [a driver of productivity and economic g
 ### 9.5 Outcome 5: Healthier and happier lives
 
 > “Many of our service users experience extreme and debilitating levels of social isolation and exclusion. In this context libraries become places of warmth, welcome, safety, access to information and support, and crucially gateways to much needed human interaction.”
-> — Beatrice Fraenkel, Chairman of Mersey Care NHS Trust[^120].
-
-[Beatrice Fraenkel, Chairman of Mersey Care NHS Trust](https://www.bma.org.uk/connecting-doctors/bmaspace/f/21/t/1493)
+> — [Beatrice Fraenkel, Chairman of Mersey Care NHS Trust](https://www.bma.org.uk/connecting-doctors/bmaspace/f/21/t/1493)[^120].
 
 #### Libraries deliver:
 
@@ -1253,7 +1253,7 @@ Knowledge is increasingly recognised as [a driver of productivity and economic g
 - people who are housebound, or who have dementia or autism, and their carers feel more connected and supported to manage in the community, and maintain their independence and wellbeing as a result of their contact with libraries
 - library users are enabled to self-care and self-manage their health, participate in shared decision-making with healthcare professionals, and are more health literate
 
-#### To measure progress against these ambitions, we’ll look at things like:
+#### #### To measure progress against these ambitions, we’ll look at things like:
 
 - what people say about the role their library plays in helping them manage their health independently through providing trusted and quality-assured information, support and guidance
 - where libraries work with healthcare partners such as NHS and public health providers, clinical commissioning groups and Sustainability and Transformation Plan committees, improved measures of health outcomes for patients and efficiency and efficacy savings for health bodies
@@ -1279,9 +1279,7 @@ Norfolk librarians received [Dementia Friends training](http://www.seapn.org.uk/
 ### 9.6 Outcome 6: Greater prosperity
 
 > “At the beginning, I accessed as much information as I could as the library was a full jug and I was an empty glass. I used the information in the library to fill my knowledge in terms of the market, how to go about taking things to market, but mostly for making contacts with people through Manchester Inventors Group. I was looking for anything and everything depending on what I needed at the time; marketing, market research, books on manufacturing, trade magazines on PR’s, literally anything I could get my hands on. The Business & IP Centre saved me thousands.”
-> — Russell Clifton, founder of Ruk-Bug (an all-terrain pushchair)[^131].
-
-[Russell Clifton, founder of Ruk-Bug](https://www.gov.uk/government/case-studies/bipc-supporting-small-businesses-ruk-bug) (an all-terrain pushchair)
+> — [Russell Clifton, founder of Ruk-Bug](https://www.gov.uk/government/case-studies/bipc-supporting-small-businesses-ruk-bug) (an all-terrain pushchair)[^131].
 
 #### Libraries deliver:
 
@@ -1298,7 +1296,7 @@ Norfolk librarians received [Dementia Friends training](http://www.seapn.org.uk/
 
 - people recognise the benefits of building skills through volunteering opportunities in the library
 
-#### To measure progress against these ambitions, we’ll look at things like:
+#### #### To measure progress against these ambitions, we’ll look at things like:
 
 - what people say about the role their library plays in supporting them to set up or grow a business
 - the success of people getting into work through skills development, advice or support provided by library services and their partners
@@ -1316,8 +1314,7 @@ Libraries help develop the skills people need in the world of work. They do this
 ### 9.7 Outcome 7: Stronger, more resilient communities
 
 > “A library in the middle of a community is a cross between an emergency exit, a life-raft and a festival. They are cathedrals of the mind; hospitals of the soul; theme parks of the imagination. On a cold rainy island, they are the only sheltered public spaces where you are not a consumer, but a citizen instead.”
-> — Caitlin Moran, journalist, author and broadcaster.
-Caitlin Moran, journalist, author and broadcaster at The Times
+> — Caitlin Moran, journalist, author and broadcaster at The Times.
 
 #### Libraries deliver:
 
@@ -1338,7 +1335,7 @@ Caitlin Moran, journalist, author and broadcaster at The Times
 
 <!-- PAGE: 72 -->
 
-To measure progress against these ambitions, we’ll look at things like:
+#### To measure progress against these ambitions, we’ll look at things like:
 
 - what people say about the role their library plays in meeting their needs and those of their community
 - whether our ‘libraries first’ approach is being adopted by central and local government
@@ -1351,7 +1348,7 @@ This makes libraries a logical place to develop as community hubs, where local p
 
 Public libraries contribute directly to community cohesion by creating a sense of place for their users. Local studies work brings communities together by exploring and celebrating local people’s differing and shared culture and heritage. Libraries also provide a valuable introduction into a community for newcomers, through assistance with specific needs (such as language training and citizenship support for recent immigrants where required) and, more generally, by using their knowledge to marshal a wealth of information on the local area, services and community.
 
-Libraries can also play a major role in work to combat disadvantage. [35.8%of people living in the most disadvantaged areas visit their library](http://www.cilip.org.uk/blog/who-uses-public-libraries). DCMS has announced a £4 million Libraries: Opportunities for Everyone innovation fund to pilot library service projects that provide people with opportunities that they might not have otherwise. We’ll evaluate the funded projects to see which approaches are most successful, then encourage wider adoption of and investment in them.
+Libraries can also play a major role in work to combat disadvantage. [35.8% of people living in the most disadvantaged areas visit their library](http://www.cilip.org.uk/blog/who-uses-public-libraries). DCMS has announced a £4 million Libraries: Opportunities for Everyone innovation fund to pilot library service projects that provide people with opportunities that they might not have otherwise. We’ll evaluate the funded projects to see which approaches are most successful, then encourage wider adoption of and investment in them.
 
 <!-- PAGE: 73 -->
 
@@ -1366,6 +1363,7 @@ Volunteering plays an increasing part in supporting many activities in libraries
 Our [action plan](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/603108/Ambition_Action_Plan_December_2016.pdf) says how we’ll achieve the ambitions outlined here. It sets out all of the actions highlighted throughout the document and says who will be leading on them and the expected timescales. It also covers the challenges that we’re making to central and local government.
 
 It’s published as a separate document that we’ll review continually and update every year.
+
 Alongside this, we’ll also continue to [report every 6 months](https://www.gov.uk/government/collections/progress-reports) on the progress we’ve made.
 
 <!-- PAGE: 75 -->
@@ -1466,8 +1464,7 @@ We asked people to state the things they would most like to see in the action pl
 3. funding
 4. data
 
-These are reflected in our action plan priorities and our challenges to central and local
-government.
+These are reflected in our action plan priorities and our challenges to central and local government.
 
 <!-- PAGE: 81 -->
 
@@ -1479,7 +1476,7 @@ Dr Paul Blantern is the Chair of the Taskforce as well as being the Chief Execut
 
 Kathy Settle became the Chief Executive for the Taskforce in April 2015. She was previously the Director for Digital Policy and Departmental Engagement at the Government Digital Service, Cabinet Office.
 
-#### Taskforce member organisations
+### Taskforce member organisations
 
 [Arts Council England](http://www.artscouncil.org.uk/what-we-do/supporting-libraries/) is the development agency for libraries in England, and builds on the vision and priorities set out in [Envisioning the library of the future](http://www.artscouncil.org.uk/sector-resilience/envisioning-library-future). It has invested over £10.5 million in library services and offers its expertise for the benefit of the sector (including Taskforce members) to enable the delivery of sector objectives. Across the country it convenes single cultural conversations connecting the arts, museums and libraries with senior council and university leaders.
 
@@ -1509,17 +1506,16 @@ The [Reading Agency](https://readingagency.org.uk/about/partners/) is a charity 
 
 Figure 1 and Figure 2: created by Stephen Jones, [Kobalt](http://www.kobaltdesign.co.uk/), based on an initial draft done by CILIP and research done by Cassie Robinson.
 
-Figure 3: created by Stephen Jones, [Kobalt](http://www.kobaltdesign.co.uk/), based on an initial draft done by CILIP. Citations for the statistics used, clockwise from top left :
+Figure 3: created by Stephen Jones, [Kobalt](http://www.kobaltdesign.co.uk/), based on an initial draft done by CILIP. Citations for the statistics used, clockwise from top left:
 
 1. Cultural and creative enrichment: figures provided by Arts Council England
 2. Increased reading and literacy: 755,208 children took part in the Summer Reading Challenge in UK libraries in 2016 Source: [The Reading Agency](https://readingagency.org.uk/news/media/summer-reading-challenge-2017-theme-revealed.html).
 3. Helping everyone achieve their full potential: 10 million academic journal articles provided free across UK Source: [Access to Research](http://www.accesstoresearch.org.uk/about)
 4. Greater prosperity: £38 million in added value to UK economy in 2013 to 2015 by Enterprising libraries Source: [British Library](http://www.bl.uk/britishlibrary/~/media/bl/global/business%20and%20ip%20centre/documents/270-001%20british%20library%20enterprising%20libraries%20infographic-with%20trims.pdf)
 5. Stronger, more resilient communities: 224.6 million visits in 2014 to 2015. Source: “Number of physical visits for library purposes” - Table M Library Users. The Chartered Institute of Public Finance and Accountancy, (2015). Public library statistics 2015 to 2016 estimates and 2014 to 2015 actuals. CIPFA. [actual number is 224,636 million] More than visits to Premier League football games, the cinema and the top 10 UK tourist attractions combined. Sources:
-
-- [Premier League: 27.5 million](http://www.worldfootball.net/attendance/eng-premier-league-2014-2015/3/)
-- [UK cinema audience: 151.3 million](http://www.cinemauk.org.uk/the-industry/facts-and-figures/uk-cinema-admissions-and-box-office/annual-admissions/)
-- [combined top 10 attractions visits for 2015: 42,782,803](http://www.alva.org.uk/details.cfm?p=423)
+   - [Premier League: 27.5 million](http://www.worldfootball.net/attendance/eng-premier-league-2014-2015/3/)
+   - [UK cinema audience: 151.3 million](http://www.cinemauk.org.uk/the-industry/facts-and-figures/uk-cinema-admissions-and-box-office/annual-admissions/)
+   - [combined top 10 attractions visits for 2015: 42,782,803](http://www.alva.org.uk/details.cfm?p=423)
 6. Healthier and happier lives: £27.5 million saving to NHS through public library services. Source: [Arts Council England](http://www.artscouncil.org.uk/sites/default/files/download-file/The%20health%20and%20wellbeing%20benefits%20of%20public%20libraries.pdf)
 7. Improved digital access and literacy: 26 million hours of internet access provided in 2014 to 2015. Source: The Chartered Institute of Public Finance and Accountancy, (2015). Public library statistics 2015 to 2016 estimates and 2014 to 2015 actuals.
 
@@ -1577,7 +1573,9 @@ Figure 3: created by Stephen Jones, [Kobalt](http://www.kobaltdesign.co.uk/), ba
 <!-- PAGE: 92 -->
 
 © Copyright 2016.
+
 This publication is licensed under the terms of the Open Government Licence v3.0 except where otherwise stated.
+
 To view this licence, either:
 
 - visit www.nationalarchives.gov.uk/doc/open-government-licence/version/3
@@ -1587,13 +1585,19 @@ To view this licence, either:
 Where we have identified any third party copyright information, you will need to obtain permission from the copyright holders concerned.
 
 Contact the Libraries Taskforce team:
+
 Email: librariestaskforce@culture.gov.uk
+
 Follow our progress via:
+
 Our website: <https://www.gov.uk/government/groups/libraries-taskforce>
+
 Our blog: <https://librariestaskforce.blog.gov.uk>
+
 Twitter: @LibTaskforce
 
 This publication is available at www.gov.uk/government/publications.
+
 Any enquiries regarding this publication should be sent to librariestaskforce@culture.gov.uk.
 
 ## Footnotes

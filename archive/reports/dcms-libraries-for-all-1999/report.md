@@ -52,19 +52,17 @@ London SW1Y 5DH
 
 ## Contents
 
-| Section | Page |
-| :--- | ---: |
-| **Foreword by Chris Smith** | 4 |
-| **Executive Summary of Key Policy Objectives** | 5 |
-| **1 Why a Social Inclusion Policy for Public Libraries?** | 7 |
-| **2 The Social Inclusion Context** | 9 |
-| **3 Identifying the Barriers that Keep People Away** | 12 |
-| **4 The Social Inclusion Policy** | 14 |
-| **5 Means of Achieving those Objectives** | 19 |
-| **6 The Challenges that Libraries Face** | 23 |
-| **7 The Consultation Process** | 24 |
-| **Appendix A – Bibliography** | 25 |
-| **Appendix B – Terms of Reference and List of Policy Group Members** | 26 |
+- Foreword by Chris Smith (p. 4)
+- Executive Summary of Key Policy Objectives (p. 5)
+- 1 Why a Social Inclusion Policy for Public Libraries? (p. 7)
+- 2 The Social Inclusion Context (p. 9)
+- 3 Identifying the Barriers that Keep People Away (p. 12)
+- 4 The Social Inclusion Policy (p. 14)
+- 5 Means of Achieving those Objectives (p. 19)
+- 6 The Challenges that Libraries Face (p. 23)
+- 7 The Consultation Process (p. 24)
+- Appendix A – Bibliography (p. 25)
+- Appendix B – Terms of Reference and List of Policy Group Members (p. 26)
 
 <!-- PAGE: 5 -->
 
@@ -231,7 +229,9 @@ This guidance reflects these aims and the PAT10 recommendations. It also reflect
 - Lack of basic skills in reading, writing and communication.
 - Low income and poverty.
 - Direct and indirect discrimination.
+
 <!-- PAGE: 14 -->
+
 - Lack of social contact.
 - Low self esteem.
 - Lack of permanent fixed address.
@@ -268,7 +268,7 @@ Mainstreaming means putting a principle at the heart of policy making or the dev
 
 Public library and information services should be available and accessible to everyone. To help to realise this goal, libraries should provide services to specific groups of citizens, such as older people and people with disabilities, to help them overcome their exclusion and enable them to be more active and informed. We encourage public library authorities to use mobile library services, particularly drawing on volunteers, to deliver books to housebound people in the community.
 
-> **SHROPSHIRE COUNTY COUNCIL: TAILORING SERVICES TO MEET THE NEEDS OF MINORITY GROUPS: SHROPSHIRE COMMUNITY CARE MOBILE LIBRARY**
+> ### SHROPSHIRE COUNTY COUNCIL: TAILORING SERVICES TO MEET THE NEEDS OF MINORITY GROUPS: SHROPSHIRE COMMUNITY CARE MOBILE LIBRARY
 >
 > Shropshire County Council provide a specially adapted mobile library to serve elderly and disabled members of the community. This vehicle visits 120 day centres, residential and care homes and sheltered accommodation throughout the County Library area, on a five-week rota. Purchase of the vehicle, which can be lowered to provide ground-level access, was sponsored by the Rural Development Commission, and the publishers Alderscroft, and Mills and Boon. It is mainly stocked with large print and talking books, and has a computerised library catalogue. The library also provides small deposit book collections at the residential and care homes, and supports care workers in their further education studies.
 
@@ -278,7 +278,7 @@ It is important that where authorities propose to offer services to overcome soc
 
 <!-- PAGE: 16 -->
 
-> **ISLINGTON LIBRARY SERVICES FOR BLACK AND OTHER ETHNIC MINORITY GROUPS**
+> ### ISLINGTON LIBRARY SERVICES FOR BLACK AND OTHER ETHNIC MINORITY GROUPS
 >
 > Islington Library Service liaises closely with fifty different ethnic minority groups within the Borough. Outreach librarians talk to the groups to ascertain their library and information needs, and involve them in the selection and acquisition of materials. Acting in partnership, the library supports the groups in promoting their ethnic culture, runs education programmes such as ‘English as a second language’, and trains the co-ordinators in information provision. Library material is translated into fifteen key minority languages. The outreach librarians have a regular visit programme to the groups to provide ongoing support and review needs, and the head of the library service has a twice-yearly consultation meeting with representatives from the black and other ethnic minority communities.
 
@@ -286,7 +286,7 @@ It is important that where authorities propose to offer services to overcome soc
 
 Libraries have an important role to play as a public space, often acting as a focal point within communities. An important feature should be their non-intimidating and neutral nature, and this can be helpful in providing information and services for socially excluded groups. The existing network of library buildings is not always conveniently placed to attract socially excluded people, but the provision of new facilities requires long term planning and, often, additional resources. Much can be done in the meantime to meet local need, drawing on the adaptability afforded by mobile library facilities and other outreach services. Facilities to meet the need of socially excluded people may not need to be in dedicated library buildings at all. There is plenty of scope for linking library services to business, community or other facilities in the locality.
 
-> **SEASIDE, EASTBOURNE: NEW METHODS OF LIBRARY PROVISION**
+> ### SEASIDE, EASTBOURNE: NEW METHODS OF LIBRARY PROVISION
 >
 > In Seaside, a deprived area of Eastbourne, the local library was being used by only 5% of the local population, and was located in a large building with maintenance problems for which East Sussex library service had tried to find other uses without success. After consultation with the local community, the service was reorganised. It is now provided from five locations, each within five minutes walk of the old library building and each aimed at different target markets with opening times to suit. A staffed library is already in operation in St Aidan’s Methodist Church, which fits around regular religious use of the building. Other outlets include a residential care home, a local pub and a local branch of a national bank. In addition, a mobile library will serve the area.
 
@@ -296,7 +296,7 @@ Opening hours should be ‘family friendly’ and convenient. Restrictive openin
 
 <!-- PAGE: 17 -->
 
-> **ESSEX LIBRARY AND INFORMATION SERVICE: EXTENSION OF ACCESS TIMES: ESSEX LIBRARIES SUNDAY OPENING**
+> ### ESSEX LIBRARY AND INFORMATION SERVICE: EXTENSION OF ACCESS TIMES: ESSEX LIBRARIES SUNDAY OPENING
 >
 > Between October 1998 and June 1999, Essex County Council ran a pilot scheme to open five libraries on Sunday afternoons. This initiative was linked to the National Year of Reading. A customer survey was undertaken to evaluate effectiveness of Sunday opening. This showed that on average 384 people visited each library on a Sunday and the vast majority had chosen to go then simply because they had more time to do so. Around a fifth used the library on Sunday because it meant that the whole family could come together. Sunday opening also appeared to attract a greater proportion of younger and middle aged people than opening hours during the week. Following the success of the scheme, Essex County Council approved funding to open one library in each District Council area every Sunday. From October 3 1999, twelve libraries including the five pilots will be open on Sundays.
 
@@ -306,7 +306,7 @@ It has been suggested that although they are based in the community, some librar
 
 Correcting this will help to ensure that library services become embedded into the local community. They should be regarded as a community facility, rather than simply a council service. Opportunities should be taken for libraries to support other kinds of community need, and in doing so become more joined-up with other local authority services.
 
-> **LIBRARY SERVICES IN THE MOSS SIDE MILLENNIUM POWERHOUSE**
+> ### LIBRARY SERVICES IN THE MOSS SIDE MILLENNIUM POWERHOUSE
 >
 > The Powerhouse is a new youth centre being developed in the Moss Side area of Manchester. It will provide a library and information centre (which will also provide careers advice) together with an ICT suite, music and arts studios, fitness centre, sports hall and performance area, café, creche and residential wing. This has involved the library service in a partnership approach with other Council services, private companies and community groups. A young people’s librarian has been recruited who is also trained in youth work. The aim is to involve the local community in stock selection and marketing the library facilities.
 
@@ -316,7 +316,7 @@ In order to promote their role as community resource centres, library authoritie
 
 <!-- PAGE: 18 -->
 
-> **TRAFFORD LIBRARY SERVICE: CO-LOCATING LIBRARIES WITH LOCAL SERVICES**
+> ### TRAFFORD LIBRARY SERVICE: CO-LOCATING LIBRARIES WITH LOCAL SERVICES
 >
 > Trafford library and information services has integrated three of its smaller libraries into existing and well-used facilities in nearby locations. Lostock branch library combined with a school library to create Lostock Community and School Library in December 1998. The following January, Greatstone and Bowfell libraries opened in local leisure centres. Both of the libraries co-located with leisure facilities use self-issue computer terminals, a significant innovation for Trafford, which enables the service to remain open when unstaffed. The new locations and the extended opening hours are very popular with young people, and the number of users has increased.
 
@@ -324,7 +324,7 @@ In order to promote their role as community resource centres, library authoritie
 
 Libraries are major learning resource centres. They should ideally develop this role to include the provision of homework facilities. For the community as a whole they should focus on developing facilities for informal and self-directed learning.
 
-> **PEACEHAVEN: THE LIBRARY AS A LOCAL LEARNING RESOURCE CENTRE**
+> ### PEACEHAVEN: THE LIBRARY AS A LOCAL LEARNING RESOURCE CENTRE
 >
 > Peacehaven Library, located in the Meridian Shopping Centre, is a modern facility which contains almost thirty computer terminals. The library provides a homework club with six sessions a week, each of two hours duration. The convenient timing of sessions together with the range of computer equipment available, has encouraged as many as 40 children to attend some sessions. ICT training is also provided for the public through a partnership between the library service and Lewes Tertiary College and backed by local employers. An additional community benefit is that the Tertiary College now holds a range of adult education courses at the library.
 
@@ -332,7 +332,7 @@ Libraries are major learning resource centres. They should ideally develop this 
 
 The Government is making a significant national investment in ICT through the New Opportunities Fund. It is important that access to ICT is available to all, including support and training for users. This service could extend to the provision of a personal e-mail address for all who want one. As part of this process, public library authorities should consider whether their charging policies for ICT use are consistent with a policy of mainstreaming social inclusion.
 
-> **SUNDERLAND ELECTRONIC VILLAGE HALLS**
+> ### SUNDERLAND ELECTRONIC VILLAGE HALLS
 >
 > The Sunderland Libraries are opening the doors to ICT for all by developing a network of ‘electronic village halls’ throughout the City. Five have been opened so far and they are based in library buildings, a further education college, a community business centre, and around a community and voluntary group network. They provide free access to PCs and the Internet, a wide range of software for adults and children, and trained staff available to help users. They also run a range of free IT courses, homework support, and support lifelong learning with Computers Don’t Bite, University for Industry, and IT for All.
 
@@ -342,7 +342,7 @@ The Government is making a significant national investment in ICT through the Ne
 
 Public libraries can be a key partner in a consortium of learning networks. They should join with other learning organisations to provide a comprehensive service to the community. Libraries should be included as central players within the membership of the lifelong learning partnerships being developed by local authorities.
 
-> **SEACROFT, LEEDS: BOOKSTART, A SCHEME TO ENCOURAGE PARENTS TO BRING BABIES TO THE LIBRARY**
+> ### SEACROFT, LEEDS: BOOKSTART, A SCHEME TO ENCOURAGE PARENTS TO BRING BABIES TO THE LIBRARY
 >
 > Leeds Library and Information Services, in partnership with a local cosmetic company, Elida Fabergé, Social Services and the East Leeds Family Learning Centre, runs the Bookstart scheme in the East Leeds area. The scheme covers the four branch libraries of East Leeds. Since April 1999, every new mother receives a Bookstart bag from the health visitor on their seven-month visit. The bag contains a leaflet and poster about Bookstart, a questionnaire about the parents’ current use of the library, a wall chart and a board book. Elida Fabergé, the sponsors, are keen to encourage literacy among the local community, who form the majority of their workforce. About 60 packs have been given out each month since the scheme began. The aim of the scheme is to promote reading with children, particularly among parents who do not see themselves as natural readers, and to encourage parents to join their babies to the library even if they are not members themselves. The East Leeds Family Learning Centre also runs, in collaborations with Leeds Library Service, a Second Chance School and a joint school library for all the primary schools in the Seacroft and Manston area.
 
@@ -350,7 +350,7 @@ Public libraries can be a key partner in a consortium of learning networks. They
 
 Library authorities should recognise the need to work on a variety of geographical levels. Provision on an authority-wide scale may be too narrow for some purposes. Working regionally on ICT infrastructure issues or minority languages stock provision, for example, may bring significant advantages in terms of effective delivery and economies of scale.
 
-> **GATESHEAD CENTRAL LIBRARY: DELIVERING LIBRARY SERVICES ON A REGIONAL BASIS: THENORTHEAST.COM**
+> ### GATESHEAD CENTRAL LIBRARY: DELIVERING LIBRARY SERVICES ON A REGIONAL BASIS: THENORTHEAST.COM
 >
 > Twelve local authorities are in partnership to provide the North of England’s official web site. Administered by Gateshead Central Library, this is a gateway to over 280 public library service points in the region; and has over 1,500 links to local web sites, from the arts to business, sport to travel and tourism. This project is supported by LIBERATOR, the European Commission’s DGXIII Telematics for Libraries Programme. The web site can be accessed at <http://thenortheast.com>.
 
@@ -366,7 +366,7 @@ This requires an holistic approach across the local authority. A starting point 
 
 Once these groups have been identified, the authority will then need to engage with them in order to establish their information and communication needs and how they can best be delivered. The representatives of the groups will need to be involved in developing and establishing the service, and monitoring its success.
 
-> **BRADFORD CENTRAL LIBRARY: X-CHANGE TEENAGE LIBRARY: ADAPTING THE SERVICE TO THE AUDIENCE**
+> ### BRADFORD CENTRAL LIBRARY: X-CHANGE TEENAGE LIBRARY: ADAPTING THE SERVICE TO THE AUDIENCE
 >
 > Bradford Central Library adapted a poorly used newspaper reading room into a teenage library for 13 to 18 year olds, following consultation with current young users. The facility was created in 1985, and since then has remained very popular with the young people of the area. The central library in Bradford is unusual in that it serves as a local library for people living in the inner city, the majority of whom are Asian. 70 – 80% of Xchange users are from ethnic minorities, and the facility has been adopted by young people as a place to spend time after school and at weekends. Xchange contains books and music tapes which members can borrow. Borrowing books is free although there is a charge for borrowing tapes. Users can access the Internet on the computer, and the library hopes to make word-processing available in the next year. In the first years of Xchange, staff were concerned that the majority of users were boys, and that few girls visited regularly. There have been experiments with girls only sessions but these have not been as successful as hoped. Girls do, increasingly, use the room, especially for borrowing books, but it still seems to be mainly boys who value having somewhere to meet and spend time with friends. The library regularly carries out surveys of Xchange users.
 
@@ -376,7 +376,7 @@ Once these groups have been identified, the authority will then need to engage w
 
 The starting point should be to review the services that are currently provided by the authority, particularly those aimed at minority groups. The key questions are: *How far does the service meet the needs of all sections of the community,* and *Is it helping to combat social exclusion?* This should take into account other relevant authority strategies relating to IT, poverty and equal opportunities, and the existence of community/voluntary sector information networks.
 
-> **MERTON LIBRARY AND INFORMATION SERVICE: ASSESS AND REVIEW CURRENT PRACTICE**
+> ### MERTON LIBRARY AND INFORMATION SERVICE: ASSESS AND REVIEW CURRENT PRACTICE
 >
 > Best Value principles have been used to review library and heritage services in the London Borough of Merton. Each service area was challenged in terms of “how far does this service meet the needs of all sections of the community” and “is it helping to combat social exclusion”. This led to a new specification for each service being developed. The specifications were informed by comparing them with similar authorities, and an assessment of alternative local providers (competition). Account was also taken of the existing Council corporate policies on equal opportunities, combatting poverty, and information and communications technology. The specifications were then the subject of consultation with all key stakeholders, including users, non-users staff and Council members. The revised specifications will provide the framework for a new service structure, staff structure and a strategy for achieving cultural change within the library service.
 
@@ -392,7 +392,7 @@ In addition to making new facilities or services available, it is important to r
 
 <!-- PAGE: 22 -->
 
-> **BIRMINGHAM LIBRARY SERVICE: TRAINING LIBRARY STAFF FOR SOCIAL INCLUSION**
+> ### BIRMINGHAM LIBRARY SERVICE: TRAINING LIBRARY STAFF FOR SOCIAL INCLUSION
 >
 > Under the broad heading of Equalities Training Programme, a series of training workshops are being developed by Birmingham library service. Initially these are for community librarians (local managers) but will increasingly be adapted for all staff. The themes recognise the need to support librarians with awareness training on a variety of equality issues on a regular basis. Topics include mental health customer care, issues and resources for gay people, poverty awareness, issues facing the African-Caribbean community, dyslexia information and Asian literature in English. Speakers have included students of English for speakers of other languages, black British writers, Irish writers, writers from India, Pakistan and Bangladesh. In all cases speakers are invited from relevant voluntary and statutory groups.
 
@@ -404,7 +404,7 @@ As well as making new services available, it is important that they are publicis
 
 It is important that the outcomes and success of the service are regularly evaluated against predetermined objectives, criteria for success and performance indicators. This will enable libraries to demonstrate the difference they make to local people, learn lessons, and make further improvements to their service. Evaluation should start at the beginning of the process, and relate to the Annual Library Plan.
 
-> **BIRMINGHAM LIBRARY SERVICE: EVALUATE SUCCESS AND REVIEW**
+> ### BIRMINGHAM LIBRARY SERVICE: EVALUATE SUCCESS AND REVIEW
 >
 > Birmingham’s Library Services at Home provides a library service to over 2000 housebound individuals and to a large number of residential homes and day-centres. In 1996 a service user survey demonstrated that there was a very low take up of the service from members of the African Caribbean community. The library service carried out research into the reasons for the low take up and a number of recommendations were made. These focussed on the need for culturally sensitive personal contact, and encouraging trust and relationships between the community and the library service. The research also highlighted the need the provide relevant resources in print and on audio tape, including religious material, and books and photographs about the Caribbean. Following the research, Birmingham library service have recruited staff from the African Caribbean community, and hold regular events to encourage reading and use of libraries. The number of people from the African Caribbean community using the Library Services at Home has risen from five to over fifty. The service is now re-evaluating the scheme to identify further improvements.
 

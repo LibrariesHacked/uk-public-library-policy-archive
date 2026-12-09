@@ -32,6 +32,7 @@ topics:
 # Libraries Taskforce: Six Month Progress Report (April to September 2019)
 
 **Ninth Progress Report to Ministers and the Local Government Association**
+
 *2019-11-05*
 
 ---
@@ -52,8 +53,8 @@ The [Libraries Taskforce](https://www.gov.uk/government/groups/libraries-taskfor
 
 The Taskforce undertakes a wide variety of activities through collective and individual member actions. This collaborative approach has helped build stronger links across the library sector, as well as increased the impact we can make in promoting the continuing value of libraries. The Taskforce publishes [progress reports](https://www.gov.uk/government/collections/progress-reports) every 6 months. This eighth progress report covers April 2019 to September 2019. It includes:
 
-* progress on commitments in the [Action Plan](https://www.artscouncil.org.uk/sites/default/files/download-file/Libraries_Taskforce_Action_Plan_0.pdf) to March 2020 that accompanies [Libraries Deliver: Ambition for Public Libraries in England 2016 to 2021](https://www.gov.uk/government/publications/libraries-deliver-ambition-for-public-libraries-in-england-2016-to-2021). Details of both documents are set out in Annex B
-* the areas of work the Libraries Taskforce will focus on over the next 6 months
+- progress on commitments in the [Action Plan](https://www.artscouncil.org.uk/sites/default/files/download-file/Libraries_Taskforce_Action_Plan_0.pdf) to March 2020 that accompanies [Libraries Deliver: Ambition for Public Libraries in England 2016 to 2021](https://www.gov.uk/government/publications/libraries-deliver-ambition-for-public-libraries-in-england-2016-to-2021). Details of both documents are set out in Annex B
+- the areas of work the Libraries Taskforce will focus on over the next 6 months
 
 ## 3. What we have done between April and September 2019
 
@@ -105,8 +106,7 @@ DCMS has been working with the Digital Skills team to explore ways to anchor lib
 
 Following the publication of the evaluation of the BIPCs impact, ‘Democratising Entrepreneurship’ funded by Arts Council England, DCMS Libraries and The British Library has been using it to engage with senior officials in BEIS to promote the profile of BIPCs in wider government work to support SME and growth businesses.
 
-The team has engaged with MHCLG on the establishment of the High Streets Taskforce, and with the organisation currently establishing it, to reinforce the role of libraries in its future work; and will build on this as the new Taskforce’s work programme emerges. Arts Council England have asked to be part of this Taskforce.
-DCMS is starting work on the next phase of a Media Literacy strategy, and will ensure that libraries are involved in this. The team is participating in cross-government meetings on disinformation and online media harms, and promoting some of the work already in train across library services (e.g. the [privacy guidelines](https://www.carnegieuktrust.org.uk/news/public-libraries-can-lead-the-way-on-privacy/) developed between Carnegie UK Trust, CILIP and Newcastle City Council) as a model that could be used as a springboard for wider learning and application.
+The team has engaged with MHCLG on the establishment of the High Streets Taskforce, and with the organisation currently establishing it, to reinforce the role of libraries in its future work; and will build on this as the new Taskforce’s work programme emerges. Arts Council England have asked to be part of this Taskforce. DCMS is starting work on the next phase of a Media Literacy strategy, and will ensure that libraries are involved in this. The team is participating in cross-government meetings on disinformation and online media harms, and promoting some of the work already in train across library services (e.g. the [privacy guidelines](https://www.carnegieuktrust.org.uk/news/public-libraries-can-lead-the-way-on-privacy/) developed between Carnegie UK Trust, CILIP and Newcastle City Council) as a model that could be used as a springboard for wider learning and application.
 
 #### Stronger, more resilient communities
 
@@ -128,9 +128,9 @@ DCMS published [basic data](https://data.gov.uk/dataset/public-libraries-in-engl
 
 Representatives from the Taskforce and Research teams at Arts Council England and DCMS have met and agreed the focus for the research paper. The strategy will look at the 3 strands of library sector activity;
 
-* health and wellbeing
-* digital skills and employability
-* literacy and reader development
+- health and wellbeing
+- digital skills and employability
+- literacy and reader development
 
 Taskforce team members and the Arts Council research team are currently working on the new strategy with the intention of presenting a discussion paper at the next Taskforce meeting in December 2019.
 
@@ -138,12 +138,12 @@ Taskforce team members and the Arts Council research team are currently working 
 
 The Taskforce believes that national support through toolkits and guidance, as well as the example set by library services that continue to excel in challenging circumstances, are crucial in helping libraries improve. The Taskforce aims to ensure that best practice is shared with the sector, that practical guidance is readily available and that library services are aware and supported in the use of the available toolkits and resources.
 
-* [Libraries Shaping the Future: good practice toolkit and case studies](https://www.gov.uk/government/collections/libraries-shaping-the-future-report-and-case-studies)
-* [Community Libraries: good practice toolkit and case studies](https://www.gov.uk/government/collections/community-libraries-good-practice-toolkit)
-* [Libraries: alternative delivery models](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit)
-* [Longer-term evidence-based, sustainable planning](https://www.gov.uk/government/publications/longer-term-evidence-based-sustainable-planning-toolkit/longer-term-evidence-based-sustainable-planning-toolkit)
-* [Benchmarking Framework for public libraries](https://www.gov.uk/government/publications/benchmarking-framework-for-library-services)
-* [Makerspaces and Libraries](https://www.gov.uk/government/publications/libraries-and-makerspaces)
+- [Libraries Shaping the Future: good practice toolkit and case studies](https://www.gov.uk/government/collections/libraries-shaping-the-future-report-and-case-studies)
+- [Community Libraries: good practice toolkit and case studies](https://www.gov.uk/government/collections/community-libraries-good-practice-toolkit)
+- [Libraries: alternative delivery models](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit)
+- [Longer-term evidence-based, sustainable planning](https://www.gov.uk/government/publications/longer-term-evidence-based-sustainable-planning-toolkit/longer-term-evidence-based-sustainable-planning-toolkit)
+- [Benchmarking Framework for public libraries](https://www.gov.uk/government/publications/benchmarking-framework-for-library-services)
+- [Makerspaces and Libraries](https://www.gov.uk/government/publications/libraries-and-makerspaces)
 
 DCMS has revised the information available on GOV.UK about its [statutory superintendence role](https://www.gov.uk/government/publications/guidance-on-libraries-as-a-statutory-service/libraries-as-a-statutory-service). This information, used in conjunction with the Taskforce resources, will help to guide and support library services considering major changes to their delivery model.
 
@@ -153,8 +153,7 @@ Libraries Connected has also updated [its website](http://www.librariesconnected
 
 The LGA in partnership with the Arts Council England ran 9 library [peer challenges](https://protect-eu.mimecast.com/s/gZ3CCvlVgunKXfXUgqH) and 3 cultural services peer challenges between March to July 2019. The LGA’s standard corporate peer challenge has been adapted to meet the specific needs of libraries, helping them to evaluate performance, innovate, and think about the future of their service.
 
-Peer challenges are an improvement tool that offer expert, neutral review and advice, providing constructive analysis of the service and helping to identify further opportunities for innovation. Each challenge is tailored around a service’s specific needs. The sector led peer team is made up of a peer challenge manager, a councillor and a peer officer from the sector. Members of the Taskforce team also attended some of the challenges.
-Issues explored included options for different delivery models such as community managed libraries and trusts, the role of volunteers in libraries, commercial opportunities and increased partnership working, strategic planning and visions for the future, how to make the most out of library assets and workforce development and skills in the library sector.
+Peer challenges are an improvement tool that offer expert, neutral review and advice, providing constructive analysis of the service and helping to identify further opportunities for innovation. Each challenge is tailored around a service’s specific needs. The sector led peer team is made up of a peer challenge manager, a councillor and a peer officer from the sector. Members of the Taskforce team also attended some of the challenges. Issues explored included options for different delivery models such as community managed libraries and trusts, the role of volunteers in libraries, commercial opportunities and increased partnership working, strategic planning and visions for the future, how to make the most out of library assets and workforce development and skills in the library sector.
 
 The feedback from the challenges has been extremely positive with many of the senior staff at participating councils going on to become peer officers for other LGA challenges.
 
@@ -210,13 +209,12 @@ On 1 May 2019, Arts Council England hosted an event for its library National Por
 
 Each NPO presented the highlights of its first NPO year, exploring:
 
-* how it was delivering against Arts Council Goals 1, 2 & 5
-* one major benefit from being an NPO and one major challenge
-* whether being an NPO has increased its visibility in their local arts and culture scene
-* what advice would it give to library services considering applying to join the portfolio in the next round?
+- how it was delivering against Arts Council Goals 1, 2 & 5
+- one major benefit from being an NPO and one major challenge
+- whether being an NPO has increased its visibility in their local arts and culture scene
+- what advice would it give to library services considering applying to join the portfolio in the next round?
 
-Chair of the Arts Council, Sir Nicholas Serota, and Director: Libraries and Birmingham, Sue Williamson, then facilitated a brief session to bring together learnings from each other and linking work back to Arts Council Goals.
-Libraries NPOs found the day to be very useful to reflect on their progress so far and seek inspiration and advice from speakers, other NPOs and Arts Council staff to help them consider and explore ways forward.
+Chair of the Arts Council, Sir Nicholas Serota, and Director: Libraries and Birmingham, Sue Williamson, then facilitated a brief session to bring together learnings from each other and linking work back to Arts Council Goals. Libraries NPOs found the day to be very useful to reflect on their progress so far and seek inspiration and advice from speakers, other NPOs and Arts Council staff to help them consider and explore ways forward.
 
 Arts Council’s Libraries Team will be hosting another event, on Arts in Libraries, in February 2020. This event will be open to all library staff, not just NPOs, and will offer support, discussion and ideas for library services wishing to explore running creative activities across their branches.
 
@@ -226,8 +224,7 @@ In August Arts Council England announced 2 major funding programmes in support o
 
 #### Summer reading challenge and evaluation
 
-The Reading Agency ran its 2019 [Summer Reading Challenge](https://summerreadingchallenge.org.uk/news/general/about-space-chase) (SRC) on the theme of Space Chase. It will share the statistics of this round of the SRC after it has compiled the evaluation data in October 2019.
-Following a very competitive tendering process [Renaisi](https://protect-eu.mimecast.com/s/IqqCCQn41hJwKrfxDad1?domain=renaisi.com) were appointed as the external research organisation leading the evaluation of the Summer Reading Challenge. It led an inception meeting in March attended by partners followed by a workshop with a wider advisory group in April to discuss proposed methodology and agreed timelines.
+The Reading Agency ran its 2019 [Summer Reading Challenge](https://summerreadingchallenge.org.uk/news/general/about-space-chase) (SRC) on the theme of Space Chase. It will share the statistics of this round of the SRC after it has compiled the evaluation data in October 2019. Following a very competitive tendering process [Renaisi](https://protect-eu.mimecast.com/s/IqqCCQn41hJwKrfxDad1?domain=renaisi.com) were appointed as the external research organisation leading the evaluation of the Summer Reading Challenge. It led an inception meeting in March attended by partners followed by a workshop with a wider advisory group in April to discuss proposed methodology and agreed timelines.
 
 Following the development of a school sampling framework, recruitment of schools commenced in April with the support of ASCEL regional representatives. This process highlighted some challenges in ensuring both a representative sample within the allocated timeframe and a consistent testing methodology. As these issues would have impacted on the robustness of the quantitative data analysis, it was agreed with ACE that the research schedule would be adjusted to allow more time for school recruitment and for the creation of a consistent testing approach. Work will continue in both of these areas over the autumn to enable the research to take place around the 2020 Challenge.
 
@@ -253,20 +250,20 @@ On 8 July 2019, the British Library published the [‘Democratising Entrepreneur
 
 The independent report showed that the Library’s National Network of 12 Business & IP Centres located in major UK libraries, helped to create:
 
-* 12,288 new businesses, an average of 15 new businesses every working day
-* 7,843 additional jobs
-* a boost to local economies: £78 million gross value added for Business & IP Centre supported businesses
-* an impressive return on public investment: £6.95 for every £1 of public money spent
+- 12,288 new businesses, an average of 15 new businesses every working day
+- 7,843 additional jobs
+- a boost to local economies: £78 million gross value added for Business & IP Centre supported businesses
+- an impressive return on public investment: £6.95 for every £1 of public money spent
 
 During this period, the Business & IP Centres supported 43,000 people through direct face-to-face support, including a free programme of mentoring, training and intellectual property advice available to everyone via their local city or town library. This personalised, accessible approach is breaking through traditional barriers to starting and growing a successful business, reaching people who are under-represented in the business community. Of those who started a new business:
 
-* 55% are women – over twice the national average
-* 31% are from a Black, Asian and Minority Ethnic background - over 6 times the national average
-* 17% are people with a disability
-* 47% are based in the North of England
-* 29% are aged 35 and under
-* 22% are from the most deprived areas of the UK
-* two-thirds are driven by making a social or environmental impact
+- 55% are women – over twice the national average
+- 31% are from a Black, Asian and Minority Ethnic background - over 6 times the national average
+- 17% are people with a disability
+- 47% are based in the North of England
+- 29% are aged 35 and under
+- 22% are from the most deprived areas of the UK
+- two-thirds are driven by making a social or environmental impact
 
 Businesses that have started with these libraries’ help continue to demonstrate impressively strong survival rates. On average, over 40% of businesses fail after their first year of trading, yet of businesses started with the National Network’s support between 2012 and 2018, 9 in 10 were still trading in 2019.
 
@@ -304,8 +301,8 @@ On 2 April British Library, along with 22 public library partners and the nation
 
 The nationwide partnership will deliver:
 
-* public impact – creating unique services and memorable experiences for the Network’s audiences
-* knowledge exchange – sharing skills and resources for professional development
+- public impact – creating unique services and memorable experiences for the Network’s audiences
+- knowledge exchange – sharing skills and resources for professional development
 
 LKN will continue to develop cultural and learning activities centred on improving the experience of public library users.
 
@@ -315,8 +312,7 @@ Between November 2018 and March 2019, CILIP and Libraries Connected collaborated
 
 The study, funded by Carnegie UK, consulted with stakeholders on the best way for Libraries Connected and CILIP to work with national funders to support the public library sector and looked at contrasting models for public library delivery internationally, including those found in Northern Ireland, Australia, USA, Holland and Finland.
 
-The [final report](https://www.librariesconnected.org.uk/resource/scoping-study-towards-blueprint-public-library-development)
- was published on 26 September 2019.
+The [final report](https://www.librariesconnected.org.uk/resource/scoping-study-towards-blueprint-public-library-development) was published on 26 September 2019.
 
 #### Regional Support Offer
 
@@ -328,10 +324,10 @@ Libraries Connected’s review of its Universal Offers has been completed and a 
 
 The refreshed Universal Library Offers demonstrate work that every public library service does to enrich the lives of individuals and their communities. The 4 revised offers are:
 
-* reading
-* digital and information
-* culture and creativity
-* health and wellbeing
+- reading
+- digital and information
+- culture and creativity
+- health and wellbeing
 
 The 4 offers were announced after an 8-month independent review, carried out by Shared Intelligence. This involved extensive discussion with heads of service, library staff, funders and other key stakeholders.
 
@@ -359,9 +355,9 @@ Libraries Connected is continuing to work with the British Film Institute (BFI) 
 
 CILIP has begun a 2-year programme supported by ACE, promoting relevant, accessible and valuable international collaboration for public libraries in England. The project will provide a platform to promote and celebrate successful international projects through:
 
-* parliamentary engagement activities and advocacy
-* establishing a Working Internationally for Libraries conference
-* establishing a grant programme
+- parliamentary engagement activities and advocacy
+- establishing a Working Internationally for Libraries conference
+- establishing a grant programme
 
 ### 3.10 Our reporting
 
@@ -373,9 +369,12 @@ Progress is also reported to Parliament via the [DCMS Annual Report to Parliamen
 
 ## 4. What we will achieve in the next 6 months
 
-* review of the Action Plan     * report on initial data schema progress * report back on Libraries Week * establish a research strategy proposal for decision at December LTF
-* exit strategy
-* closure report
+- review of the Action Plan
+  - report on initial data schema progress
+  - report back on Libraries Week
+  - establish a research strategy proposal for decision at December LTF
+- exit strategy
+- closure report
 
 ## 5. Annex A: Information on the Taskforce
 
@@ -425,18 +424,18 @@ In November 2015, DCMS asked the Libraries Taskforce to develop a vision for the
 
 We published a document on 1 December 2016, which is endorsed and supported by central government and the LGA (on behalf of local government), and sets out the context that libraries operate within. It looks at how they are adapting and developing their offer in response to these changing needs and circumstances and will need to do so in future. It describes the Taskforce’s vision for public library services in England and details the 7 Outcomes that the public library network supports:
 
-* cultural and creative enrichment
-* enhanced reading and literacy
-* increased digital literacy and access
-* helping everyone achieve their full potential
-* healthier and happier lives
-* increased prosperity
-* stronger, more resilient communities
+- cultural and creative enrichment
+- enhanced reading and literacy
+- increased digital literacy and access
+- helping everyone achieve their full potential
+- healthier and happier lives
+- increased prosperity
+- stronger, more resilient communities
 
 It also explores:
 
-* how leaders of councils and other public services can invest in libraries to achieve their strategic objectives around the future health, well-being, strength, happiness and prosperity of local people and communities
-* objectives around the future health, well-being, strength, happiness and prosperity of local people and communities
-* how libraries can innovate and adapt to meet the changing needs of users and communities
-* how strong local leadership of libraries can be complemented and supported by nationally co-ordinated initiatives
-* ways to support libraries’ longer-term financial resilience and sustainability by looking at new delivery models and financing approaches
+- how leaders of councils and other public services can invest in libraries to achieve their strategic objectives around the future health, well-being, strength, happiness and prosperity of local people and communities
+- objectives around the future health, well-being, strength, happiness and prosperity of local people and communities
+- how libraries can innovate and adapt to meet the changing needs of users and communities
+- how strong local leadership of libraries can be complemented and supported by nationally co-ordinated initiatives
+- ways to support libraries’ longer-term financial resilience and sustainability by looking at new delivery models and financing approaches

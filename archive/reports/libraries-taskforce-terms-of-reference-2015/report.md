@@ -26,7 +26,11 @@ topics:
 
 <!-- PAGE: 1 -->
 
-# Libraries Taskforce: Terms of Reference **Libraries Taskforce** *First published March 2015; revised June 2017; updated March 2019*
+# Libraries Taskforce: Terms of Reference
+
+**Libraries Taskforce**
+
+*First published March 2015; revised June 2017; updated March 2019*
 
 ## 1. Terms of reference
 
@@ -44,14 +48,14 @@ The Taskforce provides leadership and support to public library services in Engl
 
 The Taskforce is a sector-led body that:
 
-* creates and promotes a strong and coherent narrative around the contribution public libraries make to society and to local communities
-* promotes public libraries to national and local government and to potential funders
-* builds upon and adds value to existing good practice, partnerships and other activities, providing practical guidance and support for public libraries
-* brings together the main organisations who are delivering, partnering or supporting the sector, to share information and perspectives on major issues facing it, and to identify where closer partnership working (acting as a network of delivery organisations) might lead to greater success and impact
-* provides a focal point for potential partners to talk to the library sector as a whole rather than having to approach a number of organisations separately
-* acts as a collective sounding board/critical friend for projects being progressed by individual member organisations
-* develops, implements and monitors the [action plan which sits alongside the Ambition document](https://www.gov.uk/government/publications/libraries-deliver-ambition-for-public-libraries-in-england-2016-to-2021); and [reports publicly on the progress against it every 6 months](https://www.gov.uk/government/collections/progress-reports)
-* reviews the [Ambition document and action plan](https://www.gov.uk/government/publications/libraries-deliver-ambition-for-public-libraries-in-england-2016-to-2021) every year to ensure they continue to reflect the ambitions and needs of the sector
+- creates and promotes a strong and coherent narrative around the contribution public libraries make to society and to local communities
+- promotes public libraries to national and local government and to potential funders
+- builds upon and adds value to existing good practice, partnerships and other activities, providing practical guidance and support for public libraries
+- brings together the main organisations who are delivering, partnering or supporting the sector, to share information and perspectives on major issues facing it, and to identify where closer partnership working (acting as a network of delivery organisations) might lead to greater success and impact
+- provides a focal point for potential partners to talk to the library sector as a whole rather than having to approach a number of organisations separately
+- acts as a collective sounding board/critical friend for projects being progressed by individual member organisations
+- develops, implements and monitors the [action plan which sits alongside the Ambition document](https://www.gov.uk/government/publications/libraries-deliver-ambition-for-public-libraries-in-england-2016-to-2021); and [reports publicly on the progress against it every 6 months](https://www.gov.uk/government/collections/progress-reports)
+- reviews the [Ambition document and action plan](https://www.gov.uk/government/publications/libraries-deliver-ambition-for-public-libraries-in-england-2016-to-2021) every year to ensure they continue to reflect the ambitions and needs of the sector
 
 Taskforce membership is set out in [Section 1.5](#membership) below.
 
@@ -61,10 +65,10 @@ The Taskforce work programme and priorities are set out in the [Ambition action 
 
 The Taskforce:
 
-* commissions activity and allocates resources needed to achieve its work programme (from its members or third-parties as relevant)
-* may set up working groups to lead specific projects, agreeing their membership, remit, resource and reporting requirements
-* regularly reviews resource allocation and progress achieved against its work programme
-* identifies risks to achieving the work programme and how they can be tackled or minimised
+- commissions activity and allocates resources needed to achieve its work programme (from its members or third-parties as relevant)
+- may set up working groups to lead specific projects, agreeing their membership, remit, resource and reporting requirements
+- regularly reviews resource allocation and progress achieved against its work programme
+- identifies risks to achieving the work programme and how they can be tackled or minimised
 
 All Taskforce members have committed to keep the Senior Manager at Arts Council England updated on progress against agreed priorities, as well as providing information about any major new projects that they are embarking on. Taskforce members will work collaboratively with each other on individual and collective actions.
 
@@ -80,17 +84,17 @@ The Taskforce meets quarterly, with papers sent out a week before the meeting. A
 
 The membership of the Taskforce is:
 
-* Chair - local authority chief executive
-* local government - represented by senior officers and/or councillors from nominated local authorities, the LGA and the Chief Cultural and Leisure Officers Association (cCLOA)
-* Central government - DCMS officials leading on libraries policy
-* Arts Council England
-* BBC
-* British Library
-* CILIP - the UK library and information association
-* Libraries Connected
-* NHS England
-* Public Health England
-* The Reading Agency
+- Chair - local authority chief executive
+- local government - represented by senior officers and/or councillors from nominated local authorities, the LGA and the Chief Cultural and Leisure Officers Association (cCLOA)
+- Central government - DCMS officials leading on libraries policy
+- Arts Council England
+- BBC
+- British Library
+- CILIP - the UK library and information association
+- Libraries Connected
+- NHS England
+- Public Health England
+- The Reading Agency
 
 Further information on the member organisations and their contribution to the Taskforce is at [Annex A: Role and remit of Taskforce member organisations](#annex-a).
 
@@ -106,10 +110,10 @@ Taskforce members bring their expertise and particular interests from their repr
 
 The role of members is to work together through the Taskforce to:
 
-* share information and perspectives on external and internal factors which may affect the sector and delivery of library services
-* identify where partnership working might lead to greater success and impact
-* develop, agree, implement and monitor specific programmes of work set out in the Taskforce’s action plan, including using Taskforce meetings to update on projects that they are pursuing and, where appropriate, seeking Taskforce members’ collective views on how that project might best be taken forward
-* act as a conduit for information, bringing feedback from, and promoting/reporting back to, their respective organisations and members on the work of the Taskforce
+- share information and perspectives on external and internal factors which may affect the sector and delivery of library services
+- identify where partnership working might lead to greater success and impact
+- develop, agree, implement and monitor specific programmes of work set out in the Taskforce’s action plan, including using Taskforce meetings to update on projects that they are pursuing and, where appropriate, seeking Taskforce members’ collective views on how that project might best be taken forward
+- act as a conduit for information, bringing feedback from, and promoting/reporting back to, their respective organisations and members on the work of the Taskforce
 
 Some members of the Taskforce may also take on a personal lead role for championing a specific aspect of the Taskforce’s work; for example, maintaining an overview of progress, and leading strategic discussions, on one of the [7 Outcomes](https://www.gov.uk/government/publications/libraries-deliver-ambition-for-public-libraries-in-england-2016-to-2021/libraries-deliver-ambition-for-public-libraries-in-england-2016-to-2021#Annex-1) mentioned in the Ambition document.
 
@@ -119,28 +123,27 @@ Members must declare any concerns and/or actual or potential conflicts of intere
 
 The Taskforce has agreed some principles to govern its ways of working. They are to:
 
-* recognise that councils are responsible for their own performance and improvement, and are accountable to local communities for their library service
-* harness and further develop councils’ collective responsibility for libraries improvement, drawing upon the contributions of local government and of relevant partners who may bring expertise and different perspectives
-* build upon and add value to existing good practice, partnerships and other activity that is already supporting public libraries
-* take ownership of tasks they have agreed to lead on and ensure they are completed to schedule and agreed standards
-* be transparent, inclusive and timely
-* be accountable to local and central government through joint reporting to the Chair of the LGA’s Culture, Tourism and Sport Board and the DCMS Libraries Minister
+- recognise that councils are responsible for their own performance and improvement, and are accountable to local communities for their library service
+- harness and further develop councils’ collective responsibility for libraries improvement, drawing upon the contributions of local government and of relevant partners who may bring expertise and different perspectives
+- build upon and add value to existing good practice, partnerships and other activity that is already supporting public libraries
+- take ownership of tasks they have agreed to lead on and ensure they are completed to schedule and agreed standards
+- be transparent, inclusive and timely
+- be accountable to local and central government through joint reporting to the Chair of the LGA’s Culture, Tourism and Sport Board and the DCMS Libraries Minister
 
 More details on Taskforce members’ ways of working are set out in [Annex B: Ways of working](#annex-b).
 
 ### 1.8 Communication channels
 
-Arts Council England will send out regular updates to Taskforce members. Taskforce members are encouraged
-to share any updates that they send to their sector.
+Arts Council England will send out regular updates to Taskforce members. Taskforce members are encouraged to share any updates that they send to their sector.
 
 Arts Council England will send other information by email to Taskforce members on an ad-hoc basis.
 
 The Communications Lead for the Taskforce shall:
 
-* develop and execute a shared communications plan in accordance with the aims of the Taskforce, including assets and joint messaging
-* work with communications representatives from Taskforce member organisations to deliver the communications plan where relevant
-* provide input into individual or collective Taskforce member’s blogs, communications and social media when requested
-* promote (for example, by retweeting) information from Taskforce members and their organisations
+- develop and execute a shared communications plan in accordance with the aims of the Taskforce, including assets and joint messaging
+- work with communications representatives from Taskforce member organisations to deliver the communications plan where relevant
+- provide input into individual or collective Taskforce member’s blogs, communications and social media when requested
+- promote (for example, by retweeting) information from Taskforce members and their organisations
 
 Each Taskforce member will nominate a communications representative from their organisation to liaise between themselves, to amplify and reinforce each others’ messages wherever appropriate.
 
@@ -152,9 +155,9 @@ Taskforce members will continue to liaise with their existing external partners.
 
 If the Taskforce and any of its members are approached by new contacts and where, following initial discussions, the issues raised appear to relate to the Taskforce’s work plan or priorities, they are encouraged to:
 
-* put the contact in touch with other Taskforce members where relevant, for example, if another Taskforce member is leading on a particular strand of work in the Taskforce Action Plan
-* alert other Taskforce members (via correspondence or at a meeting) if the issue being taken forward is likely to be significant, high-profile and/or controversial
-* provide regular updates on any resulting work through the roadmap / update at a Taskforce meeting
+- put the contact in touch with other Taskforce members where relevant, for example, if another Taskforce member is leading on a particular strand of work in the Taskforce Action Plan
+- alert other Taskforce members (via correspondence or at a meeting) if the issue being taken forward is likely to be significant, high-profile and/or controversial
+- provide regular updates on any resulting work through the roadmap / update at a Taskforce meeting
 
 If Taskforce members plan to approach new partners (for example because they think these may have something to add to a particular piece of work) and they are aware that other Taskforce members already have a relationship with that partner, they are encouraged to build on those links whenever possible.
 
@@ -178,10 +181,10 @@ The [Department for Digital, Culture, Media and Sport](https://www.gov.uk/govern
 
 [Libraries Connected](http://www.librariesconnected.org.uk/) is a subscription-based membership body, open to the heads of the 177 library services in England, Wales, Northern Ireland, Channel Islands and the Isle of Man. It takes a leading role in the development of public libraries through advocating for the power of libraries, sharing best practice and helping to shape the public library service now and in the future. As a Sector Support Organisation for the Arts Council, their role is to:
 
-* represent the public library sector nationally, regionally and locally
-* connect partners to local libraries, by brokering national partnerships
-* improve the provision of local library services
-* drive innovation and new thinking around the role of libraries in a modern society
+- represent the public library sector nationally, regionally and locally
+- connect partners to local libraries, by brokering national partnerships
+- improve the provision of local library services
+- drive innovation and new thinking around the role of libraries in a modern society
 
 The [Local Government Association](http://www.local.gov.uk/libraries-archives-and-heritage) (LGA) is the joint accountable body for the Taskforce, and a national voice for local government.
 
@@ -197,40 +200,40 @@ Taskforce members have adopted the following general principles to govern their 
 
 They will:
 
-* work together collectively towards common goals
-* co-operate and support each other to achieve agreed priorities
-* ensure future sector policy issues are identified and discussed to develop shared positions
-* respect the role, knowledge, skills, experience and achievements of other Taskforce partners
-* challenge others constructively and respectfully
-* share information in a timely manner
-* communicate clearly and in a consistent manner, supporting the collective decisions of the Taskforce, including highlighting when a piece of work has been delivered by one or more organisations within the membership
-* understand and manage the impact of their policies and activities on those of Taskforce partner organisations
+- work together collectively towards common goals
+- co-operate and support each other to achieve agreed priorities
+- ensure future sector policy issues are identified and discussed to develop shared positions
+- respect the role, knowledge, skills, experience and achievements of other Taskforce partners
+- challenge others constructively and respectfully
+- share information in a timely manner
+- communicate clearly and in a consistent manner, supporting the collective decisions of the Taskforce, including highlighting when a piece of work has been delivered by one or more organisations within the membership
+- understand and manage the impact of their policies and activities on those of Taskforce partner organisations
 
 The Taskforce will embrace change by:
 
-* being receptive to new ideas
-* regarding it as an opportunity, and taking an active part in the process
-* challenging assumptions in a constructive way
+- being receptive to new ideas
+- regarding it as an opportunity, and taking an active part in the process
+- challenging assumptions in a constructive way
 
 The Taskforce will foster high performance by:
 
-* inspiring and motivating others to achieve
-* making effective use of available resources, information and feedback to improve performance
+- inspiring and motivating others to achieve
+- making effective use of available resources, information and feedback to improve performance
 
 The Taskforce will solve problems by:
 
-* taking a holistic view when analysing problems
-* identifying opportunities for innovation
-* working creatively to develop innovative and workable solutions
+- taking a holistic view when analysing problems
+- identifying opportunities for innovation
+- working creatively to develop innovative and workable solutions
 
 The Taskforce will deliver an excellent service:
 
-* by clearly identifying requirements and managing expectations
-* planning and organising workloads to ensure that deadlines are met within resource constraints
-* seeking to deliver the highest quality of work
+- by clearly identifying requirements and managing expectations
+- planning and organising workloads to ensure that deadlines are met within resource constraints
+- seeking to deliver the highest quality of work
 
 The Taskforce will take personal and collective responsibility to:
 
-* be aware of their own behaviour and how it impacts on others
-* take ownership of tasks and ensure they are completed to schedule and agreed standards
-* make timely decisions in line with level of responsibility
+- be aware of their own behaviour and how it impacts on others
+- take ownership of tasks and ensure they are completed to schedule and agreed standards
+- make timely decisions in line with level of responsibility

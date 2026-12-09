@@ -72,19 +72,17 @@ Printed on paper containing 75% recycled fibre content minimum.
 
 ## Contents
 
-| Section | Page |
-| :--- | :--- |
-| **Introduction: “A vision for Public Libraries” by Margaret Hodge, Minister for Culture** | **2** |
-| **Summary of Proposals** | **5** |
-| **Chapter 1 – Aim: to drive the quality of all library services up to the level of the best** | **13** |
-| **Chapter 2 – Aim: to reverse the current trend of decline in library usage and grow the numbers using the library service** | **30** |
-| **Chapter 3 – Aim: that the library service is able to respond to limited public resource and economic pressures** | **29** |
-| **Chapter 4 – Aim: to ensure that all libraries respond to a 24/7 culture and to changing expectations of people who want immediate access to information** | **35** |
-| **Chapter 5 – Aim: that all libraries grasp the opportunities presented by digitisation** | **38** |
-| **Chapter 6 – Aim: to demonstrate to citizens, commentators and politicians that libraries are still relevant and vital** | **45** |
-| **Appendix A: Model of Impact** | **52** |
-| **Appendix B: Examples of Partnership between Public Libraries, other Local Authority Services & External partners** | **54** |
-| **Appendix C: A Modernised Public Library Workforce** | **58** |
+- Introduction: “A vision for Public Libraries” by Margaret Hodge, Minister for Culture (p. 2)
+- Summary of Proposals (p. 5)
+- Chapter 1 – Aim: to drive the quality of all library services up to the level of the best (p. 13)
+- Chapter 2 – Aim: to reverse the current trend of decline in library usage and grow the numbers using the library service (p. 30)
+- Chapter 3 – Aim: that the library service is able to respond to limited public resource and economic pressures (p. 29)
+- Chapter 4 – Aim: to ensure that all libraries respond to a 24/7 culture and to changing expectations of people who want immediate access to information (p. 35)
+- Chapter 5 – Aim: that all libraries grasp the opportunities presented by digitisation (p. 38)
+- Chapter 6 – Aim: to demonstrate to citizens, commentators and politicians that libraries are still relevant and vital (p. 45)
+- Appendix A: Model of Impact (p. 52)
+- Appendix B: Examples of Partnership between Public Libraries, other Local Authority Services & External partners (p. 54)
+- Appendix C: A Modernised Public Library Workforce (p. 58)
 
 <!-- PAGE: 6 -->
 
@@ -213,7 +211,15 @@ Government recognises that, following the re-organisation of the MLA, that body 
 The body would have a **statutory role to advise the Secretary of State** on oversight of library services as set out in the 1964 Act, with the following responsibilities:
 
 - **Co-ordinator of a voluntary peer review and accreditation programme** for public libraries in England (more detail at proposal 5)
-- **Improvement and development work** for public libraries including guidance, best practice and advice on: – Service improvement, user engagement and targeting particular user groups – Reading and Information – Governance models – Co-location and partnership working – Total Place principles in place-shaping – Fundraising and commercial ventures – Digital innovation – lending, digital engagement and communication, digital content – Learning and skills
+- **Improvement and development work** for public libraries including guidance, best practice and advice on:
+  - Service improvement, user engagement and targeting particular user groups
+  - Reading and Information
+  - Governance models
+  - Co-location and partnership working
+  - Total Place principles in place-shaping
+  - Fundraising and commercial ventures
+  - Digital innovation – lending, digital engagement and communication, digital content
+  - Learning and skills
 - **The Public Lending Right** administering the PLR Scheme
 - **A series of national programmes** or initiatives as appropriate – could include a national online catalogue (if money becomes available) or digital content programmes
 - Co-ordinating **a programme of research and evidence**
@@ -233,7 +239,11 @@ The body would have a **statutory role to advise the Secretary of State** on ove
 
 - Offering Library membership at the registration of a birth
 - Offering Library membership along with child benefits
-- Offering library membership with Bookstart packs <!-- PAGE: 13 --> DCMS will ensure that there will be no net additional costs to local authorities in line with the Government’s new burdens procedures.
+- Offering library membership with Bookstart packs
+
+<!-- PAGE: 13 -->
+
+DCMS will ensure that there will be no net additional costs to local authorities in line with the Government’s new burdens procedures.
 
 **9: Attracting new members:** Drawing on the guidance in chapter 1, all library authorities should consider how they attract new members, through seeking greater community engagement and through community outreach initiatives.
 
@@ -466,7 +476,15 @@ Aligning with the Government’s Smarter Government White Paper[^17], the librar
 The body would have a statutory role to advise the Secretary of State on oversight of library services as set out in the 1964 Act, with the following responsibilities:
 
 - **Co-ordinator of a voluntary peer review and accreditation programme for public libraries in England** (more detail at proposal 5)
-- **Improvement and development work** for public libraries including guidance, best practice and advice on: – Service improvement, user engagement and targeting particular user groups – Reading and Information – Governance models – Co-location and partnership working – Total Place principles in place-shaping – Fundraising and commercial ventures – Digital innovation – lending, digital engagement and communication, digital content – Learning and skills
+- **Improvement and development work** for public libraries including guidance, best practice and advice on:
+  - Service improvement, user engagement and targeting particular user groups
+  - Reading and Information
+  - Governance models
+  - Co-location and partnership working
+  - Total Place principles in place-shaping
+  - Fundraising and commercial ventures
+  - Digital innovation – lending, digital engagement and communication, digital content
+  - Learning and skills
 - **The Public Lending Right** administering the PLR Scheme
 - **A series of national programmes** or initiatives as appropriate – could include a national online catalogue (if money becomes available) or digital content programmes
 - Co-ordinating **a programme of research and evidence**
@@ -648,9 +666,9 @@ All library authorities should consider how they can shape services to respond t
 
 <!-- PAGE: 29 -->
 
-#### Leeds Library and Information Service: engagement project
-
-When Leeds Library and Information service was awarded £1.4 million from the Big Lottery Fund Communities Libraries Programme to extend and refurbish a dull 1960’s library in Garforth into a new vibrant creative space and One Stop Centre, a comprehensive community engagement plan was adopted to ensure that communities could influence the service the new building would provide. Parents, business representatives, children of primary school age, older people and representatives from the voluntary sector were consulted and focus groups were held. A community Steering Group selected a large proportion of the book stock for the new library. The success of the project is illustrated by visitor statistics – 1600 people attended the first family day at the library.
+> #### Leeds Library and Information Service: engagement project
+>
+> When Leeds Library and Information service was awarded £1.4 million from the Big Lottery Fund Communities Libraries Programme to extend and refurbish a dull 1960’s library in Garforth into a new vibrant creative space and One Stop Centre, a comprehensive community engagement plan was adopted to ensure that communities could influence the service the new building would provide. Parents, business representatives, children of primary school age, older people and representatives from the voluntary sector were consulted and focus groups were held. A community Steering Group selected a large proportion of the book stock for the new library. The success of the project is illustrated by visitor statistics – 1600 people attended the first family day at the library.
 
 **Proposal 8:** We know children benefit in many ways from early access to books and reading[^29]. The Government therefore expects that from April 2011 all library services offer library membership as an entitlement from birth. This might be achieved in a number of ways:
 
@@ -696,9 +714,9 @@ Libraries are viable and valued partners for co-location because:
 
 <!-- PAGE: 32 -->
 
-**Building Schools for the Future** (BSF) is providing a catalyst to plan strategically and invest in facilities for the delivery of educational and social outcomes for children, young people and wider communities. These programmes offer a framework which allows partners, including library services, to think about how different professionals and organisations can work together towards a common goal and make the most of the available resources. Key elements of school delivery such as family learning and extended curriculum provision can all be delivered effectively through a range of different cultural professionals, with libraries offering resources and expertise to school delivery.
-
-BSF is the largest capital investment programme of its kind for 50 years, and nearly a third of all secondary schools in England are now involved in the BSF programme. Every local authority engaged in BSF must develop a Cultural Stakeholder Group to engage with relevant local stakeholders and are required to develop plans which include their entire education and learning estate[^35].
+> **Building Schools for the Future** (BSF) is providing a catalyst to plan strategically and invest in facilities for the delivery of educational and social outcomes for children, young people and wider communities. These programmes offer a framework which allows partners, including library services, to think about how different professionals and organisations can work together towards a common goal and make the most of the available resources. Key elements of school delivery such as family learning and extended curriculum provision can all be delivered effectively through a range of different cultural professionals, with libraries offering resources and expertise to school delivery.
+>
+> BSF is the largest capital investment programme of its kind for 50 years, and nearly a third of all secondary schools in England are now involved in the BSF programme. Every local authority engaged in BSF must develop a Cultural Stakeholder Group to engage with relevant local stakeholders and are required to develop plans which include their entire education and learning estate[^35].
 
 ![Adult learners and readers gathered around a table in a public library](assets/figure-003-page-32-reading-group.jpg)
 
@@ -722,26 +740,26 @@ The Government believes that the current model of 151 library authorities is uns
 
 The Total Place initiative may provide a vehicle for exploring those opportunities and help to identify valuable improvements and efficiencies. The Total Place initiative fits with the Comprehensive Area Assessment (CAA) and requires local services to understand the needs of their communities and work in partnership to tackle local challenges. There are 13 Total Place pilot areas focussing on themes covering physical & mental health of adults & children, crime & antisocial behaviour, deprivation, worklessness, asset management and procurement. Engaging library services as a partner in Total Place could identify valuable improvements and efficiencies and, given their role as community hubs, libraries could be a critical part of this process.[^37]
 
-Local authorities are already operating alternative models to the delivery of their library services. These include:
-
-**Wigan** (Charitable Trust Model) Wigan Leisure & Culture Trust has made major investment in Wigan Council’s libraries, museums and leisure centres. The Trust’s most significant investment funding has come from not having to pay business rates (saving £500,000). The Trust has been able to spend an extra £1.5m over the last five years on extended opening hours, new stock and increased partnership projects with schools, health and children’s centres.
-
-**Luton** (Charitable Trust and Company Limited by Guarantee) Luton’s cultural services (museums, libraries and arts) are now a Trust. A charity running the services on a not-for-profit basis has meant resources not available to the Council have been accessed and speedier decisions made with focus given to providing a first class services to customers.
+> Local authorities are already operating alternative models to the delivery of their library services. These include:
+>
+> **Wigan** (Charitable Trust Model) Wigan Leisure & Culture Trust has made major investment in Wigan Council’s libraries, museums and leisure centres. The Trust’s most significant investment funding has come from not having to pay business rates (saving £500,000). The Trust has been able to spend an extra £1.5m over the last five years on extended opening hours, new stock and increased partnership projects with schools, health and children’s centres.
+>
+> **Luton** (Charitable Trust and Company Limited by Guarantee) Luton’s cultural services (museums, libraries and arts) are now a Trust. A charity running the services on a not-for-profit basis has meant resources not available to the Council have been accessed and speedier decisions made with focus given to providing a first class services to customers.
 
 In addition to these governance models some local authorities are examining the opportunity for shared back office and front office partnerships and mergers.
 
 - For instance, in the East of England, the **SPINE project** has been established to identify a viable option for sharing library services in the region which can deliver savings and efficiency for each of its six council partners[^38]. The project has funding from Improvement East (the regional improvement and efficiency body) with additional funding from MLA, and both cash and in-kind contributions from each of the councils. By September 2010, the project will have explored governance arrangements, identified an appropriate delivery vehicle, and scoped out a catalogue of services. From the start, the founding partners have recognised that this model may be scaleable and transferable, so recognise it may offer a range of opportunities which go beyond libraries. In each case the drivers for involvement include efficiency and value for money, with a shared vision around developing innovation and public benefit.
 - **London Library Change Programme:** Supported by Capital Ambition, London’s Regional Improvement and Efficiency Partnership, research for the London Library Change Programme identified that costs and service quality varies widely across public libraries in London with no correlation between the two. Only by boroughs working together can public expectations be met, while bearing down on costs in the new financial environment. Individual local services will continue to offer bespoke library services to meet local need in consultation with residents but the programme aims to result in shared back-office services and a unified approach to stock management and procurement. This will enable the library user to get books more quickly while driving <!-- PAGE: 35 --> down costs. Employing best practice in deployment of staff will improve value for money and, ultimately, the customer experience.
 
-**South East Library Management System:** Different IT systems can limit opportunities for improved partnership working. South East Library Management System (SELMS) is a consortium of public library authorities set up in 2005 to explore opportunities to work in partnership to effectively renew and improve library management systems.
-
-Key benefits for library customers and staff include:
-
-- a larger pool of lending stock available
-- optimum use of front desk and administrative personnel resources
-- improved ability to provide an increasing range of services at a reasonable and consistent cost
-- better interoperability with other library services
-- opportunities to explore other back office efficiencies jointly[^39]
+> **South East Library Management System:** Different IT systems can limit opportunities for improved partnership working. South East Library Management System (SELMS) is a consortium of public library authorities set up in 2005 to explore opportunities to work in partnership to effectively renew and improve library management systems.
+>
+> Key benefits for library customers and staff include:
+>
+> - a larger pool of lending stock available
+> - optimum use of front desk and administrative personnel resources
+> - improved ability to provide an increasing range of services at a reasonable and consistent cost
+> - better interoperability with other library services
+> - opportunities to explore other back office efficiencies jointly[^39]
 
 There is no one size fits all solution to the efficiency challenges facing library services and library authorities should research their options thoroughly, drawing on the experience of other libraries, the MLA and other experts. Whatever the arrangement, the library authority continues to be accountable and answerable for the statutory duty.
 
@@ -884,15 +902,19 @@ A recent MLA survey about online access in libraries highlights the substantial 
 
 To support online access in libraries, in December 2009, the MLA brokered an agreement with Joint Information Systems Committee (JISC) and Joint Academic NetworkUK (JANET(UK)), who respectively fund and operate the JANET education and research network, to give public libraries access to a wider range of high quality online learning resources and the option of a faster internet service. JANET connection speeds are 1 gigabit per second (1Gbit/s) – up to ten times more than existing typical bandwidths at central libraries in England, which in turn can be ten times greater than home connections.
 
-**The People’s Network:** £100 million National Lottery fund was invested in the People’s Network programme which launched in 2000. Delivered by the MLA, the People’s Network supported the development of ICT learning in public libraries through the provision of 30,000 internet enabled computers. It linked every public library in the UK to the internet by the end of 2002. The expansion in hardware capacity, coupled with increased opening hours in many libraries, meant that over 68.5 million hours of potential internet use were being provided by libraries across the UK every year. Monitoring data collected from all public libraries in England showed 11.7 million user sessions on the People’s Network in 2003[^56]. From 1999 a related £20 million ICT training programme equipped public library staff with skills, knowledge and confidence to use ICT effectively in their day-to-day work supporting users of the People’s Network. A survey by MORI for the National Audit Office in March 2004 found that 16% of the public aged 16 and over have used the internet at a public library. Despite this significant progress in equipping libraries with digital capability there are weaknesses in the public library digital infrastructure offer. Respondents to the consultation confirmed that the People’s Network is now often run down although many local authorities have invested in new computers and training. Broadband speeds are variable and local authority IT networks often hamper the digital offer.
-
-**Silver Surfers’ Day** Silver Surfers’ Day, co-ordinated by Digital Unite, provides an opportunity to positively encourage older people to take the first step to get online by participating in IT taster events in May each year. Older people are a significant proportion of the current 12.5 million digitally excluded and make up 39% of the six million socially and digitally excluded adults. Public libraries have an important role in reducing this digital divide. 44% of libraries offer regular one to one support or group sessions specifically aimed at supporting older people to get online. Last year 400 of the 1,000 Silver Surfers Day events took place in public libraries and the MLA is working with Digital Unite to encourage even greater library support for Silver Surfers Day 2010[^57].
-
-**Get Online Day** Get Online Day, run by UKOnline Centres, is an annual campaign to communicate the benefit of getting online and offering support through UKOnline Centres to develop digital skills.
-
-<!-- PAGE: 45 -->
-
-700 events took place in October 2009 which included 29% of library services. The MLA research on the role of public libraries in supporting digital participation, January 2010, found that an additional 67% of library services would be interested in supporting Get Online Day in future, demonstrating the pivotal role of public libraries in supporting digital inclusion[^58].
+> **The People’s Network:** £100 million National Lottery fund was invested in the People’s Network programme which launched in 2000. Delivered by the MLA, the People’s Network supported the development of ICT learning in public libraries through the provision of 30,000 internet enabled computers. It linked every public library in the UK to the internet by the end of 2002. The expansion in hardware capacity, coupled with increased opening hours in many libraries, meant that over 68.5 million hours of potential internet use were being provided by libraries across the UK every year. Monitoring data collected from all public libraries in England showed 11.7 million user sessions on the People’s Network in 2003[^56]. From 1999 a related £20 million ICT training programme equipped public library staff with skills, knowledge and confidence to use ICT effectively in their day-to-day work supporting users of the People’s Network. A survey by MORI for the National Audit Office in March 2004 found that 16% of the public aged 16 and over have used the internet at a public library. Despite this significant progress in equipping libraries with digital capability there are weaknesses in the public library digital infrastructure offer. Respondents to the consultation confirmed that the People’s Network is now often run down although many local authorities have invested in new computers and training. Broadband speeds are variable and local authority IT networks often hamper the digital offer.
+>
+> #### Silver Surfers’ Day
+>
+> Silver Surfers’ Day, co-ordinated by Digital Unite, provides an opportunity to positively encourage older people to take the first step to get online by participating in IT taster events in May each year. Older people are a significant proportion of the current 12.5 million digitally excluded and make up 39% of the six million socially and digitally excluded adults. Public libraries have an important role in reducing this digital divide. 44% of libraries offer regular one to one support or group sessions specifically aimed at supporting older people to get online. Last year 400 of the 1,000 Silver Surfers Day events took place in public libraries and the MLA is working with Digital Unite to encourage even greater library support for Silver Surfers Day 2010[^57].
+>
+> #### Get Online Day
+>
+> Get Online Day, run by UKOnline Centres, is an annual campaign to communicate the benefit of getting online and offering support through UKOnline Centres to develop digital skills.
+>
+> <!-- PAGE: 45 -->
+>
+> 700 events took place in October 2009 which included 29% of library services. The MLA research on the role of public libraries in supporting digital participation, January 2010, found that an additional 67% of library services would be interested in supporting Get Online Day in future, demonstrating the pivotal role of public libraries in supporting digital inclusion[^58].
 
 **Proposal 27:** The Government expects that from April 2011 all library services will provide free internet access to users as part of their Library Offer to the public. Government will, under section 8(2)(b) of the Public Libraries and Museums Act 1964, make an (affirmative) Order preventing libraries from charging for internet access. DCMS will ensure that there will be no net additional costs to local authorities in line with the Government’s new burdens procedures.
 
@@ -914,13 +936,13 @@ Although media commentators are fond of setting up an opposition between printed
 
 Currently, most of the e-content bought by libraries is in copyright and libraries buy it from the publisher or third party suppliers with the explicit purpose of lending it to the public. When libraries purchase e-book content they buy a time-limited licence for use. Most e-book contracts are between 1-3 years and if the contract is not renewed the content disappears from the virtual library shelf. Contracts for use of content are negotiated on an individual basis with either publishers directly or third-party suppliers who negotiate terms of use with publishers and bundle deals for library services.
 
-#### Current e-book arrangements in libraries
-
-There are currently two methods of e-book access – Download and Online. Both are in file formats compatible with most PCs and Macs and most e-book readers. They are not compatible with e-book readers that operate proprietary formats, such as the Amazon Kindle.
-
-**Downloads (e.g. Overdrive):** Downloading schemes are currently the most common form of e-book supply from libraries. The user enters their library card number and a unique PIN code for access. Users are able to read the book on e-book readers which are not networked (e.g. Sony e-reader) by downloading onto them. The scheme employs DRM (digital rights management), so the file destroys itself after 3 weeks. Files employ a single user access model but if multiple licenses (i.e. copies) are bought they can be borrowed concurrently, each on a single user basis.
-
-**Online access (e.g. Bloomsbury):** Online arrangements for e-book lending are less common at present. E-books are not ‘lent’ in the traditional way and not downloaded – these e-books are accessed online as if they were a reference work via the same password system as for e-book downloads. The library service pays a subscription based on population, which allows multiple user access to the copy when they are online. It is limited by the quality of the network connection the user has which will determine whether they have an uninterrupted link when reading. Currently e-book readers are not networked, so cannot be used to access these e-books but it may become popular as more networked devices (eg the iPad) become more prevalent.
+> #### Current e-book arrangements in libraries
+>
+> There are currently two methods of e-book access – Download and Online. Both are in file formats compatible with most PCs and Macs and most e-book readers. They are not compatible with e-book readers that operate proprietary formats, such as the Amazon Kindle.
+>
+> **Downloads (e.g. Overdrive):** Downloading schemes are currently the most common form of e-book supply from libraries. The user enters their library card number and a unique PIN code for access. Users are able to read the book on e-book readers which are not networked (e.g. Sony e-reader) by downloading onto them. The scheme employs DRM (digital rights management), so the file destroys itself after 3 weeks. Files employ a single user access model but if multiple licenses (i.e. copies) are bought they can be borrowed concurrently, each on a single user basis.
+>
+> **Online access (e.g. Bloomsbury):** Online arrangements for e-book lending are less common at present. E-books are not ‘lent’ in the traditional way and not downloaded – these e-books are accessed online as if they were a reference work via the same password system as for e-book downloads. The library service pays a subscription based on population, which allows multiple user access to the copy when they are online. It is limited by the quality of the network connection the user has which will determine whether they have an uninterrupted link when reading. Currently e-book readers are not networked, so cannot be used to access these e-books but it may become popular as more networked devices (eg the iPad) become more prevalent.
 
 #### New legislation around digital lending
 
@@ -950,9 +972,9 @@ And there are huge opportunities for libraries to consider – many libraries al
 
 At a time when public services are encouraging citizens to engage with online content and services it is important that libraries provide a compelling offer to their users, especially in attracting young people to use libraries.
 
-#### Digital Library Licensing Service
-
-MLA is working with JISC Collections and public library staff to provide public libraries with high quality digital content to support lifelong learning. The new content will build on the resources already available through MLA’s Reference Online service[^63]. The digital resources will be available to members of the public using public access PCs within public libraries, offsite via secure authentication log ins and to library staff to support their work with library users. JISC Collections are currently working with publishers to negotiate reduced subscription rates to digital content identified by librarians as important and relevant to their users. This will range from e-books, genealogy and family history resources, multi-media reference works and online databases. Subscription rates will be based on a price banding model which provides both value for money and has no restrictions on numbers of users for each resource. All resources will be procured under local and European procurement regulations and agreed standards including access management.
+> #### Digital Library Licensing Service
+>
+> MLA is working with JISC Collections and public library staff to provide public libraries with high quality digital content to support lifelong learning. The new content will build on the resources already available through MLA’s Reference Online service[^63]. The digital resources will be available to members of the public using public access PCs within public libraries, offsite via secure authentication log ins and to library staff to support their work with library users. JISC Collections are currently working with publishers to negotiate reduced subscription rates to digital content identified by librarians as important and relevant to their users. This will range from e-books, genealogy and family history resources, multi-media reference works and online databases. Subscription rates will be based on a price banding model which provides both value for money and has no restrictions on numbers of users for each resource. All resources will be procured under local and European procurement regulations and agreed standards including access management.
 
 **Proposal 36:** Government recommends that library services use digital technologies to enhance and complement their existing offer and move towards providing a 24/7 partnership with other services, such as publishers, commercial providers and academic libraries and institutions, the NHS and other e-government services. In the very near future, library services should aim to have an integrated digital and physical public offer.
 
@@ -980,11 +1002,11 @@ Around a quarter of respondents to the consultation felt that a lot of local aut
 
 <!-- PAGE: 50 -->
 
-#### Home Library Service
-
-In **Essex**, the home library service visits people who are unable to reach the library because of disability, age or long-term illness. Volunteers deliver books, CDs, DVDs and information to customers in their homes, and chat to them about reading. When asked what they got out of the home library service, people talked about the benefits of social contact, stimulation and meeting new people. One person said “Without it, life wouldn’t be so interesting. I’d miss out on a good friend. I look forward to her visits” and another “I’d miss it greatly, his chats – it’s a lifeline.”
-
-In **Birmingham** the home library service visits 2,000 people in their homes each month, as well as calling at 230 residential care homes and sheltered accommodation units. As well as lending books, music and DVDs, the library promotes the Stay Well 65 scheme. A partnership between Health Exchange CEC Limited, a social enterprise, and Birmingham City Council which assesses older people’s needs and puts them in touch with the benefits and services they’re entitled to. Library staff raise awareness of this scheme among the people they visit and take laptops out with them to help older people fill in the online forms.
+> #### Home Library Service
+>
+> In **Essex**, the home library service visits people who are unable to reach the library because of disability, age or long-term illness. Volunteers deliver books, CDs, DVDs and information to customers in their homes, and chat to them about reading. When asked what they got out of the home library service, people talked about the benefits of social contact, stimulation and meeting new people. One person said “Without it, life wouldn’t be so interesting. I’d miss out on a good friend. I look forward to her visits” and another “I’d miss it greatly, his chats – it’s a lifeline.”
+>
+> In **Birmingham** the home library service visits 2,000 people in their homes each month, as well as calling at 230 residential care homes and sheltered accommodation units. As well as lending books, music and DVDs, the library promotes the Stay Well 65 scheme. A partnership between Health Exchange CEC Limited, a social enterprise, and Birmingham City Council which assesses older people’s needs and puts them in touch with the benefits and services they’re entitled to. Library staff raise awareness of this scheme among the people they visit and take laptops out with them to help older people fill in the online forms.
 
 The majority of those responding on this point in the consultation thought more could be done to communicate the potential of libraries and drive effective partnerships. In order to improve, some library services still need to embrace this agenda, challenge their traditional delivery models and work with one another and other public, private and third sector partners.
 
@@ -1268,7 +1290,11 @@ Government recognises the need for more co-ordination of the research agenda:
 - Governance and ethics
 - Managing and developing people
 - Political advocacy
-- Cultural expertise and understanding <!-- PAGE: 63 --> [Blank page in original publication]
+- Cultural expertise and understanding
+
+<!-- PAGE: 63 -->
+
+[Blank page in original publication]
 
 <!-- PAGE: 64 -->
 
@@ -1311,38 +1337,38 @@ www.culture.gov.uk
 [^2]: In 2007/08 there were 280 million visits to England’s libraries – 80 million more than shop each year in London’s West End. 200 million visitors visit London’s west End (the largest concentration of shops in west Europe with four miles of streets across Bond Street, Oxford Street and Regent Street) Source: New West End Company (www.newwestend.com)
 [^3]: <http://research.mla.gov.uk/evidence/documents/Peoples_network_evaluation_summary.pdf>
 [^4]: Reading Groups in Libraries Mapping Survey Findings- England and Wales, The Reading Agency, 2008
-[^5]: Capturing the Impact of Libraries (http://www.culture.gov.uk/reference_library/publications/5914.aspx)
-[^6]: Framework for the Future, DCMS, 2003 (http://www.culture.gov.uk/what_we_do/libraries/3410.aspx)
+[^5]: Capturing the Impact of Libraries (<http://www.culture.gov.uk/reference_library/publications/5914.aspx>)
+[^6]: Framework for the Future, DCMS, 2003 (<http://www.culture.gov.uk/what_we_do/libraries/3410.aspx>)
 [^7]: This was the role set out in the consultation document and was supported by respondents to the consultation. Empower, Inform, Enrich, DCMS, December 2009. <http://www.culture.gov.uk/reference_library/consultations/6488.aspx>
 [^8]: We have re-ordered the challenges in this document to suit the narrative and prevent unnecessary duplication
 [^9]: <http://www.goscl.com>
-[^10]: Putting the Frontline First: Smarter Government, HMG: December 2009 (http://www.hmg.gov.uk/media/52788/smarter-government-final.pdf)
-[^11]: Putting the Frontline First: Smarter Government, HMG: December 2009 (http://www.hmg.gov.uk/media/52788/smarter-government-final.pdf)
+[^10]: Putting the Frontline First: Smarter Government, HMG: December 2009 (<http://www.hmg.gov.uk/media/52788/smarter-government-final.pdf>)
+[^11]: Putting the Frontline First: Smarter Government, HMG: December 2009 (<http://www.hmg.gov.uk/media/52788/smarter-government-final.pdf>)
 [^12]: <http://www.goscl.com>
 [^13]: <http://www.opsi.gov.uk/RevisedStatutes/Acts/ukpga/1964/cukpga_19640075_en_1>
-[^14]: A Local Inquiry into the Public Library Service Provided by Wirral Metropolitan Borough Council (http://www.culture.gov.uk/reference_library/publications/6485.aspx)
-[^15]: Library authorities that are seeking to improve their relationship with the community can also consider the MLA’s advice and the toolkit published in 2006 (http://www.mla.gov.uk/what/publications/2006)
-[^16]: All-Party Parliamentary Group on Libraries, Literacy and Information Management’s ‘Inquiry into the Governance and Leadership of the Public Library Service in England’ report, September 2009.(http://www.cilip.org.uk/get-involved/advocacy/public-libraries/Pages/appg.aspx)
-[^17]: Putting the Frontline First: Smarter Government, HMG: December 2009 (http://www.hmg.gov.uk/media/52788/smarter-government-final.pdf)
-[^18]: MLA’s Light Touch Peer Review – www.mla.gov.uk/news_and_views/press/releases/2009/~/media/Files/ pdf/2009/Light_Touch_Review and A Passion for Excellence: An improvement strategy for culture and sport, March 2008 (http://www.idea.gov.uk/idk/core/page.do?pageId=8722751)
+[^14]: A Local Inquiry into the Public Library Service Provided by Wirral Metropolitan Borough Council (<http://www.culture.gov.uk/reference_library/publications/6485.aspx>)
+[^15]: Library authorities that are seeking to improve their relationship with the community can also consider the MLA’s advice and the toolkit published in 2006 (<http://www.mla.gov.uk/what/publications/2006>)
+[^16]: All-Party Parliamentary Group on Libraries, Literacy and Information Management’s ‘Inquiry into the Governance and Leadership of the Public Library Service in England’ report, September 2009.(<http://www.cilip.org.uk/get-involved/advocacy/public-libraries/Pages/appg.aspx>)
+[^17]: Putting the Frontline First: Smarter Government, HMG: December 2009 (<http://www.hmg.gov.uk/media/52788/smarter-government-final.pdf>)
+[^18]: MLA’s Light Touch Peer Review – www.mla.gov.uk/news_and_views/press/releases/2009/~/media/Files/pdf/2009/Light_Touch_Review and A Passion for Excellence: An improvement strategy for culture and sport, March 2008 (<http://www.idea.gov.uk/idk/core/page.do?pageId=8722751>)
 [^19]: Technical note – PSA21: Indicator 6 <http://www.culture.gov.uk/images/research/PSA21_Technical_Note__Final_baseline.doc>
 [^20]: The first DCMS Taking Part Survey in 2005/6 found that children who were taken to libraries as a child had significantly higher recent attendance rates than those who were not taken as a child, p.46 Taking Part: The National Survey of Culture, Leisure and Sport, May 2007
 [^21]: <http://www.dcms.gov.uk/reference_library/research_and_statistics/6753.asp>
 [^22]: This variance from the 37.5% Taking Part figure is most likely down to the different sampling methods utilised in the two studies rather than a recent, sudden rise in library visitor numbers.
 [^23]: ‘Other’ includes attending a group or class, getting help using a computer, reading a magazine or newspaper, and using a photocopier.
-[^24]: p. 9 Putting the Frontline First: Smarter Government, HMG: December 2009 (http://www.hmg.gov.uk/media/52788/smarter-government-final.pdf)
+[^24]: p. 9 Putting the Frontline First: Smarter Government, HMG: December 2009 (<http://www.hmg.gov.uk/media/52788/smarter-government-final.pdf>)
 [^25]: <http://www.readingforlife.org.uk/99>
 [^26]: Evaluation in 2009 found that found membership among Bookstart pack recipients increased 7% in three months <http://booktrustadmin.kentlyons.com/downloads/NationalImpactEvaluation09.pdf>
 [^27]: <http://www.readingagency.org.uk/media/Christmas%202009.html>
 [^28]: Authorities that are seeking to improve their relationship with the community can consider the MLA’s advice and the toolkit published in 2006 <http://www.mla.gov.uk/what/publications/2006>
-[^29]: A Report by the Sutton Trust suggests a child taken to the library on a monthly basis from ages 3 to 5 is two and a half months ahead of an equivalent child at age 5 who did not visit the library so frequently (http://www.dcsf.gov.uk/news/images/userfiles/file/Early_years_report%20final.doc). The Centre for Longitudinal Studies at the Institute of Education’s Millennium Cohort Study, which by following nearly 19,000 children born at the start of the 21st century until they are 11 will gauge the long-term impact of poverty, parenting, education, health, religion and ethnicity on their formative years, has found that children whose parents read to them every day at the age of three were more likely to flourish in their first year in primary school, getting more than two months ahead not just in language and literacy but also in maths (www.cls.ioe.ac.uk)
+[^29]: A Report by the Sutton Trust suggests a child taken to the library on a monthly basis from ages 3 to 5 is two and a half months ahead of an equivalent child at age 5 who did not visit the library so frequently (<http://www.dcsf.gov.uk/news/images/userfiles/file/Early_years_report%20final.doc>). The Centre for Longitudinal Studies at the Institute of Education’s Millennium Cohort Study, which by following nearly 19,000 children born at the start of the 21st century until they are 11 will gauge the long-term impact of poverty, parenting, education, health, religion and ethnicity on their formative years, has found that children whose parents read to them every day at the age of three were more likely to flourish in their first year in primary school, getting more than two months ahead not just in language and literacy but also in maths (www.cls.ioe.ac.uk)
 [^30]: The Tell Us Once service may help library authorities administer these arrangements. Tell Us Once joins up government for citizens so that they only need to inform central and local government just once of changes in their circumstances such as a birth or a death. Tell Us Once is a cross government programme based within DWP and works in partnership with local authorities, Her Majesty’s Revenue & Customs (HMRC), Identity and Passport Service (IPS), and Driver and Vehicle Licensing Agency (DVLA) to deliver services the way customers want them. Each local council will tailor the needs of their residents and one of the services that a citizen can notify about the birth of a child is their local council Library service. Tell Us Once will become a national programme in May and information will be accessed via Directgov from that point.
 [^31]: www.bookstart.co.uk
 [^32]: <http://tinyurl.com/y1e2rcu>
-[^33]: In 2008, CFE Consulting surveyed library users in deprived areas of the North East and found that they largely reflected the target groups for the government careers advice service, nextstep, and the Regional Employability Framework (REF). 61% of the people interviewed were of ‘working age’ (17-64) with below Level 4 qualifications and in socio-economic grades C1, C2, D or E. 34% lived in social housing, 17% were claiming Income Support and the mean annual personal income of participants was £8,600, below regional and national averages. Approximately 1 in 5 (19%) of library users had used a library to find out about, and make choices relating to, learning and work in the last two years (http://tinyurl.com/y8rnf2f)
+[^33]: In 2008, CFE Consulting surveyed library users in deprived areas of the North East and found that they largely reflected the target groups for the government careers advice service, nextstep, and the Regional Employability Framework (REF). 61% of the people interviewed were of ‘working age’ (17-64) with below Level 4 qualifications and in socio-economic grades C1, C2, D or E. 34% lived in social housing, 17% were claiming Income Support and the mean annual personal income of participants was £8,600, below regional and national averages. Approximately 1 in 5 (19%) of library users had used a library to find out about, and make choices relating to, learning and work in the last two years (<http://tinyurl.com/y8rnf2f>)
 [^34]: <http://www.dcms.gov.uk/reference_library/publications/6754.aspx>
 [^35]: For more information about linking to a Cultural Stakeholder Group or engaging with the Building Schools for the Future Programme see: <http://www.partnershipsforschools.org.uk/library/Art_and_Culture.jsp>
-[^36]: Business Models and Financial Instruments for the museums, libraries and archives sector: Review of the Literature and Survey Findings, Freshminds for MLA, 2008 (http://research.mla.gov.uk/evidence/documents/Business%20Models%20and%20Financial%20Instruments.PDF)
+[^36]: Business Models and Financial Instruments for the museums, libraries and archives sector: Review of the Literature and Survey Findings, Freshminds for MLA, 2008 (<http://research.mla.gov.uk/evidence/documents/Business%20Models%20and%20Financial%20Instruments.PDF>)
 [^37]: For more information about Total Place visit <http://www.localleadership.gov.uk/totalplace/>
 [^38]: The six founding partners are Essex, Cambridgeshire, Suffolk, Hertfordshire, Thurrock and Southend
 [^39]: The six founding members of SELMS are Wokingham Borough Council (procurement lead), Brighton and Hove City Council, Buckinghamshire County Council, Milton Keynes Council, West Berkshire Council and the Royal Borough of Windsor and Maidenhead (administrative lead). Since the consortium became live six other partners have joined, three of whom are now operating on the joint system. These three are Kent County Council, Medway Borough Council & the London Borough of Hammersmith & Fulham. More recent members, who will go live over the next twelve months, are Slough Borough Council and the London Borough of Camden.
@@ -1350,34 +1376,34 @@ www.culture.gov.uk
 [^41]: <http://www.dcms.gov.uk/reference_library/research_and_statistics/6753.asp>
 [^42]: PLUS National Report April 2006 to March 2007
 [^43]: The Clore Leadership Programme is an initiative of the Clore Duffield Foundation which aims to strengthen leadership across a wide range of cultural activities including libraries.
-[^44]: MLA’s Generic Social Outcomes and Generic Learning can support this (http://www.inspiringlearningforall.gov.uk/toolstemplates/)
+[^44]: MLA’s Generic Social Outcomes and Generic Learning can support this (<http://www.inspiringlearningforall.gov.uk/toolstemplates/>)
 [^45]: www.welcometoyourlibrary.org.uk/editorial.asp?page_id=88#anchor1191
 [^46]: CIPFA annual statistics for 2006/07 and 2007/08
 [^47]: <http://interconnectionsreport.org/>
-[^48]: The National Plan for Digital Participation, BIS, March 2010 (http://www.bis.gov.uk/uploads/plan-digital-participation.pdf)
-[^49]: Digital Britain Final Report, June 2009 (http://www.culture.gov.uk/what_we_do/broadcasting/6216.aspx)
-[^50]: Putting the Frontline First: Smarter Government, HMG: December 2009 (http://www.hmg.gov.uk/media/52788/smarter-government-final.pdf)
+[^48]: The National Plan for Digital Participation, BIS, March 2010 (<http://www.bis.gov.uk/uploads/plan-digital-participation.pdf>)
+[^49]: Digital Britain Final Report, June 2009 (<http://www.culture.gov.uk/what_we_do/broadcasting/6216.aspx>)
+[^50]: Putting the Frontline First: Smarter Government, HMG: December 2009 (<http://www.hmg.gov.uk/media/52788/smarter-government-final.pdf>)
 [^51]: <http://www.ukonlinecentres.co.uk/corporate/regions-and-network/funding>
 [^52]: myguide <http://wwwmmyguide.gov.uk> is a free resource to support people to get started online. Further information <http://www.myguide.gov.uk/myguide/MyguideHome.do>
-[^53]: Online basics was developed by BIS and UK Online, in response to the Estelle Morris Independent Review of ICT User Skills (http://www.dius.gov.uk/~/media/publications/I/ict_user_skills).
-[^54]: ‘Role of Public Libraries in Supporting and Promoting Digital Participation’, MLA January 2010 (http://research.mla.gov.uk/evidence/view-publication.php?dm=nrm&pubid=992)
+[^53]: Online basics was developed by BIS and UK Online, in response to the Estelle Morris Independent Review of ICT User Skills (<http://www.dius.gov.uk/~/media/publications/I/ict_user_skills>).
+[^54]: ‘Role of Public Libraries in Supporting and Promoting Digital Participation’, MLA January 2010 (<http://research.mla.gov.uk/evidence/view-publication.php?dm=nrm&pubid=992>)
 [^55]: <http://www.dcms.gov.uk/reference_library/research_and_statistics/6753.asp>
 [^56]: <http://research.mla.gov.uk/evidence/documents/Peoples_network_evaluation_summary.PDF>
 [^57]: <http://silversurfers.digitalunite.com>
-[^58]: ‘Role of Public Libraries in Supporting and Promoting Digital Participation’, MLA January 2010 (http://research.mla.gov.uk/evidence/view-publication.php?dm=nrm&pubid=992)
+[^58]: ‘Role of Public Libraries in Supporting and Promoting Digital Participation’, MLA January 2010 (<http://research.mla.gov.uk/evidence/view-publication.php?dm=nrm&pubid=992>)
 [^59]: <http://www.ukonlinecentres.co.uk/corporate/regions-and-network/funding>
 [^60]: For further information go to www.myguide.gov.uk/myguide/MyguideHome.do
 [^61]: <http://www.mla.gov.uk/what/support/online>
-[^62]: Putting the Frontline First: Smarter Government HMG, December 2000. (http://www.hmg.gov.uk/media/52788/smarter-government-finalpdf
+[^62]: Putting the Frontline First: Smarter Government HMG, December 2000. (<http://www.hmg.gov.uk/media/52788/smarter-government-finalpdf>
 [^63]: <http://www.mla.gov.uk/what/support/online>
 [^64]: <http://www.sixbookchallenge.org.uk/support/case-studies/ninety-nine-esol-students-from/>
 [^65]: <http://www.dius.gov.uk/skills/engaging_learners/informal_adult_learning/~/media/publications/L/learning_revolution>
-[^66]: Capturing the Impact of Libraries, January 2009 (http://www.culture.gov.uk/reference_library/publications/5914.aspx)
+[^66]: Capturing the Impact of Libraries, January 2009 (<http://www.culture.gov.uk/reference_library/publications/5914.aspx>)
 [^67]: <http://www.readingagency.org.uk/children/Final_SRC_Impact_research_report_Dec_09%20v2.doc>
 [^68]: Bookstart Online Audit 2008/09
 [^69]: Wade, B & Moore, M. (2000). A Sure Start with Books. Early Years 20, Spring, pp.39-46
-[^70]: p34 Capturing the Impact of Libraries, (http://www.culture.gov.uk/reference_library/publications/5914.aspx)
-[^71]: Reading between the lines: the experiences of taking part in a community reading project. S Hodge, J Robinson and P Davis (http://tinyurl.com/ydbax8o)
-[^72]: For example Paul Hamlyn Foundation funded programmes Welcome to Your Library Project – (http://www.welcometoyourlibrary.org.uk/content_files/files/WTYLEvaluationReportrevisedversion.PDF) and Right to Read (http://www.phf.org.uk/page.asp?id=154)
-[^73]: Bookstart National Impact Evaluation 2009 (http://booktrustadmin.kentlyons.com/downloads/NationalImpactEvaluation09.pdf)
+[^70]: p34 Capturing the Impact of Libraries, (<http://www.culture.gov.uk/reference_library/publications/5914.aspx>)
+[^71]: Reading between the lines: the experiences of taking part in a community reading project. S Hodge, J Robinson and P Davis (<http://tinyurl.com/ydbax8o>)
+[^72]: For example Paul Hamlyn Foundation funded programmes Welcome to Your Library Project – (<http://www.welcometoyourlibrary.org.uk/content_files/files/WTYLEvaluationReportrevisedversion.PDF>) and Right to Read (<http://www.phf.org.uk/page.asp?id=154>)
+[^73]: Bookstart National Impact Evaluation 2009 (<http://booktrustadmin.kentlyons.com/downloads/NationalImpactEvaluation09.pdf>)
 [^74]: www.culture.gov.uk/case

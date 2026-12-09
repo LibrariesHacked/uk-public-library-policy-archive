@@ -27,7 +27,11 @@ topics:
 
 <!-- PAGE: 1 -->
 
-# Proposed Progress Indicators for the 7 Outcomes Libraries Deliver **Libraries Taskforce** *August 2017*
+# Proposed Progress Indicators for the 7 Outcomes Libraries Deliver
+
+**Libraries Taskforce**
+
+*August 2017*
 
 ## Introduction
 

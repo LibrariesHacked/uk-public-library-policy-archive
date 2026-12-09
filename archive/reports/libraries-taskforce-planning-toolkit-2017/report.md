@@ -27,7 +27,11 @@ topics:
 
 <!-- PAGE: 1 -->
 
-# Libraries Shaping the Future: Good Practice Toolkit **Libraries Taskforce** *March 2017*
+# Libraries Shaping the Future: Good Practice Toolkit
+
+**Libraries Taskforce**
+
+*March 2017*
 
 ## 1. Introduction
 
@@ -212,8 +216,7 @@ Libraries also connect different audiences by:
 
 In rural areas in particular, the library can provide a focus of activity and may often become the [‘last service’ in a village](http://www.artscouncil.org.uk/media/uploads/pdf/Rural_library_services_in_England_report_to_Defra_ACE.pdf).
 
-Library resources are tailored to meet community requirements with provision of materials in various formats, for example large print, audio visual and online resources. Most services also provide some assistive digital technology for visually impaired people. This technology can enable visually impaired people
-to access print and online information, search and apply for jobs and have increased independence.
+Library resources are tailored to meet community requirements with provision of materials in various formats, for example large print, audio visual and online resources. Most services also provide some assistive digital technology for visually impaired people. This technology can enable visually impaired people to access print and online information, search and apply for jobs and have increased independence.
 
 Case study: [Portsmouth: library services for blind and vision impaired people](https://www.gov.uk/government/case-studies/library-services-for-blind-and-visually-impaired-people)
 
@@ -321,8 +324,7 @@ This toolkit is designed to support library service managers, council commission
 
 It demonstrates and describes a staged approach to investigation and establishment. It also describes the characteristics and potential advantages/disadvantages associated with each type of alternative delivery model.
 
-We want to enable the user to undertake a robust, objective and evidence-based analysis of the various options should they wish to explore moving to a different delivery model.
-This toolkit was developed by the [Optimo partnership](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/annex-background-to-optimo-partnership-members), on behalf of the Libraries Taskforce and the Department for Digital, Culture, Media and Sport (DCMS). The partners worked together to develop a toolkit that brings together a range of technical processes and the real life experiences of the 4 library services that have spun out from their respective councils. These demonstrate some of the challenges and barriers that have been overcome, as well as highlighting some of the benefits that have been realised.
+We want to enable the user to undertake a robust, objective and evidence-based analysis of the various options should they wish to explore moving to a different delivery model. This toolkit was developed by the [Optimo partnership](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/annex-background-to-optimo-partnership-members), on behalf of the Libraries Taskforce and the Department for Digital, Culture, Media and Sport (DCMS). The partners worked together to develop a toolkit that brings together a range of technical processes and the real life experiences of the 4 library services that have spun out from their respective councils. These demonstrate some of the challenges and barriers that have been overcome, as well as highlighting some of the benefits that have been realised.
 
 Some case studies of libraries using different models:
 
@@ -563,8 +565,7 @@ The Arts Council is the development agency for libraries in England and has resp
 
 CILIP produced [What makes a good library? Guidelines for portfolio holders](http://www.cilip.org.uk/cilip/advocacy-awards-and-projects/advocacy-and-campaigns/public-libraries/briefings-and-resources-2) in 2010 on public library provision in England.
 
-LGA provides a wide range of [information and advice](www.local.gov.uk) for local government including
-the report [Local Solutions for Future Local Library Services, 2012](http://www.local.gov.uk/c/document_library/get_file?uuid=e6ec1bb0-8ca8-44ae-b811-40b5734f3a8a&groupId=10180).
+LGA provides a wide range of [information and advice](www.local.gov.uk) for local government including the report [Local Solutions for Future Local Library Services, 2012](http://www.local.gov.uk/c/document_library/get_file?uuid=e6ec1bb0-8ca8-44ae-b811-40b5734f3a8a&groupId=10180).
 
 The Society of Chief Librarians and partners including the Arts Council and the Reading Agency have developed the [Universal Offers](http://goscl.com/universal-offers/) (reading, information, digital, health and learning) which have been informed by customer research.
 

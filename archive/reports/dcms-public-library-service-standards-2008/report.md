@@ -78,11 +78,11 @@ Most of all, we want authorities to be able to use the Standards for a variety o
 
 Mobile/other provision does not contribute towards attainment of this standard (this is under review as part of the latest review of the standards). However, authorities may wish to report their use of mobiles and other service outlets for the following reasons:
 
-Contextual information:
+#### Contextual information:
 
 Reporting the employment of mobile libraries and other service outlets allows DCMS/MLA to gain a more rounded view of provision by authorities. This is particularly helpful where an authority is not meeting PLSS1.
 
-Best Value Performance Indicators
+#### Best Value Performance Indicators
 
 The BV220 scoring allows local authorities not meeting this standard to report on their use of mobiles and other service outlets to demonstrate, in a calculable way, how they serve the remainder of their community. Authorities wishing to be assessed on mobile/”other” provision in this way are requested to provide us with the proportion of households living within a specified distance of any of their service points. Guidance on the BV220 scoring can be found at:
 

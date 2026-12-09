@@ -29,7 +29,11 @@ topics:
 
 # Libraries Taskforce: Research Programme
 
-## Future Research Priorities **Libraries Taskforce** *April 2018; updated July 2018*
+## Future Research Priorities
+
+**Libraries Taskforce**
+
+*April 2018; updated July 2018*
 
 ## 1. How we got here
 
@@ -48,6 +52,8 @@ As part of this exercise, we asked people at the workshops what further research
 ### 1.3 A phased approached
 
 The future research programme has been split into 2 phases, with phase 1 covering the higher priority projects the Libraries Taskforce will be seeking to progress first, subject to funding being available. We’re actively discussing with partners how the projects listed can be taken forward and will say more in future [blogs](https://librariestaskforce.blog.gov.uk/) when these are progressing.
+
+> We have included short summaries of the research projects have below. Please contact us on [librariestaskforce@culture.gov.uk](mailto:librariestaskforce@culture.gov.uk) if you want to find out more or are interested in working with us on them.
 
 ## 2. Research prioritisation
 
@@ -69,8 +75,8 @@ Research projects were given a higher priority if they met more of the following
 
 The phase 1 projects have been divided into 2 categories, whether they:
 
-* contribute to demonstrating the impact of library services (based around the 7 Outcomes set out in [Libraries Deliver: Ambition](https://www.gov.uk/government/publications/libraries-deliver-ambition-for-public-libraries-in-england-2016-to-2021/libraries-deliver-ambition-for-public-libraries-in-england-2016-to-2021))
-* support the delivery and operation of library services
+- contribute to demonstrating the impact of library services (based around the 7 Outcomes set out in [Libraries Deliver: Ambition](https://www.gov.uk/government/publications/libraries-deliver-ambition-for-public-libraries-in-england-2016-to-2021/libraries-deliver-ambition-for-public-libraries-in-england-2016-to-2021))
+- support the delivery and operation of library services
 
 ### 3.1 Library impact
 
@@ -78,9 +84,9 @@ The phase 1 projects have been divided into 2 categories, whether they:
 
 This is focused on Outcome 7: Stronger, more resilient communities and would look at factors including:
 
-* supporting social integration
-* supporting cultural change
-* promoting social inclusion
+- supporting social integration
+- supporting cultural change
+- promoting social inclusion
 
 It would also consider what makes a good agent for social change and the impact of social regeneration on adult social care and school readiness.
 
@@ -92,11 +98,11 @@ This is focused on Outcome 7: Stronger, more resilient communities. It would bui
 
 This is focused on Outcome 5: Healthier and happier lives and would look at:
 
-* reducing health care utilisation
-* reducing health inequalities
-* reducing social isolation
-* improving mental health
-* improving lifestyle health
+- reducing health care utilisation
+- reducing health inequalities
+- reducing social isolation
+- improving mental health
+- improving lifestyle health
 
 This evaluation should be aimed at health commissioners and GP commissioners.
 
@@ -104,17 +110,19 @@ This evaluation should be aimed at health commissioners and GP commissioners.
 
 The [Libraries: Opportunities for Everyone innovation fund projects](http://www.artscouncil.org.uk/funding/libraries-opportunities-everyone-innovation-fund#section-2) are being delivered between April 2017 and March 2018. The independent evaluation of the projects will provide:
 
-* an overview of activities undertaken by individual projects, highlighting the most major themes
-* insights from practitioners on what was successful, what challenges were encountered, how these were overcome, and lessons and suggestions for delivery of similar projects in the future
-* an understanding of the monitoring results obtained at a programme level, including outputs and outcomes.
+- an overview of activities undertaken by individual projects, highlighting the most major themes
+- insights from practitioners on what was successful, what challenges were encountered, how these were overcome, and lessons and suggestions for delivery of similar projects in the future
+- an understanding of the monitoring results obtained at a programme level, including outputs and outcomes.
+
+> This evaluation will be funded by the Department for Digital, Culture, Media and Sport.
 
 #### 5. How can skills and employment levels be increased through activity in libraries?
 
 This is focused on Outcome 6: Greater prosperity and would look at:
 
-* support to jobs seekers and career development support
-* advice and support to help people start and grow businesses and create jobs
-* access to skills training and lifelong learning
+- support to jobs seekers and career development support
+- advice and support to help people start and grow businesses and create jobs
+- access to skills training and lifelong learning
 
 Work has already happened in this area (see the [research spreadsheet](https://www.gov.uk/government/publications/libraries-taskforce-research-programme) for more details), for example, the British Libraries research into their [Enterprising libraries: engines of innovation and economic growth](http://www.bl.uk/britishlibrary/~/media/bl/global/business%20and%20ip%20centre/documents/270-001%20british%20library%20enterprising%20libraries%20infographic-with%20trims.pdf). This piece of research is about identifying areas that need exploring further or activity in libraries which hasn’t been looked at yet.
 
@@ -126,9 +134,9 @@ This would focus on the impact and effectiveness of library service literacy pro
 
 This is focused on Outcome 3: Increased digital access and literacy and would look at:
 
-* improving digital skills
-* supporting people to access and use public services online
-* access to computers and free wifi
+- improving digital skills
+- supporting people to access and use public services online
+- access to computers and free wifi
 
 ### 3.2 Delivery and operation of library services
 
@@ -144,8 +152,8 @@ This would include capturing good practice and may also cover experimentation / 
 
 This could include (as recommended in the SERIO research - due to be published shortly):
 
-* additional investigation into independent libraries to fully understand and capture good practice on their operational models and methods of revenue generation
-* further research into community managed libraries (building on the SERIO research)
+- additional investigation into independent libraries to fully understand and capture good practice on their operational models and methods of revenue generation
+- further research into community managed libraries (building on the SERIO research)
 
 #### 11. What is the impact of closures and/or reduced opening hours of libraries on communities?
 
@@ -153,12 +161,12 @@ This could include (as recommended in the SERIO research - due to be published s
 
 This would consider the variety of services libraries are co-located / integrated with including:
 
-* higher education / further education
-* police
-* charities
-* Post Offices
-* job centres
-* other local authority services
+- higher education / further education
+- police
+- charities
+- Post Offices
+- job centres
+- other local authority services
 
 ## 4. Phase 2
 
@@ -194,8 +202,8 @@ It was noted that a number of approaches existed. It was proposed to select one 
 
 This would look at:
 
-* whether there is any difference to the service provided to the community?
-* what the measure(s) of success should be?
+- whether there is any difference to the service provided to the community?
+- what the measure(s) of success should be?
 
 #### 8. What is or should the role of libraries be in delivering partner services?
 
@@ -209,8 +217,8 @@ This is to emphasise why we believe ‘libraries first’ is so important
 
 This would look at existing research and good practice on designing libraries including looking at:
 
-* improving the customer experience
-* impact of design on user behaviour
+- improving the customer experience
+- impact of design on user behaviour
 
 One output would be creating good practice guidance to be used by the library sector to inform future library design.
 

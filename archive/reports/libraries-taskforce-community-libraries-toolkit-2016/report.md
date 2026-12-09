@@ -27,16 +27,19 @@ topics:
 
 <!-- PAGE: 1 -->
 
-# Community Managed Libraries: Good Practice Toolkit **Libraries Taskforce** *First published March 2016; revised March 2018; updated June 2018*
+# Community Managed Libraries: Good Practice Toolkit
+
+**Libraries Taskforce**
+
+*First published March 2016; revised March 2018; updated June 2018*
 
 This good practice guide has been produced by the Libraries Taskforce for:
 
-* heads of library services who are:
-
-considering transformational projects involving increased participation of community volunteers and organisations in delivering their library service
-supporting communities considering taking over or establishing a community managed library
-supporting a community managed library that is council led
-* communities who are looking to establish community managed libraries
+- heads of library services who are:
+  - considering transformational projects involving increased participation of community volunteers and organisations in delivering their library service
+  - supporting communities considering taking over or establishing a community managed library
+  - supporting a community managed library that is council led
+- communities who are looking to establish community managed libraries
 
 The Taskforce believes that the involvement of volunteers in supporting paid staff in running public libraries can be valuable in augmenting services available and ensuring close collaboration and engagement between public libraries and the community. The Taskforce does not endorse community managed libraries with no support from the local council.
 
@@ -46,9 +49,9 @@ We recognise that some councils, for various reasons, are considering a range of
 
 This toolkit has various sections which we hope will be useful to these audiences as they progress through the planning cycle. They cover the various steps and provide supporting information on:
 
-* considering setting up a community library
-* implementing a community library
-* sustaining a community library
+- considering setting up a community library
+- implementing a community library
+- sustaining a community library
 
 We want to help anyone using this toolkit to undertake, or contribute to, a robust, objective and evidence-based analysis of the various strategic approaches open to them to deliver a library service that will meet the needs of their local communities.
 
@@ -56,11 +59,11 @@ In doing so, we’ll consider some of the challenges and barriers to overcome, a
 
 In addition to this toolkit, there is a [Community Managed Libraries Peer Network](https://communitylibrariesnetwork.org), supported by the [Libraries Taskforce](https://www.gov.uk/government/groups/libraries-taskforce), [Libraries Connected](https://www.librariesconnected.org.uk/) (LC), and [Locality](http://locality.org.uk/). The network:
 
-* provides a regular blog to share experiences and information
-* has a regular [programme of training events and workshops](https://communitylibrariesnetwork.org/events/) (provided both face to face and via webinars)
-* has a [resources page](https://communitylibrariesnetwork.org/resources/) which includes resources from within the sector and where you can watch previous webinars
-* can act as a forum to link newer community managed libraries to more experienced peers
-* has [written a report](https://communitylibrariesnetwork.wordpress.com/2018/04/18/changing-landscape-a-report-from-the-community-managed-libraries-conference/) on its first national conference
+- provides a regular blog to share experiences and information
+- has a regular [programme of training events and workshops](https://communitylibrariesnetwork.org/events/) (provided both face to face and via webinars)
+- has a [resources page](https://communitylibrariesnetwork.org/resources/) which includes resources from within the sector and where you can watch previous webinars
+- can act as a forum to link newer community managed libraries to more experienced peers
+- has [written a report](https://communitylibrariesnetwork.wordpress.com/2018/04/18/changing-landscape-a-report-from-the-community-managed-libraries-conference/) on its first national conference
 
 It’s free to join, and councils and groups considering setting up community managed libraries, as well as existing community managed libraries, are encouraged to sign up to its blog.
 
@@ -78,11 +81,11 @@ Community libraries can play a part in transforming a library service. Any decis
 
 Providing library services via community volunteers and organisations has become more common in recent years. It can seem attractive to councils facing reducing resources and to communities themselves as a way to protect and preserve local libraries. It is, however, a significant step for both parties and one that needs to be worked through carefully to ensure the needs of communities can still be met and that any community managed libraries are established in a sustainable way. Research was undertaken on behalf of the Taskforce into the factors supporting the service effectiveness and sustainability of community managed library provision. Findings identified:
 
-* the wide variation in the operational structures and services offered by community managed libraries across England
-* things that would support community managed libraries’ longer-term sustainability, such as building income generation skills and opportunities
-* the sorts of issues that community managed libraries raised as potential issues of concern, such as limited sources of funding, building restrictions, volunteer performance and availability, and sensitivity to increases in things like overhead costs
-* community managed libraries’ wish for greater communication, understanding, and strengthening of links with their council, including ongoing ad-hoc or targeted support that does not necessarily relate to direct funding; for example, informal advice, support with accessing local volunteer networks, and combined training sessions
-* the value of increased cohesion and learning between community managed libraries developed through a nationwide peer support group
+- the wide variation in the operational structures and services offered by community managed libraries across England
+- things that would support community managed libraries’ longer-term sustainability, such as building income generation skills and opportunities
+- the sorts of issues that community managed libraries raised as potential issues of concern, such as limited sources of funding, building restrictions, volunteer performance and availability, and sensitivity to increases in things like overhead costs
+- community managed libraries’ wish for greater communication, understanding, and strengthening of links with their council, including ongoing ad-hoc or targeted support that does not necessarily relate to direct funding; for example, informal advice, support with accessing local volunteer networks, and combined training sessions
+- the value of increased cohesion and learning between community managed libraries developed through a nationwide peer support group
 
 We’ve drawn on this research in writing this toolkit.
 
@@ -92,26 +95,26 @@ We’ve drawn on this research in writing this toolkit.
 
 The Taskforce’s [Libraries deliver: Ambition for public libraries in England 2016-2021](https://www.gov.uk/government/publications/libraries-deliver-ambition-for-public-libraries-in-england-2016-to-2021/libraries-deliver-ambition-for-public-libraries-in-england-2016-to-2021) strategy encourages councils to consider service:
 
-* accessibility (physical, virtual and outreach)
-* quality (mapped to local needs)
-* availability (including opening hours)
-* sustainability
+- accessibility (physical, virtual and outreach)
+- quality (mapped to local needs)
+- availability (including opening hours)
+- sustainability
 
 It also encourages all library services across England to be designed in line with [7 principles](https://www.gov.uk/government/publications/libraries-deliver-ambition-for-public-libraries-in-england-2016-to-2021/libraries-deliver-ambition-for-public-libraries-in-england-2016-to-2021#design-principles) (endorsed as good practice by the library sector). Library services should:
 
-* meet legal requirements
-* be shaped by local needs
-* focus on public benefit and deliver a high-quality user experience
-* make decisions informed by evidence, building on success
-* support delivery of consistent England-wide core offers
-* promote partnership working, innovation and enterprise
-* use public funds effectively and efficiently
+- meet legal requirements
+- be shaped by local needs
+- focus on public benefit and deliver a high-quality user experience
+- make decisions informed by evidence, building on success
+- support delivery of consistent England-wide core offers
+- promote partnership working, innovation and enterprise
+- use public funds effectively and efficiently
 
 Councils need a clear vision and strategy for their library service which:
 
-* addresses local needs
-* is consistent with their statutory duty
-* can be delivered within budget
+- addresses local needs
+- is consistent with their statutory duty
+- can be delivered within budget
 
 The Taskforce’s [longer-term, evidence based and sustainable planning toolkit](https://www.gov.uk/government/publications/longer-term-evidence-based-sustainable-planning-toolkit) provides advice on developing a library strategy. This includes making libraries an integral part of wider external strategies and statements.
 
@@ -119,10 +122,10 @@ Should a library service decide it wishes to involve communities in the delivery
 
 This could include:
 
-* reducing costs through the community managing the library or acquiring the leasehold or ownership of a library building
-* maintaining or increasing access to the library service by retaining smaller libraries
-* increasing opening hours through the use of volunteers
-* co-locating with other partners / organisations, to support the continuation of the library and to offer an enhanced local facility
+- reducing costs through the community managing the library or acquiring the leasehold or ownership of a library building
+- maintaining or increasing access to the library service by retaining smaller libraries
+- increasing opening hours through the use of volunteers
+- co-locating with other partners / organisations, to support the continuation of the library and to offer an enhanced local facility
 
 This approach is set out in Diagram 1. The following sections provide more detailed guidance on each phase of activity needed if a council decides to undertake this option.
 
@@ -130,29 +133,29 @@ This approach is set out in Diagram 1. The following sections provide more detai
 
 The process set out in [Diagram 1](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/691693/Considering_community_libraries_diagram__1_.pdf) identifies the first set of decisions needed to progress. They are:
 
-![Diagram 1: Considering community libraries](assets/figure-001-considering-community-libraries.png)
+- agreement to formally consider establishing a community library (or libraries)
+- agreement on service need and the best service model to meet it
+- a final decision to proceed to a community library
 
-* agreement to formally consider establishing a community library (or libraries)
-* agreement on service need and the best service model to meet it
-* a final decision to proceed to a community library
+![Diagram 1: Considering community libraries](assets/figure-001-considering-community-libraries.png)
 
 This may take longer to work through than anticipated - there is no set time, and you may need to iterate the process before coming to the right conclusion for your area. The process may be applied to a whole service or to decisions about individual libraries. Before these decisions can be made you need to have the right information available and understand the likely implications. This requires a solid understanding of:
 
-* current provision and constraints
-* all available delivery options
-* community needs - including user and non-users
-* the risks associated with implementing change
-* the statutory obligation in delivering the service
+- current provision and constraints
+- all available delivery options
+- community needs - including user and non-users
+- the risks associated with implementing change
+- the statutory obligation in delivering the service
 
 #### Agreeing to start the process
 
 Proposals to move to ‘community’ provision can be a cause for concern for both staff and local communities. A formal decision to begin the process of exploring a community library offer can be extremely helpful. It gives an opportunity to provide context and explain the reasoning behind exploring this option. Whilst decision making points within councils will vary this should cover:
 
-* a clear case for change
-* obtaining ‘in-principle agreement’ to explore the options
-* setting out how the community will be involved in doing this
-* an honest assessment of potential staff implications
-* leadership roles in managing the process
+- a clear case for change
+- obtaining ‘in-principle agreement’ to explore the options
+- setting out how the community will be involved in doing this
+- an honest assessment of potential staff implications
+- leadership roles in managing the process
 
 If major stakeholders aren’t clear about the context of your thinking there is more likely to be resistance (from staff and members or the community), ultimately making the process slower and more difficult.
 
@@ -164,9 +167,9 @@ It’s good practice to inform the Department for Digital, Culture, Media and Sp
 
 Critically, in addition to giving early notification to DCMS of proposed changes, councils will need to demonstrate:
 
-* plans to consult with local communities alongside assessment of their needs
-* consideration of a range of options (including alternative finance, governance or delivery models) to sustain the library service
-* a rigorous analysis and assessment of the potential impact of their proposals
+- plans to consult with local communities alongside assessment of their needs
+- consideration of a range of options (including alternative finance, governance or delivery models) to sustain the library service
+- a rigorous analysis and assessment of the potential impact of their proposals
 
 Details about your proposals should be emailed to the DCMS Libraries Team on [dcms-libraries@culture.gov.uk](mailto:dcms-libraries@culture.gov.uk).
 
@@ -176,11 +179,11 @@ Transformation of library services is often linked with efficiency savings. The 
 
 There may be other considerations beyond the need to make revenue savings. For example the potential shape of the future service may be influenced by:
 
-* whether existing council buildings need significant investment
-* the need to rebalance library building cost with usage
-* the ability or desire to explore co-locating public services
-* changing local demographics and needs
-* other issues that the communities themselves raise
+- whether existing council buildings need significant investment
+- the need to rebalance library building cost with usage
+- the ability or desire to explore co-locating public services
+- changing local demographics and needs
+- other issues that the communities themselves raise
 
 #### Thinking through the relationship with the council
 
@@ -192,21 +195,21 @@ Following on from the various models of community library models identified in t
 
 Community supported libraries are:
 
-* council-led and funded, usually with paid professional staff, but given significant support by volunteers
-* part of the public library network and included in the statutory service
+- council-led and funded, usually with paid professional staff, but given significant support by volunteers
+- part of the public library network and included in the statutory service
 
 Community managed libraries (CMLs) are:
 
-* community led and largely community delivered libraries, rarely with paid staff (but with some professional support) and some form of ongoing council support
-* part of the library network but these libraries may or may not be included as part of the statutory provision
+- community led and largely community delivered libraries, rarely with paid staff (but with some professional support) and some form of ongoing council support
+- part of the library network but these libraries may or may not be included as part of the statutory provision
 
 Independent libraries are:
 
-* not part of the public library network nor part of the statutory library service
+- not part of the public library network nor part of the statutory library service
 
 There are different levels of staff and asset implications between these approaches - the biggest changes will be where independent libraries are established, and the least for community supported ones. Even within the latter 2 models there could be varying levels of council support - there is no set structure or requirements.
 
-[Annex A](#annex-a) contains a brief overview of the pros and cons of each approach.
+[Annex A](#6-annex-a-types-of-community-library) contains a brief overview of the pros and cons of each approach.
 
 ### 3.3 Assessing needs
 
@@ -232,9 +235,9 @@ Identify wider community assets to better understand what else exists in the are
 
 A detailed assessment of:
 
-* current cost and performance data to fully understand the service
-* cost per user or issue ratios
-* capital and asset investment required for the different levels of provision
+- current cost and performance data to fully understand the service
+- cost per user or issue ratios
+- capital and asset investment required for the different levels of provision
 
 You will also need this to initiate and support any transformation you undertake.
 
@@ -259,15 +262,15 @@ Any survey that forms part of the needs assessment should be robustly designed, 
 
 Once you’ve undertaken an assessment of local need the next task is to consider how you’ll meet it. In recent years the use of alternative delivery models has increased across a range of service areas. The Taskforce toolkit on Alternative Delivery Models highlights [5 approaches](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/alternative-delivery-models-explained), with further detail on the ownership, governance and service delivery implications for each, and case studies. These are:
 
-* [remaining in-house with re-engineering](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/alternative-delivery-models-explained#in-house)
-* [Local Authority Trading Company](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/alternative-delivery-models-explained#latc) (LATC) - sometimes referred to as a Wholly Owned Company
-* [Public Service Mutual](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/alternative-delivery-models-explained#mutual) (PSM)
-* [Outsource](#outsource) to an existing social enterprise, third sector or private provider (including community managed options)
-* [Joint venture](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/alternative-delivery-models-explained#joint-venture)
+- [remaining in-house with re-engineering](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/alternative-delivery-models-explained#in-house)
+- [Local Authority Trading Company](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/alternative-delivery-models-explained#latc) (LATC) - sometimes referred to as a Wholly Owned Company
+- [Public Service Mutual](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/alternative-delivery-models-explained#mutual) (PSM)
+- [Outsource](#outsource) to an existing social enterprise, third sector or private provider (including community managed options)
+- [Joint venture](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/alternative-delivery-models-explained#joint-venture)
 
 What is important is that the right approach is chosen with, and for, each community. If you think that a community library model might be one you want to explore the 3 types - Community Supported, Community Managed and Independent provide a good framework to start thinking about which might be the best fit locally.
 
-Benefits and considerations for each are set out in [Annex A](#annex-a).
+Benefits and considerations for each are set out in [Annex A](#6-annex-a-types-of-community-library).
 
 #### Identifying the right people to work with
 
@@ -283,10 +286,10 @@ Prior to detailed consultation with local stakeholders the council will need to 
 
 Static libraries, either stand alone or co-located as community hubs; maintaining these involve premises and staffing costs. Libraries can co-located with a number of services, for example:
 
-* a local/parish council
-* a health clinic or GP surgery
-* a school or college
-* local police
+- a local/parish council
+- a health clinic or GP surgery
+- a school or college
+- local police
 
 Co-locating with other services can help to offset these costs and can also help join up services for users, allowing buildings to be opened for longer. But before going down this route you need to think carefully about how any co-location will complement the library service you want to provide.
 
@@ -304,28 +307,28 @@ Outreach services are often used to engage those who currently do not or cannot 
 
 Transforming library services is a sensitive and complex issue. Challenges might include:
 
-* uncertainty for communities and staff leading to a dwindling interest in/commitment to progressing alternative models
-* being able to act quickly enough on innovative or partner opportunities as they arise
-* timing transformation to avoid services becoming unviable before there has been the opportunity to consider how other delivery models could be adopted
-* the possibility of a legal challenge
-* a DCMS review of the council’s decision making arising from a complaint under its [superintendence role](https://www.gov.uk/government/publications/guidance-on-libraries-as-a-statutory-service/libraries-as-a-statutory-service) - this requires significant resources to prepare a response; and as the Secretary of State will make adecision on whether to hold an enquiry after a council has agreed a change, councils in this position have to take a view whether to risk implementing it in the knowledge it might be revoked)
+- uncertainty for communities and staff leading to a dwindling interest in/commitment to progressing alternative models
+- being able to act quickly enough on innovative or partner opportunities as they arise
+- timing transformation to avoid services becoming unviable before there has been the opportunity to consider how other delivery models could be adopted
+- the possibility of a legal challenge
+- a DCMS review of the council’s decision making arising from a complaint under its [superintendence role](https://www.gov.uk/government/publications/guidance-on-libraries-as-a-statutory-service/libraries-as-a-statutory-service) - this requires significant resources to prepare a response; and as the Secretary of State will make adecision on whether to hold an enquiry after a council has agreed a change, councils in this position have to take a view whether to risk implementing it in the knowledge it might be revoked)
 
 #### Analysis of evidence and recommendations
 
 Once all this initial analysis has been undertaken, a report should be put to the council, to:
 
-* agree and endorse identified needs
-* set strategic outcomes for the future service
-* explore and propose who might deliver the service in the future and how
-* pull out financial and HR implications (for example TUPE and redundancy) of different service delivery options that might be considered
+- agree and endorse identified needs
+- set strategic outcomes for the future service
+- explore and propose who might deliver the service in the future and how
+- pull out financial and HR implications (for example TUPE and redundancy) of different service delivery options that might be considered
 
 Once the council has decided on a way forward it can then initiate public consultation. Through discussion this will identify specific service solutions for individual communities.
 
 At the point this report is agreed, and prior to beginning the next stage of consultation, we want councils to inform the DCMS Libraries Team [dcms-libraries@culture.gov.uk](mailto:dcms-libraries@culture.gov.uk) about their proposals prior to public engagement to assist the Secretary of State in their superintendence role. Councils should be able to demonstrate:
 
-* plans to consult with local communities alongside an assessment of their needs
-* consideration of a range of options (including alternative financing, governance or delivery models) to sustain library service provision in their area
-* a rigorous analysis and assessment of the potential impact of their proposals
+- plans to consult with local communities alongside an assessment of their needs
+- consideration of a range of options (including alternative financing, governance or delivery models) to sustain library service provision in their area
+- a rigorous analysis and assessment of the potential impact of their proposals
 
 Further details on this can be found in the guidance note [Libraries as a statutory service](https://www.gov.uk/government/publications/guidance-on-libraries-as-a-statutory-service/libraries-as-a-statutory-service).
 
@@ -337,24 +340,24 @@ One of the 7 Design principles set out in Libraries Deliver: Ambition says that 
 
 The LGA has developed a tool, [New Conversations](https://www.local.gov.uk/sites/default/files/documents/New%20Conversations%20Guide%209-2_0.pdf), which:
 
-* provides detailed guidance on how to undertake successful consultation and engagement
-* helps councils self-assess how effective they are
-* suggests ways to improve and shares practical tools to use
-* includes case studies of good practice
-* includes detail on legal requirements regarding both consultation and engagement
+- provides detailed guidance on how to undertake successful consultation and engagement
+- helps councils self-assess how effective they are
+- suggests ways to improve and shares practical tools to use
+- includes case studies of good practice
+- includes detail on legal requirements regarding both consultation and engagement
 
 A consultation is likely to have a number of aims:
 
-* to seek confirmation of the outcomes of the needs assessment as the basis for the area’s future library service
-* to agree the nature and scope of the future library service to meet these needs
-* to identify and agree a structure of service outlets/points across the area (which could be stand-alone libraries or provided in partnership with organisations like schools, community buildings, or other organisations and businesses)
-* to identify who is best placed to undertake delivery of the service
+- to seek confirmation of the outcomes of the needs assessment as the basis for the area’s future library service
+- to agree the nature and scope of the future library service to meet these needs
+- to identify and agree a structure of service outlets/points across the area (which could be stand-alone libraries or provided in partnership with organisations like schools, community buildings, or other organisations and businesses)
+- to identify who is best placed to undertake delivery of the service
 
 A well planned consultation can:
 
-* involve local people in agreeing the general shape of the future library service
-* engage those groups and individuals who have already expressed an interest in forming part of the service offer
-* seek further interest from other organisations or groups who have not previously come forward
+- involve local people in agreeing the general shape of the future library service
+- engage those groups and individuals who have already expressed an interest in forming part of the service offer
+- seek further interest from other organisations or groups who have not previously come forward
 
 The consultation process should be transparent and based on evidence. It’s good practice to engage the community early in the process and provide them with a range of information on all the possible models, including costs and benefits, and involve them in deciding on the best option.
 
@@ -364,14 +367,14 @@ The consultation process should be transparent and based on evidence. It’s goo
 
 Decision makers can now be asked to agree a final proposal but only if only after:
 
-* this final community consultation phase
-* the proposed strategy and model has been amended following feedback
+- this final community consultation phase
+- the proposed strategy and model has been amended following feedback
 
 This final proposal should:
 
-* cover the future shape and cost of the re-defined service
-* identify delivery partners
-* detail the number, type and nature of sites which will be retained and the services provided through these venues and/or through wider outreach services
+- cover the future shape and cost of the re-defined service
+- identify delivery partners
+- detail the number, type and nature of sites which will be retained and the services provided through these venues and/or through wider outreach services
 
 Any proposals made should be subject to a comprehensive Equalities Impact Assessment.
 
@@ -381,20 +384,19 @@ Reaching this point in the process is a major step and will take a considerable 
 
 Developing this proposal and and identifying potential delivery partners does not constitute a final decision to transfer. You will have reached an ‘in-principle’ decision, which is still subject to a further level of detail around staffing, business plans, governance arrangements and detailed agreements on a number of different issues.
 
-The next section of the toolkit [Setting up community libraries](#setting-up) explores all the issues associated with implementing a community library. It provides guidance on the nature and scope of the discussion/negotiation that should provide the confidence, for both the community group and the council, in making a final decision to move to a community library whatever model is employed.
+The next section of the toolkit [Setting up community libraries](#4-setting-up-community-libraries) explores all the issues associated with implementing a community library. It provides guidance on the nature and scope of the discussion/negotiation that should provide the confidence, for both the community group and the council, in making a final decision to move to a community library whatever model is employed.
 
-We’ve described the process here in a linear way for the purposes of clarity and identifying the various stages; but the reality may be less so. You can bring forward the work of this and the next section [Setting up community libraries](#setting-up) together although this may result in abortive work and disappointing communities who have invested time and energy if their expectation of involvement is not met. Some community bodies will be able to demonstrate a robust and sustainable plan and the capacity to take on such an undertaking - but some may not.
+We’ve described the process here in a linear way for the purposes of clarity and identifying the various stages; but the reality may be less so. You can bring forward the work of this and the next section [Setting up community libraries](#4-setting-up-community-libraries) together although this may result in abortive work and disappointing communities who have invested time and energy if their expectation of involvement is not met. Some community bodies will be able to demonstrate a robust and sustainable plan and the capacity to take on such an undertaking - but some may not.
 
 ### 3.6 Good practice and learning
 
 1. Case study: [Hampshire County Council: strategic library plan case study](https://www.gov.uk/government/case-studies/hampshire-county-council-strategic-library-plan)
-2. Case study: [Sutton libraries: public consultation](https://www.gov.uk/government/case-studies/sutton-libraries-public-consultation)1. [New Conversations: LGA guide to engagement, 2017](https://www.local.gov.uk/sites/default/files/documents/New%20Conversations%20Guide%209-2_0.pdf)
+2. Case study: [Sutton libraries: public consultation](https://www.gov.uk/government/case-studies/sutton-libraries-public-consultation) 1. [New Conversations: LGA guide to engagement, 2017](https://www.local.gov.uk/sites/default/files/documents/New%20Conversations%20Guide%209-2_0.pdf)
 3. [Longer-term evidence-based sustainable planning toolkit](https://www.gov.uk/government/publications/longer-term-evidence-based-sustainable-planning-toolkit)
 4. [Libraries Deliver: Ambition for Public Libraries in England, 2016-2021](https://www.gov.uk/government/publications/libraries-deliver-ambition-for-public-libraries-in-england-2016-to-2021)
 5. [Libraries Connected’s Universal Offers](https://www.librariesconnected.org.uk/page/universal-offers)
 6. [What makes a good library service?](https://moderngov.sutton.gov.uk/mgConvert2PDF.aspx?ID=15468) issued by CILIP: the chartered institute of library and information professionals
-7. [Community Libraries: key considerations for community organisations
-seeking to take over library services and assets](http://mycommunity.org.uk/wp-content/uploads/2016/09/4.-Community-libraries-v4.pdf)
+7. [Community Libraries: key considerations for community organisations seeking to take over library services and assets](http://mycommunity.org.uk/wp-content/uploads/2016/09/4.-Community-libraries-v4.pdf)
 
 ## 4. Setting up community libraries
 
@@ -410,9 +412,9 @@ Once you have taken a decision to move forward with community managed libraries 
 
 Communications with all staff should take place at this point (ahead of any formal process of communications with affected staff), and should aim to:
 
-* set out exactly what has been decided
-* provide some information about the implications for staff
-* be clear on the future timescales
+- set out exactly what has been decided
+- provide some information about the implications for staff
+- be clear on the future timescales
 
 #### Volunteers and community groups
 
@@ -442,9 +444,9 @@ Establishing an outcomes framework can provide focus to the business plan; inves
 
 The benefits of developing a framework include:
 
-* being able to evidence and measure the impact of your plans against both the community body’s and/or council priorities
-* setting out future improvement work focused on the desired outcomes
-* informing negotiations between the council and community bodies about the future support and investment needed to succeed
+- being able to evidence and measure the impact of your plans against both the community body’s and/or council priorities
+- setting out future improvement work focused on the desired outcomes
+- informing negotiations between the council and community bodies about the future support and investment needed to succeed
 
 #### Negotiating local council and community priorities
 
@@ -452,16 +454,16 @@ Once a potential provider has come forward it will begin to articulate its own a
 
 Examples of topics likely to require discussion and negotiation, dependant on the model chosen, are:
 
-* capital and/or improvement works ahead of handover
-* lease or freehold property agreements/asset transfers
-* on-going revenue contributions
-* access to systems – payroll, Library Management System
-* legacy equipment and future replacement – furniture, shelving, PCs
-* access to bookstock or future funding
-* non-domestic rate relief
-* access to training and advice
-* refresh of assets
-* start up and transitional support
+- capital and/or improvement works ahead of handover
+- lease or freehold property agreements/asset transfers
+- on-going revenue contributions
+- access to systems – payroll, Library Management System
+- legacy equipment and future replacement – furniture, shelving, PCs
+- access to bookstock or future funding
+- non-domestic rate relief
+- access to training and advice
+- refresh of assets
+- start up and transitional support
 
 These are all vital in providing a background for the next stage of Business Planning.
 
@@ -469,26 +471,26 @@ These are all vital in providing a background for the next stage of Business Pla
 
 It’s useful for you to prepare an initial information pack anticipating the main topics that community groups and organisations interested in taking on the running of a community managed library service will need to know about. This pack should include:
 
-* usage / visitor information for the branch(es) being discussed
-* the needs assessment undertaken for the area you are discussing
-* an impact assessment of any proposed closures
-* financial data on running costs for the service and the individual library, including projected capital costs for building upkeep
-* what advice and support, if any, the council will provide to help communities engage in the process and develop plans
-* what continuing support will be available should communities take over the management of a community library
+- usage / visitor information for the branch(es) being discussed
+- the needs assessment undertaken for the area you are discussing
+- an impact assessment of any proposed closures
+- financial data on running costs for the service and the individual library, including projected capital costs for building upkeep
+- what advice and support, if any, the council will provide to help communities engage in the process and develop plans
+- what continuing support will be available should communities take over the management of a community library
 
 It’s also helpful to supply a business case template as part of this pack. This will ensure the council receives information and proposals from the community groups in the format needed to assess whether the proposals made are deliverable and sustainable.
 
 At the same time the council may find it helpful to provide guidance and a business case template to community groups as they begin to consider what’s required in running a community managed library. This could include the following:
 
-* vision for the community managed library
-* purpose
-* financial projections
-* community asset transfers
-* building arrangements
-* stock and equipment
-* legal structures and issues
-* other legal considerations and responsibilities
-* staffing and volunteers
+- vision for the community managed library
+- purpose
+- financial projections
+- community asset transfers
+- building arrangements
+- stock and equipment
+- legal structures and issues
+- other legal considerations and responsibilities
+- staffing and volunteers
 
 Guidance for community organisations going through this process could suggest including a timescale for the completion and implementation of their proposal to manage a library. Communities may wish to create a project plan which covers the proposal and business planning stage, the transfer of assets, potential refurbishment, recruitment, training and development of volunteers and any maintenance and anticipated delays.
 
@@ -506,10 +508,10 @@ A successful business case will need to include a financially viable and sustain
 
 Potential things to consider in this planning are:
 
-* staffing and volunteers
-* premises related
-* suppliers and services
-* income
+- staffing and volunteers
+- premises related
+- suppliers and services
+- income
 
 With staffing and volunteers - there will be some clear costs associated with paid employees; but volunteers don’t come at zero cost. Training, travel, uniform and other costs may be incurred. Whether paid or voluntary, the operating body will be responsible for staffing and public liability insurance. Building insurance will generally stay with the owner.
 
@@ -519,8 +521,8 @@ Supplies and services covers the many items need to be purchased throughout the 
 
 The ability to generate income is important in sustaining a community managed library. [Recent Taskforce research](https://librariestaskforce.blog.gov.uk/2017/09/05/exploring-the-service-effectiveness-and-sustainability-of-community-managed-libraries-in-england/) has illustrated how this can be successfully achieved. However, it also identified potential barriers to sustainable growth such as building restrictions, high dependency on volunteer performance and availability, and a high level of sensitivity to additional financial burden, such as increasing overhead costs. This means that the rates of sustainable revenue growth identified in the research should be considered as relatively fragile. Income projections must be realistic and any projected revenue growth from existing levels must be clearly stated and explained in the business case. For further advice and guidance on income generation see:
 
-* Libraries Taskforce [blog on income generation](https://librariestaskforce.blog.gov.uk/2017/06/15/income-generation-for-public-libraries/)
-* Locality report: [Income Generation for Public Libraries: learning and case studies from a national pilot project in England](http://locality.org.uk/wp-content/uploads/Income-Generation-for-Public-Libraries-Feb-2017.pdf)
+- Libraries Taskforce [blog on income generation](https://librariestaskforce.blog.gov.uk/2017/06/15/income-generation-for-public-libraries/)
+- Locality report: [Income Generation for Public Libraries: learning and case studies from a national pilot project in England](http://locality.org.uk/wp-content/uploads/Income-Generation-for-Public-Libraries-Feb-2017.pdf)
 
 #### Community asset transfers
 
@@ -538,9 +540,9 @@ If considering a transfer councils need to provide guidance on property transfer
 
 Premises or facilities management covers a wide range of activities, and many community led libraries have taken on the responsibility for the maintenance and upkeep of the interior of the building. Critical activities can be grouped as:
 
-* facilities management
-* site and building maintenance
-* contract management
+- facilities management
+- site and building maintenance
+- contract management
 
 In managing the facility, community groups may wish to rent out the building for use by other groups and so it’s advisable to develop a policy on the use of the building and to ensure the safety of all users. The policy could include rental terms, and legal compliance (covering the necessary licences if music, food and alcohol were being offered at events). They will need to make reasonable adjustments to buildings so they comply with the [Disability Discrimination Act 1995](http://www.legislation.gov.uk/ukpga/1995/50/contents).
 
@@ -550,10 +552,10 @@ It’s also advisable to undertake a fire safety risk assessment and ensure ther
 
 Other things to put into place include:
 
-* a planned maintenance programme to maintain electrical equipment and boilers
-* a contingency fund to cover replacements
-* internal and external decoration and repairs
-* upkeep of any pathways or gardens
+- a planned maintenance programme to maintain electrical equipment and boilers
+- a contingency fund to cover replacements
+- internal and external decoration and repairs
+- upkeep of any pathways or gardens
 
 Within any lease agreement the responsibility to ensure compliance (that the building is safe) will remain with the council in that they will be responsible for checking or monitoring it. The cost of works in most instances would pass to the community group but councils should build in resources to ensure inspections are undertaken.
 
@@ -567,17 +569,17 @@ To attract borrowers community managed libraries need a range of quality book st
 
 There are different approaches and options to acquiring new stock. These are:
 
-* central procurement and allocation by the council
-* local selection but procurement by the council with local delivery
-* local procurement by the community managed library
-* donations
+- central procurement and allocation by the council
+- local selection but procurement by the council with local delivery
+- local procurement by the community managed library
+- donations
 
 Procurement by the council will depend upon the agreement negotiated between the council and the community library. The core stock may remain the property of the library authority, and may be refreshed by circulating collections and provision of a certain number of new books each year. With this arrangement, the community library stock may be obtained through the council’s procurement contract and delivered to the library jacketed and shelf ready. As many councils belong to a purchasing consortium, book stock purchased this way is likely to be cheaper than if a community library purchases direct. The stock purchased in this way will also be selected by trained staff. Alternatively a community library may select their own new book stock but procure the stock via the council’s procurement system.
 
 The [National Acquisitions Group](http://www.nag.org.uk/) (NAG) is a professional organisation for people responsible for or interested in the acquisition, management and development of library resources in libraries of all types. Many of their guidance documents can be accessed without membership. In particular:
 
-* [Servicing Guidelines: Best Practice for Public Libraries](http://www.nag.org.uk/publications/servicing-guidelines-best-practice-for-libraries/%20Servicing%20guidelines) which aims to provide a single servicing requirement to enable libraries to streamline their current supply chain, providing better customer service through greater efficiency and make cost savings
-* [Supply Specification - best practice for libraries](http://www.nag.org.uk/publications/supply-specification-best-practice-for-public-libraries/) provides best practice guidance to 2 elements in the effective management, selection and supply of a best value, customer-focused stock: the supply specification and the stock management framework which underpins it
+- [Servicing Guidelines: Best Practice for Public Libraries](http://www.nag.org.uk/publications/servicing-guidelines-best-practice-for-libraries/%20Servicing%20guidelines) which aims to provide a single servicing requirement to enable libraries to streamline their current supply chain, providing better customer service through greater efficiency and make cost savings
+- [Supply Specification - best practice for libraries](http://www.nag.org.uk/publications/supply-specification-best-practice-for-public-libraries/) provides best practice guidance to 2 elements in the effective management, selection and supply of a best value, customer-focused stock: the supply specification and the stock management framework which underpins it
 
 Some community managed libraries purchase and process their own book stock using support/funding from the council or from their own fundraising. A range of sources used include online purchases, local charity shops, book shops and supermarkets. This process can be time consuming in the purchase and processing of the stock. Community libraries can also purchase stock directly through specialist book wholesalers and publishers and may be able to negotiate a discount as a charitable organisation. Some suppliers provide advice and guidance by specialist library staff. Another option may be to form consortia with other community libraries to reduce costs.
 
@@ -591,9 +593,9 @@ Legal issues to be considered are on structures and governance and statutory obl
 
 Any organisation considering taking on the responsibilities of managing a community library needs to be a formally constituted body, with a representative and accountable governance structure. Examples of the 3 most common legal structures are:
 
-* Community Interest Company (CIC)
-* Industrial & Provident Society (IPS) (co-operative)
-* Charity Incorporated Organisation (CIO)
+- Community Interest Company (CIC)
+- Industrial & Provident Society (IPS) (co-operative)
+- Charity Incorporated Organisation (CIO)
 
 Charities are regulated by the Charity Commission; charitable status enables an organisation to take advantage of tax relief and ensures that its operations are solely for the benefit of the community. Community organisations should consult the [Charity Commission](https://www.gov.uk/government/organisations/charity-commission) for further guidance. Communities wishing to take over the management of a library service are strongly advised to take independent specialist legal advice on how they should be set up and constituted.
 
@@ -611,13 +613,13 @@ More information on the legislative framework and points to consider if a librar
 
 Before entering into a contract arrangement, a council needs to work with the community organisation to ensure it’s aware of, and can be compliant with legal requirements relating to:
 
-* safeguarding
-* copyright
-* data protection and the General Data Protection Regulation (GDPR)
-* Public Lending Right
-* data provision
-* health and safety
-* public liability and contents insurance
+- safeguarding
+- copyright
+- data protection and the General Data Protection Regulation (GDPR)
+- Public Lending Right
+- data provision
+- health and safety
+- public liability and contents insurance
 
 The council may refer community organisations to its own guidance on policies and procedures and cover these issues in a volunteer training programme. However it will be the responsibility of the community managed library to ensure it complies with the law.
 
@@ -625,9 +627,9 @@ Safeguarding policy and procedures are needed to ensure children, young people a
 
 Organisations who have produced more information on safeguarding are:
 
-* the [National Council for Voluntary Organisations](https://knowhownonprofit.org/people/volunteers/keeping/ncvosafeguardingforvolunteerivolvingorgs.pdf), which helps organisations using volunteers to identify the main features of a good approach to safeguarding
-* the NSPCC who have [information on what to include in a safeguarding policy for young people](https://www.nspcc.org.uk/preventing-abuse/safeguarding/writing-a-safeguarding-policy/)
-* Age Concern who have [fact sheets relating to safeguarding older people](http://www.ageuk.org.uk/Documents/EN-GB/Factsheets/FS78_Safeguarding_older_people_from_abuse_fcs.pdf?epslanguage=en-GB?dtrk=true)
+- the [National Council for Voluntary Organisations](https://knowhownonprofit.org/people/volunteers/keeping/ncvosafeguardingforvolunteerivolvingorgs.pdf), which helps organisations using volunteers to identify the main features of a good approach to safeguarding
+- the NSPCC who have [information on what to include in a safeguarding policy for young people](https://www.nspcc.org.uk/preventing-abuse/safeguarding/writing-a-safeguarding-policy/)
+- Age Concern who have [fact sheets relating to safeguarding older people](http://www.ageuk.org.uk/Documents/EN-GB/Factsheets/FS78_Safeguarding_older_people_from_abuse_fcs.pdf?epslanguage=en-GB?dtrk=true)
 
 In 2014, reforms of UK copyright law were implemented and a [guidance leaflet on the exemptions to copyright for libraries, archives and museums](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/375956/Libraries_Archives_and_Museums.pdf) was published. This is relevant to community managed libraries as libraries provide access to copying equipment, library users need to be aware of copyright law and restrictions. It’s good practice to provide an information poster and to signpost further information and advice. The Library and Information Association and the Libraries and Archives Copyright Alliance have produced a [poster which provides messages on copyright for non-commercial private study and research](http://www.cilip.org.uk/advocacy-campaigns-awards/advocacy-campaigns/copyright/briefings-resources/copyright-poster).
 
@@ -635,10 +637,10 @@ Where a council is providing community libraries with access to the Library Mana
 
 GDPR came into force on 25 May 2018 and replaced the current Data Protection Act. For more information on what it means The Information Commissioner’s Office has published a [guide to GDPR](https://ico.org.uk/for-organisations/guide-to-the-general-data-protection-regulation-gdpr/) which explains the provisions of the GDPR to help organisations comply with its requirements. Alongside the guide (which is constantly being updated) they have produced a number of tools to help organisations to prepare for the GDPR including a [checklist for data controllers](https://ico.org.uk/for-organisations/resources-and-support/data-protection-self-assessment/getting-ready-for-the-gdpr/). Other organisations who have published guidance on GDPR are:
 
-* The Community Managed Libraries Peer Network with a guide on [what you need to know about GDPR and how to stay compliant](https://communitylibrariesnetwork.files.wordpress.com/2018/03/what-you-need-to-know-about-gdpr-how-to-stay-compliant.pdf)
-* The Fundraising Regulator and the Institute of Fundraising with [six short guides on GDPR](https://www.institute-of-fundraising.org.uk/guidance/research/get-ready-for-gdpr/spotlight-series/)
-* CILIP, The library and information association with a [guide to GDPR](https://www.cilip.org.uk/page/gdpr). You can register as a guest user to download this free guide
-* [IFLA](https://www.ifla.org/publications/node/11549) have produced briefing on [Data Protection in the EU: What Does it Mean for Libraries?](https://www.ifla.org/files/assets/clm/publications/briefing_general_data_protection_regulation_2018.pdf)
+- The Community Managed Libraries Peer Network with a guide on [what you need to know about GDPR and how to stay compliant](https://communitylibrariesnetwork.files.wordpress.com/2018/03/what-you-need-to-know-about-gdpr-how-to-stay-compliant.pdf)
+- The Fundraising Regulator and the Institute of Fundraising with [six short guides on GDPR](https://www.institute-of-fundraising.org.uk/guidance/research/get-ready-for-gdpr/spotlight-series/)
+- CILIP, The library and information association with a [guide to GDPR](https://www.cilip.org.uk/page/gdpr). You can register as a guest user to download this free guide
+- [IFLA](https://www.ifla.org/publications/node/11549) have produced briefing on [Data Protection in the EU: What Does it Mean for Libraries?](https://www.ifla.org/files/assets/clm/publications/briefing_general_data_protection_regulation_2018.pdf)
 
 For examples of data protection and sharing arrangements with a community managed library see schedule 5 in [Dorset County Council’s agreement with community organisations](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/698166/Sample_agreement_between_Dorset_County_Council_and_community_organisations.pdf). This is for information purposes only, and is not intended to provide and should not be relied on for legal advice.
 
@@ -662,16 +664,16 @@ Nationally, volunteers are actively engaged across the museums, libraries and ar
 
 There are a number of benefits from volunteering as it:
 
-* may be a way back into work for those who are unemployed
-* is a way of developing new skills and building a CV
-* can broaden social networks
-* enables people to share their skills (and for the benefit of the local community)
+- may be a way back into work for those who are unemployed
+- is a way of developing new skills and building a CV
+- can broaden social networks
+- enables people to share their skills (and for the benefit of the local community)
 
 In community supported libraries, volunteers may assist staff in:
 
-* keeping library stock tidy and attractively displayed
-* helping customers to find and choose books
-* helping customers to use self-service machines and public computers
+- keeping library stock tidy and attractively displayed
+- helping customers to find and choose books
+- helping customers to use self-service machines and public computers
 
 Where library services recruit community library volunteers to assist paid staff, they may be recruited through the Library Friends Groups as happens in Oxfordshire library service. The [Library Volunteer Charter](https://www.oxfordshire.gov.uk/cms/content/becoming-community-library-volunteer) sets out the expectations and responsibilities of a library volunteer.
 
@@ -681,9 +683,9 @@ It is also worth collecting demographic data such as demographic data on volunte
 
 Community managed library trustees may find it helpful to develop a volunteer policy and get information and support on preparation work before recruiting volunteers, including how to recruit volunteers and helpful tips on supervision and support. Councils may provide advice on volunteer recruitment, retention and development. A range of voluntary organisations also provide useful resources such as:
 
-* [Knowhow Nonprofit](https://knowhownonprofit.org/people/volunteers/recruiting)
-* the NCVO’s [guidance on volunteer management](https://www.ncvo.org.uk/practical-support/information/volunteer-management)
-* sample agreements can be found in the toolkit at 4.8 [Good practice and learning](#good-practice-learning) at the end of this section
+- [Knowhow Nonprofit](https://knowhownonprofit.org/people/volunteers/recruiting)
+- the NCVO’s [guidance on volunteer management](https://www.ncvo.org.uk/practical-support/information/volunteer-management)
+- sample agreements can be found in the toolkit at 4.8 [Good practice and learning](#48-good-practice-and-learning) at the end of this section
 
 ### 4.5 Agreements and contracts
 
@@ -691,17 +693,17 @@ An agreement with the council (a Service Level Agreement or a Memorandum of Unde
 
 Issues community groups might wish to seek clarification on could include:
 
-* length of contract, review arrangements and timescales
-* circumstances where a break clause can be invoked
-* whether there will be a grant available to offset running costs
-* whether the service will be part of the statutory provision
-* monitoring arrangements - such as what statistical data will need to be provided to or from the council for example visitor numbers, issues
-* property issues such as ownership / leasehold of the building and maintenance / insurance arrangements
-* ownership of the stock, and plans to update and procure new stock
-* whether the community managed library will be part of the council library network and have access to the LMS
-* whether the community library will be included in [LC’s Universal Offers](https://www.librariesconnected.org.uk/page/universal-offers), for example, receiving materials for the Summer Reading Challenge and Books on Prescription
-* provision of secure wifi and internet access via public computers - who owns and maintains these and who will upgrade and refresh the system over time
-* initial and ongoing professional support and training from the library service
+- length of contract, review arrangements and timescales
+- circumstances where a break clause can be invoked
+- whether there will be a grant available to offset running costs
+- whether the service will be part of the statutory provision
+- monitoring arrangements - such as what statistical data will need to be provided to or from the council for example visitor numbers, issues
+- property issues such as ownership / leasehold of the building and maintenance / insurance arrangements
+- ownership of the stock, and plans to update and procure new stock
+- whether the community managed library will be part of the council library network and have access to the LMS
+- whether the community library will be included in [LC’s Universal Offers](https://www.librariesconnected.org.uk/page/universal-offers), for example, receiving materials for the Summer Reading Challenge and Books on Prescription
+- provision of secure wifi and internet access via public computers - who owns and maintains these and who will upgrade and refresh the system over time
+- initial and ongoing professional support and training from the library service
 
 ### 4.6 Final decision
 
@@ -730,35 +732,37 @@ The main lesson learned from councils and community groups who have completed th
 
 Councils and community groups must consider how to sustain a CML once it has been established. The Taskforce commissioned [research into exploring the service effectiveness and sustainability of Community Managed Libraries in England](https://librariestaskforce.blog.gov.uk/2017/09/05/exploring-the-service-effectiveness-and-sustainability-of-community-managed-libraries-in-england/). This looks at many of the issues faced by community libraries in detail, through supporting case studies of 9 CMLs, operating different models in different parts of the country and in varied types of area. The following sections highlight some of these in an attempt to provide guidance on the main considerations in ensuring a community library continues to deliver an excellent service to its community. [Diagram 3](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/691691/Successfully_operating_a_CML_diagram__3_.pdf) also illustrates these points.
 
+![Diagram 3: Successfully operating a community managed library](assets/figure-003-successfully-operating-a-community-managed-library.png)
+
 ### 5.1 Ambition and growth
 
 Initial business plans should have set out ambitions for delivery and growth. This could include:
 
-* increasing the range of services offered against the 7 Outcomes (where applicable to the local community)
-* increase in membership and usage
-* growing the volunteer basis
-* ability to become self sustaining financially
+- increasing the range of services offered against the 7 Outcomes (where applicable to the local community)
+- increase in membership and usage
+- growing the volunteer basis
+- ability to become self sustaining financially
 
 CMLs should measure their success against these. The research found that CMLs are generally delivering on a range of indicators including increasing opening hours, visitor counts and book issues, together with generally pushing customer satisfaction levels in the right direction.
 
 Continually improving against these indicators may become more difficult over time and activity growth frequently correlates to both increased costs and risk. Managing a CML will require:
 
-* monitoring the main indicators regularly and analysing emerging trends
-* ensuring projected growth is attainable – it may slow down from early growth
-* not over-promising outcomes to funders
-* fully understanding relationships between outputs and cost
+- monitoring the main indicators regularly and analysing emerging trends
+- ensuring projected growth is attainable – it may slow down from early growth
+- not over-promising outcomes to funders
+- fully understanding relationships between outputs and cost
 
 ### 5.2 Developing relationships and networks
 
 Community managed libraries should establish and nurture relationships on a number of fronts and ensure good strong communications are in place through which good practice and learning can be shared. The main relationships are with:
 
-* users
-* supporters, for example ‘Friends of the library’
-* the wider community
-* the council’s library service
-* local councils
-* other community managed libraries
-* the wider library sector
+- users
+- supporters, for example ‘Friends of the library’
+- the wider community
+- the council’s library service
+- local councils
+- other community managed libraries
+- the wider library sector
 
 The CML’s management group needs to have a close working relationship with their volunteers. Encouraging suggestions for improvements should be part of the relationship.
 
@@ -772,11 +776,11 @@ There are a number of ways in which relationships with users and the wider commu
 
 The library needs to balance continuing to meet the needs of existing customers with changes required to attract and encourage new users. This requires regular feedback from users and non-users, through:
 
-* user and non-user surveys
-* staff and volunteer feedback
-* wider community representation on the Board
-* customer comments box and boards, which are regularly reviewed and acted on
-* the CML becoming involved with other groups within the community
+- user and non-user surveys
+- staff and volunteer feedback
+- wider community representation on the Board
+- customer comments box and boards, which are regularly reviewed and acted on
+- the CML becoming involved with other groups within the community
 
 Building strong links with its community will help establish local loyalties and should help the CML keep its offer aligned to local needs.
 
@@ -788,15 +792,15 @@ Community libraries should think carefully about what they need to do to nurture
 
 A good strong relationship will ensure that a community managed library can continue to operate effectively, with the council being willing to assist in areas such as:
 
-* quality up to date stock, new books and access to request and reservation services
-* maintaining wifi access, library computers and printers
-* integration with the library service’s network and the ability to issue a membership card
-* access to council services including all stock, digital resources, a home library service and library service website
-* capacity to run events and library offers such as the Summer Reading Challenge
-* regular professional support in the library from a community library liaison officer and the option of phone / email contact
-* additional support and advice through links with nearby council-run libraries
-* ongoing training for volunteers supported by online training material
-* some financial support
+- quality up to date stock, new books and access to request and reservation services
+- maintaining wifi access, library computers and printers
+- integration with the library service’s network and the ability to issue a membership card
+- access to council services including all stock, digital resources, a home library service and library service website
+- capacity to run events and library offers such as the Summer Reading Challenge
+- regular professional support in the library from a community library liaison officer and the option of phone / email contact
+- additional support and advice through links with nearby council-run libraries
+- ongoing training for volunteers supported by online training material
+- some financial support
 
 #### Other community libraries
 
@@ -812,9 +816,9 @@ For those CMLs with a stronger association with the council, this may come throu
 
 Some other ways to do this are to:
 
-* [sign up to CILIP’s non member newsletter](https://www.cilip.org.uk/page/Infopromaglaunch) (the Information Professional)
-* [sign up for alerts to the Taskforce blog](https://librariestaskforce.blog.gov.uk/about/): it has regular postings about issues of interest to those running libraries, including case studies and guest blogs on a wide range of subjects
-* keep an eye on [LC’s news page](https://www.librariesconnected.org.uk/news-and-blog)
+- [sign up to CILIP’s non member newsletter](https://www.cilip.org.uk/page/Infopromaglaunch) (the Information Professional)
+- [sign up for alerts to the Taskforce blog](https://librariestaskforce.blog.gov.uk/about/): it has regular postings about issues of interest to those running libraries, including case studies and guest blogs on a wide range of subjects
+- keep an eye on [LC’s news page](https://www.librariesconnected.org.uk/news-and-blog)
 
 ### 5.3 Managing risk
 
@@ -822,10 +826,10 @@ All CMLs have to manage risks. These will vary but [recent Taskforce research in
 
 Frequently reported risks relating to these include:
 
-* availability of ongoing council support
-* availability of ad-hoc council support
-* localised funding opportunities
-* income generating activities
+- availability of ongoing council support
+- availability of ad-hoc council support
+- localised funding opportunities
+- income generating activities
 
 There are a number of organisations who will fund, support and advise CMLs.
 
@@ -837,10 +841,10 @@ There can be tensions when attempting to impose set shifts, time commitments or 
 
 There’s considerable advice and support available to CMLs to assist in attracting and retaining a strong volunteer pool. Worth exploring are:
 
-* [Volunteering Matters](https://volunteeringmatters.org.uk/) - a community volunteering service
-* The [National Association for Voluntary and Community Action](http://www.navca.org.uk) is a membership network that provides specialist advice, support, policy information and training for volunteers
-* The [National Council for Voluntary Organisations (NCVO)](https://www.ncvo.org.uk/) is an umbrella body for the voluntary and community sector in England
-* other community managed libraries may be able to provide advice
+- [Volunteering Matters](https://volunteeringmatters.org.uk/) - a community volunteering service
+- The [National Association for Voluntary and Community Action](http://www.navca.org.uk) is a membership network that provides specialist advice, support, policy information and training for volunteers
+- The [National Council for Voluntary Organisations (NCVO)](https://www.ncvo.org.uk/) is an umbrella body for the voluntary and community sector in England
+- other community managed libraries may be able to provide advice
 
 Leadership is a specific area of volunteering which many community libraries report as being crucial to longer-term success. In addition to well-defined governance arrangements, it’s leadership that will ensure a library has direction, and is organised and planned in delivering it. Many CMLs can be too reliant on a single individual in fulfilling this role. This is a potential weakness and to mitigate this risk CMLs need to develop a strong Board with clearly assigned roles and responsibilities plus succession planning so other people are in a position to step up to lead in the future. This is not an easy task and councils may be able to provide valuable support and encouragement – assisting with recruitment, meeting with key officials on a regular basis and even celebrating the achievement of the library can all encourage more volunteers to step forward to take on crucial roles such as Chair or Treasurer.
 
@@ -854,18 +858,18 @@ If you are a volunteer considering using this package please get in touch with y
 
 Agreements should be kept under review and updated or renewed appropriately. You should:
 
-* constantly review the operation in light of any agreements you have
-* open discussion way ahead of existing agreement expiring
-* make the council aware of any issues as early as you can
+- constantly review the operation in light of any agreements you have
+- open discussion way ahead of existing agreement expiring
+- make the council aware of any issues as early as you can
 
 ### 5.7 Business plan review
 
 As part of the business plan review you should:
 
-* monitor the outcomes and performance of the library, using this to continue to make the case and show value to the council
-* review the structure and organisation of the community organisation running the library
-* carry out ongoing fundraising including securing local and national funds and grants
-* carry out continuous improvement and benchmarking
+- monitor the outcomes and performance of the library, using this to continue to make the case and show value to the council
+- review the structure and organisation of the community organisation running the library
+- carry out ongoing fundraising including securing local and national funds and grants
+- carry out continuous improvement and benchmarking
 
 #### Fundraising
 
@@ -873,14 +877,14 @@ Most community managed libraries are registered charities and so are able to app
 
 Additional options for income generation currently used by community managed libraries include:
 
-* room hire
-* charging for events and clubs
-* subscriptions and donations to Friends of the Library groups
-* running a cafe or shop
-* sales of bookstock no longer required or surplus donations
-* holding fairs to sell local crafts, plants, etc
-* income from shared premises with other partners such as children’s centres and the police
-* securing a parish precept to help with running costs
+- room hire
+- charging for events and clubs
+- subscriptions and donations to Friends of the Library groups
+- running a cafe or shop
+- sales of bookstock no longer required or surplus donations
+- holding fairs to sell local crafts, plants, etc
+- income from shared premises with other partners such as children’s centres and the police
+- securing a parish precept to help with running costs
 
 Power to Change has published [The community business success guide to room hire](https://www.powertochange.org.uk/research/community-business-success-guide-room-hire/) which explores how community businesses earn money from room hire.
 
@@ -888,19 +892,18 @@ Other income generating methods are covered in a [Taskforce blog on income gener
 
 #### Continuous improvement and benchmarking
 
-All good organisations continually look for ways in which they can improve - and CMLs should be no different. They need an organised, and on-going, system of monitoring and evaluating performance from which they can identify areas for improvement
-The Libraries Taskforce has recently published a sector-led [Benchmarking Framework for library services](https://www.gov.uk/government/publications/benchmarking-framework-for-library-services) which covers:
+All good organisations continually look for ways in which they can improve - and CMLs should be no different. They need an organised, and on-going, system of monitoring and evaluating performance from which they can identify areas for improvement The Libraries Taskforce has recently published a sector-led [Benchmarking Framework for library services](https://www.gov.uk/government/publications/benchmarking-framework-for-library-services) which covers:
 
-* leadership
-* governance and management
-* evidence based decision making
-* community consultation and engagement
-* outcomes-focused strategy and planning
-* collaborative working and enterprise
-* managing and developing people
-* managing financial and physical resources
-* service design, innovation and delivery
-* review, improvement and learning
+- leadership
+- governance and management
+- evidence based decision making
+- community consultation and engagement
+- outcomes-focused strategy and planning
+- collaborative working and enterprise
+- managing and developing people
+- managing financial and physical resources
+- service design, innovation and delivery
+- review, improvement and learning
 
 These areas/topics are designed to assist those involved in assessing libraries to clarify their thoughts and understand their libraries strengths and areas for improvement. The process involves the library asking itself a number of questions about how it operates and essentially scoring itself against each. For a relatively small organisation like a community library it’s possible (and advisable) to involve all those in engaged at the library as well as wider stakeholders such as council liaison staff, library partners and users.
 
@@ -946,8 +949,7 @@ With the support of volunteers, small branch libraries with one or two staff mem
 
 Operating costs can be reduced and a library can remain open for longer hours.
 
-The staff are trained by the council and aware of all the universal library offers and service development. The service will have all the core library infrastructure, including book stock,
-LMS, public access terminals.
+The staff are trained by the council and aware of all the universal library offers and service development. The service will have all the core library infrastructure, including book stock, LMS, public access terminals.
 
 Volunteers may undertake income-generating activities that can contribute to library running costs.
 
@@ -1011,18 +1013,18 @@ The council needs to consider equalities issues such as the potential of attract
 
 Case studies of community managed libraries are:
 
-* [Chalfont St Giles community library, Buckinghamshire](https://communitylibrariesnetwork.wordpress.com/2017/11/09/in-profile-chalfont-st-giles-community-library/)
-* [Little Chalfont community library, Buckinghamshire](https://communitylibrariesnetwork.wordpress.com/2018/02/13/in-profile-little-chalfont-community-library/)
-* [Farnham Common community library, Buckinghamshire](https://www.gov.uk/government/case-studies/community-library-farnham-common-buckinghamshire)
-* [Colehill community library, Dorset](https://www.gov.uk/government/case-studies/community-library-colehill-dorset)
-* [Stalbridge community library, Dorset](https://www.gov.uk/government/case-studies/community-library-stalbridge-dorset)
-* [Wool community library, Dorset](https://www.gov.uk/government/case-studies/community-library-wool-dorset)
-* [Lechlade community library, Gloucestershire](https://www.gov.uk/government/case-studies/community-library-lechlade-gloucestershire)
-* [Mitcheldean community library, Gloucestershire](https://www.gov.uk/government/case-studies/community-library-mitcheldean-gloucestershire)
-* [Deeping community library, Lincolnshire](https://communitylibrariesnetwork.wordpress.com/2017/11/29/guest-blog-deeping-community-library/)
-* [Frecheville Library and Learning Centre, Sheffield](https://www.gov.uk/government/case-studies/community-library-frecheville-sheffield)
-* [Upperthorpe community library, Sheffield](https://www.gov.uk/government/case-studies/community-library-upperthorpe-sheffield)
-* [Harbury Village Library, Warwickshire](https://www.gov.uk/government/case-studies/community-library-harbury-warwickshire)
+- [Chalfont St Giles community library, Buckinghamshire](https://communitylibrariesnetwork.wordpress.com/2017/11/09/in-profile-chalfont-st-giles-community-library/)
+- [Little Chalfont community library, Buckinghamshire](https://communitylibrariesnetwork.wordpress.com/2018/02/13/in-profile-little-chalfont-community-library/)
+- [Farnham Common community library, Buckinghamshire](https://www.gov.uk/government/case-studies/community-library-farnham-common-buckinghamshire)
+- [Colehill community library, Dorset](https://www.gov.uk/government/case-studies/community-library-colehill-dorset)
+- [Stalbridge community library, Dorset](https://www.gov.uk/government/case-studies/community-library-stalbridge-dorset)
+- [Wool community library, Dorset](https://www.gov.uk/government/case-studies/community-library-wool-dorset)
+- [Lechlade community library, Gloucestershire](https://www.gov.uk/government/case-studies/community-library-lechlade-gloucestershire)
+- [Mitcheldean community library, Gloucestershire](https://www.gov.uk/government/case-studies/community-library-mitcheldean-gloucestershire)
+- [Deeping community library, Lincolnshire](https://communitylibrariesnetwork.wordpress.com/2017/11/29/guest-blog-deeping-community-library/)
+- [Frecheville Library and Learning Centre, Sheffield](https://www.gov.uk/government/case-studies/community-library-frecheville-sheffield)
+- [Upperthorpe community library, Sheffield](https://www.gov.uk/government/case-studies/community-library-upperthorpe-sheffield)
+- [Harbury Village Library, Warwickshire](https://www.gov.uk/government/case-studies/community-library-harbury-warwickshire)
 
 ### 6.3 Independent
 
@@ -1048,5 +1050,5 @@ This model will be heavily dependent on volunteer capacity and the management’
 
 Case studies of Independent libraries are:
 
-* [Blackfen community library, London Borough of Bexley](https://communitylibrariesnetwork.wordpress.com/2017/12/14/in-profile-blackfen-community-library/)
-* [Garden Suburb community library, London Borough of Barnet](https://communitylibrariesnetwork.wordpress.com/2018/01/18/in-profile-garden-suburb-community-library/)
+- [Blackfen community library, London Borough of Bexley](https://communitylibrariesnetwork.wordpress.com/2017/12/14/in-profile-blackfen-community-library/)
+- [Garden Suburb community library, London Borough of Barnet](https://communitylibrariesnetwork.wordpress.com/2018/01/18/in-profile-garden-suburb-community-library/)

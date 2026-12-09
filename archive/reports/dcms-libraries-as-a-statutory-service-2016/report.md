@@ -32,8 +32,10 @@ topics:
 
 # Libraries as a Statutory Service
 
-**Guidance for Local Authorities on Providing a Comprehensive and Efficient Public Library Service**
-*Department for Culture, Media and Sport*
+## Guidance for Local Authorities on Providing a Comprehensive and Efficient Public Library Service
+
+**Department for Culture, Media and Sport**
+
 *October 2016*
 
 ---
@@ -46,14 +48,14 @@ topics:
 
 This guidance is intended to help councils in England and others in considering library service provision as a statutory service. It sets out:
 
-* what the law says about the public library responsibilities of the Department for Culture, Media and Sport (DCMS), Ministry of Housing, Communities and Local Government (MHCLG), and councils
-* how to make representations about whether the council is meeting its statutory duties
-* the process DCMS will follow to consider formal complaints
+- what the law says about the public library responsibilities of the Department for Culture, Media and Sport (DCMS), Ministry of Housing, Communities and Local Government (MHCLG), and councils
+- how to make representations about whether the council is meeting its statutory duties
+- the process DCMS will follow to consider formal complaints
 
 This guidance accompanies the [Strategic planning: longer-term, evidence-based sustainable planning toolkit](https://www.gov.uk/government/publications/longer-term-evidence-based-sustainable-planning-toolkit) produced by the Libraries Taskforce. That toolkit is intended to support portfolio holders, senior officers, council transformation teams and library service managers. It is designed to help users:
 
-* undertake (or contribute to) a robust, objective and evidence-based analysis of local need
-* develop a strategy to deliver a library service that will meet the needs of their local communities
+- undertake (or contribute to) a robust, objective and evidence-based analysis of local need
+- develop a strategy to deliver a library service that will meet the needs of their local communities
 
 The information contained in this document is provided to help guide local councils and others. This text should not in any way be taken as formal legal advice or be used as the basis for formal council decisions. All councils should seek their own legal advice on any proposed changes they wish to make to their library service.
 
@@ -67,17 +69,17 @@ Public library services are funded and either run or commissioned by local gover
 
 In providing this service, councils must, among other things:
 
-* encourage both adults and children to make full use of the library service (section 7(2)(b))
-* lend books and other printed material free of charge for those who live, work or study in the area (in accordance with section 8(3))
+- encourage both adults and children to make full use of the library service (section 7(2)(b))
+- lend books and other printed material free of charge for those who live, work or study in the area (in accordance with section 8(3))
 
 ### 2.2 Other legal obligations
 
 In drawing up and delivering their library strategies and plans, councils should consider a number of legal obligations, including under:
 
-* the [Equality Act 2010](https://www.gov.uk/guidance/equality-act-2010-guidance) including the [Public Sector Equality Duty](https://www.gov.uk/government/publications/public-sector-equality-duty)
-* [Best Value Duty 2011 guidance](https://www.gov.uk/government/publications/best-value-statutory-guidance--4)
-* [Localism Act 2011](https://www.gov.uk/government/publications/localism-act-2011-overview)
-* the [Human Rights Act 1998](https://www.legislation.gov.uk/ukpga/1998/42/contents)
+- the [Equality Act 2010](https://www.gov.uk/guidance/equality-act-2010-guidance) including the [Public Sector Equality Duty](https://www.gov.uk/government/publications/public-sector-equality-duty)
+- [Best Value Duty 2011 guidance](https://www.gov.uk/government/publications/best-value-statutory-guidance--4)
+- [Localism Act 2011](https://www.gov.uk/government/publications/localism-act-2011-overview)
+- the [Human Rights Act 1998](https://www.legislation.gov.uk/ukpga/1998/42/contents)
 
 Decisions made by councils about library services may also be subject to legal challenge by way of judicial review.
 
@@ -89,15 +91,14 @@ More information on these can be found in [Annex A: Equalities](#annex-a-equalit
 
 The Secretary of State for Culture, Media and Sport (and other ministers on their behalf) has a duty under the Act to:
 
-* superintend and promote the improvement of the public library service provided by councils in England
-* secure the proper discharge by councils of their functions as library authorities
+- superintend and promote the improvement of the public library service provided by councils in England
+- secure the proper discharge by councils of their functions as library authorities
 
 The Act also provides the Secretary of State with the statutory power to intervene and call a local inquiry when a library authority fails (or is suspected of failing) to provide the required service. More information on inquiries is in [Outcome of ministerial decision](#outcome-decision).
 
 DCMS is responsible for the superintendence and promoting the improvement of libraries across England. To support this duty, DCMS monitors developments in library services across England. Library services are devolved in the other UK nations. If you have concerns about library provision in Scotland, Wales or Northern Ireland you should raise it with the relevant Devolved Administration.
 
-In Wales, members of the public can [contact the Welsh Government to make a complaint](https://www.gov.wales/complain-about-welsh-government)
-or by [writing to the Deputy Minister for Culture, Sport and Tourism](https://beta.gov.wales/writing-ministers) who has a statutory duty to superintend the delivery of public libraries in Wales.
+In Wales, members of the public can [contact the Welsh Government to make a complaint](https://www.gov.wales/complain-about-welsh-government) or by [writing to the Deputy Minister for Culture, Sport and Tourism](https://beta.gov.wales/writing-ministers) who has a statutory duty to superintend the delivery of public libraries in Wales.
 
 The Secretary of State does not seek to prescribe how councils discharge their statutory duty nor to defend the status quo just by virtue of it being the current provision. A wide range of approaches are open to councils when deciding how to provide a comprehensive and efficient library service.
 
@@ -111,9 +112,9 @@ The [Localism Act in 2011](http://www.legislation.gov.uk/ukpga/2011/20/contents/
 
 Every council in England is required to provide a ‘comprehensive and efficient’ library service under the Act. It must do so in a way which meets the needs of people living, studying or working in the area, taking into account the resources available. The public library service is not a national service, but a local service. What a comprehensive and efficient service means will differ between councils, and will depend on the needs of each area. It is therefore the role of councillors and officials at a local level to determine how much they spend on libraries and how they manage and deliver their service. This must be done:
 
-* in consultation with their communities
-* through analysis of evidence around local needs
-* in accordance with their statutory duties
+- in consultation with their communities
+- through analysis of evidence around local needs
+- in accordance with their statutory duties
 
 Councillors need to make decisions about how money is invested in the interests of the whole community. They will have competing priorities across a wide portfolio of local service provision and councillors and officers must reconcile these matters against the background of their legal requirements. Councils can take their available resources into account when deciding how to deliver their public library service.
 
@@ -125,36 +126,36 @@ We would like councils considering changing their library service to inform the 
 
 This will help by:
 
-* providing early sight of proposals and assisting DCMS in the superintendence role
-* giving the council an opportunity to talk through its early thinking or proposals with the DCMS Libraries team
+- providing early sight of proposals and assisting DCMS in the superintendence role
+- giving the council an opportunity to talk through its early thinking or proposals with the DCMS Libraries team
 
 Library authorities should be able to demonstrate:
 
-* plans to consult with local communities alongside an assessment of their needs (including any projections of need)
-* consideration of a range of options (including alternative financing, governance or delivery models) to sustain library service provision in their area
-* a rigorous analysis and assessment of the potential impact of their proposals
+- plans to consult with local communities alongside an assessment of their needs (including any projections of need)
+- consideration of a range of options (including alternative financing, governance or delivery models) to sustain library service provision in their area
+- a rigorous analysis and assessment of the potential impact of their proposals
 
 In coming to a decision about future library provision DCMS will expect the council to act reasonably and rationally. A council looking to introduce changes to their library service provision should consider a number of things, including the following.
 
 ### 4.1 Evidence that proposals would continue to meet local needs
 
-A council must be able to evidence the link between the design and delivery of its library  service and identifiable local need. They:
+A council must be able to evidence the link between the design and delivery of its library service and identifiable local need. They:
 
-* will already hold much of the data on local needs that they can use in considering their statutory compliance
-* need to comply with the Public Sector Equality Duty (and the requirement to have due regard to the need to eliminate discrimination and advance equality of opportunity and foster good relations between persons who share certain protected characteristics and those who do not), which will involve an analysis and assessment of the equality implications of the proposals
-* should engage with the community when designing the library service to meet local needs within the available resources
+- will already hold much of the data on local needs that they can use in considering their statutory compliance
+- need to comply with the Public Sector Equality Duty (and the requirement to have due regard to the need to eliminate discrimination and advance equality of opportunity and foster good relations between persons who share certain protected characteristics and those who do not), which will involve an analysis and assessment of the equality implications of the proposals
+- should engage with the community when designing the library service to meet local needs within the available resources
 
 ### 4.2 Strategic planning of any changes
 
 Library strategies should include a clear vision for the library service, outlining what the service should achieve and deliver. Points to include or consider are:
 
-* how well the strategy meets local needs, now and in the future, using documented evidence held locally, as well as members and officers’ local knowledge
-* an assessment of the equality impact on all ‘protected groups’ as specified in the Equality Act 2010
-* a careful consideration of feedback received before making a definitive decision
-* a demonstration of how steps have been taken to mitigate the impact
-* an openness to new options
-* another consultation before implementing changes
-* an investment in working with communities and other partners to put new solutions in place, drawing on learning from elsewhere
+- how well the strategy meets local needs, now and in the future, using documented evidence held locally, as well as members and officers’ local knowledge
+- an assessment of the equality impact on all ‘protected groups’ as specified in the Equality Act 2010
+- a careful consideration of feedback received before making a definitive decision
+- a demonstration of how steps have been taken to mitigate the impact
+- an openness to new options
+- another consultation before implementing changes
+- an investment in working with communities and other partners to put new solutions in place, drawing on learning from elsewhere
 
 More information on strategic planning can be found in the [Strategic planning of library services toolkit](https://www.gov.uk/government/publications/longer-term-evidence-based-sustainable-planning-toolkit) published by the Libraries Taskforce.
 
@@ -172,8 +173,7 @@ Overview and Scrutiny Committees can also provide internal challenge to proposal
 
 Once a formal decision is taken, councillors may also be able to use call-in powers to raise any outstanding issues or concerns; for example to challenge the assumptions and evidence behind decisions. Call-in provides a mechanism for councillors to intervene where they feel that a decision being made by the executive needs to be revisited (or possibly changed). It provides a significant check and balance in the leader/cabinet system of governance.
 
-More information is available in the Local Government Association’s publication [Scrutiny for Councillors](https://www.local.gov.uk/sites/default/files/documents/11%2064_Scrutiny%20for%20councillors_03_1.pdf) or via the [Centre for Public Scrutiny](https://www.cfgs.org.uk/)
-which provides guidance on a variety of aspects of scrutiny.
+More information is available in the Local Government Association’s publication [Scrutiny for Councillors](https://www.local.gov.uk/sites/default/files/documents/11%2064_Scrutiny%20for%20councillors_03_1.pdf) or via the [Centre for Public Scrutiny](https://www.cfgs.org.uk/) which provides guidance on a variety of aspects of scrutiny.
 
 ### 4.3 Support and advice from DCMS and sector bodies
 
@@ -189,11 +189,11 @@ One of the 7 Design principles set out in [Libraries Deliver: Ambition for Publi
 
 A consultation needs to:
 
-* occur when proposals are formative and still at an early stage
-* clearly define the scope for stakeholder input, which must be meaningful
-* give sufficient information about the proposals to ensure that those consulted understand the issues and can give informed responses
-* give adequate time for consideration and response
-* factor in the time taken for the different stages of local processes
+- occur when proposals are formative and still at an early stage
+- clearly define the scope for stakeholder input, which must be meaningful
+- give sufficient information about the proposals to ensure that those consulted understand the issues and can give informed responses
+- give adequate time for consideration and response
+- factor in the time taken for the different stages of local processes
 
 Responses to consultation should be taken into account when finalising any proposal and an explanation given of how these responses have informed the proposal.
 
@@ -203,9 +203,9 @@ More information on consultations can be found in the [strategic planning toolki
 
 If you think a council is in breach of its duties under the Act you can:
 
-* respond to the council’s consultation on its library service proposals
-* engage with the council in other ways, in addition to this formal consultation process - for example by attending, and raising questions at council meetings
-* make an official complaint to the Secretary of State (see sections below)
+- respond to the council’s consultation on its library service proposals
+- engage with the council in other ways, in addition to this formal consultation process - for example by attending, and raising questions at council meetings
+- make an official complaint to the Secretary of State (see sections below)
 
 Individuals or groups can also challenge the lawfulness of a council decision (whether due to a breach of the Act or for other reasons) through a Judicial Review (see [Annex B: Judicial Reviews](#annex-b-judicial-reviews) for more information).
 
@@ -215,16 +215,16 @@ DCMS does not treat all representations concerning changes to library service pr
 
 DCMS will not treat representations raised as a formal complaint:
 
-* which are trivial, vexatious or a repeated request
-* where the council has not made a final decision on library service provision (for example proposals are still under discussion or still at consultation stage)
-* which only deal with the impact on an individual
+- which are trivial, vexatious or a repeated request
+- where the council has not made a final decision on library service provision (for example proposals are still under discussion or still at consultation stage)
+- which only deal with the impact on an individual
 
 DCMS will consider investigating:
 
-* following a final decision taken by the council on library service provision
-* a representation about the effect of the proposals on overall area provision
-* a representation about the library service as a whole (to look, for example, beyond changes to library buildings)
-* a representation about the effect of proposed changes on particular groups within the community, such as those sharing a protected characteristic set out in the Equality Act (see [Annex A: Equalities](#annex-a-equalities)).
+- following a final decision taken by the council on library service provision
+- a representation about the effect of the proposals on overall area provision
+- a representation about the library service as a whole (to look, for example, beyond changes to library buildings)
+- a representation about the effect of proposed changes on particular groups within the community, such as those sharing a protected characteristic set out in the Equality Act (see [Annex A: Equalities](#annex-a-equalities)).
 
 If DCMS decides to investigate a complaint, the process of doing so does not halt the implementation of any decision the council has made. It is for the council to decide whether or not to continue with the implementation of the changes to the library service, before the outcome of the Secretary of State’s consideration of the complaint and determination as to whether or not to order a local inquiry.
 
@@ -236,27 +236,29 @@ DCMS only considers investigating a complaint about proposed changes to library 
 
 Your representation should outline clearly why you consider the council is not meeting its statutory duty. It should:
 
-* be specific by:     * stating the precise issues that you think means the library service provision is not comprehensive and efficient * referencing section 10 of the Public Libraries and Museums Act 1964 (the section of the Act that refers to a complaint)
-* indicate which of the factors DCMS considers in relation to a complaint that you think the complaint relates to (these are listed in [assessing how the council made a decision](#assessing-how-decision-made)
-* explain the impact that you consider the agreed changes will have upon the overall statutory library service to be provided by the council
-* be backed up by evidence or examples
-* outline your previous engagement with the council on this issue
+- be specific by:
+  - stating the precise issues that you think means the library service provision is not comprehensive and efficient
+  - referencing section 10 of the Public Libraries and Museums Act 1964 (the section of the Act that refers to a complaint)
+- indicate which of the factors DCMS considers in relation to a complaint that you think the complaint relates to (these are listed in [assessing how the council made a decision](#assessing-how-decision-made)
+- explain the impact that you consider the agreed changes will have upon the overall statutory library service to be provided by the council
+- be backed up by evidence or examples
+- outline your previous engagement with the council on this issue
 
 ### 7.2 Submitting a representation
 
 You can submit your representation to DCMS in writing via:
 
-* a letter, addressed to the Secretary of State, DCMS, 100 Parliament Street, London SW1A 2BQ
-* email, addressed to [enquiries@dcms.gov.uk](mailto:enquiries@dcms.gov.uk)
+- a letter, addressed to the Secretary of State, DCMS, 100 Parliament Street, London SW1A 2BQ
+- email, addressed to [enquiries@dcms.gov.uk](mailto:enquiries@dcms.gov.uk)
 
 If DCMS decides your representation should be treated as a formal complaint under the Act, as part of its investigation it may ask you or your organisation for more information.
 
 There is no set timescale for dealing with complaints. This will depend on a number of factors, such as:
 
-* the complexity of the case
-* any changes made by the council to the library service provision as the investigation progresses
-* the number of formal complaints that the DCMS Libraries team is handling at a particular time
-* whether or not the council’s decision is also being challenged by way of judicial review
+- the complexity of the case
+- any changes made by the council to the library service provision as the investigation progresses
+- the number of formal complaints that the DCMS Libraries team is handling at a particular time
+- whether or not the council’s decision is also being challenged by way of judicial review
 
 [Final decisions are published on GOV.UK](https://www.gov.uk/government/collections/ministerial-letters-regarding-dcms-consideration-of-representations-about-local-library-services). These name the original complainant.
 
@@ -274,14 +276,14 @@ DCMS officials will discuss the council’s proposals with it in more detail and
 
 There is no definition in the Act of what constitutes a “comprehensive and efficient service”. The department’s view is that a ‘comprehensive and efficient’ library service is one that best meets local need in the context of available resources and so there is no absolute or uniform standard prescribed. DCMS will consider each complaint on its own merits following careful consideration of a number of factors. These include:
 
-* if there is any serious doubt or uncertainty that the council is (or may cease to be) complying with its legal obligation to provide a comprehensive and efficient library service
-* if the council appears to be acting in a careless or unreasonable way
-* if the decision is (or may be outside) the proper bounds of the council’s discretion, such as a capricious decision to stop serving a particularly vulnerable group in the local community
-* if the council appears to have failed to consult affected individuals or to carry out significant research into the effects of its proposals
-* if the council has failed to explain, analyse or properly justify its proposals
-* if the local proposals are likely to lead to a breach of national library policy
-* the advantages of decision making by expert and democratically accountable local representatives
-* if there is any other good reason why a local inquiry should be ordered
+- if there is any serious doubt or uncertainty that the council is (or may cease to be) complying with its legal obligation to provide a comprehensive and efficient library service
+- if the council appears to be acting in a careless or unreasonable way
+- if the decision is (or may be outside) the proper bounds of the council’s discretion, such as a capricious decision to stop serving a particularly vulnerable group in the local community
+- if the council appears to have failed to consult affected individuals or to carry out significant research into the effects of its proposals
+- if the council has failed to explain, analyse or properly justify its proposals
+- if the local proposals are likely to lead to a breach of national library policy
+- the advantages of decision making by expert and democratically accountable local representatives
+- if there is any other good reason why a local inquiry should be ordered
 
 DCMS will consider the complaint and all the presented evidence in the context of the above factors. However the overarching question for the Secretary of State is whether the public library service provided by the council remains “comprehensive and efficient”.
 
@@ -293,10 +295,10 @@ After considering the complaint and analysing the evidence, DCMS officials put a
 
 The council and the complainant are notified of the ‘minded to’ decision via a [letter which is also published on GOV.UK](https://www.gov.uk/government/collections/ministerial-letters-regarding-dcms-consideration-of-representations-about-local-library-services). This letter:
 
-* indicates whether or not the Secretary of State is minded to order a public inquiry
-* outlines the factors considered (as described above)
-* provides reasons for the decision
-* invites any further representations, including from interested parties
+- indicates whether or not the Secretary of State is minded to order a public inquiry
+- outlines the factors considered (as described above)
+- provides reasons for the decision
+- invites any further representations, including from interested parties
 
 ### 8.6 Considering further representations and making a final decision
 
@@ -322,23 +324,23 @@ If the Secretary of State considers that the public library service provided by 
 
 Under the Act, the Secretary of State can order a local inquiry when a library authority fails (or is suspected of failing) to provide the required service. They could choose to do this either:
 
-* following a complaint that a library authority is failing to carry out its statutory duties (although they do not have to do so)
-* of their own motion (section 10 of the Act)
+- following a complaint that a library authority is failing to carry out its statutory duties (although they do not have to do so)
+- of their own motion (section 10 of the Act)
 
-A local inquiry is subject to the [Public Libraries (Inquiries Procedure) Rules 1992](http://www.legislation.gov.uk/uksi/1992/1627/contents/made). This lays out the various  processes and deadlines which must be followed by the department and the person appointed by the Secretary of State to hold the inquiry. The Secretary of State will:
+A local inquiry is subject to the [Public Libraries (Inquiries Procedure) Rules 1992](http://www.legislation.gov.uk/uksi/1992/1627/contents/made). This lays out the various processes and deadlines which must be followed by the department and the person appointed by the Secretary of State to hold the inquiry. The Secretary of State will:
 
-* notify the council of their decision to hold an inquiry
-* appoint an independent chair to hold the inquiry (referred to as an ‘appointed person’ in the procedure rules)
-* publish the date of the inquiry
+- notify the council of their decision to hold an inquiry
+- appoint an independent chair to hold the inquiry (referred to as an ‘appointed person’ in the procedure rules)
+- publish the date of the inquiry
 
 DCMS will also publish the Terms of Reference for the inquiry.
 
 The chair of the inquiry will:
 
-* agree the timetable
-* ask for evidence (or statements of case) from those who wish to present evidence to the inquiry
-* hold the inquiry
-* write a report which includes their conclusions and recommendations (or reasons for not making any recommendations), which forms the basis for a decision [by the Secretary of State]
+- agree the timetable
+- ask for evidence (or statements of case) from those who wish to present evidence to the inquiry
+- hold the inquiry
+- write a report which includes their conclusions and recommendations (or reasons for not making any recommendations), which forms the basis for a decision [by the Secretary of State]
 
 This power to order a local inquiry has been used on only one occasion since 1964, with a [public inquiry in Wirral](https://www.gov.uk/government/publications/a-local-inquiry-into-the-public-library-service-provided-by-wirral-metropolitan-borough-council) in 2009. For more information, see [Annex D: Learning from the Wirral Inquiry](#annex-d-wirral-inquiry).
 
@@ -360,19 +362,19 @@ Every council in England is required to provide a ‘comprehensive and efficient
 
 ### 10.1 The Equality Act 2010 and the Public Sector Equality Duty
 
-The [Equality Act 2010](http://www.legislation.gov.uk/ukpga/2010/15/pdfs/ukpga_20100015_en.pdf) states that public bodies must have “due regard” to a variety of equalities objectives, such as the need to eliminate discrimination and advance equality of opportunity and foster good relations between those who share a “protected characteristic” and those who do not (Equality Act 2010, Section 149). This is known as the [Public Sector Equality Duty  (PSED)](https://www.gov.uk/government/publications/public-sector-equality-duty-guidance-for-public-authorities).
+The [Equality Act 2010](http://www.legislation.gov.uk/ukpga/2010/15/pdfs/ukpga_20100015_en.pdf) states that public bodies must have “due regard” to a variety of equalities objectives, such as the need to eliminate discrimination and advance equality of opportunity and foster good relations between those who share a “protected characteristic” and those who do not (Equality Act 2010, Section 149). This is known as the [Public Sector Equality Duty (PSED)](https://www.gov.uk/government/publications/public-sector-equality-duty-guidance-for-public-authorities).
 
 There are 9 protected characteristics in the Equality Act 2010. These are:
 
-* age
-* disability
-* gender reassignment
-* marriage and civil partnership
-* pregnancy and maternity
-* race
-* religion and belief
-* sex
-* sexual orientation
+- age
+- disability
+- gender reassignment
+- marriage and civil partnership
+- pregnancy and maternity
+- race
+- religion and belief
+- sex
+- sexual orientation
 
 #### Complying with the Public Sector Equality Duty
 
@@ -384,20 +386,20 @@ In assessing the needs of local communities, councils can provide evidence on us
 
 In applying the PSED, possible data sets could include:
 
-* school and pupil performance measures, for example GCSE exam results
-* indices of multiple deprivation such as heath domain data which is aggregated to ward level and crime data
-* perception data (including satisfaction with the local area as a place to live and percentage of people getting on well with one another)
-* unemployment rates at ward level
-* free school meals
-* accessibility of the ward - analysed by public transport
+- school and pupil performance measures, for example GCSE exam results
+- indices of multiple deprivation such as heath domain data which is aggregated to ward level and crime data
+- perception data (including satisfaction with the local area as a place to live and percentage of people getting on well with one another)
+- unemployment rates at ward level
+- free school meals
+- accessibility of the ward - analysed by public transport
 
 In making an assessment of local need, major factors will vary according to the type of locality (urban compared to rural areas) but could include:
 
-* rural isolation
-* distance from services and implications for service spread and cost
-* broadband coverage
-* access to transport
-* areas of socio-economic inequality
+- rural isolation
+- distance from services and implications for service spread and cost
+- broadband coverage
+- access to transport
+- areas of socio-economic inequality
 
 In all cases, councils should consider methods for mitigating adverse impact.
 
@@ -443,10 +445,10 @@ This team assists the Secretary of State with their statutory superintendence ro
 
 DCMS Libraries team:
 
-* email: [libraries@dcms.gov.uk](mailto:libraries@dcms.gov.uk)
-* [webpage](https://www.gov.uk/guidance/public-libraries-support-and-resources)
-* [blog:](https://dcmslibraries.blog.gov.uk)
-* X: [@DcmsLibraries](https://x.com/DcmsLibraries)
+- email: [libraries@dcms.gov.uk](mailto:libraries@dcms.gov.uk)
+- [webpage](https://www.gov.uk/guidance/public-libraries-support-and-resources)
+- [blog:](https://dcmslibraries.blog.gov.uk)
+- X: [@DcmsLibraries](https://x.com/DcmsLibraries)
 
 ### 12.2 Arts Council England (ACE)
 
@@ -456,17 +458,17 @@ It stimulates debate, and advocates for public libraries to local and central go
 
 It also funds:
 
-* [Libraries Connected](http://www.librariesconnected.org.uk/), as a Sector Support Organisation
-* cultural activity in public libraries through its [National Portfolio Organisation programme](https://www.artscouncil.org.uk/NationalPortfolio23) and its National Lottery Project Grant programme
-* development projects which enhance the library offer (for example the [peer challenges](#peer-challenges) programme provided through the Local Government Association)
+- [Libraries Connected](http://www.librariesconnected.org.uk/), as a Sector Support Organisation
+- cultural activity in public libraries through its [National Portfolio Organisation programme](https://www.artscouncil.org.uk/NationalPortfolio23) and its National Lottery Project Grant programme
+- development projects which enhance the library offer (for example the [peer challenges](#peer-challenges) programme provided through the Local Government Association)
 
 ACE recognises that public libraries play a broad role in their communities and takes particular interest in the ways that library spaces can be used to connect the public with other arts and cultural activities.
 
 Arts Council England:
 
-* email: [enquiries@artscouncil.org.uk](mailto:enquiries@artscouncil.org.uk)
-* [supporting libraries webpage](https://www.artscouncil.org.uk/supporting-libraries)
-* X: [@ace_national](https://x.com/ace_national)
+- email: [enquiries@artscouncil.org.uk](mailto:enquiries@artscouncil.org.uk)
+- [supporting libraries webpage](https://www.artscouncil.org.uk/supporting-libraries)
+- X: [@ace_national](https://x.com/ace_national)
 
 ### 12.3 Libraries Connected
 
@@ -475,31 +477,35 @@ Libraries Connected is the membership body open to all public library services i
 It is funded by Arts Council England as the [Investment Principle Support Organisation](https://www.librariesconnected.org.uk/about-us), with a focus on shaping a positive operating environment for libraries, fostering innovation and sharing good practice across the sector. Its core asset is its members’ wealth of expertise as library leaders and practitioners, and their willingness to share this with their peers. It also leads on national and regional funding bids for libraries, with a focus on delivering public programmes within its [Universal Offer framework](https://www.librariesconnected.org.uk/page/universal-offers).
 
 The support it offers for individual library services includes:
-brokering expert peer advice and support via its [Knowledge base](https://www.librariesconnected.org.uk/knowledge-base) curated from a wide range of courses, and in response to common strategic challenges Advocacy to senior managers, elected members and other stakeholders Partnership brokering Strategic advice
+
+- brokering expert peer advice and support via its [Knowledge base](https://www.librariesconnected.org.uk/knowledge-base) curated from a wide range of courses, and in response to common strategic challenges
+- Advocacy to senior managers, elected members and other stakeholders
+- Partnership brokering
+- Strategic advice
 
 Libraries Connected:
 
-* email: [info@librariesconnected.org.uk](mailto:info@librariesconnected.org.uk)
-* [website](http://www.librariesconnected.org.uk/)
-* X: [@libsconnected](https://x.com/libsconnected)
+- email: [info@librariesconnected.org.uk](mailto:info@librariesconnected.org.uk)
+- [website](http://www.librariesconnected.org.uk/)
+- X: [@libsconnected](https://x.com/libsconnected)
 
 ### 12.4 CILIP, the libraries and information association
 
 CILIP is the UK’s library and information association. It represents 12,500 librarians and information professionals in more than 20 industry sectors. CILIP’s mission is to inspire librarians and information professionals to change lives. In addition to professional services to members and ongoing support for employers (library authorities), it provides the following support for the public library sector:
 
-* independent, sector-led advocacy, including the Secretariat of the [Libraries All-Party Parliamentary Group](https://www.cilip.org.uk/page/APPGLInK)
-* media relations, press and public affairs work, including campaigns to highlight the value and impact of libraries and librarians
-* [training and skills development](https://www.cilip.org.uk/events/event_list.asp) for both individuals and employers
-* specific [legal and careers advice services](https://www.cilip.org.uk/page/Careershub) for librarians
-* [accreditation, certification and qualifications](https://www.cilip.org.uk/page/ProfessionalRegistration) for both individuals and employers
+- independent, sector-led advocacy, including the Secretariat of the [Libraries All-Party Parliamentary Group](https://www.cilip.org.uk/page/APPGLInK)
+- media relations, press and public affairs work, including campaigns to highlight the value and impact of libraries and librarians
+- [training and skills development](https://www.cilip.org.uk/events/event_list.asp) for both individuals and employers
+- specific [legal and careers advice services](https://www.cilip.org.uk/page/Careershub) for librarians
+- [accreditation, certification and qualifications](https://www.cilip.org.uk/page/ProfessionalRegistration) for both individuals and employers
 
 CILIP also provides advice to library authorities considering making, or consulting on, changes to library services. These discussions are confidential, and it is able to connect service leads with experienced professional librarians to discuss key issues, including the development of library service strategies and plans.
 
 CILIP:
 
-* email: [information@cilip.org.uk](mailto:information@cilip.org.uk)
-* [website](http://www.cilip.org.uk)
-* X: [@CILIPinfo](https://x.com/CILIPInfo)
+- email: [information@cilip.org.uk](mailto:information@cilip.org.uk)
+- [website](http://www.cilip.org.uk)
+- X: [@CILIPinfo](https://x.com/CILIPInfo)
 
 ### 12.5 Local Government Association
 
@@ -517,9 +523,7 @@ For library services, this work includes:
 
 #### Commercialisation support and training
 
-The [commercialisation support](https://www.local.gov.uk/our-support/guidance-and-resources/comms-hub-communications-support/futurecomms-building-local-16) includes training for officers; commercial skills masterclasses
-for councillors; and a pool of commercial and productivity experts who will work with your
-organisation to help you achieve your goals, delivering efficiency savings or income.
+The [commercialisation support](https://www.local.gov.uk/our-support/guidance-and-resources/comms-hub-communications-support/futurecomms-building-local-16) includes training for officers; commercial skills masterclasses for councillors; and a pool of commercial and productivity experts who will work with your organisation to help you achieve your goals, delivering efficiency savings or income.
 
 #### Good practice guidance
 
@@ -533,9 +537,9 @@ Other support available for officers includes [training on commercialisation](ht
 
 LGA:
 
-* email: [cts@local.gov.uk](mailto:cts@local.gov.uk)
-* [website](https://www.local.gov.uk)
-* X: [@LGAculturesport](https://x.com/LGAculturesport)
+- email: [cts@local.gov.uk](mailto:cts@local.gov.uk)
+- [website](https://www.local.gov.uk)
+- X: [@LGAculturesport](https://x.com/LGAculturesport)
 
 ### 12.6 Chief Cultural and Leisure Officers Association (CLOA)
 
@@ -545,9 +549,9 @@ CLOA supports the sector on library improvement initiatives; a significant numbe
 
 CLOA:
 
-* [website](http://www.cloa.org.uk/)
-* [blog](https://cloa.org.uk/category/blog/)
-* X: [@cCLOAssociation](https://x.com/cCLOAssociation)
+- [website](http://www.cloa.org.uk/)
+- [blog](https://cloa.org.uk/category/blog/)
+- X: [@cCLOAssociation](https://x.com/cCLOAssociation)
 
 These organisations may also point enquirers to individuals and/or library services that may have the experience and expertise to help with or contribute to aspects of this work, or provide comments on any proposals being considered.
 
@@ -557,8 +561,8 @@ This network was established to give community managed libraries (or groups cons
 
 Community Managed Libraries Network:
 
-* [website and blog](https://communitylibrariesnetwork.wordpress.com/)
-* X: [@communitylibs](https://x.com/communitylibs)
+- [website and blog](https://communitylibrariesnetwork.wordpress.com/)
+- X: [@communitylibs](https://x.com/communitylibs)
 
 ## 13. Annex D: Learning from the Wirral Inquiry
 

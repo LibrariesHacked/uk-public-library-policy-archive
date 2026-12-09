@@ -44,27 +44,25 @@ Our aim is to improve the quality of life for all through cultural and sporting 
 
 ## Contents
 
-| Section | Page |
-| :--- | :--- |
-| About the author: Sue Charteris | 5 |
-| Executive Summary | 6 |
-| 1. Introduction | 10 |
-| 2. The Inquiry | 12 |
-| 3. Background and context | 16 |
-| 4. Wirral’s plans for the library service | 19 |
-| 5. Evidence received from other stakeholders | 24 |
-| 6. Assessment of local needs | 40 |
-| 7. Consideration of local factors | 46 |
-| 8. Meeting the guidance factors in the Public Libraries and Museums Act 1964 | 54 |
-| 9. Conclusions and recommendations | 57 |
-| Appendix 1: Terms of reference | 63 |
-| Appendix 2: Acknowledgements and details of contributions to the Inquiry | 65 |
-| Appendix 3: Travel times for current service | 69 |
-| Appendix 4: Travel times for 13 neighbourhood centres | 71 |
-| Appendix 5: Car ownership | 73 |
-| Appendix 6: Percentage of Wirral population aged 65+ | 74 |
-| Appendix 7: IMD rank 2007 | 75 |
-| Appendix 8: Proposed staffing structure | 75 |
+- About the author: Sue Charteris (p. 5)
+- Executive Summary (p. 6)
+- 1. Introduction (p. 10)
+- 2. The Inquiry (p. 12)
+- 3. Background and context (p. 16)
+- 4. Wirral’s plans for the library service (p. 19)
+- 5. Evidence received from other stakeholders (p. 24)
+- 6. Assessment of local needs (p. 40)
+- 7. Consideration of local factors (p. 46)
+- 8. Meeting the guidance factors in the Public Libraries and Museums Act 1964 (p. 54)
+- 9. Conclusions and recommendations (p. 57)
+- Appendix 1: Terms of reference (p. 63)
+- Appendix 2: Acknowledgements and details of contributions to the Inquiry (p. 65)
+- Appendix 3: Travel times for current service (p. 69)
+- Appendix 4: Travel times for 13 neighbourhood centres (p. 71)
+- Appendix 5: Car ownership (p. 73)
+- Appendix 6: Percentage of Wirral population aged 65+ (p. 74)
+- Appendix 7: IMD rank 2007 (p. 75)
+- Appendix 8: Proposed staffing structure (p. 75)
 
 <!-- PAGE: 4 -->
 
@@ -253,15 +251,15 @@ Sue is an Member of the England Committee of the Big Lottery Fund and holds an M
 ### General duty of library authorities
 
 > —(1) It shall be the duty of every library authority to provide a comprehensive and efficient Library Service for all persons desiring to make use thereof,...
-
+>
 > Provided that although a library authority shall have power to make facilities for the borrowing of books and other materials available to any persons it shall not by virtue of this subsection be under a duty to make such facilities available to persons other than those whose residence or place of work is within the library area of the authority or who are undergoing full-time education within that area.
-
+>
 > (2) In fulfilling its duty under the preceding subsection, a library authority shall in particular have regard to the desirability—
-
+>
 > (a) of securing, by the keeping of adequate stocks, by arrangements with other library authorities, and by any other appropriate means, that facilities are available for the borrowing of, or reference to, books and other printed matter, and pictures, gramophone records, films and other materials, sufficient in number, range and quality to meet the general requirements and any special requirements both of adults and children; and
-
+>
 > (b) of encouraging both adults and children to make full use of the Library Service, and of providing advice as to its use and of making available such bibliographical and other information as may be required by persons using it; and
-
+>
 > (c) of securing, in relation to any matter concerning the functions both of the library authority as such and any other authority whose functions are exercisable within the library area, that there is full co-operation between the persons engaged in carrying out those functions.
 
 ### Other relevant legislation
@@ -494,7 +492,7 @@ Sue is an Member of the England Committee of the Big Lottery Fund and holds an M
 
 **5.1** This section of the report focuses on key issues raised by other stakeholders at a local, regional and national level with regard to the Council’s plans to restructure its Library Service. While not all of the points contained within this section are directly relevant to or covered by the 1964 Act or the Terms of Reference for the Inquiry, I feel it is important that the main concerns voiced by residents, users, campaign groups and other stakeholders are included in this report.
 
-**5.2** The section therefore builds on previous sections and summarises the main arguments put forward by other stakeholders[^8] through the submission of formal and informal evidence, and through the pre- Inquiry meetings[^9]. At the beginning of each sub-section, the Council’s position is outlined so that the key arguments are set against this.
+**5.2** The section therefore builds on previous sections and summarises the main arguments put forward by other stakeholders[^8] through the submission of formal and informal evidence, and through the pre-Inquiry meetings[^9]. At the beginning of each sub-section, the Council’s position is outlined so that the key arguments are set against this.
 
 **5.3** This evidence and that of the Council is critically evaluated in the subsequent chapters, against the specific questions set out in the Terms of Reference and the requirements of the 1964 Act.
 
@@ -525,7 +523,7 @@ Sue is an Member of the England Committee of the Big Lottery Fund and holds an M
 
 **5.9** As such, there are concerns from many stakeholders that the Council’s proposed closures did not differentiate between the needs of deprived communities and those of affluent areas, nor consider the impact the closure of the local library would have on them. According to these stakeholders, this means that, among other things, no account was taken of factors directly attributable to poverty which could make problematic access to provision, including low levels of computer ownership and broadband access together with low levels of car ownership.
 
-**5.10** For example, one stakeholder describes the specific needs of the residents of the Beechwood estate. The estate is within the Bidston Ward, which is one of the poorest wards in Wirral (and the country), with schools in the area having Free Schools Meals factors in excess of 70%. Moreover, the stakeholder cites previous research which indicates that the low or very low level of adult basic skills in the area (42% in the Bidston ward) is likely to have consequent effects for their children in terms of their levels of attainment when they enter school[^10]. This stakeholder puts forward the view that children’s general educational need is therefore both direct and indirect: they need to have good in- school provision, additional provision to compensate for a lack of resources at home, and, in order to improve their children’s attainment, parents need to develop their own skills in order to enter the job market and raise their children out of poverty.
+**5.10** For example, one stakeholder describes the specific needs of the residents of the Beechwood estate. The estate is within the Bidston Ward, which is one of the poorest wards in Wirral (and the country), with schools in the area having Free Schools Meals factors in excess of 70%. Moreover, the stakeholder cites previous research which indicates that the low or very low level of adult basic skills in the area (42% in the Bidston ward) is likely to have consequent effects for their children in terms of their levels of attainment when they enter school[^10]. This stakeholder puts forward the view that children’s general educational need is therefore both direct and indirect: they need to have good in-school provision, additional provision to compensate for a lack of resources at home, and, in order to improve their children’s attainment, parents need to develop their own skills in order to enter the job market and raise their children out of poverty.
 
 **5.11** The Council, however, has stated in its evidence that while parts of Wirral suffer high levels of deprivation with all the challenges that usually typify such areas, delivering services on the ground in these communities should not be wholly dependent upon the retention of existing buildings. Stakeholders argue that this does not take into account the needs of those communities, saying for example that the closure of Beechwood library would mean the loss of an essential resource in an already highly disadvantaged community and that particular features of the community mean that for a number of people, especially children, the alternatives are unrealistic.
 
@@ -705,7 +703,7 @@ Sue is an Member of the England Committee of the Big Lottery Fund and holds an M
 
 **5.76** According to the Council, the strategic approach that has been proposed through the restructuring of the Library Service will move the balance of funding away from maintaining ageing and costly buildings and back towards the delivery of a truly comprehensive and efficient Library Service to Wirral residents. The Council believes that if the service is confined to operating from an excess of generally poor quality and outdated buildings, that will deter many potential users and there will be a continuing decline in book issues. Therefore the Council thinks that if the Library Service is to thrive, it must operate from high quality buildings augmented by the Council’s already successful outreach programmes (enhanced as required to meet changing needs) for those who require it.
 
-**5.77** However, many stakeholders have argued that the buildings are not in bad condition. In fact, they say that some of the ones that are threatened with closure have either very recently benefited from capital expenditure, for example by improving disability access and/or the addition of one stop shop facilities (Eastham), or are relatively new. Ridgeway Library, for example, is housed in a purpose-built, energy- efficient building according to some stakeholders. It is less than seven years old, has 40 PCs for public use/adult education classes, and has excellent parking facilities and disabled access throughout[^23].
+**5.77** However, many stakeholders have argued that the buildings are not in bad condition. In fact, they say that some of the ones that are threatened with closure have either very recently benefited from capital expenditure, for example by improving disability access and/or the addition of one stop shop facilities (Eastham), or are relatively new. Ridgeway Library, for example, is housed in a purpose-built, energy-efficient building according to some stakeholders. It is less than seven years old, has 40 PCs for public use/adult education classes, and has excellent parking facilities and disabled access throughout[^23].
 
 **5.78** Other user and campaign groups have also claimed that many of the libraries do not fall into the category of being an old building needing significant repairs and maintenance, including campaign and user groups from many of the libraries involved in the decision.
 
@@ -814,7 +812,6 @@ Sue is an Member of the England Committee of the Big Lottery Fund and holds an M
 **6.13** However, the Council has not been able to convince me that it has made an assessment of needs in the following circumstances:
 
 * where libraries are located in an area of significant deprivation: where there is a strong case that a physical presence is needed to meet local needs. It has not been evidenced whether a physical presence is demonstrably ‘surplus to requirements’ in deprived communities and/or whether needs can be met comprehensively and efficiently by other means. This argument has been made <!-- PAGE: 42 --> particularly strongly by others in relation to Beechwood and Woodchurch, but similar arguments could well apply in relation to the communities of Eastham, Prenton, and Seacombe;
-
 * where libraries have particular characteristics within the local population and/or geography of the local area that make access more difficult, particularly in the case of Hoylake, where the distance from the nearest library is contested;
 * where libraries have strong links with schools and/or children’s centres, seemingly meeting the needs of both children and adults such as New Ferry, Ridgeway and Woodchurch; and/or
 * where the Council’s decision changed – i.e. Woodchurch and Eastham – and thereby eliminated the opportunity for local residents and users to outline to the Council their Library Service needs and express their views on how these can be met.
@@ -1120,7 +1117,6 @@ Sue is an Member of the England Committee of the Big Lottery Fund and holds an M
 * **Where libraries are located in an area of significant deprivation**: which I think is relevant particularly for **Beechwood** and **Woodchurch**, but is an argument that could equally apply to **Eastham**, **Prenton** and **Seacombe** libraries. This is because of the distinct needs of the resident population, as significantly deprived areas of the borough (which as noted above, I consider to be a breach). There is also a lack of clarity about whether the ‘Get into Reading’ project proposed for the Beechwood estate presupposes the use of library premises or not.
 * **Where the Council’s decision on which libraries to close changed**: due to the lack of consultation with residents when the decision to close Bromborough Library was substituted for **Eastham**, and Upton Library for **Woodchurch**. In changing the decisions about what local libraries to close in the light of representations made to it from some communities and user groups, the Council did not consider the needs of those other communities, specifically those in Eastham and Woodchurch who became affected by the changes.
 * **Where the Council identified an area of need but subsequently chose to ignore this information**: in addition to the distinct needs of the resident population, and a lack of <!-- PAGE: 59 --> consultation with residents, the decision to close **Woodchurch** Library instead of Upton was made in spite of the Council originally recommending that Woodchurch Library be retained because of it being an area of high need. The Inquiry has seen no clear rationale, based on evidence of a recent change in local need, for the reversal of the Council’s recent decision, which I believe constitutes a breach in the Council’s statutory duties.
-
 * **Where the Council has failed to meet its own standards in terms of a reasonable distance to travel**: particularly in the case of **Hoylake** Library, where Meols (the residents of which are currently served by Hoylake Library) will be the only built-up area in Wirral to be further than two miles away from a library if Hoylake were to close. I do not believe this is acceptable given the higher concentration of older people and disabled people in that area of the borough.
 * **Where libraries have interdependent links with schools and/or children’s centres**: in particular, **New Ferry**, **Ridgeway** and **Woodchurch**. There has been a lack of involvement of governing bodies in discussions, and for New Ferry in particular, the closure of the library would result in no savings for the Council.
 

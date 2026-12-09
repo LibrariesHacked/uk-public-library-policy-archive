@@ -33,7 +33,8 @@ topics:
 
 # Leadership for Libraries Taskforce: Six Month Progress Report (April to September 2015)
 
-**First Progress Report to Ministers and the Local Government Association**
+## First Progress Report to Ministers and the Local Government Association
+
 *November 2015*
 
 ---
@@ -54,8 +55,7 @@ The library can be the buzzing heart of a local community, or a peaceful space f
 
 Libraries have evolved to become vital assets in their local communities, where customers are as likely to find a job, learn a skill or apply for a driving licence as they are to borrow a book or read a newspaper. You don’t even have to enter a bricks and mortar building to use the library – you can carry it in your pocket and refer to it at will, online.
 
-Libraries are highly valued by the public, providing a wide range of facilities and services to their communities. In order to examine how best to continue to do this in challenging economic times, the Department for Culture, Media and Sport (DCMS) and the Department for Communities and Local Government (DCLG) jointly commissioned William Sieghart to produce an independent report. It was to consider the current structure and role of public libraries, including community libraries, in England as well as identifying any opportunities
-for future delivery.
+Libraries are highly valued by the public, providing a wide range of facilities and services to their communities. In order to examine how best to continue to do this in challenging economic times, the Department for Culture, Media and Sport (DCMS) and the Department for Communities and Local Government (DCLG) jointly commissioned William Sieghart to produce an independent report. It was to consider the current structure and role of public libraries, including community libraries, in England as well as identifying any opportunities for future delivery.
 
 Published in December 2014, the [Independent Library Report for England](https://www.gov.uk/government/publications/independent-library-report-for-england) recommended the setting up of a jointly sponsored (ministers and Local Government Association (LGA)) task and finish group to:
 
@@ -94,7 +94,7 @@ On 27 July 2015, the Taskforce in partnership with the Tinder Foundation [announ
 
 #### Helping libraries add value
 
-The Taskforce helped to secure £400,000 funding for [Enterprising Libraries](http://www.bl.uk/press-releases/2015/june/female-and-ethnically-diverse-entrepreneurs-flourishing-thanks-to-new-libraries-initiative)  from the British Library, ACE and DCLG. This initiative has helped six city libraries establish hubs in their buildings for small businesses and entrepreneurs.
+The Taskforce helped to secure £400,000 funding for [Enterprising Libraries](http://www.bl.uk/press-releases/2015/june/female-and-ethnically-diverse-entrepreneurs-flourishing-thanks-to-new-libraries-initiative) from the British Library, ACE and DCLG. This initiative has helped six city libraries establish hubs in their buildings for small businesses and entrepreneurs.
 
 The chief executive and chair have met with and requested meetings with various government departments to highlight the value of libraries and the work they are already undertaking to support various policy agendas, including specific manifesto commitments. These meetings have also sought to identify future opportunities for collaboration and options for library investment. Further information on these meetings is set out in Annex B.
 
@@ -229,8 +229,7 @@ In 2014, SCL commissioned the development of a Digital Leadership Programme. The
 
 Over 2014-15, approximately 14,000 people (which represents over 80% of the library workforce) have undergone a Digital Skills E-learning programme, the evaluation of which was [published](http://www.goscl.com/scl-continues-to-raise-digital-skills-and-leadership-standards/) in 2015. This pointed to an increase in levels of digital skills and leadership among the public library workforce. SCL have also recruited 50 library interns to build the future library workforce and support succession planning.
 
-The Taskforce wants to ensure the graduates of the digital leadership programme and the regional trainers who supported the Digital Skills E-learning rollout continue their development and inspire others. As part of this, the Taskforce is looking to develop a series of action learning sets focused on innovation and transformation.
-The first of these was the establishment of a best practice health and wellbeing pilot. The Taskforce will consider the outcomes from this to help refine generic guidance for best practice that can be used and further developed by other library authorities. It could also provide a model for adopting effective approaches more widely.
+The Taskforce wants to ensure the graduates of the digital leadership programme and the regional trainers who supported the Digital Skills E-learning rollout continue their development and inspire others. As part of this, the Taskforce is looking to develop a series of action learning sets focused on innovation and transformation. The first of these was the establishment of a best practice health and wellbeing pilot. The Taskforce will consider the outcomes from this to help refine generic guidance for best practice that can be used and further developed by other library authorities. It could also provide a model for adopting effective approaches more widely.
 
 The Taskforce will evaluate the effectiveness of the secondment programme described earlier to decide if it should be repeated in future years. The chief executive is investigating other opportunities for secondments both to and from the library workforce to help share skills and experiences with wider organisations and individuals and, by doing so, to develop a network of advocates for the profession.
 

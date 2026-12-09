@@ -21,6 +21,7 @@ topics:
 # Independent Library Report for England
 
 **Department for Culture, Media & Sport**
+
 *18 December 2014*
 
 <!-- PAGE: 2 -->
@@ -54,7 +55,7 @@ Many local authorities are delivering impressive and comprehensive library servi
 
 Central government therefore commissioned me, with the help of my advisory panel -- Sue Charteris, Janene Cox, Luke Johnson, Roly Keating, Caroline Michel, Stephen Page and Joanna Trollope -- to investigate how the public library system could best work, in the future.
 
-It has taken us seven months. We have visited large numbers of libraries, both urban and rural, discussed the issues and challenges facing libraries at length with local government, considered over 200 submissions of written evidence, and heard invited oral evidence from many of the above including distinguished bodies such as Arts Council England. All our evidence has been gathered with an acute awareness of the sustained and severe financial situation affecting everyone, the rapid pace of current change, and the imperative that no- one is left behind.
+It has taken us seven months. We have visited large numbers of libraries, both urban and rural, discussed the issues and challenges facing libraries at length with local government, considered over 200 submissions of written evidence, and heard invited oral evidence from many of the above including distinguished bodies such as Arts Council England. All our evidence has been gathered with an acute awareness of the sustained and severe financial situation affecting everyone, the rapid pace of current change, and the imperative that no-one is left behind.
 
 Two themes have emerged, consistently and dramatically. The first was that there have already been far too many library reviews in recent years which have come to nothing. The second was that not enough decision makers at national or local level appear sufficiently aware of the remarkable and vital value that a good library service can offer modern communities of every size and character.
 
@@ -109,6 +110,7 @@ The whole point of the work of this panel has been to ensure that this vital ser
 We are extremely grateful to all those involved for their useful insights and contributions. This report is for the government who commissioned it, but there is a great deal here for all those involved in, or appreciative of, the library sector, to think about and pursue. By working together we can have considerable influence in sustaining, and shaping the public library service of England.
 
 **William Sieghart & Panel**
+
 *Independent Library Report*
 
 <!-- PAGE: 9 -->
@@ -358,7 +360,7 @@ Up and down the country many libraries are already exciting, relevant and vibran
 
 The need to share what works will continue to be of the utmost importance. A local government-led taskforce, jointly accountable to the Local Government Association and Ministers, could play a positive and powerful role seeking out and sharing the most exciting practice for other places to learn from and adapt to suit their own local circumstances, building on work to date.
 
-There are a range of different models that authorities can consider and adopt to deliver their statutory duty and provide a library service that meets their community's needs: staff led public service mutuals; community mutuals; trusts; shared services; in-house; contracting- out etc. There are encouraging signs that establishing library management into community co-operatives, mutuals and social enterprises can improve the quality of the library service. One size does not fit all. What has worked in one area may not be applicable in another. It is up to councillors to consult their communities, carry out a rigorous options appraisal and put in place a model that reflects local needs and circumstances, as many are already doing.
+There are a range of different models that authorities can consider and adopt to deliver their statutory duty and provide a library service that meets their community's needs: staff led public service mutuals; community mutuals; trusts; shared services; in-house; contracting-out etc. There are encouraging signs that establishing library management into community co-operatives, mutuals and social enterprises can improve the quality of the library service. One size does not fit all. What has worked in one area may not be applicable in another. It is up to councillors to consult their communities, carry out a rigorous options appraisal and put in place a model that reflects local needs and circumstances, as many are already doing.
 
 <!-- PAGE: 26 -->
 

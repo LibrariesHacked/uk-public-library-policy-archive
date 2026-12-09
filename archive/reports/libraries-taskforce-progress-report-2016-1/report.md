@@ -33,11 +33,12 @@ topics:
 # Leadership for Libraries Taskforce: Six Month Progress Report (April to September 2016)
 
 **Third Progress Report to Ministers and the Local Government Association**
+
 *2016-12-01*
 
 ---
 
-## 1.  Introduction
+## 1. Introduction
 
 Public libraries are a unique and valued statutory public service run by local councils in England. They reach and support the whole community regardless of age, gender, socioeconomic status or educational attainment. Nearly 60% of the population holds a current library card; in the year 2014/15 alone, the 3,000 or so libraries in England received 224.6 million physical visits: that’s more in total than visits to Premier League football games, the cinema, and the top 10 UK tourist attractions combined.
 
@@ -53,9 +54,9 @@ Following a recommendation in the [Independent Library Report for England](https
 
 The Taskforce publishes [progress reports](https://www.gov.uk/government/collections/progress-reports) every 6 months. This third report covers April to September 2016. It includes:
 
-* background on the development of [Libraries Deliver: Ambition for Public Libraries in England 2016 to 2021](https://www.gov.uk/government/publications/libraries-deliver-ambition-for-public-libraries-in-england-2016-to-2021) and the consultation process supporting this
-* information on what we have done to start taking forward the actions we identified
-* our proposed areas of focus over the next 6 months
+- background on the development of [Libraries Deliver: Ambition for Public Libraries in England 2016 to 2021](https://www.gov.uk/government/publications/libraries-deliver-ambition-for-public-libraries-in-england-2016-to-2021) and the consultation process supporting this
+- information on what we have done to start taking forward the actions we identified
+- our proposed areas of focus over the next 6 months
 
 [Annex B](#annex-b) lists meetings with government departments and partners, and library visits.
 
@@ -77,10 +78,10 @@ Our [public consultation on the draft Libraries Deliver: Ambition for Public Lib
 
 People shared their views with us in a number of ways:
 
-* an online questionnaire
-* email or post
-* attending one of 13 consultation workshops run across England, open to anyone to attend: plus an LGA-hosted session specifically for councillors
-* tailored sessions run at major sector events (such as the Society of Chief Librarians (SCL) annual conference) and meetings (such as LGA Culture, Tourism and Sport Board)
+- an online questionnaire
+- email or post
+- attending one of 13 consultation workshops run across England, open to anyone to attend: plus an LGA-hosted session specifically for councillors
+- tailored sessions run at major sector events (such as the Society of Chief Librarians (SCL) annual conference) and meetings (such as LGA Culture, Tourism and Sport Board)
 
 Both individuals and organisations responded to the consultation, and we’re very grateful for their input. These included councillors, officials in central and local government, library services, friends groups, library partners and suppliers, campaign groups, library users and non-users. Further details on how we undertook the consultation can be found on the [Taskforce blog](https://librariestaskforce.blog.gov.uk/2016/06/06/ambition-consultation-complete-what-happened-and-whats-next/). A detailed summary of the consultation responses we received forms an annex to the final document.
 
@@ -88,20 +89,20 @@ Both individuals and organisations responded to the consultation, and we’re ve
 
 Our [final document](https://www.gov.uk/government/publications/libraries-deliver-ambition-for-public-libraries-in-england-2016-to-2021) sets out the context that libraries operate within. It looks at how they are adapting and developing their offer in response to these changing needs and circumstances, and will need to do so in future. It describes the Taskforce’s vision for public library services in England and details the 7 Outcomes that the public library network supports:
 
-* cultural and creative enrichment
-* enhanced reading and literacy
-* increased digital literacy and access
-* helping everyone achieve their full potential
-* healthier and happier lives
-* increased prosperity
-* stronger, more resilient communities
+- cultural and creative enrichment
+- enhanced reading and literacy
+- increased digital literacy and access
+- helping everyone achieve their full potential
+- healthier and happier lives
+- increased prosperity
+- stronger, more resilient communities
 
 In particular, it explores:
 
-* how leaders of councils and other public services can invest in libraries to achieve their strategic objectives around the future health, well-being, strength, happiness and prosperity of local people and communities
-* how libraries can innovate and adapt to meet users’ and communities’ changing needs
-* how strong local leadership of libraries can be complemented and supported by nationally co-ordinated initiatives
-* ways to support libraries’ longer-term resilience and sustainability by looking at new delivery models and financing approaches
+- how leaders of councils and other public services can invest in libraries to achieve their strategic objectives around the future health, well-being, strength, happiness and prosperity of local people and communities
+- how libraries can innovate and adapt to meet users’ and communities’ changing needs
+- how strong local leadership of libraries can be complemented and supported by nationally co-ordinated initiatives
+- ways to support libraries’ longer-term resilience and sustainability by looking at new delivery models and financing approaches
 
 The document was published on 1 December (it was originally due to be published prior to the summer recess but was delayed by changes within government). It’s endorsed and supported by central government and the LGA (on behalf of local government).
 
@@ -117,12 +118,12 @@ Our document is accompanied by an [action plan](https://www.gov.uk/government/up
 
 The action plan has 6 main headings:
 
-* making the case for libraries
-* raising public awareness of what libraries have to offer
-* identifying and showcasing good practice and supporting innovation
-* supporting workforce development
-* supporting the development of the digital offer of libraries
-* monitoring and reporting on progress
+- making the case for libraries
+- raising public awareness of what libraries have to offer
+- identifying and showcasing good practice and supporting innovation
+- supporting workforce development
+- supporting the development of the digital offer of libraries
+- monitoring and reporting on progress
 
 We highlight 9 priority actions for the Libraries Taskforce, as well as providing details of the full list of 25 actions that the Taskforce have collectively signed up to delivering (these are also embedded in boxes throughout relevant sections of the document).
 
@@ -138,11 +139,11 @@ The communications sub-group was formally constituted following the Taskforce me
 
 One of the important themes in our vision is challenging both central and local government, and other public service partners, to consider ‘libraries first’ when they want to deliver services into communities. Making a compelling case for investing in libraries to do this needs a strong evidence base, both qualitative and quantitative. Libraries Deliver: Ambition highlighted that we believe libraries need a core set of data that can be consistently and regularly collected (preferably via automated mechanisms), and openly published. Libraries can then use this to:
 
-* identify, understand and meet user needs better
-* support strategic planning
-* identify areas for improvement
-* manage day to day operations in a more effective and timely way
-* advocate about the value of library services to secure future investment and encourage increased usage
+- identify, understand and meet user needs better
+- support strategic planning
+- identify areas for improvement
+- manage day to day operations in a more effective and timely way
+- advocate about the value of library services to secure future investment and encourage increased usage
 
 Once the evidence base is available, the communications sub-group will be instrumental in planning how best to ensure that all who need it are aware of it, know how to use it, and that it is used consistently. The action plan includes ensuring a core set of messages is available and the planning work around Libraries Deliver: Ambition started to look at what would be needed.
 
@@ -194,7 +195,7 @@ To transform public library services across England, we need to harness the tale
 
 The Chartered Institute of Library and Information Professionals (CILIP) and SCL are leading for the Taskforce on developing a Public Libraries Skills Strategy for England. They’ve invited Taskforce organisations to participate, alongside representatives from other library sectors. There’s also a wider Reference Group, who’ll be consulted virtually. Research has been completed to bring together the context for future skills development for discussion by the Steering Group. They’re aiming to publish the strategy by March 2017.
 
-### 4.5  Supporting the development of the digital offer of libraries
+### 4.5 Supporting the development of the digital offer of libraries
 
 Through the collective efforts of Arts Council England (who administered the funding announced in Budget 2015) and local councils, over 99% of public libraries in England had free and upgraded Wi-Fi access in place for users by April 2016; Arts Council England have undertaken and published [research into the benefits gained from its use](http://www.artscouncil.org.uk/publication/making-most-wifi). The Taskforce has continued to work with a variety of partners to ensure this Wi-Fi access is used to provide a range of digital support to communities across England. Partners include Barclays; BT; Halifax; and the BBC. Library staff are continuing to develop new skills and confidence around working with technology, coding and digital making. The number of Code Clubs in libraries has risen to 261; 191 of these clubs have registered since the first SCL-run [Cracking the Code](http://goscl.com/digital-learning-full-speed-ahead/) event in London in early March 2016.
 
@@ -204,8 +205,7 @@ SCL published a [report](http://goscl.com/wp-content/uploads/151130-DigitalPlatf
 
 The Steering Group recognises the need to identify not only technology and governance for the platform, but also a viable and sustainable business model. The group has begun discussions to stimulate and attract new ideas from the marketplace on the best way to develop, operate and fund an SLDP. Most of the main suppliers belong to the [Book Industry Communication group](http://www.bic.org.uk/) (BIC), which brought its members together to discuss options with the Taskforce on how they could assist with SLDP and other digital developments to support libraries.
 
-The Taskforce has been facilitating the consideration of options to ensure authors and other rights holders are appropriately remunerated for the remote lending of e-books by public library services. During the summer, DCMS consulted with representatives of libraries, publishers, booksellers, authors, and the Public Lending Right office at the British Library. The Taskforce chief executive and DCMS officials met with representative groups in September to discuss the options and consider necessary next steps, to support advice for Ministers.
-DCMS is also taking into account implications emerging from the relevant case considered by the European Courts of Justice (CJEU), about the application of the Rental and Lending Rights Directive to e-lending. In June 2016, the Advocate General to the CJEU issued an [interim opinion](http://curia.europa.eu/juris/document/document.jsf?text=&docid=180332&pageIndex=0&doclang=EN&mode=req&dir=&occ=first&part=1&cid=1029489), with final judgment by CJEU delivered on 10 November.
+The Taskforce has been facilitating the consideration of options to ensure authors and other rights holders are appropriately remunerated for the remote lending of e-books by public library services. During the summer, DCMS consulted with representatives of libraries, publishers, booksellers, authors, and the Public Lending Right office at the British Library. The Taskforce chief executive and DCMS officials met with representative groups in September to discuss the options and consider necessary next steps, to support advice for Ministers. DCMS is also taking into account implications emerging from the relevant case considered by the European Courts of Justice (CJEU), about the application of the Rental and Lending Rights Directive to e-lending. In June 2016, the Advocate General to the CJEU issued an [interim opinion](http://curia.europa.eu/juris/document/document.jsf?text=&docid=180332&pageIndex=0&doclang=EN&mode=req&dir=&occ=first&part=1&cid=1029489), with final judgment by CJEU delivered on 10 November.
 
 ### 4.6 Monitoring and reporting on progress
 
@@ -215,13 +215,13 @@ The Taskforce will be monitoring progress on the action plan set out alongside L
 
 By the time we next report, we’ll aim to have:
 
-* set up a joined up programme of promotional activity
-* defined what will be in our core data set and progress indicators for the 7 Outcomes
-* produced prototype guidance on how to conduct longer term service planning
-* developed a sector-led benchmarking framework prototype
-* published a public library skills strategy
-* launched the Libraries: Opportunities for Everyone innovation fund
-* provided targeted advice and support for library services choosing to explore alternative delivery models (such as public sector mutuals)
+- set up a joined up programme of promotional activity
+- defined what will be in our core data set and progress indicators for the 7 Outcomes
+- produced prototype guidance on how to conduct longer term service planning
+- developed a sector-led benchmarking framework prototype
+- published a public library skills strategy
+- launched the Libraries: Opportunities for Everyone innovation fund
+- provided targeted advice and support for library services choosing to explore alternative delivery models (such as public sector mutuals)
 
 ## 6. Annex A Information on the Taskforce
 
@@ -231,28 +231,28 @@ Information on the background and structure of the Taskforce was set out in the 
 
 Taskforce priorities for 2015/16 were:
 
-* digital enablement – including the provision of universal Wi-Fi access, e-lending, digital shared network and quality content
-* libraries adding value – making stronger, strategic links between libraries and other policies such as health and wellbeing and business and economic growth
-* best practice – helping local authorities and library services through sharing and linking to existing/new best practice and building sustainable long-term models for libraries/community hubs
-* workforce development – building the skills needed to help the library workforce deliver these priorities and to take on new roles as part of wider service provision
-* communications – promoting the value of libraries, highlighting innovation and good ideas
+- digital enablement – including the provision of universal Wi-Fi access, e-lending, digital shared network and quality content
+- libraries adding value – making stronger, strategic links between libraries and other policies such as health and wellbeing and business and economic growth
+- best practice – helping local authorities and library services through sharing and linking to existing/new best practice and building sustainable long-term models for libraries/community hubs
+- workforce development – building the skills needed to help the library workforce deliver these priorities and to take on new roles as part of wider service provision
+- communications – promoting the value of libraries, highlighting innovation and good ideas
 
 Following publication of the Libraries Deliver: Ambition document, our priorities are now outlined in its Action Plan:
 
-* making the case for investment in libraries: advocacy
-* raising public awareness of what libraries have to offer
-* identifying and showcasing good practice and supporting innovation
-* supporting workforce development
-* supporting development of the digital offer of libraries
-* monitoring and reporting on progress
+- making the case for investment in libraries: advocacy
+- raising public awareness of what libraries have to offer
+- identifying and showcasing good practice and supporting innovation
+- supporting workforce development
+- supporting development of the digital offer of libraries
+- monitoring and reporting on progress
 
 ### 6.2 Taskforce meetings
 
 Since the last progress report, the Taskforce has held the following meetings:
 
-* [26 May - DCMS, London](https://www.gov.uk/government/publications/eighth-meeting-of-the-leadership-for-libraries-taskforce)
-* [20 July - Manchester Central Library](https://www.gov.uk/government/publications/ninth-meeting-of-the-leadership-for-libraries-taskforce)
-* [30 September - Public Health England, London](https://www.gov.uk/government/publications/tenth-meeting-of-the-leadership-for-libraries-taskforce)
+- [26 May - DCMS, London](https://www.gov.uk/government/publications/eighth-meeting-of-the-leadership-for-libraries-taskforce)
+- [20 July - Manchester Central Library](https://www.gov.uk/government/publications/ninth-meeting-of-the-leadership-for-libraries-taskforce)
+- [30 September - Public Health England, London](https://www.gov.uk/government/publications/tenth-meeting-of-the-leadership-for-libraries-taskforce)
 
 ### 6.3 Funding for the Taskforce team
 
@@ -262,19 +262,19 @@ DCMS provided initial £250,000 funding for 2015/16 to set up and support the Ta
 
 The Taskforce team comprises 5 full time staff:
 
-* chief executive
-* PA and administrative support
-* policy and secretariat manager
-* communications lead
-* programme and project manager
+- chief executive
+- PA and administrative support
+- policy and secretariat manager
+- communications lead
+- programme and project manager
 
 The Taskforce team was supported by one full time library secondee up to the end of April - Darren Smart from West Sussex - to support work on digital projects.
 
 We also had some part time (unpaid) library secondees contributing to our work:
 
-* Nick Partridge (Sheffield) working one day a week from May 2016 for 12 months
-* Tracey Cox (Solihull) working on the communications sub-group with our comms lead, from June 2016 for 6 months
-* Stephen Howell (Durham) working on the good practice toolkits, from June 2016
+- Nick Partridge (Sheffield) working one day a week from May 2016 for 12 months
+- Tracey Cox (Solihull) working on the communications sub-group with our comms lead, from June 2016 for 6 months
+- Stephen Howell (Durham) working on the good practice toolkits, from June 2016
 
 They are also joined by Stephen Heywood (recently retired) who is helping us on the data work a few days a week.
 
@@ -288,69 +288,69 @@ The Taskforce is very grateful to them for their insights and assistance, and to
 
 The chief executive and chair have met with and/or requested meetings with various government departments at official and ministerial level and with a wide range of individuals and organisations from partner organisations, the library sector and beyond. This is to highlight the value of libraries and the work that libraries are already undertaking to support various policy and outcomes work. These meetings also seek to identify future opportunities for collaboration and options for library investment. Some of the most important meetings held between April and the end of September were with:
 
-* Creative United
-* Design Council
-* London Library Consortium
-* Barclays
-* BBC - Love to read
-* Creative Industries Federation
-* Doteveryone
-* Enterprise Nation
-* Greater London Authority
-* Library campaigners
-* LocalGov Digital
-* Local Government Association
-* Locality
-* My minifactory
-* NHS England
-* Paul Hamlyn Foundation
-* The National Archives
-* The Reader
-* Tech for good
-* Tinder Foundation
-* Wimbletech
-* Workers Educational Association
+- Creative United
+- Design Council
+- London Library Consortium
+- Barclays
+- BBC - Love to read
+- Creative Industries Federation
+- Doteveryone
+- Enterprise Nation
+- Greater London Authority
+- Library campaigners
+- LocalGov Digital
+- Local Government Association
+- Locality
+- My minifactory
+- NHS England
+- Paul Hamlyn Foundation
+- The National Archives
+- The Reader
+- Tech for good
+- Tinder Foundation
+- Wimbletech
+- Workers Educational Association
 
 ### 7.2 Visits
 
 The chief executive and Taskforce team and members have visited a range of local authorities and libraries to get a better understanding of the different models and services they provide to their communities. These have included discussions with the library workforce and users, as well as meetings with senior councillors and local authority chief executives and directors, to:
 
-* promote what libraries do to support delivery of their services and agendas
-* highlight the range of delivery models possible for library services
-* identify and share good practice
-* seek views on how the Taskforce can help reinvigorate public library services
+- promote what libraries do to support delivery of their services and agendas
+- highlight the range of delivery models possible for library services
+- identify and share good practice
+- seek views on how the Taskforce can help reinvigorate public library services
 
 We’ve visited the following library authorities over the last 6 months:
 
-* Buckinghamshire - ministerial visit
-* Brighton
-* Cambridgeshire
-* Coventry
-* Cumbria
-* Devon
-* Dorset
-* Hampshire
-* Hounslow
-* London Borough of Kensington and Chelsea
-* Manchester
-* Merton
-* Middlesbrough
-* Newcastle
-* Norfolk
-* Nottingham
-* Oxfordshire - ministerial visit
-* Slough - ministerial visit
-* Solihull
-* Somerset
-* Staffordshire
-* Warwickshire
-* Wokingham - ministerial visit
-* York
+- Buckinghamshire - ministerial visit
+- Brighton
+- Cambridgeshire
+- Coventry
+- Cumbria
+- Devon
+- Dorset
+- Hampshire
+- Hounslow
+- London Borough of Kensington and Chelsea
+- Manchester
+- Merton
+- Middlesbrough
+- Newcastle
+- Norfolk
+- Nottingham
+- Oxfordshire - ministerial visit
+- Slough - ministerial visit
+- Solihull
+- Somerset
+- Staffordshire
+- Warwickshire
+- Wokingham - ministerial visit
+- York
 
 In addition to the consultation workshops on the Ambition document, the chief executive and / or chair have given presentations at the following conferences / events:
 
-* CILIP Cymru Wales 2016 Conference - 26/27 May 2016
-* Delegation of library CEOs from the provinces of North Holland and South Holland, Netherlands - 3 June 2016
-* Public Policy Exchange - Future of Local Libraries - 8 June 2016
-* The Society of Chief Librarians Seminar - 9/10 June 2016
-* LGA Culture, Tourism & Sport Board - 20 June 2016
+- CILIP Cymru Wales 2016 Conference - 26/27 May 2016
+- Delegation of library CEOs from the provinces of North Holland and South Holland, Netherlands - 3 June 2016
+- Public Policy Exchange - Future of Local Libraries - 8 June 2016
+- The Society of Chief Librarians Seminar - 9/10 June 2016
+- LGA Culture, Tourism & Sport Board - 20 June 2016

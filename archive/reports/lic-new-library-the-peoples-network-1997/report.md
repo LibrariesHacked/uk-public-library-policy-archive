@@ -64,7 +64,8 @@ topics:
 > And out of olde bokes, in good feyth,
 > Cometh al this newe science that men lere.'
 >
-> * Chaucer: The Parlement of Foules *
+>
+> *Chaucer: The Parlement of Foules*
 
 Fourteen centuries have learned,
 From charred remains, that what took place
@@ -124,45 +125,45 @@ And turns the key to the whole world.
 
 Hear it again.
 
-* Ted Hughes, July 1997 *
+*Ted Hughes, July 1997*
 
-*'Hear It Again' copyright © 1997, Ted Hughes *
+*'Hear It Again' copyright © 1997, Ted Hughes*
 
 ---
 
 ## Cofiannau
 
-* Roedd yr ogof yn gofiant: *
-* anifeiliaid a than, fel lluniau plant *
-* ymhob marw, pob rhamant.*
+*Roedd yr ogof yn gofiant:*
+*anifeiliaid a than, fel lluniau plant*
+*ymhob marw, pob rhamant.*
 
-* Rhoddwyd pob diferyn o dalent *
-* fel yr aeron sur ar fur di-rent *
-* eu cartref a'u mynwent *
+*Rhoddwyd pob diferyn o dalent*
+*fel yr aeron sur ar fur di-rent*
+*eu cartref a'u mynwent*
 
-* i gyhoeddi'n derfynol *
-* yn felyn a choch, yn wlyb ddiferol *
-* y buont yma'n byw. Ac ar eu hol *
+*i gyhoeddi'n derfynol*
+*yn felyn a choch, yn wlyb ddiferol*
+*y buont yma'n byw. Ac ar eu hol*
 
-* gadawsant nid esgyrn yn unig *
-* ond y waedd oesol, gyntefig, *
-* y waedd sy'n dal i chwarae mig *
+*gadawsant nid esgyrn yn unig*
+*ond y waedd oesol, gyntefig,*
+*y waedd sy'n dal i chwarae mig*
 
-* yn swbwrbia'r llenni tynn, *
-* ar ddalennau pob perthyn, *
-* yn storiau'r dyddiau hyn.*
+*yn swbwrbia'r llenni tynn,*
+*ar ddalennau pob perthyn,*
+*yn storiau'r dyddiau hyn.*
 
-* Ar fas-data'n profiadau *
-* bathwn ystyr a geiriau *
-* pennod arall yn agor a chau.*
+*Ar fas-data'n profiadau*
+*bathwn ystyr a geiriau*
+*pennod arall yn agor a chau.*
 
 **Y Prifardd Dafydd Pritchard**
-*Llyfrgellydd Cynorthwyol, Llyfrgell Genedlaethol Cymru / Assistant Librarian, National Library of Wales *
-* Bardd y Goron 1996 / Crowned Bard 1996 *
+*Llyfrgellydd Cynorthwyol, Llyfrgell Genedlaethol Cymru / Assistant Librarian, National Library of Wales*
+*Bardd y Goron 1996 / Crowned Bard 1996*
 
 'Cofiannau' means 'Biographies'. From the day man inhabited caves he felt a need to express himself, originally with simple pictures painted on cave walls, and people have always wanted to know about those who have gone before them. The urge remains; only the technology has changed.
 
-*'Cofiannau' copyright © 1997, Dafydd John Pritchard *
+*'Cofiannau' copyright © 1997, Dafydd John Pritchard*
 
 ---
 
@@ -170,45 +171,54 @@ Hear it again.
 
 This report was commissioned from the Library and Information Commission by the Department for Culture, Media and Sport.
 
-At the first meeting of the working group, on 24 April 1997, we had a general and fascinating discussion about the role of the public library in the next century. We all agreed that the book would continue to play an absolutely central role in our life and culture, but we also recognised that electronic access and delivery, particularly of educational and reference works and government and local information, will play a transforming role in the future activities of the public library. We thus determined at a very early stage that the three areas of particular interest would be, first, the * consumer * - what the citizen will expect from the public library as we enter the new century. Secondly, * content * - what is actually going to be delivered through the public library system. And finally * training * - reskilling the library workforce for the new age. The research we commissioned, which is described in the report, confirms the importance of these three headings.
+At the first meeting of the working group, on 24 April 1997, we had a general and fascinating discussion about the role of the public library in the next century. We all agreed that the book would continue to play an absolutely central role in our life and culture, but we also recognised that electronic access and delivery, particularly of educational and reference works and government and local information, will play a transforming role in the future activities of the public library. We thus determined at a very early stage that the three areas of particular interest would be, first, the *consumer* - what the citizen will expect from the public library as we enter the new century. Secondly, *content* - what is actually going to be delivered through the public library system. And finally *training* - reskilling the library workforce for the new age. The research we commissioned, which is described in the report, confirms the importance of these three headings.
 
 The working group was asked to report its initial findings to government by the end of July. This we have done. But, although our recommendations are clear, we have worked to a very tight time-scale and we are fully aware that more work needs to be done in one or two crucial areas.
 
 We must all thank the Poet Laureate, Ted Hughes CBE, for augmenting this report by writing a poem about libraries for us.
 
-* Matthew Evans, July 1997 *
+*Matthew Evans, July 1997*
 
 ---
 
 ## Contents
 
-| Public Library Statistics | Hear It Again - Ted Hughes | Chairman's note to the report |
-| --- | --- | --- |
-
-| Introduction | — | 6 Copyright and licensing issues |
-| --- | --- | --- |
-| 1 Access to knowledge, imagination & learning | — | 7 Performance evaluation |
-| 2 Listening to the people | — | 8 Implementation - creating the momentum |
-| 3 Skills for the new librarian | — | 9 A summary of recommendations & costs |
-| 4 The network infrastructure | — | Appendices An international perspective Qualitative research on library users Acknowledgements Terms of reference Glossary Addendum - November 1997 |
-| 5 Investment & income | — | — |
-
-| Cofiannau - Dafydd Pritchard | Endnotes | Library Quotations | Library Questions |
-| --- | --- | --- | --- |
-
-Home
-
-![graphical bar representing the move of text into digital formats](inside.gif)
+- Public Library Statistics
+- Hear It Again - Ted Hughes
+- Chairman's note to the report
+- Introduction
+- 1 Access to knowledge, imagination & learning
+- 2 Listening to the people
+- 3 Skills for the new librarian
+- 4 The network infrastructure
+- 5 Investment & income
+- 6 Copyright and licensing issues
+- 7 Performance evaluation
+- 8 Implementation - creating the momentum
+- 9 A summary of recommendations & costs
+- Appendices
+  - An international perspective
+  - Qualitative research on library users
+  - Acknowledgements
+  - Terms of reference
+  - Glossary
+  - Addendum - November 1997
+- Cofiannau - Dafydd Pritchard
+- Endnotes
+- Library Quotations
+- Library Questions
 
 ---
 
 ## Introduction
 
-The biggest changes in public libraries over the coming years will arise from the development of information technology (IT). These revolutionary changes will bring about previously undreamed of increases in the quality and quantity of detailed informatio information and knowledge readily and speedily available to the public. It is not possible to predict exactly the technology that will make this information accessible, but the government does predict that, whatever the technology, there will be a central role for public libraries.
-Department of National Heritage, * Reading the Future * (1997)
+> The biggest changes in public libraries over the coming years will arise from the development of information technology (IT). These revolutionary changes will bring about previously undreamed of increases in the quality and quantity of detailed informatio information and knowledge readily and speedily available to the public. It is not possible to predict exactly the technology that will make this information accessible, but the government does predict that, whatever the technology, there will be a central role for public libraries.
+>
+> Department of National Heritage, *Reading the Future* (1997)
 
-The information superhighway should not just benefit the affluent or the metropolitan. Just as in the past books were a chance for ordinary people to better themselves, in the future online education will be a route to better prospects. But just as books are available from public libraries, the benefits of the superhighway must be there for everyone. This is a real chance for equality of opportunity...
-Tony Blair, * New Britain: My Vision of a Young Country* (1996)
+> The information superhighway should not just benefit the affluent or the metropolitan. Just as in the past books were a chance for ordinary people to better themselves, in the future online education will be a route to better prospects. But just as books are available from public libraries, the benefits of the superhighway must be there for everyone. This is a real chance for equality of opportunity...
+>
+> Tony Blair, *New Britain: My Vision of a Young Country* (1996)
 
 The introduction of information and communication technologies presents a challenge and opportunity for the United Kingdom as great as the industrial revolution in the nineteenth century. However, many citizens and communities will need help to meet the new demands of the emerging information society. Individual access to information and communications networks will be impeded by cost. And even as prices fall and ownership of suitable systems spreads, the intellectual challenge of obtaining access will remain, requiring skills development and support in information-handling for all citizens.
 
@@ -240,7 +250,7 @@ This development of an information society and the introduction of the UK Public
 
 ## 1 Access to knowledge, imagination & learning
 
-## Introduction
+### Introduction
 
 **1.1** The UK Public Library Network will have enormous potential to deliver resources for information and learning to citizens across the whole country, through 4,200 static library sites and other library outlets.
 
@@ -272,7 +282,7 @@ This development of an information society and the introduction of the UK Public
 
 **1.7** Throughout this chapter and elsewhere in the report a series of scenarios illustrates the potential of the UK Public Library Network to meet people's needs in the digital age. These scenarios are fictitious, but they are based on situations in which libraries are often called upon for help, and they present solutions which will be available only through a networked library - one that is in touch with all areas of the UK and the world.
 
-## Education and lifelong learning
+### Education and lifelong learning
 
 **1.8** Public libraries complement formal education provision by providing a resource base and a platform for people of all ages to participate in lifelong learning. They will therefore form an integral part of the National Grid for Learning and the Unversity for Industry, and implementation of the network should consider this a priority. Helping young people learn how to is an essential function of the public library. Support for children and young people in acquiring basic skills, building their personal knowledge-base, and developing competence in information searching and analysis will complement the formal learning in their place of study.
 
@@ -280,11 +290,11 @@ This development of an information society and the introduction of the UK Public
 
 **1.10** The 1995 report Investing in Children declared that
 
-The public library has a duty to meet children's need and desire for information in a range of media as well as books. It should provide information in appropriate media and formats, and whatever technology is needed to deliver them ... [public libraries have] to recognise that children are becoming increasingly computer literate and have high expectations regarding the use of computers in libraries and instant personal access to information (LISC(E), 1995, pp. vii, 9).
+> The public library has a duty to meet children's need and desire for information in a range of media as well as books. It should provide information in appropriate media and formats, and whatever technology is needed to deliver them ... [public libraries have] to recognise that children are becoming increasingly computer literate and have high expectations regarding the use of computers in libraries and instant personal access to information (LISC(E), 1995, pp. vii, 9).
 
 **1.11** To date, however, as a survey it quotes discovered:
 
-public libraries in Britain have done little to equip young people for a life in which the computer is a major element in learning, work and recreation. (Lonsdale and Wheatley, 1992; LISC(E), 1995, p. 62)
+> public libraries in Britain have done little to equip young people for a life in which the computer is a major element in learning, work and recreation. (Lonsdale and Wheatley, 1992; LISC(E), 1995, p. 62)
 
 **1.12** Networked resources also offer opportunities for adults to follow a personal learning path, whether in support of a career or an individual interest. In partnership with schools, colleges and universities, the public library will allow flexibility of study in both time and place.
 
@@ -348,7 +358,7 @@ Scenario Two: Susan thinks about a career
 
 - access to the library network and networked resources from home, school or the workplace.
 
-## Citizens' information and involvement in society
+### Citizens' information and involvement in society
 
 **1.21** The UK Public Library Network will also be a gateway for citizen communications - an opening to the networked society which will promote a healthy democracy and social cohesion.
 
@@ -402,7 +412,7 @@ Scenario Three: Linda consults the people
 
 Scenario Four: James expands his business
 
-## Business and the economy, training and employment
+### Business and the economy, training and employment
 
 **1.29** The successful business already exploits information as an organisational resource. However, the majority of businesses in the UK are small and medium-sized enterprises - around 73 per cent of companies employ fewer than ten people - and such companies, and the 3 million self-employed, do not have the capacity to employ information specialists or to acquire expensive collections of data to inform their marketing and development activities.
 
@@ -460,7 +470,7 @@ Scenario Four: James expands his business
 
 Scenario Five: The Patels go into computers
 
-## Community history and community identity
+### Community history and community identity
 
 **1.36** An area in which libraries support both the acquisition of knowledge and a sense of community is that of community history. Through a unique tradition of storing archives, records, maps, photographs and film, libraries have long been custodians of the people's identity and the community's self-image.
 
@@ -498,7 +508,7 @@ Harriet looks to the future - by discovering her past
 
 - e-mail links to newspapers (a common source of information).
 
-## The National Digital Library
+### The National Digital Library
 
 **1.41** Inherent within the capability of networking technologies is the capacity to reconstitute the visual into the virtual and to deliver it from its custodial home to the widest community in local libraries - and indeed elsewhere. The significant collections in public libraries - photographs, rare books, maps - as well as their sister collections in museums and galleries, will be converted to create online collections which are accessible not only to researchers but to all citizens, supporting cultural awareness and identity.
 
@@ -532,7 +542,7 @@ Harriet looks to the future - by discovering her past
 
 - partnership networks with advice and information specialists within or outside the public library sector.
 
-## Developing the libraries' role
+### Developing the libraries' role
 
 **1.45** Public libraries have already demonstrated their capacity to guide beginners in using information and communication technologies and to help individuals develop their 'computeracy'. The BBC's 'Computers Don't Bite' campaign has been promoted through and supported by libraries across the land with both printed information and taster sessions in an independent anxiety-free environment.
 
@@ -540,7 +550,7 @@ Harriet looks to the future - by discovering her past
 
 **1.47** As trusted intermediaries, public libraries can span the present and the technological future, ensuring no citizen is left behind, providing a safety net against alienation and social exclusion from technological advance - a route to universal access and opportunity.
 
-## The development of resources for the UK Public Library Network
+### The development of resources for the UK Public Library Network
 
 **1.48** Networking public libraries will take the UK's public library system through a period of substantial change into the new era of the information society. During the transition years, and for the foreseeable future in some areas, the demand for books and other non-networked resources will continue; meanwhile a UK-wide lead and financial support will be necessary to generate the range of electronic resources and services which users will expect of their networked local library. This will involve the following areas of content and service development:
 
@@ -554,7 +564,7 @@ Harriet looks to the future - by discovering her past
 
 **1.49** The range of resources and services envisaged will depend on a UK-wide initiative involving unprecedented collaboration, planning and investment, and we recommend that an agency be established to direct and manage the development process. The agency's role would cover the following areas:
 
-### Central purchasing
+#### Central purchasing
 
 **1.50** The agency will advise on:
 
@@ -568,27 +578,27 @@ Harriet looks to the future - by discovering her past
 
 **1.52** A fund of £2 million per year for five years is recommended for the purchase or licensing of commercially published electronic resources, supported by a UK consortia purchasing team with salary and running costs of £300,000 per year.
 
-### Government and public information services
+#### Government and public information services
 
 **1.53** Several pilot projects to develop services in this area have been undertaken (government.direct, and various projects by local authorities and regional partnerships), but further development is needed to continue this process through to the point of delivery. A development fund of £2 million per year for five years is proposed to enable this transition to be completed. Subsequently the providers (government, local authorities, public bodies, etc.) will be responsible for funding their own networked information and services as such activity increasingly becomes the norm.
 
-### Creating the UK's public library resource
+#### Creating the UK's public library resource
 
 **1.54** New electronic resources will have to be developed to deliver the information, learning and cultural benefits envisaged in the plan. These will cover areas such as community information; business, economic and training information; community and family history resources; a UK-wide enquiries network within libraries; and so on. The agency would commission the development of such resources from appropriate bodies, with funding recommended at a level of £30 million over five years. Again, the future of this process should be reviewed towards the end of that period.
 
 **1.55** The National Digital Library envisaged in the plan will depend on the conversion of special and rare collections into digital format. A major project to identify and prioritise appropriate collections of items will be needed; it should look across all sectors to locate opportunities for partnership with collections in museums, galleries and the national libraries. Funding of £30 million over five years will be required to realise the creation of this resource.
 
-### Exploiting the Internet
+#### Exploiting the Internet
 
 **1.56** A range of services will exist to allow library users to discover both free and commercial resources on the Internet. We recommend that £3 million be provided over the first five years of the programme, to support public libraries in developing controlled gateways to high-quality Internet resources in specific subject areas.
 
-### A common information framework
+#### A common information framework
 
 **1.57** It is important that all development work proceeds within a common framework of information standards and best practice. The British Library and the Joint Information Systems Committee of the Higher Education Funding Council are investigating the establishment of a National Agency for Resource Discovery to advise the library community in this area. A scoping study by David Kay of Fretwell Downing Informatics Ltd and Professor Peter Brophy of the Centre for Research in Library and Information Management at the University of Central Lancashire has been presented to the BL and JISC for their consideration. We recommend that this agency be supported up to £100,000 per year, so that its work can be extended to assist the development of networking in UK public libraries.
 
 **1.58** In undertaking this work, the agency will need to discuss widely the creation of content and licensing arrangements, with the library community and with service and content providers.
 
-## Costing summary
+### Costing summary
 
 | — | £ million |
 | --- | --- |
@@ -599,110 +609,97 @@ Harriet looks to the future - by discovering her past
 | Digitisation programme | 6.0 |
 | Exploiting the Internet | 0.6 |
 | Common information framework | 0.1 |
-| | |
 | Total per year | 17.0 |
 
-## Scenario 1 Zahir learns to read
+### Scenario 1 Zahir learns to read
 
 > **Zahir is five years old, and his grandmother brings him to the local library. He enjoys the reading books in school, but he enjoys even more the stories his grandmother tells him - about growing up in India.**
-
+>
 > **The library has books with lots of pictures and writing in Punjabi and English telling the same story. Zahir can also use the touch-screen library computer to see the insides of other books and choose to read them in English or Punjabi. The reader's voice is friendly, and Zahir is getting good at guessing the next words and playing the quizzes there too.**
-
+>
 > **When he has read a book he really enjoys, he races to the computer to write what he thinks of it. Anyone else looking up that book can see what he has written. His younger sister speaks her views of the picture-books she likes, and the computer makes her words appear on the screen.**
-
+>
 > **Although Zahir comes to the weekly story-time, he also enjoys his own story-time on every visit by seeing his favourite writers reading their own books on videos from the National Centre for Children's Books at Newcastle. He likes to watch the video of Shirley Hughes drawing Dogger, the hero of his favourite book when he was four.**
-
+>
 > **There is a special game he plays with his two friends in which they can use the computer to make up a story of their own with different endings and then print it out. If they get stuck on a word, the dictionary helps - sometimes with a picture or a moving image of what they are trying to describe.**
-
+>
 > **When he brings his books back, the librarian suggests other books he might enjoy, as the library has a list of all the ones he has borrowed before and written something good about. He prefers to choose his own, though, and has enjoyed trying to read a really long book on dinosaurs. When he brings it back on Sunday afternoon, the lady gives him a list of stories about dinosaurs - he chooses the ones about Dilly the Dinosaur, as someone his age who lives in the Punjab thought it was very good - and she also tells his grandmother about the Dinamites exhibition that is on this week. His grandmother promises to take him there, and tells him he can visit it again on the CD-rom in the library.**
 
-Back to main text
-
-## Scenario 2 Susan thinks about a career
+### Scenario 2 Susan thinks about a career
 
 > **I'm fourteen years old, and starting to think what I want to do when I leave school. Looking in my local library for a good read, I discovered they could help me with careers advice. Through their computer, I was able to ask about careers in engineering from something called the National Learning Network. I also got fifteen minutes' free advice from the Careers Guidance Centre twelve miles away, and I paid for another half an hour with my smartcard. I found out what qualifications I'd need and where I could study.**
-
+>
 > **Leeds University looked interesting, so I visited its Web site and got a virtual tour of the campus, including the low-down on what it was really like from students there now.**
-
+>
 > **Obviously I wanted to know what I would be likely to earn, and what the career prospects are like. The business information librarian helped me to pick out four local companies, and I filled in their on-screen forms for more information. They e-mailed me their salary listings and current vacancies straightaway. But do women actually work in engineering? An e-mail to the Equal Opportunities Commission gave me some statistics, which I printed out. It seems more and more women are making it in this field.**
-
+>
 > **The library's video archive had a careers section, and I watched several high-powered women talking about how they'd got to where they are today. Then I joined the special-interest bulletin-board for Women in Engineering at the student rate.**
-
+>
 > **I finished by looking at the online UCAS application - though it'll be a few more years before I'm ready to fill it in.**
 
-Back to main text
-
-## Scenario 3 Linda consults the people
+### Scenario 3 Linda consults the people
 
 > **I am a ward councillor for a large rural farming community. With public-spending constraints, we are faced with tough decisions.**
-
+>
 > **For some time, I've used the local library for my surgeries - I'm always surprised at how many people use it, and I get a lot of e-mails from there. The library staff are really helpful and encouraging - especially to older people who find the technology frightening. Now it seems sensible to move the library into the local school, to save money. But what will my constituents think?**
-
+>
 > **I've had meetings with community groups at the library - it's tough going, with very outspoken views. However, I'm well informed: the library has distributed the leaflet with our proposals, but also has gathered responses from a write-back form on the Internet, so I've got a good idea what everyone thinks - and not just the vocal minority. I can also weight the views of local people; those in other areas have also commented, but they won't be using the combined facility. The chief librarian has also been involved, using the video link to answer people's questions about the proposals directly, and a 'Your questions answered' file is kept up to date on the library system, so I can see people's concerns.**
-
+>
 > **We conducted an electronic referendum yesterday and gathered all the votes from my community, who were well informed about the pros and cons. We go ahead with the combined library and school, and I and my fellow ward councillors have agreeed to protect Saturday and Sunday afternoon opening from the savings.**
-
+>
 > **The whole thing has gone so well - I feel confident we've made the right decision, and that everyone has taken part and understands the issues and the tough choices. My colleagues in Planning are impressed, and the chair wants to use the process for a consultation on a major development in another rural area. He may not get the support he wants, but at least the response will be more reliable and comprehensive than just hearing the loudest voices.**
 
-Back to main text
-
-## Scenario 4 James expands his business
+### Scenario 4 James expands his business
 
 > **James Greaves, forty-seven, employs thirty people making castings for the pumping industry. Aware that his business could be run better, he goes to the library with a general need for information about how he might find more customers for his products and how he could improve his operations.**
-
+>
 > **James finds the librarian really helpful, telling him about the free help he can get from Business Link, who will assess his business with him. He makes an appointment with an adviser for next week, but he wants to make a start now, on his own.**
-
+>
 > **The BBC online self-assessment programme called Fit for Business is great - really good at showing him his strengths and weaknesses. He sees the needs to market his products more effectively and develop his own management skills, and to find out how to export his products abroad. The BBC Education Web site tells him about the Business and Work Hour on the BBC2 Learning Zone, especially for SMEs - small and medium-sized enterprises, which James realises he is.**
-
+>
 > **James samples part of the programme online, and finds it really interesting to see and hear someone like him talking about how they reached new markets and whom they contacted to help them. He then finds the AGORA Web site, coordinated in the UK by the BBC, which links businesses like his across Europe, and gets the details of some companies which are likely customers for his products. The librarian suggests that James look at the DTI site, where he finds useful information on what he needs to do to export his products to Europe - he'll ask more about that next week, when he meets the business adviser.**
-
+>
 > **James decides there's much more to learn than he thought, and he becomes a regular visitor on Saturday afternoons, keeping up to date to get an edge over his competitors, and using the BBC Alert database to see what broadcasting is in the pipeline that will be useful to him.**
 
-Back to main text
-
-## Scenario 5 The Patels go into computers
+### Scenario 5 The Patels go into computers
 
 > **Mr Patel has run a successful small newsagent/supermarket for several years, opening long hours and stocking a wide range of goods, including lunchtime food for the small but loyal nearby office community. Three years ago he bought the next-door building to sell more foods, but there is still some redundant space above the shop where at present his daughter, Amy, is assembling a mail-order PC that she bought in component form.**
-
+>
 > **Amy Patel enjoys this, and thinks there could be scope for a business putting together custom-specification PCs. Her father agrees that there might be an opportunity - certainly there is no nearby computer shop - but he is concerned about expanding into new markets. What are the trends in PC sales? How many custom-assembled PCs are sold against off-the-shelf systems? What kind of PC sale is more profitable? How and where could he advertise a PC shop?**
-
+>
 > **On a trip to the library with his grandchildren, he sees a poster advertising a half-day introduction to the library's Business Support Service. It's free, so he decides to take off time from the shop and go. He finds it answers a lot of the questions he had, and he discovers there's a dial-in service available on subscription, with an online enquiry service and an easy-to-use gateway to other relevant information sites - including the access point for the University for Industry. The cost of his subscription includes a consultation to design a business development course suited to his exact needs, drawn from courses across the country.**
-
+>
 > **Dialling in from the planned PC centre above the shop, the Patels are able to get information at crucial times in their business planning process. Amy is doing courses on advanced PC engineering, direct-mail marketing, customer management, and health and safety. Most of them she does from home, but she enjoys going to the library for Learning Circle sessions and to pick up additional information. What particularly impresses the Patels is the contribution to the courses from people working in industry.**
-
+>
 > **PaTech has now been trading for six months, and Amy Patel has already had to hire a student to help her process orders.**
 
-Back to main text
-
-## Scenario 6 Harriet looks to the future - by discovering her past
+### Scenario 6 Harriet looks to the future - by discovering her past
 
 > **Harriet Hardcastle, fifty-seven, listens to Radio 5 Live and hears about a major Millennium local history project. She's very interested in the way her town has developed and changed over the years, and she hears that her library will be the main local centre involved in the project.**
-
+>
 > **When she arrives, the librarian knows all about it and shows her to a terminal. She has never used a computer, but soon gets the hang of things. She explores the recent history of the town, looking at maps and seeing photographs of how it has changed. She picks a photo and sends it as a Webcard to her daughter in Australia. There is also a school project, which is fascinating, and she enjoys dipping into the recordings of people of all ages talking about living in the town then and now.**
-
+>
 > **She is invited to contribute a three-minute recording into the computer, but she'll do that next time: first she wants to find out more. When she had typed in her name, a list of other Hardcastles associated with the town had come up on the screen - one of them a distant relative killed in action in the First World War.**
-
+>
 > **This is really getting interesting. Using a combination of original archive materials, including photographs and the archive footage of programmes about the Great War from the BBC, she traces the development of the war and finds out about the circumstances that led to Private Hardcastle's death. The library catalogue shows her there is a special collection on the Great War at the local university, and she can use her library card as identification to go there and look at things.**
-
+>
 > **She see some programmes coming up on tracing your family tree, and discovers she can come to a beginners session at the library that week, run by the local family history society.**
-
+>
 > **She is fascinated by this local family connection with world events, and leaves with books on the First World War and some information she has printed out from the computer, as well as an audiobook of letters from the trenches. She is inspired to involve her grandchildren in all this, and sees that the archive of twentieth-century oral history will be a good beginning - they love listening to stories, and these will be real ones.**
 
-Back to main text
+### References
 
-## References
+Denham, Debbie (1997). 'Children and IT in public libraries', *Youth Library Review*, 23 (spring).
 
-Denham, Debbie (1997). 'Children and IT in public libraries', *Youth Library Review *, 23 (spring).
+LISC(E) (1995). Library and Information Services Council (England), *Investing in Children: The Future of Library Services for Children and Young People*. London:HMSO.
 
-LISC(E) (1995). Library and Information Services Council (England), * Investing in Children: The Future of Library Services for Children and Young People *. London:HMSO.
-
-Lonsdale, Ray, and Wheatley, Alan (1992). 'The provision of computer material and services to young people by British public libraries', * Journal of Librarianship*, 24(2), June, pp.87-98.
+Lonsdale, Ray, and Wheatley, Alan (1992). 'The provision of computer material and services to young people by British public libraries', *Journal of Librarianship*, 24(2), June, pp.87-98.
 
 ---
 
 ## 2 Listening to the people
 
-## Introduction
+### Introduction
 
 **2.1** In setting out to develop information and communication technologies in libraries on a large and intensive scale, it is important that library users' needs and motivations are understood, and also their perceptions of IT in relation to current library services. It is also vital that we listen to people's views about our proposals to develop library services using the new technologies.This chapter therefore describes the findings of a small-scale qualitative research programme, conducted in June and July 1997, whose aims and methodology can be found in Appendix 2.
 
@@ -710,53 +707,53 @@ Lonsdale, Ray, and Wheatley, Alan (1992). 'The provision of computer material an
 
 **2.3** In general, people's starting position was full of goodwill towards the current service, even though there was dissatisfaction with cutbacks in opening hours and with spend on bookstocks. A principal concern was that the introduction of IT could be unrealistic in a regime of tight finance.
 
-## Research overview
+### Research overview
 
 **2.4** The findings in this section are based on the research analysis which follows.
 
-- The public library embodies the democratic principle of the public's right to information in whatever form. People are conscious that the use of IT is fundamental in today's society, and recognise that public libraries have a role to play in making it accessible to all - to level the playing-field and provide technology for those who cannot afford to buy it.
+1. The public library embodies the democratic principle of the public's right to information in whatever form. People are conscious that the use of IT is fundamental in today's society, and recognise that public libraries have a role to play in making it accessible to all - to level the playing-field and provide technology for those who cannot afford to buy it.
 
-- With the introduction of IT, there is great potential to stimulate, educate and inform for both recreational and vocational purposes.
+2. With the introduction of IT, there is great potential to stimulate, educate and inform for both recreational and vocational purposes.
 
-- The greatest value seems to be in the area of education in its widest sense. There is a tremendous opportunity for libraries to play a greater role in meeting the needs of schoolchildren and school-leavers and in supporting lifelong learning. More and more young people undertake project work. Significant numbers of people fall through the net. Where do the 3 million self-employed get their training?
+3. The greatest value seems to be in the area of education in its widest sense. There is a tremendous opportunity for libraries to play a greater role in meeting the needs of schoolchildren and school-leavers and in supporting lifelong learning. More and more young people undertake project work. Significant numbers of people fall through the net. Where do the 3 million self-employed get their training?
 
-The public library could become the natural place for people to turn to for advice, support and practical training in IT and communication skills, and could potentially play a significant role in training and retraining.
+   The public library could become the natural place for people to turn to for advice, support and practical training in IT and communication skills, and could potentially play a significant role in training and retraining.
 
-Bearing in mind the limited scope of this research, the most motivating applications overall were homework clubs, links to schools, the idea of the one-stop shop for school-leavers, the library as a training centre for information and communication skills, and advanced services.
+4. Bearing in mind the limited scope of this research, the most motivating applications overall were homework clubs, links to schools, the idea of the one-stop shop for school-leavers, the library as a training centre for information and communication skills, and advanced services.
 
-Although the idea of open learning in a comfortable self-paced way was appealing, people need first to acquire the basic computer skills to enable them to do this. Only a few realised the full potential in developing literacy skills.
+   Although the idea of open learning in a comfortable self-paced way was appealing, people need first to acquire the basic computer skills to enable them to do this. Only a few realised the full potential in developing literacy skills.
 
-Other applications such as access to rare archives had more specific appeal, but those who responded favourably were very enthusiastic. It seemed that specialist collections receive little promotion beyond regional boundaries, and this would need to be addressed.
+   Other applications such as access to rare archives had more specific appeal, but those who responded favourably were very enthusiastic. It seemed that specialist collections receive little promotion beyond regional boundaries, and this would need to be addressed.
 
-The value to the community of the library as a local knowledge centre was understood and thought to be an essential service which could only improve with the benefits of IT. Suggested links to local government had limited appeal to the groups surveyed, but it would require a more substantial study to confirm this finding.
+   The value to the community of the library as a local knowledge centre was understood and thought to be an essential service which could only improve with the benefits of IT. Suggested links to local government had limited appeal to the groups surveyed, but it would require a more substantial study to confirm this finding.
 
-- The networking solution adopted for rural areas could be different and would require further investigation. Rural communities tend to have fewer resources available, so there is more incentive to use the new services - either remotely from home or from convenient village access points. Recreational reading is enormously significant, and facilities such as renewing books by remote access, making requests, and possibly having books sent to you would be a big improvement in the service.
+5. The networking solution adopted for rural areas could be different and would require further investigation. Rural communities tend to have fewer resources available, so there is more incentive to use the new services - either remotely from home or from convenient village access points. Recreational reading is enormously significant, and facilities such as renewing books by remote access, making requests, and possibly having books sent to you would be a big improvement in the service.
 
-- The convenience of opening hours needs to be addressed from the users' point of view. If the intention is to provide a service to maximise use and further recreational and vocational learning, the library needs to be open during evenings, weekends and lunch-times, so that all can benefit from the service.
+6. The convenience of opening hours needs to be addressed from the users' point of view. If the intention is to provide a service to maximise use and further recreational and vocational learning, the library needs to be open during evenings, weekends and lunch-times, so that all can benefit from the service.
 
-- Networking should not be restricted to national boundaries: people realise that we are in a world information environment and that it is essential to be part of the global network, otherwise we will get left behind.
+7. Networking should not be restricted to national boundaries: people realise that we are in a world information environment and that it is essential to be part of the global network, otherwise we will get left behind.
 
-- The public library is an important focal point in the community. There is a feeling that its position has been eroded, that it does not currently present a compelling reason to go there and that it is lagging behind the times rather than moving ahead. Though there is a tremendous amount of goodwill for the public library service among users, there is a significant opportunity to revitalise libraries, stimulate greater usage, broaden the appeal, and make a big difference in people's lives.
+8. The public library is an important focal point in the community. There is a feeling that its position has been eroded, that it does not currently present a compelling reason to go there and that it is lagging behind the times rather than moving ahead. Though there is a tremendous amount of goodwill for the public library service among users, there is a significant opportunity to revitalise libraries, stimulate greater usage, broaden the appeal, and make a big difference in people's lives.
 
-- New technology and networked libraries are essential if libraries are to gain status in the new world of networked information, knowledge and learning. IT could be a big step forward in encouraging learning - making it seem more fun and motivating, especially to those who currently feel that libraries are not for them.
+9. New technology and networked libraries are essential if libraries are to gain status in the new world of networked information, knowledge and learning. IT could be a big step forward in encouraging learning - making it seem more fun and motivating, especially to those who currently feel that libraries are not for them.
 
-- People really value the quiet learning space provided by the library at the moment, and any development needs to be complementary to this. There were some indications from our research that new uses would add value to the library in an exciting way, but that they would require separate spaces. How the new technology should be integrated to maintain important library values will need to be taken into account and investigated further.
+10. People really value the quiet learning space provided by the library at the moment, and any development needs to be complementary to this. There were some indications from our research that new uses would add value to the library in an exciting way, but that they would require separate spaces. How the new technology should be integrated to maintain important library values will need to be taken into account and investigated further.
 
-- The future of librarians will be to enable and facilitate. The overall purpose of the job will be essentially the same, but the skills needed will be different. Librarians will have to think about their role, management skills, delivering services and 'customer care', and this may require a cultural shift in attitude for some. More librarians have to come out from behind the desk and be more outward-going.
+11. The future of librarians will be to enable and facilitate. The overall purpose of the job will be essentially the same, but the skills needed will be different. Librarians will have to think about their role, management skills, delivering services and 'customer care', and this may require a cultural shift in attitude for some. More librarians have to come out from behind the desk and be more outward-going.
 
-- Most people had a narrow view of the total range of services offered by public libraries. This was particularly true of people who accessed books and information from other sources. This indicates a need to use higher-profile marketing of the public library service, to show what's on offer and to encourage broader use and access for the widest possible range of people.
+12. Most people had a narrow view of the total range of services offered by public libraries. This was particularly true of people who accessed books and information from other sources. This indicates a need to use higher-profile marketing of the public library service, to show what's on offer and to encourage broader use and access for the widest possible range of people.
 
-- Whether the service is free or could be charged for is an issue that will need further examination. Libraries already make charges for some things, and most people do accept this.
+13. Whether the service is free or could be charged for is an issue that will need further examination. Libraries already make charges for some things, and most people do accept this.
 
-- When designing new services, librarians will need to understand in more detail how far people are prepared to travel for particular uses. In this study we found that specialised resources which are self-evidently more costly were not expected to be available in every local library.
+14. When designing new services, librarians will need to understand in more detail how far people are prepared to travel for particular uses. In this study we found that specialised resources which are self-evidently more costly were not expected to be available in every local library.
 
-- There will be some people who do not want IT to displace what they value in libraries and would rather have better bookstock and a more comfortable reading space. For these people it is especially important to preserve the library atmosphere and the large-scale presence of books, and to house any of the advanced services in a separate space.
+15. There will be some people who do not want IT to displace what they value in libraries and would rather have better bookstock and a more comfortable reading space. For these people it is especially important to preserve the library atmosphere and the large-scale presence of books, and to house any of the advanced services in a separate space.
 
-- The experts we talked to who represented small businesses felt that libraries potentially present an opportunity to be at the heart of partnerships with the private sector. This area was outside the remit of this study, but is a very important one in terms of service packaging, marketing and financing, and will need thorough examination.
+16. The experts we talked to who represented small businesses felt that libraries potentially present an opportunity to be at the heart of partnerships with the private sector. This area was outside the remit of this study, but is a very important one in terms of service packaging, marketing and financing, and will need thorough examination.
 
-## Main findings
+### Main findings
 
-### Overall reaction to IT development in public libraries
+#### Overall reaction to IT development in public libraries
 
 **2.5** The overall reaction was as follows:
 
@@ -784,9 +781,9 @@ The value to the community of the library as a local knowledge centre was unders
 
 - In the rural user group, the women with the greatest interest in networked libraries were those who had children doing homework projects.
 
-## Key concepts
+### Key concepts
 
-### Meeting the needs of children
+#### Meeting the needs of children
 
 **2.6** Specific educational benefits of IT were welcomed with considerable enthusiasm among both parents and children.
 
@@ -804,23 +801,19 @@ The value to the community of the library as a local knowledge centre was unders
 
 **2.9** Women in the rural user group with children doing homework projects, showed great interest in networked libraries and were very enthusiastic about the idea of being able to remotely access information from home or at a convenient access point.
 
-### Meeting the needs of school-leavers
+#### Meeting the needs of school-leavers
 
 **2.10** IT was perceived to be particularly beneficial to this age group. Not surprisingly, they were particularly motivated by the concept which presented
 
-Easy and fast access to a complete up-to-the minute picture on
-
-- careers advice
-
-- training opportunities
-
-- FE, HE places
-
-- jobs
-
-- company information
-
-and at the same time be able to find out how to write a CV and practise for an interview on a CD-rom.
+> Easy and fast access to a complete up-to-the minute picture on
+>
+> - careers advice
+> - training opportunities
+> - FE, HE places
+> - jobs
+> - company information
+>
+> and at the same time be able to find out how to write a CV and practise for an interview on a CD-rom.
 
 **2.11** User suggestions:
 
@@ -832,7 +825,7 @@ and at the same time be able to find out how to write a CV and practise for an i
 
 **2.13** Remote access from home was mentioned by this group as a potential additional benefit, for those times when the library was closed or when there was no need to use any of the other services.
 
-### Supporting lifelong learning
+#### Supporting lifelong learning
 
 **2.14** People we talked to who were participating in any kind of lifelong learning already used the public library for that purpose. The library was regarded as a good place to go to pursue self-education with more personal goals, or leisure interests and hobbies. Primarily it provided a quiet study space and reference materials that people could use in their own time - provided the library was open. Longer opening hours were obviously a particular issue here.
 
@@ -842,21 +835,21 @@ and at the same time be able to find out how to write a CV and practise for an i
 
 **2.17** A few more socially minded females recognised the value in encouraging literacy among people disadvantaged by a culture/language who they felt would be less likely to enrol into formal education.
 
-### Meeting the needs of the community
+#### Meeting the needs of the community
 
 **2.18** The library was already used as a *local knowledge centre* by some, though it was recognised that IT could potentially significantly improve that service and provide a way to be better informed about what was going on in an area - either local or remote, if you were planning a trip. People showed considerable interest in using such a service.
 
 **2.19** *Local history and culture archives* had been used from time to time, mainly for assistance in school project work, and were thought to be an essential library resource, though IT applications in this area were found to be of limited interest.
 
-**2.20** Providing *links to local government * received a mixed response. Some felt in principle it was a good idea but were doubtful about how effective it would be. Women who seemed most likely to participate actively in local government matters were the least interested in this application of IT:
+**2.20** Providing *links to local government* received a mixed response. Some felt in principle it was a good idea but were doubtful about how effective it would be. Women who seemed most likely to participate actively in local government matters were the least interested in this application of IT:
 
 *'Don't believe that local community action would really work.'*
 
 *'Would my point really be heard on a computer? You can ignore a computer - you can't ignore a person.'*
 
-## New opportunities
+### New opportunities
 
-### Training centre for information and communication skills
+#### Training centre for information and communication skills
 
 **2.21** Reactions to the potential use of the library as a training centre depended to a large extent on the subject-matter. People wanted what was on offer to be complementary to how they perceived the role of the library. Training connected to information and communication skills received an enthusiastic response and fitted with their perceptions. The advantages were that it would bring people into the library who could not go to college.
 
@@ -864,25 +857,25 @@ and at the same time be able to find out how to write a CV and practise for an i
 
 **2.23** Centres where people could improve *interpersonal communication skills* generated interest and appeal across all groups, and overall the library was felt to be an appropriate place to house them. People responded favourably to the idea of improving communication skills through subject-matter they were interested in. Not surprisingly, guidance on interview techniques was of particular interest among school-leavers.
 
-### A place to try out new learning experiences
+#### A place to try out new learning experiences
 
 **2.24** The opportunities presented by *videoconference links* had broad appeal. As well as education-related use, the most relevant general application was as a way to access support groups in health matters. The relevance of the subject-matter would encourage people to use unfamiliar technology and to acquire basic skills.
 
 **2.25** The idea of shared learning experiences through this channel had mixed appeal. The prospect of being able to 'attend' a lecture or consult an expert remotely was very motivating for a few, though the majority of the people we talked to were uninterested in this possibility. Learning a language was of interest to a few, as was the benefit of being able to have a tutorial if doing a correspondence course.
 
-**2.26** Access to *advanced services *, such as virtual reality, was especially motivating for younger male audiences, who were very enthusiastic at the prospect and thought it appropriate as long as the ideas were information- or communication-related. It was seen as a way for the library to move ahead and provide a unique service in allowing people to try out and use the latest new technology. Moreover, this group saw the library as the natural place where this could happen in the community:
+**2.26** Access to *advanced services*, such as virtual reality, was especially motivating for younger male audiences, who were very enthusiastic at the prospect and thought it appropriate as long as the ideas were information- or communication-related. It was seen as a way for the library to move ahead and provide a unique service in allowing people to try out and use the latest new technology. Moreover, this group saw the library as the natural place where this could happen in the community:
 
 *'If the library doesn't offer it, who will?'*
 
 **2.27** Security aspects were a concern across several of the groups. Worries were expressed about vandalism, and about 'dealing with kids monopolising equipment'.
 
-### Access to rare archives
+#### Access to rare archives
 
 **2.28** The idea of being able to delve into 'rare hidden collections' had mixed appeal. Some were very enthusiastic, especially about the idea of being able to visit a museum or exhibition. Many were indifferent, and the males especially were more excited by the possibilities of being able to access moving images such as sporting archives or news bulletin archives.
 
-## Issues for users in introduction and use of IT
+### Issues for users in introduction and use of IT
 
-### Issue: Achieving the right balance
+#### Issue: Achieving the right balance
 
 **2.29** People were passionate about books, about being surrounded by books in peace and quiet, able to browse and find the unexpected - all important library values people do not want to lose. There was a strong concern expressed that 'once IT gets a foot in the door it could take over' at the expense of the bookstock and the 'good values' of the library:
 
@@ -892,7 +885,7 @@ and at the same time be able to find out how to write a CV and practise for an i
 
 *'Worried that through technology the library will change and that books might eventually disappear. Must retain the value of the library.*
 
-### Issue: Will it be free?
+#### Issue: Will it be free?
 
 **2.30** Keeping the service free was really important for many:
 
@@ -902,7 +895,7 @@ and at the same time be able to find out how to write a CV and practise for an i
 
 **2.31** Mixed views were expressed regarding the acceptability of charges. Young people were more prepared to pay for services generally. Many felt that it would be acceptable to charge for some services, and compared this to the charges now made for ordering a book, while others felt quite strongly that all services ought to be free. There was a general consensus that initial trial of IT services, and basic instruction, should be free. Access from home was seen as a convenience for the slightly 'better off' who had their own equipment, and as such could be more acceptably charged for.
 
-### Issue: Having enough terminals
+#### Issue: Having enough terminals
 
 **2.32** The demand for IT in libraries was further evidenced by the issue raised regarding the number of terminals required to provide an adequate service:
 
@@ -910,7 +903,7 @@ and at the same time be able to find out how to write a CV and practise for an i
 
 **2.33** Apart from the funding aspect - which raised some concerns - people reacted negatively to the thought of banks of terminals, which they felt could be intimidating. If the number of terminals was limited, people accepted that some rationing/booking system would be necessary, to give everyone a chance to use them.
 
-### Other concerns
+#### Other concerns
 
 **2.34** Other concerns were mentioned at a low level, but are worth noting:
 
@@ -922,7 +915,7 @@ and at the same time be able to find out how to write a CV and practise for an i
 
 ## 3 Skills for the new librarian
 
-## Introduction
+### Introduction
 
 **3.1** A comprehensive training initiative in information and communication technology (ICT) for the public library sector will be seen as an important component of the government's plan to foster a learning society. There will be a considerable impact as a result of reskilling a large group of people who come into contact with over half the population, including all ages and social classes. By building on the skills and commitment of public library staff, the government has the chance to develop a high-quality training initiative that will enable the public to understand and exploit the potential of ICT in daily life.
 
@@ -934,25 +927,21 @@ and at the same time be able to find out how to write a CV and practise for an i
 
 **3.5** The aspirations surrounding the emerging technologies in other countries are outlined in Appendix 1. There is a widely held view that librarians will play a significant role in helping users adapt to and embrace ICTs in their daily lives. A European perspective on this role is cited in the European Commission report *Public Libraries and the Information Society*:
 
-The two main aspects in the professional discussion focus on the new roles of libraries and the changes required in order to arrive at a future oriented curriculum. The study has analysed roles such as
-
-- Net navigator
-
-- IT gatekeeper
-
-- Information consultant
-
-- Information manager
-
-- The educator
-
-The study has identified some new, emerging 'roles ... and professional conditions for improved services taking into account experiences such as information overload leading to the demand for more selection thereby forcing public libraries to work in closer cooperation with users and their needs'. (Thorhauge et al., 1997)
+> The two main aspects in the professional discussion focus on the new roles of libraries and the changes required in order to arrive at a future oriented curriculum. The study has analysed roles such as
+>
+> - Net navigator
+> - IT gatekeeper
+> - Information consultant
+> - Information manager
+> - The educator
+>
+> The study has identified some new, emerging 'roles ... and professional conditions for improved services taking into account experiences such as information overload leading to the demand for more selection thereby forcing public libraries to work in closer cooperation with users and their needs'. (Thorhauge et al., 1997)
 
 **3.6** The introduction of the UK Public Library Network will thus have a profound impact on the operation and management of the library service. As with all organisational change programmes, the 'people factor' will be one of the most significant issues in ensuring success, and with such a large-scale project a comprehensive and focused training and development programme will be essential to provide rapid enhancement of services to the public.
 
-## The need for investment in training
+### The need for investment in training
 
-**3.7** There are over 27,000 employees in the public library sector, of whom 26 per cent are professionals and 74 per cent support staff (LISU, 1997). Staff at all levels - whether functioning as strategic managers, middle managers or service-delivery staff - will need an understanding of the current and future impact of networked information provision, and the skills to apply this understanding. Research shows that the extent of Internet and other networked information provision is minimal in public libraries at present (estimated at less than 3 per cent of libraries) and very little ICT training is thus actually in place, but most library authorities *do recognise the need for Internet and ICT training for their staff if they are to realise their potential role in the twenty-first century (Stone, 1997).* (*The term 'library authority' is used in this report to refer to the various statutory bodies responsible for public library services in the UK, being local authorities in England, Wales and Scotland, and, in Northern Ireland, the five Education and Library Boards under the Department of Education, Northern Ireland.)*
+**3.7** There are over 27,000 employees in the public library sector, of whom 26 per cent are professionals and 74 per cent support staff (LISU, 1997). Staff at all levels - whether functioning as strategic managers, middle managers or service-delivery staff - will need an understanding of the current and future impact of networked information provision, and the skills to apply this understanding. Research shows that the extent of Internet and other networked information provision is minimal in public libraries at present (estimated at less than 3 per cent of libraries) and very little ICT training is thus actually in place, but most library authorities[^1] do recognise the need for Internet and ICT training for their staff if they are to realise their potential role in the twenty-first century (Stone, 1997).
 
 **3.8** A UK-wide programme of ICT training for all library staff will require a considerable investment over and above current training provision. This need for large-scale investment in skills development in public libraries has been recognised elsewhere. Bill and Melinda Gates have formed the Gates Library Foundation, which is providing $200 million in cash and $200 million in software to public libraries in low-income communities throughout the USA and Canada, to support Internet access and to provide support and training for librarians and library staff (ALA, 1997).
 
@@ -968,11 +957,11 @@ The study has identified some new, emerging 'roles ... and professional conditio
 
 **3.14** It is clear from these examples that significant and long-term investment in ICT training is already evident in other public sectors and will be needed in the public library sector. The exact level of investment will be determined only through a comprehensive survey of current ICT training and a detailed training needs analysis; however, the following sections offer a description of the design and implementation of a UK-wide ICT training initiative for public library staff, with indicative costs.
 
-## The elements of a training initiative
+### The elements of a training initiative
 
 **3.15** The training and development activities required to support a successful programme of managing change on the enormous scale anticipated here must address three key areas:
 
-### Strategy
+#### Strategy
 
 **3.16** It will be necessary to:
 
@@ -982,7 +971,7 @@ The study has identified some new, emerging 'roles ... and professional conditio
 
 - steer the public library to maximise its potential to understand and meet the requirements of the individual and the community.
 
-### Operations
+#### Operations
 
 **3.17** It will be necessary to:
 
@@ -992,7 +981,7 @@ The study has identified some new, emerging 'roles ... and professional conditio
 
 - improve the quality of the working environment.
 
-### Environment
+#### Environment
 
 **3.18** In the very broadest sense, it will be necessary to maintain and develop the UK Public Library Network to:
 
@@ -1016,7 +1005,7 @@ The study has identified some new, emerging 'roles ... and professional conditio
 
 **3.21** To ground this in reality, the new ICT-based skills that staff will need to deploy in providing services to members of the public are illustrated in the following scenarios drawn from those used in Chapter 1. In these scenarios, the activities shown in green have always been core skills but now have an ICT element, and those shown in red are completely new skills which the networked environment requires.
 
-### Susan thinks about a career
+#### Susan thinks about a career
 
 While the librarian is already skilled in defining the woman's information needs, she will now have a knowledge of electronic resources to draw on in answering questions. She will show the woman how to use the Internet and issue her with an e-mail address, having first made the necessary security checks. The librarian has designed the Web interface to be particularly useful for local members of the public, and has mounted a news page for students, including useful hypertext links.
 
@@ -1028,7 +1017,7 @@ Staff are installing and maintaining new kit as they build the local network inf
 
 Library managers have been marketing the new electronic services, building on contact with the local schools. They have set in place a systems design and development methodology. Overall implementation has depended on project management skills. The electronic resources available have caused managers to review their investment appraisal model and enabled a purchasing consortium to negotiate competitive rates from suppliers. A network security policy has been introduced, together with an agreed authentication policy. Charging mechanisms have been established using smartcard technology. There is a new collection management and digital archive policy. New performance indicators have been developed.
 
-### Zahir learns to read
+#### Zahir learns to read
 
 The librarian defines the child's needs and then identifies helpful resources, including electronic books. The design of the children's Web interface works well. However, there is also a useful range of help guides. The librarian demonstrates the use of the Internet and the local help screen that is available in several languages. The purchase of relevant image sources complements the service well. The librarian's knowledge of the word processing and e-mail packages is put to the test.
 
@@ -1036,7 +1025,7 @@ Technical staff have implemented the local gateway access and the library's new 
 
 The new services have caused the chief librarian to review the building services management and investment strategy, the definition of investment priorities, the equal opportunities policy, and the health and safety policy. Financial and technical analysis of the implications of the cost of bandwidth and of storage costs has led to modification of the network. Serious consideration is being given to moving to networked computers. A new policy on video and images archiving has been implemented, as has a programme to audit the library's compliance with copyright and intellectual property law.
 
-### The Patels go into computers
+#### The Patels go into computers
 
 The librarian defines the business need and, via an electronic information gateway, evaluates the information resources available, and runs a brief training session in using the Internet and downloading data into a word processing and spreadsheet package. Links with other local business providers are already in place, but smartcard services have helped members of the public access their services directly. Providing training courses on the use of business information and guiding people to FE and HE colleges is welcomed.
 
@@ -1044,7 +1033,7 @@ The technical staff have set up the network in such a way that dial-in access is
 
 The library manager is pleased that the marketing strategy is successful, and that there are active contacts with the local business community. A new pricing policy has been developed for services. The legal implications of information provision have led to a legal disclaimer being introduced. The negotiations with the telecommunications providers to support dial-in links between the library and home businesses have been successful.
 
-## Implementing a training initiative for public libraries
+### Implementing a training initiative for public libraries
 
 **3.22** The sketches above give a broad overview of the range of training needs to be addressed in implementing the UK Public Library Network. Clearly, they are not specific to one library but are relevant to the whole public library sector. Some library authorities have introduced programmes which address some of these learning needs, but few have the financial resources, telecommunications equipment or skilled staff to contemplate running by themselves the training programme needed to support the changes to service provision.
 
@@ -1084,11 +1073,11 @@ The library manager is pleased that the marketing strategy is successful, and th
 
 - Over a five-year period, the Public Library Networking Agency will implement an ICT training programme which will include:
 
-- UK-wide coordination and articulation of training needs;
+  - UK-wide coordination and articulation of training needs;
 
-- specification of core competences, training targets and standards;
+  - specification of core competences, training targets and standards;
 
-- reports on training outputs, in terms of direct performance indicators, project evaluation, and value-for-money analyses.
+  - reports on training outputs, in terms of direct performance indicators, project evaluation, and value-for-money analyses.
 
 - The agency will commission training initiatives from local/regional/UK training providers who will run training activities, produce learning materials, and manage assessment and accreditation processes to specification. Initially the emphasis will be on using many of the learning resources already available, but eventually new resources will be developed which emphasise learner flexibility and can be readily tailored to local requirements.
 
@@ -1118,29 +1107,29 @@ The library manager is pleased that the marketing strategy is successful, and th
 
 **3.37** Investment in the training of librarians creates a human resource with talents that benefit all sections of the community. The skilled new librarian will be confident in providing enlightened support in navigating the information maze, advocating accessible routes to learning for all, and welcoming all citizens into the people's network.
 
-## References
+### References
 
-ALA (1997). 'Bill and Melinda Gates establish library foundation to give $400 million to libraries'. *ALA News Releases *, 2(30), June.
+ALA (1997). 'Bill and Melinda Gates establish library foundation to give $400 million to libraries'. *ALA News Releases*, 2(30), June.
 
-CIPFA (1986-). * Public Library Statistics: Actuals *. London: CIPFA.
+CIPFA (1986-). *Public Library Statistics: Actuals*. London: CIPFA.
 
-JISC (1996a). * Electronic Libraries Programme *, 3rd edn. Bristol: JISC.
+JISC (1996a). *Electronic Libraries Programme*, 3rd edn. Bristol: JISC.
 
-JISC (1996b). * Five Year Strategy 1996-2001 *. Bristol: JISC.
+JISC (1996b). *Five Year Strategy 1996-2001*. Bristol: JISC.
 
-LISU (1997). * Library Information Statistics Tables for the United Kingdom *. Loughborough: LISU.
+LISU (1997). *Library Information Statistics Tables for the United Kingdom*. Loughborough: LISU.
 
-Stone, P. (1997). * Project EARL(Electronic Access to Resources in Libraries): Networking for Public Libraries' Information and Resource Sharing Services via the Internet *. Final report. London: BLRIC.
+Stone, P. (1997). *Project EARL(Electronic Access to Resources in Libraries): Networking for Public Libraries' Information and Resource Sharing Services via the Internet*. Final report. London: BLRIC.
 
-Palmer, J., and Streatfield, D. (1995), 'Good diagnosis for the twenty-first century', * Library Association Record *, 97, pp. 153-4.
+Palmer, J., and Streatfield, D. (1995), 'Good diagnosis for the twenty-first century', *Library Association Record*, 97, pp. 153-4.
 
-Thorhauge, Jens, Larsen, Gitte, Thun, Hans-Peter, and Albrechtsen, Hanne (1997). * Public Libraries and the Information Society: Study on behalf of the European Commission* DG-XIII/E/4 Prolib/PLIS 10340. Draft final report. Luxembourg: European Commission.
+Thorhauge, Jens, Larsen, Gitte, Thun, Hans-Peter, and Albrechtsen, Hanne (1997). *Public Libraries and the Information Society: Study on behalf of the European Commission* DG-XIII/E/4 Prolib/PLIS 10340. Draft final report. Luxembourg: European Commission.
 
 ---
 
 ## 4 The network infrastructure
 
-## Introduction
+### Introduction
 
 **4.1** This chapter examines how and at what cost an infrastructure can be created to meet the vision of the networked library service of the twenty-first century. These are preliminary views - within the very tight time-scale of this report - and there is still work to be done once these proposals have been adopted in principle by government.
 
@@ -1152,19 +1141,19 @@ Thorhauge, Jens, Larsen, Gitte, Thun, Hans-Peter, and Albrechtsen, Hanne (1997).
 
 **4.5** The chapter gives a summary of recommendations; an examination of the network requirements both locally and for the UK (the bulk of the discussion); the recommendations in more detail and the reasons behind them; a discussion of the factors involved in implementation; funding and management recommendations; and finally a section on costs.
 
-## Summary of recommendations
+### Summary of recommendations
 
 **4.6** The objective is to create a network infrastructure that will enable a step change in the way the public library service operates. The service has to be made easy to use, attractive to use, and accessible in all communities. The proposals should encourage innovation and sustainable continuous improvement.
 
 **4.7** This chapter sets out to scope the requirements but not to present them in detail. That is for the next stage. There are more than 4,700 fixed and around 700 mobile libraries; there are also over 19,000 service points - mainly unstaffed - in hospitals, prisons and community locations. All of them should be well equipped, so that all users in all places get ready access to the best networked library available.
 
-### Hardware
+#### Hardware
 
 **4.8** People should see that these facilities are readily available to them, so the smallest library should have three or four multimedia terminals for users, plus terminal(s) for librarians' use. The largest libraries will need forty or more terminals for users, plus those for librarians'. If we estimate that an additional 40,000 terminals are required - together with printers, other ancillary equipment and installation on a suitable LAN (local area network) - then a spend of around £120 million is likely.
 
 **4.9** Maintenance and upgrading also need to be funded. In practice it is proposed that funding be made available on a flexible basis to cover hardware provision, training and other requirements according to local circumstances - see below.
 
-### The networks
+#### The networks
 
 **4.10** To ensure people have fast access to networked services, every library should be connected by ISDN (Integrated Services Digital Network) where available. Where this is not currently possible, a negotiation with the network providers will be required to plan and agree the provision and financing. As the number of terminals and user sessions increases, higher bandwidths will be required. Sufficient bandwidth (i.e. capacity) will be required to deliver distance learning and real-time interactive visual services, as applications become available.
 
@@ -1190,7 +1179,7 @@ Thorhauge, Jens, Larsen, Gitte, Thun, Hans-Peter, and Albrechtsen, Hanne (1997).
 
 - the UK Public Library Network.
 
-### The library authority networks
+#### The library authority networks
 
 **4.20** The objective here is to assist library authorities to continue to develop their networks with maximum flexibility, responsiveness to local needs, and sensitivity to existing infrastructure.
 
@@ -1228,13 +1217,13 @@ Thorhauge, Jens, Larsen, Gitte, Thun, Hans-Peter, and Albrechtsen, Hanne (1997).
 
 **4.27** It is also proposed that minimum standards of hardware provision (terminals for users) should be set out, to ensure wide availability to library users. These standards should be specified in detail by the Public Library Networking Agency when established.
 
-### The UK Public Library Network
+#### The UK Public Library Network
 
 **4.28** This would interconnect all public library authority networks at a guaranteed level of bandwidth. This should be scalable in the range of 2 to 35 Mb/s in the first instance, with development pathway to 155 Mb/s and beyond, so that libraries can deliver such services as access to digital film archives, or real-time interactive distance learning. This capacity would allow a universal availability of multimedia to reasonable level.
 
 **4.29** The UK network would enable higher-quality connections to other similar networks, and permit the creation of services for delivery across the whole of the network. It is recommended that a managed network service be purchased for the UK public library service.
 
-### Funding
+#### Funding
 
 **4.30** There should be a UK-wide funding programme in which there are two pools of funding:
 
@@ -1242,13 +1231,13 @@ Thorhauge, Jens, Larsen, Gitte, Thun, Hans-Peter, and Albrechtsen, Hanne (1997).
 
 - for the UK network - the network to be specified and awarded to an operator or operators after a tender process.
 
-### Management
+#### Management
 
 **4.31** The whole process should be managed by a managing agent under the supervision of a designated body.
 
-## Developing the infrastructure
+### Developing the infrastructure
 
-### Background
+#### Background
 
 **4.32** It is widely recognised that the Internet will continue to be the principal driving force for the development of the information society. The Internet is a versatile and pervasive digital network capable of supporting a wide range of applications and providing access to a diverse and rapidly expanding range of information services. The Internet also provides a dynamic development environment that is pioneering a wide range of new technologies, applications and services. Connecting the UK public libraries to the Internet will therefore enable them to extend their services to a wider user community and to participate fully in the development of the information society.
 
@@ -1264,7 +1253,7 @@ Thorhauge, Jens, Larsen, Gitte, Thun, Hans-Peter, and Albrechtsen, Hanne (1997).
 
 - the interconnection of the library authority networks and their connection to the Internet and to other UK and international networks, including the National Grid for Learning and the University for Industry.
 
-### Library authority networks
+#### Library authority networks
 
 **4.37** Although this project is directed at the public library service, implementation has to be through the library authority structures and funding mechanisms. In referring to library networks, it is recognised that these are sometimes part of a wider integrated local network. It is assumed that funding can and will be earmarked for library services within this context.
 
@@ -1272,27 +1261,27 @@ Thorhauge, Jens, Larsen, Gitte, Thun, Hans-Peter, and Albrechtsen, Hanne (1997).
 
 - Every local public library service can be represented as:
 
-- clusters of users;
+  - clusters of users;
 
-- a provider and publisher of content and services;
+  - a provider and publisher of content and services;
 
-- a provider of expert guidance through information channels and sources, and in content publishing.
+  - a provider of expert guidance through information channels and sources, and in content publishing.
 
 - Users are in a variety of contexts, combining location, need and service level:
 
-- in major lending and reference libraries;
+  - in major lending and reference libraries;
 
-- in local community libraries, where (for example) after-school and student use should intensify from late afternoons, particularly when stimulated by homework clubs;
+  - in local community libraries, where (for example) after-school and student use should intensify from late afternoons, particularly when stimulated by homework clubs;
 
-- in mobile libraries;
+  - in mobile libraries;
 
-- in schools and other educational institutions;
+  - in schools and other educational institutions;
 
-- at other community information and service access points - such as information kiosks in rural post offices or in hospitals;
+  - at other community information and service access points - such as information kiosks in rural post offices or in hospitals;
 
-- at home and at work (thereby impacting on the remote dial-in services offered by public libraries), from where users should be able to access a range of free and chargeable services, via the Internet;
+  - at home and at work (thereby impacting on the remote dial-in services offered by public libraries), from where users should be able to access a range of free and chargeable services, via the Internet;
 
-- in prisons.
+  - in prisons.
 
 - Users will be presented with a range of services and advice, and these should be matched to users' ability to make use of the systems and software available. The principle of access to increasingly sophisticated systems, software and advice should be built into the services presented. Expert assistance and guidance will be integrated with the services, and this expertise will be available online (via telephone helplines) and on-site, and will include an extended-hours service.
 
@@ -1302,17 +1291,17 @@ Thorhauge, Jens, Larsen, Gitte, Thun, Hans-Peter, and Albrechtsen, Hanne (1997).
 
 - Individual local public library systems will be interconnected (using agreed UK standards) to provide a UK Public Library Network service that provides interactive communication with:
 
-- other public-sector online services;
+  - other public-sector online services;
 
-- commercial online and Internet services;
+  - commercial online and Internet services;
 
-- services running on SuperJANET and other similar networks in the higher education sector.
+  - services running on SuperJANET and other similar networks in the higher education sector.
 
 - The purpose is to provide:
 
-- guaranteed high-quality levels of service for users;
+  - guaranteed high-quality levels of service for users;
 
-- cost-effective purchase for the public sector of the infrastructure and content.
+  - cost-effective purchase for the public sector of the infrastructure and content.
 
 **4.39** Each library authority will be responsible for managing an Internet-compatible network connecting all the libraries within its jurisdiction. These networks could exploit specific regional initiatives and opportunities where they exist - including collaborative ventures with local industry, schools, colleges, universities, etc., and local telecommunications opportunities. Each local network will exploit a mix of network technologies to meet its specific requirements. These technologies include the standard telephone network, higher-bandwidth services available on public and private networks, leased lines, and cable/modem, radio and satellite solutions.
 
@@ -1320,7 +1309,7 @@ Thorhauge, Jens, Larsen, Gitte, Thun, Hans-Peter, and Albrechtsen, Hanne (1997).
 
 ![Figure 4.1: Public library network model](assets/figure-001-chapter-4-diagram-public-library-network.gif)
 
-### A UK network
+#### A UK network
 
 **4.41** Two basic approaches have been considered:
 
@@ -1346,47 +1335,47 @@ Thorhauge, Jens, Larsen, Gitte, Thun, Hans-Peter, and Albrechtsen, Hanne (1997).
 
 **4.46** There is already an example of this approach in UK, namely JANET - the Joint Academic Network, linking higher education institutions - which is recognised as a success and is much envied abroad. This is not to say that the UK Public Library Network would emulate the technical infrastructure of JANET: the world has changed since JANET was established, and there are many other options now available. However, the benefits and outcomes of a managed network like JANET are those appropriate for the UK Public Library Network, as follows:
 
-### Reasons for a managed network
+#### Reasons for a managed network
 
-### Guaranteed service levels
+##### Guaranteed service levels
 
 **4.47** A managed network will ensure that within the UK Public Library Network minimum levels of bandwidth can be guaranteed which will provide predictable and reliable levels of service for users. This is essential for user satisfaction - particularly in providing the multimedia services which are required for lifelong learning and educational applications. At the same time the managed network will ensure that capacity can be geared to traffic need and overcapacity can be avoided. A managed network will also guarantee universal access and service levels irrespective of geography, and thus overcome the potential disadvantage of rural locations. In this way a UK-wide strategy can be realised, ensuring equality of access and maximum benefit for all citizens.
 
-### Combined purchasing power for telecommunications
+##### Combined purchasing power for telecommunications
 
 **4.48** A managing agent acting on behalf of all the public library authorities would be in a powerful position to negotiate advantageous rates. This would be particularly helpful to smaller authorities and rural areas, where bandwidth and connectivity costs could aggravate geographical disadvantages. Access to advantageous tariffs for libraries has been identified as an objective by OFTEL, which is committed to facilitating this process. The costs of operation of this model are likely to be significantly better than those of a decentralised model of operation.
 
-### Management of content
+##### Management of content
 
 **4.49** This solution would make it considerably easier to filter out illegal or otherwise unacceptable content being distributed over the UK Public Library Network, although this important policy issue must be the subject of further discussion.
 
-### A mechanism for licensing of content
+##### A mechanism for licensing of content
 
 **4.50** A concerted UK-wide approach to negotiation of national licences for access to copyright material would be a powerful and simplifying process for large-scale access, with the potential for immense savings to the public purse. Substantial progress has been made in the university sector which will pave the way for this development.
 
-### Creation of content
+##### Creation of content
 
 **4.51** A managed network will encourage UK-wide cooperation on creation and maintenance of content generated by public libraries, avoiding wasteful duplication and creating a trading environment where useful products can be shared and disseminated - in cooperation with the private sector where appropriate. The managed network will also be a more favourable environment for the development of new services, and will bring all citizens within equal reach of these opportunities.
 
-### Mirroring of content
+##### Mirroring of content
 
 **4.52** A big problem with the Internet is that it can become clogged with traffic, and access to remote resources and can be slow and frustrating. A useful solution to this is the mirroring of resources, whereby important information sources are copied and held where they are more readily accessed. This is already happening on JANET. It is envisaged that in the managed network libraries will cooperate to obtain a licence for a major reference resource and hold it on a public library server. The guaranteed bandwidth of the network will provide the required access capacity for all the public libraries.
 
-### Links to other networks and abroad
+##### Links to other networks and abroad
 
 **4.53** Links to other networks such as JANET and NHSnet will be facilitated through use of a managing agent, which would be well placed to negotiate service-level agreements, cooperative licensing schemes, and so on.
 
 **4.54** The World Wide Web (WWW) will be an important element of public library networking for the foreseeable future. To improve the performance of wider WWW access and make efficient use of network capacity - particularly high-cost international links - it is anticipated that WWW caches will be required. Caches significantly reduce the number of external access requests and allow the implementation of filtering to screen some of the unwanted information. The UK Public Library Network would allow these facilities to be provided and managed efficiently for the whole sector.
 
-### Management information
+##### Management information
 
 **4.55** The whole public library service could benefit from improved management information from the UK Public Library Network, not solely about the technical performance of the various networks, but more importantly about user behaviours and preferences. This would enable improved demand forecasting at the micro and macro levels and enable demand-led development of new services.
 
-### Branding
+##### Branding
 
 **4.56** A UK-wide service will allow the public library service to offer a consistent look and feel to users. This should be used to encourage take-up, and will further ensure universal access through better marketing and through friendly easy-to-use screens and menus that reassure all users, enable them to find the service they want quickly, and act as signifiers of quality.
 
-## Capabilities of the UK managed network
+### Capabilities of the UK managed network
 
 **4.57** The UK network will be a wide area network interconnecting all of the library networks and providing access to the wider Internet, including international access, and linking into the National Grid for Learning and the University for Industry. Access to the network from the library networks will be via permanent connections. The network must be capable of offering a range of access bandwidths from several hundred kilobits per second to tens of megabits per second, both to meet the different requirements of the library networks and to provide a future upgrade path.
 
@@ -1402,11 +1391,11 @@ Thorhauge, Jens, Larsen, Gitte, Thun, Hans-Peter, and Albrechtsen, Hanne (1997).
 
 **4.59** It is expected that over a period of only a few years the bandwidth requirements will grow considerably as the public libraries develop their networked services. The provision of Internet access must therefore include a performance-upgrade path that is within the funding capabilities of the sector.
 
-## Implementation
+### Implementation
 
 **4.60** Three stages of implementation are envisaged.
 
-### Stage 1 - establishing connectivity
+#### Stage 1 - establishing connectivity
 
 **4.61** This will involve:
 
@@ -1418,7 +1407,7 @@ Thorhauge, Jens, Larsen, Gitte, Thun, Hans-Peter, and Albrechtsen, Hanne (1997).
 
 **4.63** The contract with the selected service provider should include access to the wider Internet. In addition, specific bilateral links to other networks might be required - for example, to the higher education community's JANET network or to the Government Data Network. These links would be negotiated separately. International access should be sought as part of the requirement for the UK network, but the possibility of separate provision should also be explored. As a guideline, the cost of a 2 Mb/s transatlantic link is estimated at £0.5 million per annum.
 
-### Stage 2 - re-engineering and adding value to the public library services UK-wide
+#### Stage 2 - re-engineering and adding value to the public library services UK-wide
 
 **4.64** This will involve service development requiring investment in content origination and in the quality of service delivered to identified user groups - for example, in:
 
@@ -1436,7 +1425,7 @@ Thorhauge, Jens, Larsen, Gitte, Thun, Hans-Peter, and Albrechtsen, Hanne (1997).
 
 - enhancements to messaging networks for individuals to communicate with councillors, local government offices, MPs, etc. from all access points via e-mail and videoconferencing (the simple provision of which should be within Stage 1).
 
-### Stage 3 - advanced services development
+#### Stage 3 - advanced services development
 
 **4.65** This will involve piloting and implementation of services utilising leading-edge networking and software, enabling:
 
@@ -1450,7 +1439,7 @@ Thorhauge, Jens, Larsen, Gitte, Thun, Hans-Peter, and Albrechtsen, Hanne (1997).
 
 - next-generation content and services providing educational software, etc.
 
-## Management of the network
+### Management of the network
 
 **4.66** A range of issues which will need an expert professional management approach has been identified. These issues are:
 
@@ -1470,7 +1459,7 @@ Thorhauge, Jens, Larsen, Gitte, Thun, Hans-Peter, and Albrechtsen, Hanne (1997).
 
 - registration - management of public library participation and (possibly) looking after domain names etc.
 
-### Managing agent
+#### Managing agent
 
 **4.67** These issues would almost certainly need to be handled by a managing agent. Two models are possible:
 
@@ -1482,7 +1471,7 @@ Thorhauge, Jens, Larsen, Gitte, Thun, Hans-Peter, and Albrechtsen, Hanne (1997).
 
 **4.69** On the other hand, option (b) could be organised with relative ease through existing mechanisms. Assuming that central funding is forthcoming for the UK Public Library Network, the Department for Culture, Media and Sport, in consultation with other relevant departments, could channel this through to the Library and Information Commission. The LIC could oversee a tendering and selection process, calling on specialist advice as necessary. The LIC could either advise government on the letting of the contract, or let the contract on behalf of government. Following the award of the contract, the LIC would be the appropriate body to monitor and arrange for audit of compliance.
 
-## Local development
+### Local development
 
 **4.70** Local development for the new services has been considered with the following factors in mind:
 
@@ -1496,11 +1485,11 @@ Thorhauge, Jens, Larsen, Gitte, Thun, Hans-Peter, and Albrechtsen, Hanne (1997).
 
 - Implementation should be compliant with a UK-wide framework that will emerge from the detailed design phase, and which will include:
 
-- Internet compatibility;
+  - Internet compatibility;
 
-- interconnecting all libraries within an authority;
+  - interconnecting all libraries within an authority;
 
-- compatibility and connection with the UK network.
+  - compatibility and connection with the UK network.
 
 - There is no prescription for the hardware configurations required to meet local needs beyond the requirement to comply with a minimum UK standard.
 
@@ -1508,7 +1497,7 @@ Thorhauge, Jens, Larsen, Gitte, Thun, Hans-Peter, and Albrechtsen, Hanne (1997).
 
 **4.72** Finally, library authorities should meet the needs of the library service by being prepared to outsource implementation - this will help to overcome resource bottlenecks that some library authorities' in-house ICT departments are experiencing.
 
-## Choice of network solutions
+### Choice of network solutions
 
 **4.73** A number of network solutions to meet libraries' needs both locally and UK-wide have been considered, and indicative proposals have been provided to summarise how currently available services could meet the requirements. Over the short to medium term, market conditions are likely to drive down the costs of networking (but, equally, usage rates are likely to increase significantly). The question of migration to technologies with greater capacities and capabilities is catered for - in general, this is better managed by purchasing a managed solution - and the network should be reviewed frequently in the light of user demand and the content and services available.
 
@@ -1516,7 +1505,7 @@ Thorhauge, Jens, Larsen, Gitte, Thun, Hans-Peter, and Albrechtsen, Hanne (1997).
 
 **4.75** Present needs can be satisfied by this (or an equivalent) combination, and future needs - including the delivery of more advanced content applications - should be provided for by a growing proportion of ATM and other new technologies in the network.
 
-## Network solutions and costs
+### Network solutions and costs
 
 **4.76** The network descriptions and costs outlined below are for illustrative purposes only. A particular solution cannot be recommended without first conducting a full tendering exercise.
 
@@ -1532,7 +1521,7 @@ Thorhauge, Jens, Larsen, Gitte, Thun, Hans-Peter, and Albrechtsen, Hanne (1997).
 
 **4.82** Networking technology is evolving rapidly, and this, combined with likely changes in user requirements in libraries, suggests that contractual arrangements should allow for migration and future-proofing.
 
-### Basis for the costing of the UK managed network
+#### Basis for the costing of the UK managed network
 
 **4.83** The costing is based on the following assumptions:
 
@@ -1540,22 +1529,24 @@ Thorhauge, Jens, Larsen, Gitte, Thun, Hans-Peter, and Albrechtsen, Hanne (1997).
 
 - The costs for the UK managed network service have been prepared to an agreed outline specification. The suggested solution is based on an SMDS network, to allow the overall investment to be estimated and to provide a standard for comparison with other potential solutions.
 
-Being a connectionless service, SMDS simplifies the planning and dimensioning process for constructing the network. 'Connectionless' means that customers do not need to pre-establish connections of a particular bandwidth before information is transmitted. The customer needs only to forecast roughly how much traffic will be going into and out of a site - the destination or origin of that traffic and exactly how much of it there is is not important. If the access class at any one site starts to become a constraint, the access can be upgraded to provide greater bandwidth.
+  Being a connectionless service, SMDS simplifies the planning and dimensioning process for constructing the network. 'Connectionless' means that customers do not need to pre-establish connections of a particular bandwidth before information is transmitted. The customer needs only to forecast roughly how much traffic will be going into and out of a site - the destination or origin of that traffic and exactly how much of it there is is not important. If the access class at any one site starts to become a constraint, the access can be upgraded to provide greater bandwidth.
 
 **4.84** The cost of such a network can be estimated with accuracy only when the requirement has been studied in more detail. A guideline estimate for a network providing 2 Mb/s access for 189 library networks indicates costs in the region of £1.7 million for installation and £7.5 million annually - exclusive of VAT and the costs of routers and other hardware. Upgrading the performance of all connections by a factor of five would increase the costs to £6.2 million for installation and £14.9 million annually. These figures are derived as below.
 
 **4.85** The SMDS price consists of a connection charge and annual rental, both of which are based on an access class. An additional distance-related rental will apply for any customer site more than 25 km from the nearest SMDS service point. As 16 Mbit/s and 25 Mbit/s access classes are offered only as part of discrete closed user groups and subject to Identified Traffic Connection charges, the costing has been based on 2 Mbit/s and 10 Mbit/s access classes only. Of the 189 sites whose details were provided for the costing exercise, 121 were located within 25 km of an SMDS service point and 52 were over 25 km. Sixteen sites had either no postcode or the wrong postcode, so an assumption has been made that they have an average distance of 67 km - the mean distance of the 52 sites which are over 25 km - giving a total of 68 sites which are an average of 42 km over 25 km. The resulting costs for the 2 Mbit/s and 10 Mbit/s access classes are as follows:
 
 **2 Mbit/s access class**
-Connection charge = £9,000 x 189 sites » £1.7 million
-Annual rental (up to 25 km) = £16,000 x 189 sites » £3.0 million
-Additional charge over 25 km = 68 sites x 42 km x £1580km » £4.5 million
+
+- Connection charge = £9,000 x 189 sites » £1.7 million
+- Annual rental (up to 25 km) = £16,000 x 189 sites » £3.0 million
+- Additional charge over 25 km = 68 sites x 42 km x £1580km » £4.5 million
 
 **10 Mbit/s access class**
-Connection charge = £33,000 x 189 sites » £6.2 million
-Annual rental (up to 25 km) = £55,000 x 189 sites » £10.4 million
-Additional charge over 25 km = 68 sites x 42 km x £1580/km » £4.5 million
-Total annual rental = £10.4 million + £4.5 million » £14.9 million
+
+- Connection charge = £33,000 x 189 sites » £6.2 million
+- Annual rental (up to 25 km) = £55,000 x 189 sites » £10.4 million
+- Additional charge over 25 km = 68 sites x 42 km x £1580/km » £4.5 million
+- Total annual rental = £10.4 million + £4.5 million » £14.9 million
 
 **4.86** It should be noted that these costs are for budgetary purposes only and exclude VAT. A more detailed breakdown would result as part of a tendering process for the provision of a UK library network.
 
@@ -1575,17 +1566,17 @@ Total annual rental = £10.4 million + £4.5 million » £14.9 million
 
 **4.92** Where two or more customers' intranets join together, this forms what is becoming known as an 'extranet'. Again, the introduction of a cloud network such as SMDS can simplify the process of integration of already existing systems, at least at the network level. The 'new' site(s) has only to connect to the cloud, using the single physical connection, to then be able to establish connectivity to all the other sites. The fact that connectivity is changed through software rather than hardware means that connections can be rapidly established and changed in response to a physical or logical restructuring of the organisation.
 
-## References
+### References
 
 Information for All (1996). *Millennium Libraries: A National Public Library Network.* Cambridge: Information for All.
 
-CIPFA (1995). * Public Library Statistics: Actuals 1993-4*. London: CIPFA.
+CIPFA (1995). *Public Library Statistics: Actuals 1993-4*. London: CIPFA.
 
 ---
 
 ## 5 Investment & income
 
-## Introduction
+### Introduction
 
 **5.1** The UK Public Library Network will require a mix of funding solutions to meet the different financial requirements associated with developing the infrastructure, operating and managing the network, creating content, and developing new services. Although central government will need to play its part in funding, given its other priorities and public-expenditure pressures it will be necessary to draw on as wide a variety of funding sources as possible, and to seek to maximise the possibilities of cross-sector collaborations and partnerships with other public agencies and the private sector.
 
@@ -1601,11 +1592,11 @@ CIPFA (1995). * Public Library Statistics: Actuals 1993-4*. London: CIPFA.
 
 - many other libraries which could potentially be considered as partners - for example:
 
-- the further education and higher education libraries, which are funded through FEFC and HEFC;
+  - the further education and higher education libraries, which are funded through FEFC and HEFC;
 
-- the school libraries, which are non-statutory;
+  - the school libraries, which are non-statutory;
 
-- special libraries in commercial, public-sector and voluntary organisations.
+  - special libraries in commercial, public-sector and voluntary organisations.
 
 **5.3** The sources of funding will in turn govern the procurement methods that are possible - for example, it would be very difficult to procure a core central infrastructure through local financing.
 
@@ -1651,7 +1642,6 @@ CIPFA (1995). * Public Library Statistics: Actuals 1993-4*. London: CIPFA.
 | --- | --- |
 | Public Library Networking Agency | Central |
 | Content | — |
-| | |
 | Commercial: purchased/licensed | Centrally negotiated,locally procured |
 | Consortia purchasing team | Central |
 | Government/public information | Central/partnership |
@@ -1667,15 +1657,14 @@ CIPFA (1995). * Public Library Statistics: Actuals 1993-4*. London: CIPFA.
 | Staff release | Local |
 | Local training incentive fund | Central |
 | Network infrastructure | — |
-| | |
 | UK 'backbone'/Public Library Network (PLN) | Central/partnership |
 | Local library networks to PLN standards,plus associated kit | Central/local or Central/local/partners(where metropolitan area networks, distributed access to catalogues, etc. are in development) |
 
-## Financial instruments
+### Financial instruments
 
 **5.10** Funding for ICT projects could, in principle, take a variety of forms, as follows.
 
-### Private finance initiatives
+#### Private finance initiatives
 
 **5.11** In view of the extensive possibilities open to the private sector, there should be scope for private finance initiatives (PFI). The most relevant are:
 
@@ -1687,7 +1676,7 @@ CIPFA (1995). * Public Library Statistics: Actuals 1993-4*. London: CIPFA.
 
 **5.13** Any mixed mode of funding might require some mechanism to ensure that the service can be sustained if one of the sources of funding is suddenly withdrawn.
 
-### Central government funding
+#### Central government funding
 
 **5.14** Central government funding might be available - potentially as grant finance (no repayments) or loan finance (repayments funded from income according to a fixed schedule and interest rates), or even as some form of launch aid (repayments according to a percentage of commercial income above a threshold level, but no repayments if commercial income does not reach that threshold), though this last option would be seen as one that penalises the more successful operation. In view of the important role that the UK Public Library Network will play in the National Grid for Learning, it is important that funding for the National Grid for Learning should embrace public libraries as well as schools.
 
@@ -1701,7 +1690,7 @@ CIPFA (1995). * Public Library Statistics: Actuals 1993-4*. London: CIPFA.
 
 - based on geographical considerations (urban/rural factors).
 
-### Lottery funding
+#### Lottery funding
 
 **5.17** It may be possible to secure funding from the National Lottery, if central government sets suitable criteria for eligibility and distribution. One possibility is for the Millennium Fund to be replaced, after the year 2000, by a fund for connecting libraries, schools and others to the information superhighway.
 
@@ -1715,29 +1704,29 @@ CIPFA (1995). * Public Library Statistics: Actuals 1993-4*. London: CIPFA.
 
 - to identify this development as being such a significant enhancement to libraries' current role that it is no longer seen as a core activity and so falls within the Lottery's provisions.
 
-### Local government funding
+#### Local government funding
 
 **5.21** Local government might likewise contribute funding by obtaining credit approvals (permissions from central government for the local authority to borrow funds on the market). Basic credit approvals can be used for a variety of purposes, and supplementary credit approvals can be used on condition that the funds are put to a specific use.
 
 **5.22** Credit approvals score as public expenditure, and affect the PSBR, so central government will have views on the overall availability of finance. Within this overall total, local authorities can exercise their discretion on their own priorities, except where central government imposes a view - perhaps by means of top-slicing credit approvals to give greater priority to funding specific types of investment project.
 
-### New information providers
+#### New information providers
 
 **5.23** There are new information providers who are required to reach specific audiences. TECs and business development agencies have been given a large amount of public money to do this - to brief small companies on how to export, for example. Public libraries are frequently seen as providing a useful channel for these agencies, and partnerships have already developed in some parts of the UK. The library can continue to act in the role of information broker and service provider. This would be a natural extension of its core role of providing mediated access to library services and resources, and would reaffirm the fundamental position of the library as a key node in the public knowledge network.
 
-### Franchises
+#### Franchises
 
 **5.24** A situation could be envisaged in which certain services - such as job search - were provided by franchisees within the library who could offer supplementary services across the library network. One way this might work is by the franchisee offering so many hours per week free to selected categories of client in return for the facility, and then charging for the service from there on. Additional revenues could also come from allowing companies to advertise their services across the library network. These examples show how added-value services may be developed to help sustain core services.
 
 **5.25** Clearly the cost benefits of such developments will depend on local circumstances. These developments will not be viable in all areas, and should not be regarded as a replacement for core funding, but where opportunities exist or can be encouraged - for example via a consortium approach, promoting models of best practice etc. - such partnerships will provide a valuable resource to support and sustain basic levels of access to networked services.
 
-## Other financial opportunities
+### Other financial opportunities
 
 **5.26** It is also worth noting that statutory or regulatory instruments may be available to central government to affect the distribution of costs. For example, where there is a public interest in obtaining Web-site access to records of agendas, minutes and papers taken at meetings of statutory bodies, effective cross-subsidisation could be imposed on such bodies by legislating to require them to deposit such records with libraries in electronic form. This might also be the case with local government proceedings or issues.
 
 **5.27** As a condition of their operating licence, railway and bus companies could be required to deposit copies of their timetables and fare structures with the library, in electronic form - though the commercial benefits from making this information easily available to the public make it unlikely that regulation would be needed in this area. There was also talk, in the run-up to the recent general election, of telecommunications companies being required to provide libraries and schools with access to the information superhighway as a condition of their operating licence. Such a requirement could provide the foundation for a wider UK government information policy.
 
-## Financing knowledge provision
+### Financing knowledge provision
 
 **5.28** The issues involved in financing the construction of Web sites generated by the library sector to display information and resources on the Internet are substantially different from those concerning the core funding of the network. Again there are a number of different funding mechanisms, which would all apply:
 
@@ -1767,7 +1756,7 @@ CIPFA (1995). * Public Library Statistics: Actuals 1993-4*. London: CIPFA.
 
 **5.32** The Cyberskills Exchange also provides a support group for the community of information managers that run the 'information hubs', offering advice and guidance on best practice.
 
-## Purchase of access to subscription services
+### Purchase of access to subscription services
 
 **5.33** It seems likely that, as with the printed word, different library users will want to access different sources of information on the Internet, some of which may set licence conditions or charge a subscription fee. For example, a student may require access to an economics journal, or a member of the public access to back issues of New Scientist. As part of the normal operations of the library, the library authority may elect to purchase access to these subscription services for its readers, whether or not it passes on charges to them.
 
@@ -1775,7 +1764,7 @@ CIPFA (1995). * Public Library Statistics: Actuals 1993-4*. London: CIPFA.
 
 **5.35** There needs to be a consistent access policy, with perhaps some local flexibility where charges are deemed appropriate. But there is a need to ensure against situations whereby one authority charges and another doesn't, thus compromising the principle of equality of access.
 
-## Financing the infrastructure
+### Financing the infrastructure
 
 **5.36** This chapter is written on the basis of the recommendations made in Chapter 4 - namely:
 
@@ -1787,7 +1776,7 @@ CIPFA (1995). * Public Library Statistics: Actuals 1993-4*. London: CIPFA.
 
 **5.37** Different library authorities will start with different sunk investments in ICT. Some may have well-developed internal systems - perhaps even with links to other parts of local government, and perhaps servicing most, if not all, the libraries in the area. The requirement for these authorities may be to extend the network to all libraries, to introduce some form of external gateway to the Internet, to upgrade the bandwidth of telecommunication links to a more suitable open standard, and/or to introduce security firewalls between the public and private parts of the network to prevent hacking. Other library authorities may have little sunk investment in ICT, and their local networks will have to be substantially upgraded.
 
-## Commercial transactions
+### Commercial transactions
 
 **5.38** If certain libraries wish to make available to their readers the opportunity to conduct business transactions over the Internet, the two main requirements are:
 
@@ -1803,7 +1792,7 @@ These are discussed further below.
 
 **5.41** In deciding whether or not to provide such commercial services, libraries will need to consider the impact such provision might have on the conduct of normal business. There might be controversy if libraries were seen to be stepping beyond the bounds of their public-service role and competing with local businesses. In any case, it will be necessary for library authorities to ensure that they are not undermining local business potential through anti-competitive activities.
 
-## Library cards
+### Library cards
 
 **5.42** Library cards currently fulfil a number of important functions, which could be enhanced by the use of smartcard technology, including the recording of:
 
@@ -1831,13 +1820,13 @@ These are discussed further below.
 
 **5.46** See paragraphs 5.55 to 5.60 for more on the subject of charges for facilities.
 
-## Procurement
+### Procurement
 
 **5.47** All procurement will be via open tendering, to secure best value for money. The EC Procurement Directives require advertising in the *EC Journal* for contracts in excess of £180,500.
 
 **5.48** All the usual public-sector disciplines will apply. Officers placing the contract will be accountable for propriety, regularity and best value for money, and will need to consider in advance the precise mandatory and desirable user specifications put out to tender, the appropriate degree of risk transfer, the scope for fixed-price or incentive contracts, and the penalties to be triggered by breach of contract terms or project milestones.
 
-## Risks and reward management for ICT projects
+### Risks and reward management for ICT projects
 
 **5.49** In a PFI project the private sector will take on the project risks - both technical and business - but will expect to be rewarded accordingly. The supplier will usually be responsible for designing, implementing, running and maintaining the project solution, and also for any technology update needed to keep it current.
 
@@ -1851,7 +1840,7 @@ These are discussed further below.
 
 **5.54** An exit strategy must also be defined, specifying what will happen at the end of the contract period, who owns any assets, and how the contract will be rebid.
 
-## Charging
+### Charging
 
 **5.55** Access to network services could be free at the point of use, even if the library is required to make payment to a service provider, or could be charged to the user. This crucial issue cannot be determined in principle at this stage, since it will relate to the funding source of the UK Public Library Network, particularly if public/private partnerships are involved.
 
@@ -1865,13 +1854,13 @@ These are discussed further below.
 
 - Conversely, establishing a threshold of free access within a UK public library network will:
 
-- ensure a basic equality of access throughout the whole country;
+  - ensure a basic equality of access throughout the whole country;
 
-- provide a UK platform to facilitate the cultural change necessary to encourage people to acquire and use the new information and communication skills and to adjust more rapidly to the developing information society;
+  - provide a UK platform to facilitate the cultural change necessary to encourage people to acquire and use the new information and communication skills and to adjust more rapidly to the developing information society;
 
-- very quickly build up the critical mass of users that justifies investment in the infrastructure;
+  - very quickly build up the critical mass of users that justifies investment in the infrastructure;
 
-- move the debate away from the bottle's neck to the bottle's contents: the future of the network lies not in the technology but in the content and services that can be made available.
+  - move the debate away from the bottle's neck to the bottle's contents: the future of the network lies not in the technology but in the content and services that can be made available.
 
 **5.57** Investing in the skills base of the country now will both stimulate demand for content and develop the necessary expertise to provide it. Given the global nature of the developing information and communication technologies, this will help the UK to gain market advantage and build a more secure future for the country. Any charge will act as a barrier to access. It will not affect the ultimate direction of change, but it will affect the pace of that change. Where the threshold of access is established will determine whether the country takes a quantum leap forward into the information society or merely breaks the sound barrier.
 
@@ -1881,7 +1870,7 @@ These are discussed further below.
 
 **5.60** Collaboration with other public- and private-sector bodies will be vital, not only in terms of developing added-value services but also in enabling maximum benefit to be derived from available resources - for example, bending existing local ICT resources towards development of integrated networks, realising potential economies of scale, cost sharing, resource sharing and expertise sharing. A number of examples of public/private- sector partnerships have already been outlined above. While all have (potentially) a local application, much can be done at UK level to facilitate such arrangements to ensure effective coordination and exploitation of best practice.
 
-## Income potential
+### Income potential
 
 **5.61** The proposed investment will result in a number of opportunities to generate income which can be used to offset some of the costs or to improve or diversify the service. These might include:
 
@@ -1903,7 +1892,7 @@ These are discussed further below.
 
 ## 6 Copyright & licensing issues
 
-## Introduction
+### Introduction
 
 **6.1** The success of the UK Public Library Network will depend crucially on its ability to make substantial amounts of material ('content') accessible via the network. This in turn will depend on those who own copyright in content (including their licensees - for example, publishers) being willing to permit its inclusion on an agreed commercial basis in the databases to which the network will be connected.
 
@@ -1925,7 +1914,7 @@ These are discussed further below.
 
 **6.6** The UK public library sector benefits from certain special privileges (see paragraph 6.23). Although these cannot easily be transposed into the electronic domain, they should not be neglected in the search for an equitable balance between the UK Public Library Network and copyright owners.
 
-## Protection of rights on the network - summary of the copyright position
+### Protection of rights on the network - summary of the copyright position
 
 **6.7** UK law in this area - the Copyright, Designs and Patents Act 1988 (as amended) - is further developed than that of many other countries. It provides that copying a literary, dramatic, musical or artistic work includes 'storing the work in any medium by electronic means' (although this provision omits sound recordings and films). It also states (Section 17) that copying in relation to work of *any* description includes making 'copies which are transient or are incidental to some other use of the work'. Both 'electrocopying' and 'digitisation' are therefore included in the concept of copying.
 
@@ -1943,7 +1932,7 @@ These are discussed further below.
 
 **6.12** The existence of similar initiatives in other sectors - such as the site licensing model developed jointly by the Publishers Association and JISC - will serve to reassure copyright owners. In the non-profit sector, networks such as SCRAN (the Scottish Cultural Resources Access Network) point the way to the creation of networks with primarily educational content aimed at schools, and in the commercial sector there are numerous examples of databases being set up which charge for access and downloading.
 
-## Protection of rights on the network - administrative procedures
+### Protection of rights on the network - administrative procedures
 
 **6.13** Copyright owners who are invited to contemplate the possibility of licensing material for the network will need to be reassured by the agency responsible for managing the content that:
 
@@ -1957,7 +1946,7 @@ These are discussed further below.
 
 **6.16** The problems of enforcement of copyright and indeed of identification of unauthorised copies or copying should not be underestimated. However, there are various practical and technical means of protection to buttress the existing protection afforded (at least in the UK) by copyright law. There are many experiments currently under way involving the use of encryption and security-key technologies to allow access only to authorised users - for example, those who have paid the requisite fee or can prove their right to access - as well as electronic copyright management systems such as COPICAT, COPEARMS, COPYSMART and IMPRIMATUR. Some of these technologies are now being used in connection with electronic banking and other commercial activities on the Internet.
 
-## Can copyright owners be offered an attractive return?
+### Can copyright owners be offered an attractive return?
 
 **6.17** Most (though not all) copyright owners can be expected to demand some return in exchange for permitting the digitisation of their material and its incorporation on to the network.
 
@@ -1993,7 +1982,7 @@ These are discussed further below.
 
 **6.22** It must be a fundamental premiss for the agency seeking the licences that all rates are negotiable. Opportunities for royalty-free or low-royalty licences from copyright owners in the business sector should not be ignored. Databases containing commercial information, for example, might be licensed for a modest return that reflects the promotional/advertising benefits of inclusion in the national network (see (f) above).
 
-## The special position of libraries under UK copyright law
+### The special position of libraries under UK copyright law
 
 **6.23** Sections 37 to 44 (inclusive) of the Copyright, Designs and Patents Act 1988 contain special provisions that relate to copying of copyright material by prescribed libraries and archives. Under these provisions it is possible for the librarians of prescribed libraries to do certain things which would otherwise be infringements of copyright:
 
@@ -2009,7 +1998,7 @@ provided that certain conditions are complied with. These conditions are, broadl
 
 **6.26** As indicated in paragraph 6.21, these special provisions should be taken into account in any negotiations with copyright owners in relation to applicable royalties or fees.
 
-## Who should be approached on behalf of copyright owners?
+### Who should be approached on behalf of copyright owners?
 
 **6.27** The number of copyright owners who will need to be approached will be very large. It will increase in proportion to the number, and type, of copyright works which are sought to be incorporated on the network.
 
@@ -2027,7 +2016,7 @@ provided that certain conditions are complied with. These conditions are, broadl
 
 **6.31** The problem of how to deal with material where the copyright owners are difficult or impossible to trace will need to be addressed. It could be a contractual term applicable to users of the network wishing to copy such material (or even calling for it to be made accessible on the network, thus requiring someone else to copy it by putting it on the system) that they indemnify the networking agency against claims arising. However, enforcing such indemnities may not be cost-effective. Another solution to this type of problem would be for the networking agency to undertake a risk assessment of the likelihood of claims and then, based on this risk assessment, build a contingency for claims into its budgets. The possibility of obtaining insurance to cover the risk of claims should not be ruled out, although the premiums offered would have to be set at a feasible level for insurance to be a full answer.
 
-## Who should negotiate, and who should hold the licences?
+### Who should negotiate, and who should hold the licences?
 
 **6.32** It is likely that the agency responsible for negotiating the terms of the licences will need to be separate from, though working under contract to, the proposed Public Library Networking Agency that will hold the licence (see also Chapter 4). The purpose of such a separation would be to reflect the following principles:
 
@@ -2039,7 +2028,7 @@ provided that certain conditions are complied with. These conditions are, broadl
 
 **6.33** If this separation of functions is adopted, then any agreement between the content management agency and the Public Library Networking Agency will need to contain a grant to the content management agency of any rights needed to carry out the management function.
 
-## The terms of the licences
+### The terms of the licences
 
 **6.34** As indicated, the terms of the licences should be as standard as possible, on grounds of cost, ease of negotiation, and transparency.
 
@@ -2047,15 +2036,15 @@ provided that certain conditions are complied with. These conditions are, broadl
 
 - the rights granted, including:
 
-- the digitisation of the relevant works or, if the works are accessible online, permission to access and/or download them (more sophisticated provisions would be appropriate in the case of licences to allow whole databases to become connected to the national network);
+  - the digitisation of the relevant works or, if the works are accessible online, permission to access and/or download them (more sophisticated provisions would be appropriate in the case of licences to allow whole databases to become connected to the national network);
 
-- the incorporation of the digitised content on to the network (or making it accessible via the network);
+  - the incorporation of the digitised content on to the network (or making it accessible via the network);
 
-- the right to enable users to access this material and any rights to copy it, and in what circumstances or on what terms such rights may be exercised (see paragraphs 6.37 and 6.38);
+  - the right to enable users to access this material and any rights to copy it, and in what circumstances or on what terms such rights may be exercised (see paragraphs 6.37 and 6.38);
 
-- any ancillary rights to exploit the material commercially;
+  - any ancillary rights to exploit the material commercially;
 
-- the right to create hypertext links from content pages to other sites;
+  - the right to create hypertext links from content pages to other sites;
 
 - what works are covered by the licence;
 
@@ -2063,17 +2052,17 @@ provided that certain conditions are complied with. These conditions are, broadl
 
 - the warranties sought from the copyright owner - in particular that:
 
-- the copyright owner is entitled to grant the rights licensed;
+  - the copyright owner is entitled to grant the rights licensed;
 
-- the content management agency will not be exposed to claims in defamation or for other unlawful statements made over the Internet (negligent misstatement, breaches of confidence or privacy, etc.) - these warranties will be important, because the content management agency will have neither the time nor the resources to vet content;
+  - the content management agency will not be exposed to claims in defamation or for other unlawful statements made over the Internet (negligent misstatement, breaches of confidence or privacy, etc.) - these warranties will be important, because the content management agency will have neither the time nor the resources to vet content;
 
-- an indemnity against breaches of the above warranties;
+  - an indemnity against breaches of the above warranties;
 
 - which party bears responsibility to take action in respect of any infringements.
 
 **6.36** Specific model licences could be developed for use with public access/educational-type licences (see paragraph 6.18). These licences might contain reciprocal provisions benefiting the copyright owners - for example, by granting hyperlink access to their content on the national network fro m local library networks, university intranets, and museum or gallery Web sites.
 
-## End-user terms
+### End-user terms
 
 **6.37** Copyright owners will have an obvious interest in the terms on which end-users will be permitted to gain access to the network. These terms will almost certainly have to be agreed by or acceptable to the copyright owners, and will need to be drafted by reference to the technical gateways established for the network.
 
@@ -2083,7 +2072,7 @@ provided that certain conditions are complied with. These conditions are, broadl
 
 - a contract actually exists; this requires that consideration of some sort passes from the user. Consideration can taken the form of promises in return or of payment. The existence of such promises in return will be determined by the record of any communications between the parties.
 
-## Other rights
+### Other rights
 
 **6.39** There will be material on the network in which the content management agency can claim rights because it will have been generated for the purposes of running the network:
 
@@ -2097,7 +2086,7 @@ provided that certain conditions are complied with. These conditions are, broadl
 
 ## 7 Performance evaluation
 
-## Introduction
+### Introduction
 
 **7.1** In embarking on the implementation of the public library networking programme it will be necessary to build in processes to evaluate both systems and services. Initially this will be in order to ensure that the best value for money is obtained in both procurement and service development. Subsequently the performance of what is being developed will need to be monitored and evaluated so that provision can be adapted and developed in ways which will have the maximum benefit. Ultimately the users' views on what they get from the networked library will be the most important in determining the future direction of the programme.
 
@@ -2105,19 +2094,19 @@ provided that certain conditions are complied with. These conditions are, broadl
 
 **7.3** Performance evaluation of networked electronic library services is even more recent. Counting the number of accesses of a particular electronic resource is straightforward, and 'Webwatch services' are enhancing the capacity of the technology to monitor both usage and users. However, evaluation beyond this level - testing the impact and outcomes which result from use - is still at the development stage. In this area, the public library networking programme will need to draw on the research currently being undertaken in other sectors - especially the higher education library sector. This chapter presents an overview of the literature and the work currently in progress in this important field.
 
-## Principles of performance evaluation
+### Principles of performance evaluation
 
 **7.4** In recent years interest in library performance measurement has been intense, and various studies have been published on both sides of the Atlantic. The reasons for this interest are not hard to find: pressure on resources has led to an ever-more intensive search for efficiency of operation, while concern to serve users' needs has focused attention on effectiveness. Funders have demanded not only that value for money be achieved, but that it be demonstrated by reference to factual data. Users, and other stakeholders, have become more vociferous, while the adoption of an 'access' strategy - using ICTs to reach remote resources - in contrast to a 'holdings' strategy - the continual accumulation of physical collections on site - has led to a greater reliance on external providers, and, with it, greater use of contracts, service-level agreements, etc.
 
 **7.5** The performance indicators that are needed and how they are used can be viewed from a number of perspectives. Policymakers, library managers and customers will have varied attitudes to what constitutes an efficient and effective public library service, although it is possible to identify some commonly accepted indicators. Generally it is the library manager who will need most the comprehensive approach, in order to adapt services to meet needs and expectations. However, the 'stakeholder' approach does draw the attention of managers to the need to demonstrate the value of the investment - it is axiomatic that the user's perspective is, ultimately, the most important.
 
-## Performance indicators for the networked library
+### Performance indicators for the networked library
 
 **7.6** There has so far been no systematic study to develop and make use of performance indicators for the new networked electronic libraries. There are moves in this direction, however. The higher education community - and the HE library community in particular - has amassed a wealth of experience in developing networked services to the HE user community. With this have come much debate on the role of the HE library in the provision of electronic information and a recognition of the need for new kinds of management information and performance indicators. Electronic services are increasingly being delivered to the desktop, in or beyond the campus.
 
 **7.7** In making effective use of 'library' services, end-users will no longer require access only to physical stock. In these circumstances the contact between user and resource is invisible, and library staff may not know who is using which service; they may be unaware of alternative solutions which users find for themselves. The effectiveness of library services is thus more difficult to judge than in a conventional print-based environment. However, two recent research studies of particular significance have focused on developing strategies for generating management information and devising performance indicators for (a) the academic networked environment and (b) the electronic library.
 
-### The networked environment
+#### The networked environment
 
 **7.8** *Assessing the Academic Networked Environment: Strategies and Options* (McClure and Lopata, 1996) is the outcome of a study supported by the Coalition for Networked Information in the USA. The publication is described as a manual which 'can assist network managers and higher education decision-makers with improving the usefulness and quality of their networks and ultimately increasing the satisfaction of network users' (p. 3). Its authors:
 
@@ -2147,7 +2136,7 @@ provided that certain conditions are complied with. These conditions are, broadl
 
 **7.10** *Assessing the Academic Networked Environment* places a heavier emphasis on qualitative methods of data collection than is usual in the literature of performance measurement, and includes details of techniques such as network benchmarking, focus groups, critical-incident techniques, group process surveys, scenario development, and observation.
 
-### The electronic library
+#### The electronic library
 
 **7.11** Management Information for the Electronic Library is a UK study in progress for the Joint Information Systems Committee of the Higher Education Funding Council, and is examining how performance indicators for the electronic library might fit into the context of performance measurement as discussed in the Joint Funding Council's Ad-Hoc Group on Performance Indicators for Libraries report *The Effective Academic Library* (HEFC(E), 1995). A range of indicators similar to that of McClure and Lopata is being developed, but from a perspective of information access and delivery. The study is being conducted at the Centre for Research in Library and Information Management at the University of Central Lancashire, following an earlier scoping study (Brophy, 1995). The final report is due in summer 1997.
 
@@ -2157,15 +2146,15 @@ provided that certain conditions are complied with. These conditions are, broadl
 
 **7.14** The networked public library will present the same challenges to public library managers. Research in performance measurement and performance evaluation in the networked public library will need to be aligned with ongoing work in other sectors, and especially with that in higher education.
 
-## References
+### References
 
-Brophy, P. (1995). *Management Information for the Electronic Library: Report on a Scoping Study undertaken for the Joint Information Systems Committee under FIGIT's Supporting Studies and Activities Programme *. Preston: CERLIM, University of Central Lancashire (unpublished).
+Brophy, P. (1995). *Management Information for the Electronic Library: Report on a Scoping Study undertaken for the Joint Information Systems Committee under FIGIT's Supporting Studies and Activities Programme*. Preston: CERLIM, University of Central Lancashire (unpublished).
 
-Brophy, P. (1997). * Management Information Systems and Performance Measurement for the Electronic Library: eLib Supporting Study *. Draft report to JISC/HEFC(E).
+Brophy, P. (1997). *Management Information Systems and Performance Measurement for the Electronic Library: eLib Supporting Study*. Draft report to JISC/HEFC(E).
 
-HEFC(E) (1995). * The Effective Academic Library: A Framework for Evaluating the Performance of UK Academic Libraries: A Consulative Report to HEFC(E), SHEFC, HEFC(W) and DENI by the Joint Funding Council's Ad Hoc Group on Performance Indicators for Libraries *. Bristol: HEFC(E).
+HEFC(E) (1995). *The Effective Academic Library: A Framework for Evaluating the Performance of UK Academic Libraries: A Consulative Report to HEFC(E), SHEFC, HEFC(W) and DENI by the Joint Funding Council's Ad Hoc Group on Performance Indicators for Libraries*. Bristol: HEFC(E).
 
-McClure, C. R., and Lopata, C. I. (1996). * Assessing the Academic Networked Environment: Strategies and Options*. Washington, DC: CNI Publications.
+McClure, C. R., and Lopata, C. I. (1996). *Assessing the Academic Networked Environment: Strategies and Options*. Washington, DC: CNI Publications.
 
 ---
 
@@ -2177,13 +2166,13 @@ McClure, C. R., and Lopata, C. I. (1996). * Assessing the Academic Networked Env
 
 **8.3** We see the following as the main challenges:
 
-For government * - to take a lead in developing and delivering an integrated national information policy with a strong emphasis on a central role for libraries.
+- *For government* - to take a lead in developing and delivering an integrated national information policy with a strong emphasis on a central role for libraries.
 
-- * For the technology and communication industries * - to seize the opportunity for provision and management of network infrastructure, services and content for libraries.
+- *For the technology and communication industries* - to seize the opportunity for provision and management of network infrastructure, services and content for libraries.
 
-- * For libraries and library authorities * - to embrace the concept of the new library and to provide a new and dynamic interface between people, technology and information.
+- *For libraries and library authorities* - to embrace the concept of the new library and to provide a new and dynamic interface between people, technology and information.
 
-- * For educators* - to ensure that the benefits that can be delivered by information and communication technologies are available both to those in school and formal education and to independent lifelong learners.
+- *For educators* - to ensure that the benefits that can be delivered by information and communication technologies are available both to those in school and formal education and to independent lifelong learners.
 
 **8.4** Partnerships between these groups will be essential to achieve the revolutionary transformation we are seeking. Each has an important role to play.
 
@@ -2199,19 +2188,19 @@ For government * - to take a lead in developing and delivering an integrated nat
 
 - by providing a funding commitment which will encourage others to contribute to the costs of the public library networking plan.
 
-## Agents for change
+### Agents for change
 
 **8.7** The main elements in each of these strands should be as follows:
 
-### A central coordinating mechanism
+#### A central coordinating mechanism
 
 **8.8** This should be specifically responsible for ensuring that our proposals for libraries are taken forward by government in step with similar initiatives, particularly in education and learning. It should therefore involve those departments and agencies with interests in the development of a national infrastructure, the creation and dissemination of content, and the provision of education and lifelong learning. It is essential for this mechanism to have a UK-wide focus and remit.
 
-### Establishing partnerships
+#### Establishing partnerships
 
 **8.9** Our strategy for libraries provides the opportunity to combine a public good with a commercial return. We believe that partnership is essential if we are to unlock the resources required to deliver and develop our vision and stimulate achievement. We recommend that government initiates urgent discussions with telecommunications companies, service providers, content creators, and hardware and software producers in order to establish new partnership arrangements that will provide the means of implementing our strategy.
 
-### The Public Library Networking Agency
+#### The Public Library Networking Agency
 
 **8.10** There is an immediate need to establish a single UK body - a development agency - to act on behalf of the public library sector in order to:
 
@@ -2227,11 +2216,11 @@ For government * - to take a lead in developing and delivering an integrated nat
 
 - establish a programme for developing new products in:
 
-- content and services;
+  - content and services;
 
-- network infrastructure;
+  - network infrastructure;
 
-- staff training.
+  - staff training.
 
 **8.11** The Public Library Networking Agency will be a small tight-knit body with a UK-wide remit. It should take its policy direction from the Library and Information Commission, with the necessary arrangements for full participation by representatives from Scotland and Wales. (The LIC's remit covers only England and Northern Ireland - except in matters related to research and international issues, when Scotland and Wales are also represented.)
 
@@ -2239,7 +2228,7 @@ For government * - to take a lead in developing and delivering an integrated nat
 
 ![Figure 8.1: The Public Library Networking Agency](assets/figure-004-chapter-8-diagram-public-library-networking-agency.gif)
 
-### Content and services
+#### Content and services
 
 **8.13** Bodies will be commissioned to provide the following:
 
@@ -2253,7 +2242,7 @@ For government * - to take a lead in developing and delivering an integrated nat
 
 - enhanced library cooperation - networked access to library catalogues and enhanced interlending and related facilities.
 
-### Training and development
+#### Training and development
 
 **8.14** Bodies will be commissioned to provide the following:
 
@@ -2265,7 +2254,7 @@ For government * - to take a lead in developing and delivering an integrated nat
 
 - training trainers - managing the training of local library trainers to support a 'cascade' process.
 
-### Networks
+#### Networks
 
 **8.15** Bodies will be commissioned to provide the following:
 
@@ -2277,7 +2266,7 @@ For government * - to take a lead in developing and delivering an integrated nat
 
 - access policy and strategy - coordinating policy and strategy around free/charged services, cross-sectoral networking, and community communications.
 
-## A funding commitment
+### A funding commitment
 
 **8.16** Funding will be required from various sources, but it will be necessary for government to provide a meaningful contribution, both as a signal of intent and as an incentive for others to participate. We therefore believe there is a minimum requirement for government to:
 
@@ -2293,7 +2282,7 @@ For government * - to take a lead in developing and delivering an integrated nat
 
 ## 9 A summary of recommendations & costs
 
-## Summary of recommendations
+### Summary of recommendations
 
 **9.1** That government signals its commitment to an information policy with a strong emphasis on a central role for public libraries by:
 
@@ -2353,7 +2342,7 @@ For government * - to take a lead in developing and delivering an integrated nat
 
 (Chapter 3)
 
-## Summary of costs
+### Summary of costs
 
 **9.6** The indicative costs given in the various parts of the report are brought together below. However, costs have here been staggered, since expenditure in each area will not begin at the same level at the same time.
 
@@ -2389,13 +2378,11 @@ For government * - to take a lead in developing and delivering an integrated nat
 
 **9.8** All the elements of the plan should be funded up to and including Year 6. In Year 7 the Public Library Networking Agency, in consultation with the Department for Culture, Media and Sport, other government offices and departments and any other relevent body, should undertake a review in order to redefine the strategy for the ensuing period.
 
-**Addendum - November 1997**
-
 ---
 
 ## Addendum
 
-## Note of Clarification
+### Note of Clarification
 
 Chapter 1 of the report outlines the content and services which will be delivered through the public library network. Chapter 9 is a summary of recommendations and costs.
 
@@ -2406,6 +2393,7 @@ In Chapter 9, the recommendations state that the Public Library Networking Agenc
 It should be noted that these are intended to include all of the five strands of content as detailed in the Paragraph 1.6. Specifically the objective of 'nurturing social cohesion through fostering a politically and culturally informed society' (Paragraphs 1.4.c and 9.3.c) embraces both citizens' information and facilities for participation in society' (1.4.b) and 'community history and community identity' (1.4.d) as well as the digitisation envisaged in paragraph 1.6.e and described later in the report in paragraphs 1.41 to 1.44.
 
 John Dolan
+
 Project Leader
 
 November 1997
@@ -2414,7 +2402,7 @@ November 1997
 
 ## 1 Appendix An international perspective
 
-## Introduction
+### Introduction
 
 **A1.1** This report has identified ways in which the UK Public Library Network will contribute to the transformation of the United Kingdom into an information society. This appendix provides a brief literature review of some of the reports in which governments around the world have given their views on the importance of the information society, and the role that libraries will play in bringing this about. The reports were typically very high-level visionary documents that suggested policy developments.
 
@@ -2438,29 +2426,29 @@ November 1997
 
 - References
 
-## What is the information society?
+### What is the information society?
 
 **A1.4** Of the reports surveyed, very few actually offered an exact definition of the information society. Generally there was a recognition that society is about to undergo a 'revolution where there will be an explosion in the amount and exchange of information' (Denmark). This revolution is taking place due to the development of information and communication technologies (ICTs)(EU 1, EU 2). These technologies are therefore 'generating a new industrial revolution already as significant and far-reaching as those of the past' (EU 2).
 
 **A1.5** Only one of the reports specifically defined what it meant by the term 'information society:
 
-The term 'information society' describes an economy and a society in which the acquisition, storage, processing, transmission, dissemination and utilisation of knowledge and information, including the ever- growing technical possibilities inherent in interactive communication, play a decisive role. (Germany 1).
+> The term 'information society' describes an economy and a society in which the acquisition, storage, processing, transmission, dissemination and utilisation of knowledge and information, including the ever- growing technical possibilities inherent in interactive communication, play a decisive role. (Germany 1).
 
-## Reasons for developing an information society
+### Reasons for developing an information society
 
 **A1.6** None of the reports in any way argued that a government should act to prevent the development of an information society within its country. It was universally accepted that society is going to develop in this way on a global scale, and that action must be taken to prepare for the great changes ahead as soon as possible. There is a widespread fear that unless a country develops its own information society as soon as possible it will become actively disadvantaged in global economic terms (Finland). Other possible consequences could be that if a country does not take charge of its own developing information society it will have one imposed upon it from elsewhere in the world.
 
-As a society we have choices to make. If we ignore the opportunities [of the information society] we run the risk of being left behind as other countries introduce new services and make themselves more competitive: we will become consumers of other countries' content and technologies rather than our own. (Australia)
+> As a society we have choices to make. If we ignore the opportunities [of the information society] we run the risk of being left behind as other countries introduce new services and make themselves more competitive: we will become consumers of other countries' content and technologies rather than our own. (Australia)
 
 **A1.7** This could have a very large negative impact on the culture of a country, as it may be swamped by that of the global society (Iceland, Australia). These fears are stated very clearly in a Canadian document:
 
-If we fall behind our trading partners in building our Information Highway, its worldwide counterpart will come to Canada - later - and not the way Canadians want to see it. Failure to seize the opportunity of using Canada's Information Highway will also result in reduced competitiveness and the loss of high-growth knowledge industries and high-quality jobs. The social costs in terms of lost job opportunities will be enormous. Our national cultural dialogue will languish and our governments will be less able to keep up with the rapidly changing realities of the electronic age. (Canada 1)
+> If we fall behind our trading partners in building our Information Highway, its worldwide counterpart will come to Canada - later - and not the way Canadians want to see it. Failure to seize the opportunity of using Canada's Information Highway will also result in reduced competitiveness and the loss of high-growth knowledge industries and high-quality jobs. The social costs in terms of lost job opportunities will be enormous. Our national cultural dialogue will languish and our governments will be less able to keep up with the rapidly changing realities of the electronic age. (Canada 1)
 
-## Visions of the information society
+### Visions of the information society
 
 **A1.8** The visions of the information society can be divided into two types. Firstly, many reports had visionary statements which detailed the aspirations of how the information society should impact upon a country. These aspirations were very high-level and very grand, and can perhaps be considered the equivalent of a mission statement. The second type of vision was much more pragmatic and looked at the potential impact on certain areas of life. These included the impact on the economy, the way that citizens can interact with their governments, and most importantly the way society will have to become based on lifelong learning.
 
-### Grand aspirations
+#### Grand aspirations
 
 **A1.9** The grand aspirations typically state that the country will:
 
@@ -2480,17 +2468,17 @@ If we fall behind our trading partners in building our Information Highway, its 
 
 **A1.10** Perhaps the grandest statement of this type can be found in the report from Singapore entitled *IT 2000 - A Vision of an Intelligent Island:*
 
-IT 2000 aims to transform Singapore into an Intelligent Island, where the use of information technology is pervasive in every aspect of its society - at work, home and play. Singaporeans will be able to tap into a vast well of electronically stored information and services which they can use to their best ends - to improve their business, to make their work easier and to enhance their personal and social lives. Singapore, the Intelligent Island, will be a global centre for science and technology, a high value location for production and a critical node in global networks of commerce, communications and information. (Singapore 1)
+> IT 2000 aims to transform Singapore into an Intelligent Island, where the use of information technology is pervasive in every aspect of its society - at work, home and play. Singaporeans will be able to tap into a vast well of electronically stored information and services which they can use to their best ends - to improve their business, to make their work easier and to enhance their personal and social lives. Singapore, the Intelligent Island, will be a global centre for science and technology, a high value location for production and a critical node in global networks of commerce, communications and information. (Singapore 1)
 
-### A lifelong learning society
+#### A lifelong learning society
 
 **A1.11** The majority of the reports envisage that the information society will need to be a lifelong learning society - where, irrespective of their physical location, individuals must continue to develop new skills and take part in education courses. This is stated very clearly in a Canadian document:
 
-In the new global economy, where knowledge is the key resource, the quality of the nation's human resources is critical to ensuring competitiveness, For this reason lifelong learning is a key design element of the Information Superhighway. The Key to Prosperity in the knowledge economy is for workers to make intelligent use of information. Learning must span all our working lives. Technology will make that possible. (Canada 2)
+> In the new global economy, where knowledge is the key resource, the quality of the nation's human resources is critical to ensuring competitiveness, For this reason lifelong learning is a key design element of the Information Superhighway. The Key to Prosperity in the knowledge economy is for workers to make intelligent use of information. Learning must span all our working lives. Technology will make that possible. (Canada 2)
 
 **A1.12** Teaching and training will become more easily available over the networks, and consequently will be more accessible to more people. New methods of learning will be made possible, as personal interaction with a teacher may no longer be required (Germany 1).
 
-### Economic impact
+#### Economic impact
 
 **A1.13** The information society is seen as having a major impact on the way that businesses operate. The market in which business takes place will be opened up on a global scale (Iceland), and, in order to be able to compete, businesses will need to have access to the latest technology. There will be a move towards more 'knowledge-based' activities, and there will be job losses in some more 'traditional' areas of employment. However, many new jobs will be created in the knowledge industries, and there will be a constant need for retraining and reskilling of the workforce (Canada 1).
 
@@ -2498,17 +2486,17 @@ In the new global economy, where knowledge is the key resource, the quality of t
 
 **A1.15** Working from home also has implications for the traditional employee/employer dichotomy:
 
-The emphasis will change from training to become an employee to acquiring skills which are marketable. Thus, increasingly, people will look for 'customers' instead of employers. Relevant skills will be largely based on the new technologies. (Ireland).
+> The emphasis will change from training to become an employee to acquiring skills which are marketable. Thus, increasingly, people will look for 'customers' instead of employers. Relevant skills will be largely based on the new technologies. (Ireland).
 
-### Democracy
+#### Democracy
 
 **A1.16** The information society will have a population that is able more effectively to interact with its governments. Public information will be more easily accessible, and citizens will be able more effectively to participate in decision-making (EU 1). Denmark in particular has a strong vision of the new ways in which the government will be accessible and responsible to its people. This vision includes the principle that all 'official publications with public promulgations will change to electronic form' (Denmark).
 
-### Home entertainment
+#### Home entertainment
 
 **A1.17** Increasingly homes will be equipped with the new communications technologies, including access to the Internet. There will be a rise in home shopping through the convergence of television and communication technologies.
 
-## Barriers to the development of the information society
+### Barriers to the development of the information society
 
 **A1.18** The reports identified barriers that are preventing countries from developing into information societies. These barriers are:
 
@@ -2522,69 +2510,69 @@ The emphasis will change from training to become an employee to acquiring skills
 
 - lack of infrastructure on which the necessary networks will run.
 
-### Lack of public awareness/use
+#### Lack of public awareness/use
 
 **A1.19** A barrier that is frequently identified in the reports is the lack of public awareness of the information society and the information superhighway, and of the potential impact they will have on many aspects of society. This lack of awareness means that businesses in particular are not developing networked services and will not be prepared for the move to the global economy.
 
 **A1.20** That consumers are not yet active enough on the information superhighway is partly responsible for the low number of commercial services available. This is leading to a vicious circle whereby many consumers do not use the information superhighway as it carries no services in which they are interested, and companies are not providing networked services because there are not yet enough consumers to use them (Netherlands).
 
-### Lack of access
+#### Lack of access
 
 **A1.21** Only those who have access to a networked computer will be able fully to participate in the information society. This participation is therefore limited to those who either can afford a computer or can get access through their place of work or education. The lack of universal access is seen as an extremely important barrier to overcome. All the reports identify that without universal access the information society which develops will be undemocratic, as it will be split into 'information haves and have-nots' (EU 2). The commitment to ensuring universal access is stated very strongly in many documents. One example is 'equality of opportunity is a fundamental tenet of American democracy' (USA 3). 'Opportunity' in this quote refers to access to the information superhighway.
 
 **A1.22** Those who do have access to computers are often finding that the cost of using the networked services is prohibitive. This is also acting as a barrier (Denmark).
 
-### Lack of skills
+#### Lack of skills
 
 **A1.23** Another barrier identified is the inability of people to make use of the new technology. Large sections of society currently lack the necessary skills to make use of the possibilities that the information society will hold. Providing access needs to be matched with the provision of training (Australia).
 
-The development towards an information society must not create new inequalities between those who master the technology and understand its potential and those who refuse or are unable to make use of it. (Norway)
+> The development towards an information society must not create new inequalities between those who master the technology and understand its potential and those who refuse or are unable to make use of it. (Norway)
 
-### Legal issues
+#### Legal issues
 
 **A1.24** There are a number of legal issues that also act as barriers to the development of a functioning information society. Copyright issues are particularly problematic, as electronic versions of documents not only can be copied an infinite number of times but may easily be modified for reuse, making it difficult to distinguish the original (Sweden). Other questions to be addressed are authenticity of information and labour legislation in respect of the increased number of home workers, for example.
 
-### Technical barriers
+#### Technical barriers
 
 **A1.25** There are technical barriers which still need to be overcome, such as the development of universal standards which will make all applications able to interact seamlessly. Also, services and applications tend to be designed for use by people who already have considerable technical skills (Japan 1). These services and applications are therefore not easy to use by those who have fewer technical skills (Germany 1).
 
-### Investment required/infrastructure required
+#### Investment required/infrastructure required
 
 **A1.26** There are many countries which do not currently have the necessary infrastructure to support a full-scale information society. At present the necessary infrastructure may be found only in urban areas of high population. This is particularly the case in the more rural countries such as Ireland and Thailand (Ireland, Thailand).
 
-## Overcoming the barriers to the information society
+### Overcoming the barriers to the information society
 
 **A1.27** Across the reports, there is surprising similarity in suggested policies which would assist the move into an information society. These policies generally concentrate on overcoming the barriers that have been identified above.
 
-### Awareness
+#### Awareness
 
 **A1.28** The public and industry will be made more aware of the information society and its implications through the adoption of two main policies. Firstly, there will be a move in several countries to set up a national government-funded organisation that will have responsibility for raising awareness of the information society with the public and with commercial organisations (Ireland, Iceland). Secondly, government institutions at both national and local level must start to use information and communications technologies themselves, in order to be demonstrators and so lead the way for the rest of society (Thailand, EU 2).
 
-Since the government is an important element of the economy and society, and public services provided by the government are essential for daily life, the dissemination of information systems in the public sector serves as a basis for the same process in the overall society. (Japan 2)
+> Since the government is an important element of the economy and society, and public services provided by the government are essential for daily life, the dissemination of information systems in the public sector serves as a basis for the same process in the overall society. (Japan 2)
 
-### Access
+#### Access
 
 **A1.29** The development of physical access points is generally again touched upon in two ways. There is a move to ensure that access for all who require it in their homes is available at a reasonable cost (Canada 1, EU 3). There is also a call for strong legislation or suggestions that 'local access points are needed to allow everyone to plug into the networks of knowledge and information' (EU 1). Typically these access points will be provided for free (Denmark). The location of these access points will be in public buildings such as libraries, schools and government offices. (The issue of access points in public libraries will be discussed more fully below.) These local community access points are strongly identified as having a key role to play in preventing the development of a society divided between information haves and have-nots (USA 1).
 
-### Skills
+#### Skills
 
 **A1.30** A considerable amount of attention is given to the need for all citizens to have the opportunity to develop the skills that they will require to participate fully in the information society:
 
-It is therefore of decisive importance that adults are also offered suitable facilities for acquiring the necessary knowledge and skills irrespective of whether this is given priority by employers. (Norway)
+> It is therefore of decisive importance that adults are also offered suitable facilities for acquiring the necessary knowledge and skills irrespective of whether this is given priority by employers. (Norway)
 
 **A1.31** Ways to achieve this are suggested at either a local or a national level or both. At a national level, one example is the Irish move to develop a 'national learning initiative' (Ireland). Such national initiatives generally concentrate on ensuring that all education facilities incorporate the applicable ICT into their teaching. The local-level approach concentrates on the development of the 'lifelong learning society', in which those outside institutional education will have the opportunity to develop the necessary skills over the networks or through work or local education/training initiatives (Thailand).
 
-### Infrastructure
+#### Infrastructure
 
 **A1.32** Policy concerning infrastructure concentrates on the details of how it will be funded. Most countries have adopted an approach that combines a mixture of public guidance and commercial money. The very influential Bangemann Report states that infrastructure must now be developed solely by commercial organisations, without 'financial assistance, subsidies, dirigisme, or protectionism' (EU 2).
 
-### Technical and legal issues
+#### Technical and legal issues
 
 **A1.33** To overcome the current legal problems there are recommendations that new laws be drawn up which will simplify the situation - in particular with consideration to copyright issues (Germany 1).
 
 **A1.34** One suggestion for overcoming the technical barriers is the development of a government-funded research strategy to look at these issues. This will take place in tandem with a publicity campaign to convince industry of the importance of overcoming these barriers (Canada 1).
 
-## Some roles for the public library
+### Some roles for the public library
 
 **A1.35** A number of reports identify special roles for public libraries in their information societies. The most typical roles are:
 
@@ -2596,53 +2584,53 @@ It is therefore of decisive importance that adults are also offered suitable fac
 
 - knowledge providers.
 
-### Libraries as access points
+#### Libraries as access points
 
 **A1.36** A large number of the reports strongly identify public libraries as being highly suitable locations for public access points to the information superhighway (Australia, Canada 1, Finland, Germany 1, Sweden, Thailand, USA 1, 3).
 
-For the large number of Danes who do not have the possibility of using a computer at work there must be alternative opportunities to become familiar with this basic tool of the information society and have access to its information network. In this respect adult education and the public libraries shall be the principal instruments. (Denmark)
+> For the large number of Danes who do not have the possibility of using a computer at work there must be alternative opportunities to become familiar with this basic tool of the information society and have access to its information network. In this respect adult education and the public libraries shall be the principal instruments. (Denmark)
 
-Every individual in this country should have the opportunity to participate on the Information Superhighway by the year 2000. The quickest, most efficient way to do this is to bring the Information Superhighway to the neighbourhood - to schools, libraries and community centres. (USA 3)
+> Every individual in this country should have the opportunity to participate on the Information Superhighway by the year 2000. The quickest, most efficient way to do this is to bring the Information Superhighway to the neighbourhood - to schools, libraries and community centres. (USA 3)
 
 **A1.37** There is often no mention of how these access points will be funded. However, there are a few reports which do call for considerable investment in the public library system in order for it to fulfil the role of the information net.
 
-The Expert Committee saw libraries as a crucial success factor of the information society, and it recommends that the whole library system must be rapidly be brought within the reach of the network services. Adequate equipment and telecommunication links as well as the existence of necessary expertise in both research and public libraries must be guaranteed. (Finland)
+> The Expert Committee saw libraries as a crucial success factor of the information society, and it recommends that the whole library system must be rapidly be brought within the reach of the network services. Adequate equipment and telecommunication links as well as the existence of necessary expertise in both research and public libraries must be guaranteed. (Finland)
 
-The Expert Group recommends, that, with the spread of broadband infrastructure, broadband links be provided to all schools' libraries and medical and community centres by the year 2001.The Group recommends that connections be funded on a dollar-for-dollar basis by the State/Territory and Commonwealth Governments. (Australia)
+> The Expert Group recommends, that, with the spread of broadband infrastructure, broadband links be provided to all schools' libraries and medical and community centres by the year 2001.The Group recommends that connections be funded on a dollar-for-dollar basis by the State/Territory and Commonwealth Governments. (Australia)
 
 **A1.38** Another country that explicitly states its support for libraries is Singapore. As part of Library 2000, Singapore's public libraries will be redeveloped so they can support the island's information society more effectively. This will involve creating a
 
-'network of libraries without walls' that enables access to information and resources from anywhere at any time. To do this, 500 libraries and information centre will be linked by a computer network which will connect them to overseas libraries and databases. (Singapore 2)
+> 'network of libraries without walls' that enables access to information and resources from anywhere at any time. To do this, 500 libraries and information centre will be linked by a computer network which will connect them to overseas libraries and databases. (Singapore 2)
 
-### Librarians as teachers/trainers
+#### Librarians as teachers/trainers
 
 **A1.39** Public libraries are identified as places where people can gain the skills that they need to play a part on the information superhighway. The first scenario of how this might happen is an extension of the access point role whereby the library acts as the means through which people get access to the training provided over the information superhighway (Denmark, Australia). The second scenario is librarians themselves providing the training which will be required (Canada 2).
 
-Public access points will be vital training mechanisms, but formal training mechanisms may also be needed for some key community trainers such as librarians and teachers. (Australia)
+> Public access points will be vital training mechanisms, but formal training mechanisms may also be needed for some key community trainers such as librarians and teachers. (Australia)
 
-### Knowledge managers
+#### Knowledge managers
 
 **A1.40** Public libraries are identified as being important managers of the new information resources - or, in the terms of the Swedish report, 'information pilots of the future in the ocean of knowledge'. The Danes more explicitly spell out this role:
 
-The libraries' role and working conditions shall be re-evaluated in the light of a development where electronic publications gradually take over the role of magazines and books. The libraries shall act as intermediaries and play a leading role in helping users to navigate through an increasing flood of information. (Denmark).
+> The libraries' role and working conditions shall be re-evaluated in the light of a development where electronic publications gradually take over the role of magazines and books. The libraries shall act as intermediaries and play a leading role in helping users to navigate through an increasing flood of information. (Denmark).
 
 **A1.41** This role is also seen as vitally important in Singapore:
 
-In the age of information overload, the job of the librarian in the next century will be to point us in the right direction, where to look and help concentrate the information that we need, and to do all this in an attractive, even entertaining, way. (Singapore 3)
+> In the age of information overload, the job of the librarian in the next century will be to point us in the right direction, where to look and help concentrate the information that we need, and to do all this in an attractive, even entertaining, way. (Singapore 3)
 
 **A1.42** It is interesting to note here that the emphasis in Singapore is not only to provide new services, but also to provide them in a 'customer-orientated' manner (Singapore 3).
 
-### Making content available
+#### Making content available
 
 **A1.43** Another role foreseen for libraries (not just specifically public libraries) is that of information providers. There are recommendations in a number of reports that library content - i.e. libraries' books and other resources - be made available in electronic form.
 
-Emphasis should be placed on making all book and magazine files in the country's libraries accessible to everyone in electronic form. (Iceland)
+> Emphasis should be placed on making all book and magazine files in the country's libraries accessible to everyone in electronic form. (Iceland)
 
 **A1.44** Although again not specifically mentioning public libraries, there are recommendations that the collections of cultural institutions be available in digital form. A Canadian report states that
 
-collections have been built, preserved and made available at public expense. They document and allow us to appreciate the cultural diversity and wealth of expression which is Canada. Digitalisation of these collections offers a unique opportunity to make them available to Canadians across the country. (Canada 1)
+> collections have been built, preserved and made available at public expense. They document and allow us to appreciate the cultural diversity and wealth of expression which is Canada. Digitalisation of these collections offers a unique opportunity to make them available to Canadians across the country. (Canada 1)
 
-## Brief summary
+### Brief summary
 
 - The reports that were used in this review uniformly revealed a sense of urgency in the need to prepare for the development of the information society.
 
@@ -2654,9 +2642,9 @@ collections have been built, preserved and made available at public expense. The
 
 - Public libraries are being seen not only as a means to implement these policies, but also as a vitally important component of an effective information society:
 
-In the 21st century, the basis of all wealth and achievement will be knowledge and culture. The cities which contribute most to human civilisation will be those which are best able to educate and organise their people, attract talent from all over the world, make use of available existing knowledge, originate new knowledge and apply them sensibly. Public libraries of a new kind will play a vital role in creating and sustaining such dynamic human communities. (Singapore 3)
+> In the 21st century, the basis of all wealth and achievement will be knowledge and culture. The cities which contribute most to human civilisation will be those which are best able to educate and organise their people, attract talent from all over the world, make use of available existing knowledge, originate new knowledge and apply them sensibly. Public libraries of a new kind will play a vital role in creating and sustaining such dynamic human communities. (Singapore 3)
 
-## References
+### References
 
 **Australia**
 
@@ -2664,11 +2652,13 @@ Broadband Services Expert Group (1994). *Networking Australia's Future: Final Re
 
 **Canada**
 
-Information Highway Advisory Council Secretariat (1996). *Building the Information Society: Moving Canada into the 21st Century * (online). Available at <http://strategis.ic.gc.ca/SSG/ih01103e.html> (accessed 29 January 1998).
-Please note this url has been updated and therefore is different to the url published in the paper copy of this report.*
+1. Information Highway Advisory Council Secretariat (1996). *Building the Information Society: Moving Canada into the 21st Century* (online). Available at <http://strategis.ic.gc.ca/SSG/ih01103e.html> (accessed 29 January 1998).
 
-Information Highway Advisory Council Secretariat (1995). * Connection, Community, Content: The Challenge of the Information Highway * (online). Available at <http://strategis.ic.gc.ca/SSG/ih01070e.html(accessed> 29 January 1998).
-Please note this url has been updated and therefore is different to the url published in the paper copy of this report.*
+   *Please note this url has been updated and therefore is different to the url published in the paper copy of this report.*
+
+2. Information Highway Advisory Council Secretariat (1995). *Connection, Community, Content: The Challenge of the Information Highway* (online). Available at <http://strategis.ic.gc.ca/SSG/ih01070e.html> (accessed 29 January 1998).
+
+   *Please note this url has been updated and therefore is different to the url published in the paper copy of this report.*
 
 **Denmark**
 
@@ -2676,11 +2666,11 @@ Ministry of Research (1994). *Info-Society 2000* (online). Available at <http://
 
 **European Union**
 
-Information Society Forum (1996). *Networks for People and their Communities: Making the Most of the Information Society in the European Community * (online). Available at <http://www.ispo.cec.be/infoforum/pub.html> (accessed 21 May 1997).
+1. Information Society Forum (1996). *Networks for People and their Communities: Making the Most of the Information Society in the European Community* (online). Available at <http://www.ispo.cec.be/infoforum/pub.html> (accessed 21 May 1997).
 
-Bangemann, M., et al. (1994). * Europe and the Global Information Society. Recommendations to the European Council *(online). Available at <http://www.ispo.cec.be/infosoc/backg/bangeman.html> (accessed 20 May 1997).
+2. Bangemann, M., et al. (1994). *Europe and the Global Information Society. Recommendations to the European Council* (online). Available at <http://www.ispo.cec.be/infosoc/backg/bangeman.html> (accessed 20 May 1997).
 
-Pigott, I. (1997). * Green Paper on the Role of Libraries in the Information Society* (online). Available at <http://www2.echo.lu/libraries/en/green.html> (accessed 23 May 1997).
+3. Pigott, I. (1997). *Green Paper on the Role of Libraries in the Information Society* (online). Available at <http://www2.echo.lu/libraries/en/green.html> (accessed 23 May 1997).
 
 **Finland**
 
@@ -2688,9 +2678,9 @@ Pigott, I. (1997). * Green Paper on the Role of Libraries in the Information Soc
 
 **Germany**
 
-Council for Research, Technology and Innovation (1995). *The Information Society: Opportunities, Innovations and Challenges. Assessment and Recommendations *. Bonn: Ministry of Education, Science, Research and Technology.
+1. Council for Research, Technology and Innovation (1995). *The Information Society: Opportunities, Innovations and Challenges. Assessment and Recommendations*. Bonn: Ministry of Education, Science, Research and Technology.
 
-Federal Ministry of Economics (1996). * Info 2000: Germany's Way to the Information Society* (online). Available at <http://www.bmwi-info2000.de/gip/programme/info2000/info2000_e.html> (accessed 23 May 1997).
+2. Federal Ministry of Economics (1996). *Info 2000: Germany's Way to the Information Society* (online). Available at <http://www.bmwi-info2000.de/gip/programme/info2000/info2000_e.html> (accessed 23 May 1997).
 
 **Iceland**
 
@@ -2698,14 +2688,15 @@ Federal Ministry of Economics (1996). * Info 2000: Germany's Way to the Informat
 
 **Ireland**
 
-Information Society Steering Committee (1996). *Information Society Ireland: Strategy for Action * (online). Dublin: Department of Enterprise and Employment, Irish Government. Available at <http://www.forfas.ie/infosoc/> (accessed 29 January 1998).
+Information Society Steering Committee (1996). *Information Society Ireland: Strategy for Action* (online). Dublin: Department of Enterprise and Employment, Irish Government. Available at <http://www.forfas.ie/infosoc/> (accessed 29 January 1998).
+
 *Please note this url has been updated and therefore is different to the url published in the paper copy of this report.*
 
 **Japan**
 
-Telecommunications Council (1994). *Reforms toward the Intellectually Creative Society of the 21st Century * (online). Available at <http://www.mpt.go.jp/Report/Report1993No5/contents.html> (accessed 30 June 1997).
+1. Telecommunications Council (1994). *Reforms toward the Intellectually Creative Society of the 21st Century* (online). Available at <http://www.mpt.go.jp/Report/Report1993No5/contents.html> (accessed 30 June 1997).
 
-Ministry of International Trade and Industry (1994). * Program for Advanced Information Infrastructure* (online). Available at <http://www.glocom.ac.jp/NEWS/MITI-doc.html> (accessed 30 June 1997).
+2. Ministry of International Trade and Industry (1994). *Program for Advanced Information Infrastructure* (online). Available at <http://www.glocom.ac.jp/NEWS/MITI-doc.html> (accessed 30 June 1997).
 
 **Netherlands**
 
@@ -2717,12 +2708,13 @@ Ministry of Transport and Communications (1997). *The Norwegian Way to the Infor
 
 **Singapore**
 
-*IT 2000 - A Vision of an Intelligent Island * (n.d.) (online). Available at <http://www.ncb.gov.sg/ncb/vision.asp> (accessed 20 May 1997).
+1. *IT 2000 - A Vision of an Intelligent Island* (n.d.) (online). Available at <http://www.ncb.gov.sg/ncb/vision.asp> (accessed 20 May 1997).
 
-* The Library 2000 Report * (n.d.) (online). Available at <http://www.asianconnect.com.8080/library/gw/lib-12000.pl> (accessed 8 July 1997).
-* N.B. unable to acess site as of 29 January 1998 *
+2. *The Library 2000 Report* (n.d.) (online). Available at <http://www.asianconnect.com.8080/library/gw/lib-12000.pl> (accessed 8 July 1997).
 
-Yeo, G. (Minister for Information and the Arts) (1996). * Libraries for a Renaissance City* (speech) (online). Available at <http://www.gov.sg/mita/speech/speeches/v20n4011.htm> (accessed 8 July 1997).
+   *N.B. unable to acess site as of 29 January 1998*
+
+3. Yeo, G. (Minister for Information and the Arts) (1996). *Libraries for a Renaissance City* (speech) (online). Available at <http://www.gov.sg/mita/speech/speeches/v20n4011.htm> (accessed 8 July 1997).
 
 **Sweden**
 
@@ -2730,32 +2722,33 @@ Swedish IT Commission (1995). *Communication Without Frontiers* (online). Availa
 
 **Thailand**
 
-National Information Technology Committee (n.d.). *Social Equity and Prosperity: Thailand IT Policy into the 21st Century * (online). Available at <http://www.nitc.go.th/itplan/itplane.html> (accessed 21 May 1997).
-* N.B. unable to acess site as of 29 January 1998*
+National Information Technology Committee (n.d.). *Social Equity and Prosperity: Thailand IT Policy into the 21st Century* (online). Available at <http://www.nitc.go.th/itplan/itplane.html> (accessed 21 May 1997).
+
+*N.B. unable to acess site as of 29 January 1998*
 
 **USA**
 
-United States Advisory Council on the National Information Structure (1996). *A Nation of Opportunity: Realising the Promise of the Information Superhighway * (online). Washington, DC: National Telecommunications and Information Administration, US Department of Commerce. Available at <http://www.benton.org/Library/KickStart/nation.home.html> (accessed 20 May 1997).
+1. United States Advisory Council on the National Information Structure (1996). *A Nation of Opportunity: Realising the Promise of the Information Superhighway* (online). Washington, DC: National Telecommunications and Information Administration, US Department of Commerce. Available at <http://www.benton.org/Library/KickStart/nation.home.html> (accessed 20 May 1997).
 
-(1994). * Libraries and the NII: Draft for Public Comment *(online). Available at <http://ifla.inist.fr/ifla/documents/infopol/us/niilibry.txt> (accessed 20 May 1997).
+2. (1994). *Libraries and the NII: Draft for Public Comment* (online). Available at <http://ifla.inist.fr/ifla/documents/infopol/us/niilibry.txt> (accessed 20 May 1997).
 
-United States Advisory Council on the National Information Structure (1996). * KickStart Initiative: Connecting America's Communities to the Information Superhighway*(online). Washington, DC: National Telecommunications and Information Administration, US Department of Commerce. Available at <http://www.benton.org/Library/KickStart/kick.home.html> (accessed 20 May 1997).
+3. United States Advisory Council on the National Information Structure (1996). *KickStart Initiative: Connecting America's Communities to the Information Superhighway* (online). Washington, DC: National Telecommunications and Information Administration, US Department of Commerce. Available at <http://www.benton.org/Library/KickStart/kick.home.html> (accessed 20 May 1997).
 
 ---
 
 ## 2 Appendix Qualitative research on library users
 
-## Aims of this study
+### Aims of this study
 
 **A2.1** A considerable amount of quantitative research exists which provides detailed knowledge of current library usage patterns. Chapter 2 in this report presents the results of research carried out to gain a qualitative understanding of user needs and motivations, and to investigate reactions to potential developments of new technology and networked libraries. This research is intended to provide directional guidance for the implementation of the report .
 
 **A2.2** Specific application concepts were identified and tested out, assessing appeal, relevance and potential impact among key target groups. Fieldwork was carried out in four different locations, selected to represent a range of library services: a small local library, a main central library, a library in a deprived inner-city area, and a rural library. The methodology used is outlined at the end of this appendix.
 
-## User attitudes
+### User attitudes
 
 **A2.3** As background to the main findings presented in Chapter 2, this section outlines perceptions of the existing library service among our sample.
 
-## Perceived role
+### Perceived role
 
 **A2.4** The public library was perceived to be a keystone in each local community, and there was a common understanding as to its role and purpose. The library was seen mainly as a place to borrow books, but there was a tremendous respect and appreciation of the special space it provides. Other aspects which users perceived as important were:
 
@@ -2775,7 +2768,7 @@ United States Advisory Council on the National Information Structure (1996). * K
 
 **A2.5** While the library was known to be the place where local culture and history are preserved, and people had drawn on this service from time to time, this function was more recessive.
 
-## Imagery
+### Imagery
 
 **A2.6** The imagery was dominated by the large-scale presence of books, but other attributes associated with the library were:
 
@@ -2795,17 +2788,17 @@ United States Advisory Council on the National Information Structure (1996). * K
 
 **A2.7** A few younger respondents held the view that the library tended to have a 'downbeat' image and to be full of people killing time when they had nothing else to do. They thought that it needed to become much more mainstream, pushing itself forward and leading with new media rather than lagging.
 
-## User satisfaction
+### User satisfaction
 
 **A2.8** In general, people's experiences were based on one or two libraries in their immediate vicinity, so they were not generally aware of any wide variations in quality of service. There was a tremendous amount of goodwill expressed towards the local library. Satisfaction with the service was generally high, and also with the library environment. Any dissatisfaction was at a low level and usually about lack of comfortable seating, poor layout/labelling, and slowness of supplying a book on order from another library.
 
-## Principal concerns
+### Principal concerns
 
 **A2.9** The public library was perceived to be under increasing financial pressure, as evidenced by restricted opening hours, closure of some small libraries, and apparent lack of newly published titles in bookstock.
 
 **A2.10** Given this view, for some people the concept of the introduction of IT seemed unrealistic, and the funding of it became a major issue for them.
 
-## Methodology
+### Methodology
 
 **A2.11** The research programme was in two stages. In Stage 1, concepts were developed by consolidating existing thinking and carrying out a combination of in-depth interviews and brainstorming among key individuals, as well as paying a visit to a leading-edge library. A workshop was held among futurists and technologists, and included individuals whose specialisms were in the fields of education and language as well as advanced services in IT. In addition, twenty experts were consulted representing LIC members, librarians, education, small businesses (including Business in the Community), local government, technologists and futurists.
 
@@ -2819,91 +2812,92 @@ United States Advisory Council on the National Information Structure (1996). * K
 
 ## 3 Appendix Acknowledgements
 
-## Members of the working group
+### Members of the working group
 
-Chairman: *Matthew Evans *, Chairman of Faber and Faber and The Library and Information Commission
-Vice-chairman: * Professor Mel Collier *, De Montfort University (to July 1997); Dawson Holdings PLC (from August 1997)
-Project leader: * John Dolan *, Head of Central Library, Birmingham City Council
+- Chairman: *Matthew Evans*, Chairman of Faber and Faber and The Library and Information Commission
+- Vice-chairman: *Professor Mel Collier*, De Montfort University (to July 1997); Dawson Holdings PLC (from August 1997)
+- Project leader: *John Dolan*, Head of Central Library, Birmingham City Council
 
-* Richard Bent *, HM Treasury; now Department of Trade and Industry
-* Robert Craig *, Director, Scottish Library and Information Council
-* Lorcan Dempsey *, Director, UK Office for Library and Information Networking
-* John Diamond *, Journalist
-* Sir Brian Follett *, Vice-chancellor, Warwick University
-* Margaret Haines *, Principal Adviser, Library and Information Commission
-* Grace Kempster *, Chief Librarian, Leeds City Council
-* Richard Livesey-Haworth *, Group Executive Director, ICL plc
-* Bill Macnaught *, Director of Libraries and Arts, Gateshead Metropolitan Borough Council
-* Dr Robert Sabin *, Vision Campaign Project Manager, BT
-* Linda Tomos *, Director, Wales Information Network, Department of Information and Library Studies, University of Wales Aberystwyth
-* Peter Wienand*, Farrar & Co.
+- *Richard Bent*, HM Treasury; now Department of Trade and Industry
+- *Robert Craig*, Director, Scottish Library and Information Council
+- *Lorcan Dempsey*, Director, UK Office for Library and Information Networking
+- *John Diamond*, Journalist
+- *Sir Brian Follett*, Vice-chancellor, Warwick University
+- *Margaret Haines*, Principal Adviser, Library and Information Commission
+- *Grace Kempster*, Chief Librarian, Leeds City Council
+- *Richard Livesey-Haworth*, Group Executive Director, ICL plc
+- *Bill Macnaught*, Director of Libraries and Arts, Gateshead Metropolitan Borough Council
+- *Dr Robert Sabin*, Vision Campaign Project Manager, BT
+- *Linda Tomos*, Director, Wales Information Network, Department of Information and Library Studies, University of Wales Aberystwyth
+- *Peter Wienand*, Farrar & Co.
 
 **Observers**
-*Sally Booth * CBE, Department for Culture, Media and Sport
-* Neville Mackay *, Department for Culture, Media and Sport
 
-## Other participants
+- *Sally Booth* CBE, Department for Culture, Media and Sport
+- *Neville Mackay*, Department for Culture, Media and Sport
+
+### Other participants
 
 The working group broke into smaller groups to prepare each chapter, and we are extremely grateful to the following, who joined in, gave their time, and made significant contributions to the finished report:
 
-* Zohra Ahed *
-Chris Armstrong *, Centre for Information Quality Management
-* Chris Batt *, Borough Libraries and Museum Officer, London Borough of Croydon
-* Leigh Brownsword *, Pentagram Design Ltd
-* Professor Peter Brophy *, Head of the Centre For Research in Library and Information Management, University of Central Lancashire
-* Bob Christie *, Society of Information Technology Management
-* Dr Bob Cooper *, Strategy Director, UKERNA
-* Revd Graham Cornish *, British Library
-* Joe Crofts *, BT
-* Guy Daines *, Head of Professional Practice, Library Association
-* Philippa Dobson *, Head of Information Services, Leeds Library and Information Services
-* Jane Drabble *, Director of Education, BBC
-* Jonathan Drori *, Head of Digital Media and New Learning Channels, BBC
-* Professor Judith Elkin *, Dean, Faculty of Computing and Information Studies, University of Central England
-* Ian Everall *, Public Library Services Manager, Walsall Metropolitan District Council
-* Leo Favret *, Library Operations Manager, Bromley Leisure Services
-* Anne Fisher *, Policy Adviser, Library and Information Commission
-* Shelagh Fisher *, Principal Lecturer, Centre for Research in Library and Information Management, University of Central Lancashire
-* Brian Gambles *, Head of Information Management and Networking, Birmingham Library Services
-* Vivien Griffiths *, Assistant Director, Libraries and Learning, Birmingham City Council
-* Chris Hart *, BT
-* Frances Hendrix *, Director, LASER
-* David Inglis *, Director, Digital Library Project, British Library
-* Graham Jessop *, Financial Services Manager, West Sussex County Council
-* Helen Kilpatrick *, County Treasurer, West Sussex County Council
-* Dr Brian Lang *, Chief Executive, British Library
-* Nigel Macartney *, Director, British Library Research and Innovation Centre
-* Martin Molloy *, County Librarian Archive and Arts Officer, Derbyshire County Council
-* John Neighbour *, BT
-* Sandy Norman *, Information Manager, Library Association
-* Sarah Ormes *, Research Officer, UKOLN
-* Steve Pollock *, Head of Learning Support, BBC
-* Sue Reeder *, Head of Personnel and Member Services, Hertfordshire Libraries, Arts and Information
-* David Ruse *, Chair, Project EARL
-* Lynda Samuels *, Market Research and Planning Consultant
-* Sue Schreiber *, Business Analyst, ICL
-* Ross Shimmon *, Chief Executive, Library Association
-* Anthony Tilke *, Professional Adviser, Youth and School Libraries, Library Association
-* Pearl Valentine *, Chief Librarian, Northern Ireland North Eastern Education and Library Board
-* Rob Wirszycz *, Director General, Computing Services and Software Associates
-* Chris Yapp *, Manging Consultant, Lifelong Learning, ICL
+- *Zohra Ahed*
+- *Chris Armstrong*, Centre for Information Quality Management
+- *Chris Batt*, Borough Libraries and Museum Officer, London Borough of Croydon
+- *Leigh Brownsword*, Pentagram Design Ltd
+- *Professor Peter Brophy*, Head of the Centre For Research in Library and Information Management, University of Central Lancashire
+- *Bob Christie*, Society of Information Technology Management
+- *Dr Bob Cooper*, Strategy Director, UKERNA
+- *Revd Graham Cornish*, British Library
+- *Joe Crofts*, BT
+- *Guy Daines*, Head of Professional Practice, Library Association
+- *Philippa Dobson*, Head of Information Services, Leeds Library and Information Services
+- *Jane Drabble*, Director of Education, BBC
+- *Jonathan Drori*, Head of Digital Media and New Learning Channels, BBC
+- *Professor Judith Elkin*, Dean, Faculty of Computing and Information Studies, University of Central England
+- *Ian Everall*, Public Library Services Manager, Walsall Metropolitan District Council
+- *Leo Favret*, Library Operations Manager, Bromley Leisure Services
+- *Anne Fisher*, Policy Adviser, Library and Information Commission
+- *Shelagh Fisher*, Principal Lecturer, Centre for Research in Library and Information Management, University of Central Lancashire
+- *Brian Gambles*, Head of Information Management and Networking, Birmingham Library Services
+- *Vivien Griffiths*, Assistant Director, Libraries and Learning, Birmingham City Council
+- *Chris Hart*, BT
+- *Frances Hendrix*, Director, LASER
+- *David Inglis*, Director, Digital Library Project, British Library
+- *Graham Jessop*, Financial Services Manager, West Sussex County Council
+- *Helen Kilpatrick*, County Treasurer, West Sussex County Council
+- *Dr Brian Lang*, Chief Executive, British Library
+- *Nigel Macartney*, Director, British Library Research and Innovation Centre
+- *Martin Molloy*, County Librarian Archive and Arts Officer, Derbyshire County Council
+- *John Neighbour*, BT
+- *Sandy Norman*, Information Manager, Library Association
+- *Sarah Ormes*, Research Officer, UKOLN
+- *Steve Pollock*, Head of Learning Support, BBC
+- *Sue Reeder*, Head of Personnel and Member Services, Hertfordshire Libraries, Arts and Information
+- *David Ruse*, Chair, Project EARL
+- *Lynda Samuels*, Market Research and Planning Consultant
+- *Sue Schreiber*, Business Analyst, ICL
+- *Ross Shimmon*, Chief Executive, Library Association
+- *Anthony Tilke*, Professional Adviser, Youth and School Libraries, Library Association
+- *Pearl Valentine*, Chief Librarian, Northern Ireland North Eastern Education and Library Board
+- *Rob Wirszycz*, Director General, Computing Services and Software Associates
+- *Chris Yapp*, Manging Consultant, Lifelong Learning, ICL
 
 We consulted widely as we wrote the report, and John Dolan and others addressed many groups. In addition we arranged focus groups in different parts of the UK to address specific areas of the plan. We are grateful to all those people who joined in, and also to the following people who gave their valuable advice:
 
-* John Blagden *, Chair, LINC
-* William Blomfield *, BT
-* Sir Charles Chadwyck-Healey * Bart., Information for All
-* Martin Dudley *, Hertfordshire County Council/Information for All
-* Hilary Hammond *, Director of Arts and Libraries, * Jane Churley *, Principal Librarian, * John Creber *, Principal Assistant Director, Norfolk County Libraries
-* Kevin Harris *, Information Manager, Community Development Foundation
-* Graham Jordan *, Director, Cabinet Office Central IT Unit
-* John Lewis *, Principal Consultant, Admiral Managment Services Ltd (for the Computer Harmonisation Project Board, Northern Ireland)
-* Dougal McInnes *, Local Government Association
-* Bob McKee *, Assistant Chief Executive, Solihull Metropolitan Borough Council
-* David Owen *, Director, Libraries and Theatres, Manchester City Council
-* Ursula Owen *, Education Extra
-* David Ritchie *, Regional Director, Government Office for the West Midlands
-* Ken Worpole *, Comedia
+- *John Blagden*, Chair, LINC
+- *William Blomfield*, BT
+- *Sir Charles Chadwyck-Healey* Bart., Information for All
+- *Martin Dudley*, Hertfordshire County Council/Information for All
+- *Hilary Hammond*, Director of Arts and Libraries, *Jane Churley*, Principal Librarian, *John Creber*, Principal Assistant Director, Norfolk County Libraries
+- *Kevin Harris*, Information Manager, Community Development Foundation
+- *Graham Jordan*, Director, Cabinet Office Central IT Unit
+- *John Lewis*, Principal Consultant, Admiral Managment Services Ltd (for the Computer Harmonisation Project Board, Northern Ireland)
+- *Dougal McInnes*, Local Government Association
+- *Bob McKee*, Assistant Chief Executive, Solihull Metropolitan Borough Council
+- *David Owen*, Director, Libraries and Theatres, Manchester City Council
+- *Ursula Owen*, Education Extra
+- *David Ritchie*, Regional Director, Government Office for the West Midlands
+- *Ken Worpole*, Comedia
 
 I am very grateful to everyone on the working group. We came together in a hurry, and had just three months to deliver our report to the government. Everyone worked extremely hard, and under a great deal of pressure managed to keep not only their sense of humour but also clear minds about what we wanted to do. This was undoubtedly helped by the fact we had a shared vision of what we wanted for the public library sector.
 
@@ -2913,7 +2907,7 @@ Bob Davenport, the editor, took the whole thing in a raw and unfinished state an
 
 Finally, I come to John Dolan, the project leader. John was seconded from the Central Library in Birmingham in April 1997 for four months, and I know that everyone on the working group will agree with me when I say that without his work this report would not exist. He approached the project with a calmness and an intelligence that everybody responded to; he has my gratitude, and the thanks of the entire working group.
 
-* Matthew Evans *, July 1997
+*Matthew Evans*, July 1997
 
 ---
 
@@ -2939,7 +2933,7 @@ The overall aim of the Working Group will be to report to Government on the step
 
 - how training and development requirements might be met.
 
-The Public Libraries Review highlights some particularly important IT developments, which the Group will need to take into account in framing its recommendations. The relationship of a public libraries network to the British Library's electronic services, including its programme of text digitisation, will need to be carefully examined. The impact of the Government's IT for All and * government.direct * programmes and how public libraries can contribute to these initiatives should also be considered with the relevant agencies and departments.
+The Public Libraries Review highlights some particularly important IT developments, which the Group will need to take into account in framing its recommendations. The relationship of a public libraries network to the British Library's electronic services, including its programme of text digitisation, will need to be carefully examined. The impact of the Government's IT for All and *government.direct* programmes and how public libraries can contribute to these initiatives should also be considered with the relevant agencies and departments.
 
 Because of the range and diversity of the issues and interests involved, the Working Group will not itself aim to be representative, but will be a small team drawing on the advice of a number of specialist sub-groups focused on particular tasks or problems.
 
@@ -2947,191 +2941,200 @@ Because of the range and diversity of the issues and interests involved, the Wor
 
 ## 5 Appendix Glossary
 
-The definitions of networking terms included below are not intended to be technically rigorous but will serve to provide the necessary understanding for the purposes of this report. Terms in * italics* have a glossary entry of their own.
+The definitions of networking terms included below are not intended to be technically rigorous but will serve to provide the necessary understanding for the purposes of this report. Terms in *italics* have a glossary entry of their own.
 
-**ATM** Asynchronous Transfer Mode: a communications network using ATM technology enables *multimedia* services of all kinds to be delivered at high rates of use.
+- **ATM** Asynchronous Transfer Mode: a communications network using ATM technology enables *multimedia* services of all kinds to be delivered at high rates of use.
 
-**bandwidth** A term used to describe how much data you can send through a connection to the *Internet *, measured in * bits * per second (or, more usually, * kilobits per second * or * megabits per second*).
+- **bandwidth** A term used to describe how much data you can send through a connection to the *Internet*, measured in *bits* per second (or, more usually, *kilobits per second* or *megabits per second*).
 
-**bit** The basic unit of information used by computers: the status 0 or 1 in the binary number system.
+- **bit** The basic unit of information used by computers: the status 0 or 1 in the binary number system.
 
-**broadband** A transmission medium capable of supporting a wide range of frequencies, typically from audio up to video frequencies.
+- **broadband** A transmission medium capable of supporting a wide range of frequencies, typically from audio up to video frequencies.
 
-**broadband switching** The ability to direct traffic around a *broadband network* to a variety of locations, as opposed to using point-to-point facilities.
+- **broadband switching** The ability to direct traffic around a *broadband network* to a variety of locations, as opposed to using point-to-point facilities.
 
-**browser** Software used to access information from the *World Wide Web*.
+- **browser** Software used to access information from the *World Wide Web*.
 
-**bursty** Data transmission across a communications *network* is described as a 'bursty' if, rather than a steady flow of data, periods of inactivity are followed by a big burst of traffic. Modern networks can be designed to handle this pattern of traffic in an efficient and cost-effective manner.
+- **bursty** Data transmission across a communications *network* is described as a 'bursty' if, rather than a steady flow of data, periods of inactivity are followed by a big burst of traffic. Modern networks can be designed to handle this pattern of traffic in an efficient and cost-effective manner.
 
-**cache** A server used to hold a local copy of frequently accessed information so that it does not have to be retrieved from the network - particularly, in the context of this report, as a means of managing access to *Internet* sites more efficiently.
+- **cache** A server used to hold a local copy of frequently accessed information so that it does not have to be retrieved from the network - particularly, in the context of this report, as a means of managing access to *Internet* sites more efficiently.
 
-**connectivity** The state of being interconnected.
+- **connectivity** The state of being interconnected.
 
-**dial-up services** Services accessed by using telephone lines or *ISDN * networks to connect a computer to the * Internet*.
+- **dial-up services** Services accessed by using telephone lines or *ISDN* networks to connect a computer to the *Internet*.
 
-**domain** The part of the *Internet* address that specifies a computer's location in the world. The address is written as a series of names separated by full stops. Some of the most common top-level domains are:
+- **domain** The part of the *Internet* address that specifies a computer's location in the world. The address is written as a series of names separated by full stops. Some of the most common top-level domains are:
 
-.ac.uk academic and research (UK)
+  - .ac.uk academic and research (UK)
 
-.com commercial (US)
+  - .com commercial (US)
 
-.co.uk UK company
+  - .co.uk UK company
 
-.edu education (US)
+  - .edu education (US)
 
-.gov public bodies
+  - .gov public bodies
 
-.mod Ministry of Defence
+  - .mod Ministry of Defence
 
-.net network resource
+  - .net network resource
 
-**eLib** The Electronic Libraries programme, set up by *JISC * to bring about pragmatic technology and communications solutions to improve the range and quality of * HE* library services in the electronic age.
+- **eLib** The Electronic Libraries programme, set up by *JISC* to bring about pragmatic technology and communications solutions to improve the range and quality of *HE* library services in the electronic age.
 
-**e-mail** Electronic mail: an electronic means of communication in which (a) usually text is transmitted, (b) operations include sending, storing, processing, and receiving information, (c) users are allowed to communicate under specified conditions, and (d) messages are held in storage until called for by the addressee.
+- **e-mail** Electronic mail: an electronic means of communication in which (a) usually text is transmitted, (b) operations include sending, storing, processing, and receiving information, (c) users are allowed to communicate under specified conditions, and (d) messages are held in storage until called for by the addressee.
 
-**Ethernet** A cable-based system of communication for *local area networks* that prevents more than one computer transmitting at a time.
+- **Ethernet** A cable-based system of communication for *local area networks* that prevents more than one computer transmitting at a time.
 
-**extranet** A *network * formed by connecting an * intranet* to another network - for example, when two companies decide to share information about design and supply.
+- **extranet** A *network* formed by connecting an *intranet* to another network - for example, when two companies decide to share information about design and supply.
 
-**FE** Further education.
+- **FE** Further education.
 
-**FEFC** Further Education Funding Council.
+- **FEFC** Further Education Funding Council.
 
-**firewall machine** A dedicated *gateway * machine with special security precautions on it, used to service outside a * network *, especially * Internet* connections and dial-in lines. The idea is to protect a cluster of more loosely administered machines hidden behind it.
+- **firewall machine** A dedicated *gateway* machine with special security precautions on it, used to service outside a *network*, especially *Internet* connections and dial-in lines. The idea is to protect a cluster of more loosely administered machines hidden behind it.
 
-**gateway** 1. In a communications *network *, a network node equipped for interfacing with another * network* that uses different communication conventions. 2. Loosely, a computer configured to perform the tasks of a gateway.
+- **gateway** 1. In a communications *network*, a network node equipped for interfacing with another *network* that uses different communication conventions. 2. Loosely, a computer configured to perform the tasks of a gateway.
 
-**HE** Higher education.
+- **HE** Higher education.
 
-**HEFC** Higher Education Funding Council.
+- **HEFC** Higher Education Funding Council.
 
-**HTML** HyperText Mark-up Language: the software language used to create Web documents.
+- **HTML** HyperText Mark-up Language: the software language used to create Web documents.
 
-**HTTP** Hypertext Transfer Protocol: the standard way of transferring *HTML * documents between * Web servers and browsers*.
+- **HTTP** Hypertext Transfer Protocol: the standard way of transferring *HTML* documents between *Web servers and browsers*.
 
-**hypertext link** On *Web sites*, an instant way of going to another site with related content - usually by clicking on an icon (or symbol).
+- **hypertext link** On *Web sites*, an instant way of going to another site with related content - usually by clicking on an icon (or symbol).
 
-**ICT** Information and communication technology.
+- **ICT** Information and communication technology.
 
-**information superhighway** A '*network * of networks', combining a range of computer and telecommunications networks and services. The ability, through appropriate technology, to link individual libraries, schools and homes with the high-speed * broadband * networks will make available a new range of information and * multimedia*services.
+- **information superhighway** A '*network* of networks', combining a range of computer and telecommunications networks and services. The ability, through appropriate technology, to link individual libraries, schools and homes with the high-speed *broadband* networks will make available a new range of information and *multimedia* services.
 
-**interactive** A term describing the exchanging of information between users on a *network* or between users and the network host. The commonest such interaction is a telephone call.
+- **interactive** A term describing the exchanging of information between users on a *network* or between users and the network host. The commonest such interaction is a telephone call.
 
-**interface** A boundary across which two systems communicate. An interface might be a hardware connector used to link to other devices, or it might be a convention used to allow communication between two software systems.
+- **interface** A boundary across which two systems communicate. An interface might be a hardware connector used to link to other devices, or it might be a convention used to allow communication between two software systems.
 
-**(The) Internet** A worldwide interconnection of individual networks operated by government, industry, academia and private parties. The Internet originally served to interconnect laboratories engaged in government research, but has now been expanded to serve millions of users and a multitude of purposes.
+- **(The) Internet** A worldwide interconnection of individual networks operated by government, industry, academia and private parties. The Internet originally served to interconnect laboratories engaged in government research, but has now been expanded to serve millions of users and a multitude of purposes.
 
-**Internet service providers (ISPs)** Companies that provide a service to consumers and businesses such that they can access the *Internet *, use * e-mail *, and use other Internet-based services (for example, home shopping). ISPs also provide services that include help with design, creation and administration of * Web sites *, training, and administration of * intranets*.
+- **Internet service providers (ISPs)** Companies that provide a service to consumers and businesses such that they can access the *Internet*, use *e-mail*, and use other Internet-based services (for example, home shopping). ISPs also provide services that include help with design, creation and administration of *Web sites*, training, and administration of *intranets*.
 
-**intranet** An intranet uses *Internet * communication conventions and applications over an internal, password-controlled company * network*.
+- **intranet** An intranet uses *Internet* communication conventions and applications over an internal, password-controlled company *network*.
 
-**ISDN** Integrated Services Digital Network: an international-standard public *network* supporting a wide range of applications based on voice, image, text, video and data - all over one single line.
+- **ISDN** Integrated Services Digital Network: an international-standard public *network* supporting a wide range of applications based on voice, image, text, video and data - all over one single line.
 
-**ISP** *Internet service provider*.
+- **ISP** *Internet service provider*.
 
-**JANET** Joint Academic Network: the *wide area network * which links UK academic and research institutes, providing * connectivity* within the community as well as access to external services and other communities.
+- **JANET** Joint Academic Network: the *wide area network* which links UK academic and research institutes, providing *connectivity* within the community as well as access to external services and other communities.
 
-**JISC** The Joint Information Systems Committee of the Higher Education Funding Council.
+- **JISC** The Joint Information Systems Committee of the Higher Education Funding Council.
 
-**kilobits per second (kb/s)** Thousands of *bits* per second - a unit of information transfer rate.
+- **kilobits per second (kb/s)** Thousands of *bits* per second - a unit of information transfer rate.
 
-**LIC** Library and Information Commission.
+- **LIC** Library and Information Commission.
 
-**local area network (LAN)** A data communications system that (a) lies within a limited spatial area, (b) has a specific user group, (c) has a specific topology, and (d) is not a public switched telecommunications *network*, but may be connected to one.
+- **local area network (LAN)** A data communications system that (a) lies within a limited spatial area, (b) has a specific user group, (c) has a specific topology, and (d) is not a public switched telecommunications *network*, but may be connected to one.
 
-LANs are usually restricted to relatively small areas, such as rooms, buildings, ships and aircraft. They are not subject to public telecommunications regulations.
+  LANs are usually restricted to relatively small areas, such as rooms, buildings, ships and aircraft. They are not subject to public telecommunications regulations.
 
-An interconnection of LANs over a city-wide geographical area is commonly called a **metropolitan area network (MAN).** An interconnection of LANs over large geographical areas, such as nationwide, is commonly called a **wide area network (WAN)**.
+  An interconnection of LANs over a city-wide geographical area is commonly called a **metropolitan area network (MAN).** An interconnection of LANs over large geographical areas, such as nationwide, is commonly called a **wide area network (WAN)**.
 
-**managed network service** A service where the customer chooses to buy in the administration and management of their *network*; the customer can contract for the required quality of service, and leave how it is achieved up to the supplier.
+- **managed network service** A service where the customer chooses to buy in the administration and management of their *network*; the customer can contract for the required quality of service, and leave how it is achieved up to the supplier.
 
-**megabits per second (Mb/s)** Millions of *bits * per second - a unit of information transfer rate; for example, * Ethernet* can carry 10 Mb/s.
+- **megabits per second (Mb/s)** Millions of *bits* per second - a unit of information transfer rate; for example, *Ethernet* can carry 10 Mb/s.
 
-**metropolitan area network** See under *local area network*.
+- **metropolitan area network** See under *local area network*.
 
-**multicasting** In a *network*, a technique that allows data to be simultaneously transmitted to a selected set of destinations.
+- **multicasting** In a *network*, a technique that allows data to be simultaneously transmitted to a selected set of destinations.
 
-**multimedia** Pertaining to the processing and integrated presentation of information in more than one form - for example, video, voice, music, animated graphics, or data.
+- **multimedia** Pertaining to the processing and integrated presentation of information in more than one form - for example, video, voice, music, animated graphics, or data.
 
-**National Grid for Learning** A term used in the 1997 Labour Party manifesto: 'For the internet we plan a National Grid for Learning, franchised as a public/private partnership, which will bring to teachers up-to-date materials to enhance their skills, and to children high-quality educational materials.'
+- **National Grid for Learning** A term used in the 1997 Labour Party manifesto: 'For the internet we plan a National Grid for Learning, franchised as a public/private partnership, which will bring to teachers up-to-date materials to enhance their skills, and to children high-quality educational materials.'
 
-**network** An interconnection of three or more communicating entities.
+- **network** An interconnection of three or more communicating entities.
 
-**NHSnet** A UK-wide information *network* for the National Health Service, used, among other things, to disseminate systematic reviews of research.
+- **NHSnet** A UK-wide information *network* for the National Health Service, used, among other things, to disseminate systematic reviews of research.
 
-**NVQ** National Vocational Qualification.
+- **NVQ** National Vocational Qualification.
 
-**Ofsted** Office for Standards in Education.
+- **Ofsted** Office for Standards in Education.
 
-**OFTEL** Office of Telecommunications.
+- **OFTEL** Office of Telecommunications.
 
-**open standards** Publicly maintained, readily available standards that are not owned or specified by a single commercial organisation and so can be used widely.
+- **open standards** Publicly maintained, readily available standards that are not owned or specified by a single commercial organisation and so can be used widely.
 
-**PFI** Private Finance Initiative: a means by which public-sector projects are financed and developed by the private sector for an agreed reward.
+- **PFI** Private Finance Initiative: a means by which public-sector projects are financed and developed by the private sector for an agreed reward.
 
-**server** A central computer which provides some service for other computers connected to it via a *network*. The most common example is a file server, which has a local disc and services requests from remote users to read and write files on that disc.
+- **server** A central computer which provides some service for other computers connected to it via a *network*. The most common example is a file server, which has a local disc and services requests from remote users to read and write files on that disc.
 
-**smartcard** A plastic card (like a credit card) with an embedded integrated circuit for storing information. One use is as a form of token in banking systems; electronic money is stored on the card. The idea is that one smartcard is easier to carry around than a multitude of paper tokens or tickets.
+- **smartcard** A plastic card (like a credit card) with an embedded integrated circuit for storing information. One use is as a form of token in banking systems; electronic money is stored on the card. The idea is that one smartcard is easier to carry around than a multitude of paper tokens or tickets.
 
-**SMDS** Switched Multi-megabit Data Service: an emerging high-speed public data *network* service developed by Bellcore and expected to be widely used by telephone companies as the basis for their data networks.
+- **SMDS** Switched Multi-megabit Data Service: an emerging high-speed public data *network* service developed by Bellcore and expected to be widely used by telephone companies as the basis for their data networks.
 
-**SuperJANET** An initiative started in 1989 with the aim of developing a national *broadband network* to support UK higher education and research.
+- **SuperJANET** An initiative started in 1989 with the aim of developing a national *broadband network* to support UK higher education and research.
 
-**SVQ** Scottish Vocational Qualification.
+- **SVQ** Scottish Vocational Qualification.
 
-**switched network** A communications *network*, such as the public switched telephone network, in which any user may be connected to any other user through the use of message, circuit, or packet switching and control devices.
+- **switched network** A communications *network*, such as the public switched telephone network, in which any user may be connected to any other user through the use of message, circuit, or packet switching and control devices.
 
-**TECs** Training and Enterprise Councils.
+- **TECs** Training and Enterprise Councils.
 
-**University for Industry** One of the new government's proposals for education: 'we will be publishing detailed proposals for a University for Industry, which will harness information technology to help people develop skills for their present job and the skills they need to go on to other jobs. Acting as a public/private partnership, it will also help enterprises deliver training and learning in new ways. Our aim is to provide low-cost packages to firms and individuals - on disk, CD-rom or online' (David Blunkett).
+- **University for Industry** One of the new government's proposals for education: 'we will be publishing detailed proposals for a University for Industry, which will harness information technology to help people develop skills for their present job and the skills they need to go on to other jobs. Acting as a public/private partnership, it will also help enterprises deliver training and learning in new ways. Our aim is to provide low-cost packages to firms and individuals - on disk, CD-rom or online' (David Blunkett).
 
-**videoconference** A two-way electronic communications system that permits two or more persons in different locations to engage in the equivalent of face-to-face audio and video communications. At its simplest, a phone call with pictures.
+- **videoconference** A two-way electronic communications system that permits two or more persons in different locations to engage in the equivalent of face-to-face audio and video communications. At its simplest, a phone call with pictures.
 
-**virtual reality** A computer-generated simulated environment with which users can interact using specialised peripherals such as data gloves and head-mounted computer-graphic displays.
+- **virtual reality** A computer-generated simulated environment with which users can interact using specialised peripherals such as data gloves and head-mounted computer-graphic displays.
 
-**(The) Web** The *World Wide Web*.
+- **(The) Web** The *World Wide Web*.
 
-**Web server** A server process running a *Web site* which sends out Web pages in response to requests.
+- **Web server** A server process running a *Web site* which sends out Web pages in response to requests.
 
-**Web site** Any computer on the *Internet * running a * server * process for the * World Wide Web*.
+- **Web site** Any computer on the *Internet* running a *server* process for the *World Wide Web*.
 
-**wide area network** See under *local area network*.
+- **wide area network** See under *local area network*.
 
-**World Wide Web (WWW)** Also known as 'the Web', this is the generic name given to all of the hypertext-based *HTML * documents on the * Internet *. These documents have links to each other and are accessible from * HTTP * or * Web servers *.The WWW has been the application which has most contributed to the Net's popularity.
+- **World Wide Web (WWW)** Also known as 'the Web', this is the generic name given to all of the hypertext-based *HTML* documents on the *Internet*. These documents have links to each other and are accessible from *HTTP* or *Web servers*.The WWW has been the application which has most contributed to the Net's popularity.
 
 ---
 
-'The medicine chest of the soul.'
-* Inscription over the door of the library at Thebes *
+> 'The medicine chest of the soul.'
+>
+> *Inscription over the door of the library at Thebes*
 
-I received the fundamentals of my education in school, but that was not enough. My real education, the superstructure, the details, the true architecture, I got out of the public library. For an impoverished child whose family could not afford to buy books, the library was the open door to wonder and achievement, and I can never be sufficiently grateful that I had the wit to charge through that door and make the most of it.
-* Isaac Asimov *
+> I received the fundamentals of my education in school, but that was not enough. My real education, the superstructure, the details, the true architecture, I got out of the public library. For an impoverished child whose family could not afford to buy books, the library was the open door to wonder and achievement, and I can never be sufficiently grateful that I had the wit to charge through that door and make the most of it.
+>
+> *Isaac Asimov*
 
-If it is noticed that much of my outside work concerns itself with libraries, there is an extremely good reason for this. I think that the better part of my education, almost as important as that secured in the schools and the universities, came from libraries.
-* Irving Stone *
+> If it is noticed that much of my outside work concerns itself with libraries, there is an extremely good reason for this. I think that the better part of my education, almost as important as that secured in the schools and the universities, came from libraries.
+>
+> *Irving Stone*
 
-My mother and my father were illiterate immigrants from Russia. When I was a child they were constantly amazed that I could go to a building and take a book on any subject. They couldn't believe this access to knowledge we have here in America. They couldn't believe that it was free.
-* Kirk Douglas *
+> My mother and my father were illiterate immigrants from Russia. When I was a child they were constantly amazed that I could go to a building and take a book on any subject. They couldn't believe this access to knowledge we have here in America. They couldn't believe that it was free.
+>
+> *Kirk Douglas*
 
-There is a growing view, however, that the strands of community life are unravelling - violence, alcohol and drug use, crime, alienation, degradation of the political process, and ineffectual social institutions are increasingly accepted as inevitable. Computers and communication technology are often touted as saviours of the modern age, but the benefits of the 'computer revolution' are unevenly distributed and the lack of access to communication technology contributes to the widening gulf between socioeconomic classes.
-* D. Schulder, Community Networks *, 1994
+> There is a growing view, however, that the strands of community life are unravelling - violence, alcohol and drug use, crime, alienation, degradation of the political process, and ineffectual social institutions are increasingly accepted as inevitable. Computers and communication technology are often touted as saviours of the modern age, but the benefits of the 'computer revolution' are unevenly distributed and the lack of access to communication technology contributes to the widening gulf between socioeconomic classes.
+>
+> *D. Schulder, Community Networks*, 1994
 
-Librarians are almost always very helpful and often almost absurdly knowledgeable. Their skills are probably very underestimated and largely underemployed.
-Charles Medawar *
+> Librarians are almost always very helpful and often almost absurdly knowledgeable. Their skills are probably very underestimated and largely underemployed.
+>
+> *Charles Medawar*
 
-Less than 1 per cent of Britain's MPs have e-mail. As of last November, 80 per cent of all US members of Congress had Web pages.
-* Slate *, May 1997
+> Less than 1 per cent of Britain's MPs have e-mail. As of last November, 80 per cent of all US members of Congress had Web pages.
+>
+> *Slate*, May 1997
 
-I do miss [politics] sometimes, I actually miss sitting in Roehampton library on a Saturday afternoon trying to help people sort out their problems.
-* David Mellor *, 1997
+> I do miss [politics] sometimes, I actually miss sitting in Roehampton library on a Saturday afternoon trying to help people sort out their problems.
+>
+> *David Mellor*, 1997
 
-Libraries gave us power,
-Then work came and made us free
-*'Design for Life', The Manic Street Preachers *
+> Libraries gave us power,
+> Then work came and made us free
+>
+> *'Design for Life', The Manic Street Preachers*
 
 ---
 
-### Questions that public librarians have been asked
+## Questions that public librarians have been asked
 
 - Where do I go to get a licence for a small lottery?
 
@@ -3187,7 +3190,7 @@ Then work came and made us free
 
 - Which part of the body is the phalanges?
 
-- What was the date and location of the * Hindenburg * crash?
+- What was the date and location of the *Hindenburg* crash?
 
 - Are there any regulations regarding the way you fly flags?
 
@@ -3197,14 +3200,15 @@ Then work came and made us free
 
 - Who holds the record for long jump?
 
-- I'm looking for an article from the * Daily Telegraph* on Eton School.
+- I'm looking for an article from the *Daily Telegraph* on Eton School.
 
 - Could you give me the price of BT shares on 13 October 1995?
 
-'Do you think me a well-read man?'
-'Certainly,' replied Zi-gong. 'Aren't you?'
-'Not at all,' said Confucius. 'I have simply grasped one thread
-which links up all the rest.'
+> 'Do you think me a well-read man?'
+>
+> 'Certainly,' replied Zi-gong. 'Aren't you?'
+>
+> 'Not at all,' said Confucius. 'I have simply grasped one thread which links up all the rest.'
 
 ---
 
@@ -3225,3 +3229,9 @@ The covers and divider pages of the report are reproduced from originals designe
 The main body of the report was printed from computer files received via an ISDN line.
 
 Printed in Great Britain by A&R Associates Ltd, Shere, Surrey.
+
+---
+
+## Footnotes
+
+[^1]: *The term 'library authority' is used in this report to refer to the various statutory bodies responsible for public library services in the UK, being local authorities in England, Wales and Scotland, and, in Northern Ireland, the five Education and Library Boards under the Department of Education, Northern Ireland.*

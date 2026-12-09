@@ -27,7 +27,9 @@ topics:
 
 <!-- PAGE: 1 -->
 
-# Libraries: Alternative Delivery Models Toolkit **Libraries Taskforce** (with the Optimo Partnership)
+# Libraries: Alternative Delivery Models Toolkit
+
+**Libraries Taskforce** (with the Optimo Partnership)
 *March 2017*
 
 ## 1. Introduction to alternative delivery models toolkit
@@ -64,6 +66,8 @@ It provides links to helpful resources and a range of templates that can be used
 
 The toolkit also examines specific technical issues that are likely to arise. Where possible we have provided potential approaches to addressing these issues.
 
+> You are strongly advised to source your own expert advice to identify appropriate and bespoke solutions to the specific issues facing your own library service during the options appraisal, business planning and transition stages.
+
 ### 4. The underlying principles of the toolkit
 
 To make sure that the toolkit provides the basis for an objective appraisal of the various ADM options, we’ve designed it in line with the following principles:
@@ -74,12 +78,17 @@ Keeping the library service in-house is considered as an option in its own right
 
 The toolkit is designed to be scalable. In certain circumstances the library service and/or council may decide not to complete one or more of the stages along the journey to establishment.
 
+> We strongly recommend that library services and councils undertake each stage of the investigation and establishment process. But if you can’t do that then we recommend you undertake the following stages as a minimum:
+>
+> - the options appraisal, business planning and transition stages
+> - involve important stakeholders, including councillors/portfolio holders, council decision makers and business support services (finance, legal, HR and premises), staff, Friends Groups and other community groups in whatever investigation and establishment process you undertake
+
 ### 5. What other support is available?
 
 Further support to library services and councils who are exploring or working towards establishing an ADM will be made available by DCMS in 2017/18. This support is likely to include:
 
-* coaching and mentoring provided by the CEOs of the existing library mutuals
-* technical support provided by experts in business planning, legal and accountancy
+- coaching and mentoring provided by the CEOs of the existing library mutuals
+- technical support provided by experts in business planning, legal and accountancy
 
 ## 2. Why consider an alternative delivery model?
 
@@ -119,7 +128,7 @@ This section provides an insight as to why 4 library services decided to explore
 
 #### Suffolk Libraries IPS Ltd (previously Suffolk County Council Library Service)
 
-> There was a council library review in 2011, an options appraisal and a political review to consider divestment.  The council at the time had already decided to become a commissioning body rather than a service provider. The decision to divest was taken in November 2011.
+> There was a council library review in 2011, an options appraisal and a political review to consider divestment. The council at the time had already decided to become a commissioning body rather than a service provider. The decision to divest was taken in November 2011.
 
 ### 4. Will establishing as an alternative delivery model be right for every library service?
 
@@ -141,10 +150,10 @@ Most councils no longer rely solely on in-house operations to deliver either pub
 
 Services that are not delivered ‘in-house’ involve some form of alternative delivery model (ADM):
 
-* Local Authority Trading Company (commonly referred to as a LATC)
-* Public Service Mutual (commonly referred to as a PSM or mutual)
-* outsourcing (to an existing social enterprise or charity; or to a for-profit provider)
-* joint venture (JV - potentially involving ownership and control by a range of stakeholders including (but not limited to) staff, the council, or independent provider(s))
+- Local Authority Trading Company (commonly referred to as a LATC)
+- Public Service Mutual (commonly referred to as a PSM or mutual)
+- outsourcing (to an existing social enterprise or charity; or to a for-profit provider)
+- joint venture (JV - potentially involving ownership and control by a range of stakeholders including (but not limited to) staff, the council, or independent provider(s))
 
 Any full or partly externalised service will fall within one of the delivery model categories listed above. These are not necessarily exclusive - PSMs can be LATCs and JVs under some circumstances.
 
@@ -172,20 +181,20 @@ The library service remains as a council operated service. Service re-design wou
 
 Case studies:
 
-* [Warwickshire Library Service - Globe House, Alcester](https://www.gov.uk/government/case-studies/warwickshire-library-service-globe-house-alcester)
-* [Hampshire library service transformation strategy](https://www.gov.uk/government/case-studies/hampshire-county-council-strategic-library-plan)
+- [Warwickshire Library Service - Globe House, Alcester](https://www.gov.uk/government/case-studies/warwickshire-library-service-globe-house-alcester)
+- [Hampshire library service transformation strategy](https://www.gov.uk/government/case-studies/hampshire-county-council-strategic-library-plan)
 
 Potential advantages are that:
 
-* the ‘do minimum’ option is likely to require lower levels of resource (when compared to the establishment of other delivery model options) and will not require a procurement process
-* depending on the scale of the re-engineering, the required level of change may be achieved relatively quickly and at (potentially) lower cost
-* one-off savings and efficiencies could be realised in the short term
+- the ‘do minimum’ option is likely to require lower levels of resource (when compared to the establishment of other delivery model options) and will not require a procurement process
+- depending on the scale of the re-engineering, the required level of change may be achieved relatively quickly and at (potentially) lower cost
+- one-off savings and efficiencies could be realised in the short term
 
 Potential disadvantages are that:
 
-* re-engineering may result in efficiencies and savings being realised, however, these changes may in certain circumstances result in the library service budget being reduced to an unsustainable level, to the extent that the service finds it difficult to meet the needs of the population either now or in the future
-* the library service is likely to remain primarily dependent on council funding, increasing the negative impact of any future reductions in council funding
-* the decision to remain in-house may result in the library service not being able to benefit from increased freedom to trade that would help to improve the service’s sustainability and flexibility to innovate, potentially threatening the long term sustainability of the service
+- re-engineering may result in efficiencies and savings being realised, however, these changes may in certain circumstances result in the library service budget being reduced to an unsustainable level, to the extent that the service finds it difficult to meet the needs of the population either now or in the future
+- the library service is likely to remain primarily dependent on council funding, increasing the negative impact of any future reductions in council funding
+- the decision to remain in-house may result in the library service not being able to benefit from increased freedom to trade that would help to improve the service’s sustainability and flexibility to innovate, potentially threatening the long term sustainability of the service
 
 #### Option 2 – Partnership across 2 or more councils
 
@@ -195,22 +204,22 @@ The option would not necessarily involve the establishment of a new delivery mod
 
 Case studies:
 
-* [Libraries West](https://www.gov.uk/government/case-studies/librarieswest)
-* [London Libraries Consortium](https://www.gov.uk/government/case-studies/london-libraries-consortium-partnership-working)
+- [Libraries West](https://www.gov.uk/government/case-studies/librarieswest)
+- [London Libraries Consortium](https://www.gov.uk/government/case-studies/london-libraries-consortium-partnership-working)
 
 Potential advantages are:
 
-* the ability to tap into expertise and intellectual property held across a number of councils
-* reduced duplication and the development of efficient shared services across a number of councils
-* possible savings opportunities, depending on the degree of sharing across councils
-* the ability to realise increased purchasing power across a number of councils
-* that in-house services are not required to pay VAT or corporation tax
+- the ability to tap into expertise and intellectual property held across a number of councils
+- reduced duplication and the development of efficient shared services across a number of councils
+- possible savings opportunities, depending on the degree of sharing across councils
+- the ability to realise increased purchasing power across a number of councils
+- that in-house services are not required to pay VAT or corporation tax
 
 Potential disadvantages are:
 
-* the inability of councils to agree on the scope and scale of the partnership
-* differences in operating systems and organisation cultures across the councils involved in the partnership
-* the need to agree the terms of the partnership, particularly in relation to the level of investment and the sharing of risks and rewards
+- the inability of councils to agree on the scope and scale of the partnership
+- differences in operating systems and organisation cultures across the councils involved in the partnership
+- the need to agree the terms of the partnership, particularly in relation to the level of investment and the sharing of risks and rewards
 
 ### 2.2 Local Authority Trading Company (LATC)
 
@@ -220,8 +229,8 @@ LATCs are bodies that are free to operate as commercial companies but remain who
 
 LATCs are contracted by the parent council (or councils) to provide services back to the council(s) via a service contract. The council may decide to apply the [Teckal](http://www.cipfa.org/policy-and-guidance/articles/teckal-the-basics-explained) or in-house exemption which allows the authority to establish a LATC without the requirement for a procurement exercise. It is based on case law but has recently been codified in the [Public Contracts Regulations 2015](http://www.legislation.gov.uk/uksi/2015/102/contents/made). In general, the terms of exemption require:
 
-* the council to control the vehicle as if it were an internal department, with there being no direct private share or ownership participation in the company (this is known as the control test)
-* more than 80% of the vehicle’s activities to be with its ‘parent’ council (this is known as the function test)
+- the council to control the vehicle as if it were an internal department, with there being no direct private share or ownership participation in the company (this is known as the control test)
+- more than 80% of the vehicle’s activities to be with its ‘parent’ council (this is known as the function test)
 
 If the council decides to undertake an open procurement, the Teckal requirements would not need to be in place.
 
@@ -245,44 +254,44 @@ The LATC’s surpluses may be returned to the council (in the form of dividends 
 
 Potential advantages are:
 
-* if the Teckal exemption is used, no procurement exercise is required
-* a clear commissioner/provider split exists, meaning that the council can incentivise the LATC to realise efficiencies and develop service offerings
-* two or more councils can work together to establish a library service LATC, potentially offering further opportunities to realise efficiencies
-* the council retains a high degree of control over the organisation, which may be a more politically palatable option than, for example, the PSM or outsourcing delivery models
-* an LATC can transition into alternative forms of delivery (for example a PSM) in the future
-* that despite certain restrictions on the type and level of commercial activities, LATCs possess greater freedom than in-house library services to develop and trade services, including the development and delivery of new non-statutory services which can generate a surplus for the organisation
-* that depending on how the LATC has been set up, the council may be in a position to ‘claw back’ surpluses from the service
-* an LATC may be able to achieve social enterprise status
+- if the Teckal exemption is used, no procurement exercise is required
+- a clear commissioner/provider split exists, meaning that the council can incentivise the LATC to realise efficiencies and develop service offerings
+- two or more councils can work together to establish a library service LATC, potentially offering further opportunities to realise efficiencies
+- the council retains a high degree of control over the organisation, which may be a more politically palatable option than, for example, the PSM or outsourcing delivery models
+- an LATC can transition into alternative forms of delivery (for example a PSM) in the future
+- that despite certain restrictions on the type and level of commercial activities, LATCs possess greater freedom than in-house library services to develop and trade services, including the development and delivery of new non-statutory services which can generate a surplus for the organisation
+- that depending on how the LATC has been set up, the council may be in a position to ‘claw back’ surpluses from the service
+- an LATC may be able to achieve social enterprise status
 
 #### Potential disadvantages
 
 Potential disadvantages are that:
 
-* the process of establishing an LATC can be complicated, resource intensive and time consuming
-* the process would be undertaken ‘on top of the day job’ by library service staff, while it requires close working with a number of council departments (such as legal, finance, HR, property/premises etc.) and support from external experts
-* as a Teckal LATC needs to be owned and controlled by one or more councils, there is limited potential for other stakeholders (such as staff, community groups, or Friends Groups) to influence the strategic direction of the company
-* due to its close association with the council, a Teckal LATC is unlikely to achieve charitable status
-* the ability of a Teckal LATC to access external funding is limited because it is owned by a public body
-* as it is owned and controlled by the council, there is the risk that the creation of a LATC results in ‘more of the same’ being delivered
-* should a Teckal LATC wish to develop new (non-statutory) service lines, the income from these services is limited to 20% of the LATC’s total turnover
-* the LATC may be required to transfer surpluses back to the council, limiting the LATC’s ability to develop new services
-* should the LATC be able to retain a proportion of the surpluses it has generated, these would be subject to corporation tax
-* like any company, LATCs are required to pay VAT
+- the process of establishing an LATC can be complicated, resource intensive and time consuming
+- the process would be undertaken ‘on top of the day job’ by library service staff, while it requires close working with a number of council departments (such as legal, finance, HR, property/premises etc.) and support from external experts
+- as a Teckal LATC needs to be owned and controlled by one or more councils, there is limited potential for other stakeholders (such as staff, community groups, or Friends Groups) to influence the strategic direction of the company
+- due to its close association with the council, a Teckal LATC is unlikely to achieve charitable status
+- the ability of a Teckal LATC to access external funding is limited because it is owned by a public body
+- as it is owned and controlled by the council, there is the risk that the creation of a LATC results in ‘more of the same’ being delivered
+- should a Teckal LATC wish to develop new (non-statutory) service lines, the income from these services is limited to 20% of the LATC’s total turnover
+- the LATC may be required to transfer surpluses back to the council, limiting the LATC’s ability to develop new services
+- should the LATC be able to retain a proportion of the surpluses it has generated, these would be subject to corporation tax
+- like any company, LATCs are required to pay VAT
 
 ### 2.3 Public Service Mutual (PSM)
 
 The Department for Culture Media and Sport (DCMS) [defines a PSM](https://librariestaskforce.blog.gov.uk/2016/12/05/different-delivery-models-mutuals/) as an organisation:
 
-* that has left the public sector (also known as ‘spinning out’)
-* which continues to deliver public services
-* which has a significant degree of employee control, influence or ownership
+- that has left the public sector (also known as ‘spinning out’)
+- which continues to deliver public services
+- which has a significant degree of employee control, influence or ownership
 
 #### Case studies
 
-* [Explore York](https://www.gov.uk/government/case-studies/explore-york-libraries-and-archives)
-* [Inspire Culture, Learning and Libraries](https://www.gov.uk/government/case-studies/inspire-culture-learning-and-libraries)
-* [Libraries Unlimited](https://www.gov.uk/government/case-studies/libraries-unlimited)
-* [Suffolk Libraries IPS](https://www.suffolklibraries.co.uk/)
+- [Explore York](https://www.gov.uk/government/case-studies/explore-york-libraries-and-archives)
+- [Inspire Culture, Learning and Libraries](https://www.gov.uk/government/case-studies/inspire-culture-learning-and-libraries)
+- [Libraries Unlimited](https://www.gov.uk/government/case-studies/libraries-unlimited)
+- [Suffolk Libraries IPS](https://www.suffolklibraries.co.uk/)
 
 #### Ownership, control and influence
 
@@ -326,20 +335,20 @@ Like any company, PSMs are required to pay corporation tax and VAT.
 
 Potential advantages associated with PSMs include:
 
-* becoming an independent PSM can provide the library service with the opportunity to break from the past and establish an organisation with a single focus on libraries
-* the [business plan](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-7-business-plan) would demonstrate how the strengths of the organisation can be maximised while, at the same time, developing plans to address areas of weakness
-* operating as a PSM may increase the level of freedom and autonomy experienced by staff and managers, enabling them to be more creative within their roles
-* a new [organisational culture](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-1-defining-your-function#organisational-culture) can be established, leading to staff playing an increasing role in making decisions at an operational level which in turn can increase levels of staff engagement and motivation
-* depending on the ownership and governance model assumed by the PSM, staff, community groups and Friends Groups (as well as other relevant stakeholders) will be in a strong position to influence the strategic direction of the organisation, thus giving the community a voice
-* involving stakeholders (staff, community groups and Friends Groups in the decision making process, will provide them with power to address issues and bring about a positive change
-* decision making processes may involve fewer layers of bureaucracy, resulting in more timely decisions being made which benefit staff, communities and increase the sustainability of the PSM
-* as PSMs experience a high degree of commercial freedom, they are able to explore new areas of service growth and may be incentivised to generate income from new sources to offset reductions in the level of funding received from the council
-* by empowering employees and communities to design and improve their services, PSMs are well placed to encourage innovation, for example they could pilot new services (designed by staff and communities) on a small scale
-* if pilots are successful, and show significant social impact and value, they can be scaled up and potentially procured by public bodies
-* as an independent entity, the PSM will be in a position to reinvest profits back into the organisation, fuelling innovation and a needs-led approach to service delivery
-* they appear to demonstrate greater levels of efficiency, particularly in terms of lower levels of absenteeism and staff turnover
-* being in a position to procure services in a more cost effective way (for example back-office support services)
-* depending on the chosen legal form and constitution, a library service PSM may qualify as a [social enterprise or charity](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/alternative-delivery-models-explained#social-enterprises-charities), meaning that it may be eligible for grant funding opportunities not available to in-house council services
+- becoming an independent PSM can provide the library service with the opportunity to break from the past and establish an organisation with a single focus on libraries
+- the [business plan](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-7-business-plan) would demonstrate how the strengths of the organisation can be maximised while, at the same time, developing plans to address areas of weakness
+- operating as a PSM may increase the level of freedom and autonomy experienced by staff and managers, enabling them to be more creative within their roles
+- a new [organisational culture](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-1-defining-your-function#organisational-culture) can be established, leading to staff playing an increasing role in making decisions at an operational level which in turn can increase levels of staff engagement and motivation
+- depending on the ownership and governance model assumed by the PSM, staff, community groups and Friends Groups (as well as other relevant stakeholders) will be in a strong position to influence the strategic direction of the organisation, thus giving the community a voice
+- involving stakeholders (staff, community groups and Friends Groups in the decision making process, will provide them with power to address issues and bring about a positive change
+- decision making processes may involve fewer layers of bureaucracy, resulting in more timely decisions being made which benefit staff, communities and increase the sustainability of the PSM
+- as PSMs experience a high degree of commercial freedom, they are able to explore new areas of service growth and may be incentivised to generate income from new sources to offset reductions in the level of funding received from the council
+- by empowering employees and communities to design and improve their services, PSMs are well placed to encourage innovation, for example they could pilot new services (designed by staff and communities) on a small scale
+- if pilots are successful, and show significant social impact and value, they can be scaled up and potentially procured by public bodies
+- as an independent entity, the PSM will be in a position to reinvest profits back into the organisation, fuelling innovation and a needs-led approach to service delivery
+- they appear to demonstrate greater levels of efficiency, particularly in terms of lower levels of absenteeism and staff turnover
+- being in a position to procure services in a more cost effective way (for example back-office support services)
+- depending on the chosen legal form and constitution, a library service PSM may qualify as a [social enterprise or charity](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/alternative-delivery-models-explained#social-enterprises-charities), meaning that it may be eligible for grant funding opportunities not available to in-house council services
 
 #### Potential disadvantages
 
@@ -361,23 +370,23 @@ Like any independent company, PSMs are required to pay VAT and corporation tax.
 
 The process of outsourcing a council’s library service involves the procurement of a third party to deliver the library service on behalf of the council via a contract. The outsourcing of library services may take several forms, including:
 
-* procuring an existing social enterprise or charity to deliver the service on behalf of the council
-* procuring [local community groups to deliver library services on behalf of the council](https://www.gov.uk/government/publications/community-libraries-good-practice-toolkit/community-libraries-good-practice-toolkit) (with funding, professional library services and back-office support and systems).
-* procuring another council to deliver the service
-* procuring a for-profit provide to deliver the service on behalf of the council
+- procuring an existing social enterprise or charity to deliver the service on behalf of the council
+- procuring [local community groups to deliver library services on behalf of the council](https://www.gov.uk/government/publications/community-libraries-good-practice-toolkit/community-libraries-good-practice-toolkit) (with funding, professional library services and back-office support and systems).
+- procuring another council to deliver the service
+- procuring a for-profit provide to deliver the service on behalf of the council
 
 #### Case studies
 
-* [Hounslow library service](http://www.ccslibraries.com/libraries/hounslow-libraries)
-* [Lincolnshire library service](https://www.lincolnshire.gov.uk/news/recommendation-given-to-outsource-library-services-to-gll/127998.article)
+- [Hounslow library service](http://www.ccslibraries.com/libraries/hounslow-libraries)
+- [Lincolnshire library service](https://www.lincolnshire.gov.uk/news/recommendation-given-to-outsource-library-services-to-gll/127998.article)
 
 #### Ownership, control and influence
 
 An outsourcing arrangement would conventionally involve a contract between the council and the appointed provider. Typically the council would have no involvement in the day-to-day running of the organisation (or its ownership or governance structures), but would instead by able to influence the way the service is run via the following means:
 
-* the terms of the contract agreed between the council and the third party
-* ongoing contract monitoring, which may include a regular monitoring and review process, service planning meetings etc
-* potentially including an asset lock within the terms of the contract or lease, requiring the provider to use council assets for the purposes of the contract
+- the terms of the contract agreed between the council and the third party
+- ongoing contract monitoring, which may include a regular monitoring and review process, service planning meetings etc
+- potentially including an asset lock within the terms of the contract or lease, requiring the provider to use council assets for the purposes of the contract
 
 #### Commercial freedoms
 
@@ -407,17 +416,17 @@ The theoretical basis of outsourcing derives from the notion of competition as t
 
 Potential benefits associated with outsourcing include:
 
-* the ability to tap into expertise (for example digital) to deliver an improved service
-* increased purchasing power, shared systems and intellectual property
-* savings and efficiencies can be realised as a result of the library service being part of a wider organisation
-* savings can be underwritten in the contract
+- the ability to tap into expertise (for example digital) to deliver an improved service
+- increased purchasing power, shared systems and intellectual property
+- savings and efficiencies can be realised as a result of the library service being part of a wider organisation
+- savings can be underwritten in the contract
 
 Potential disadvantages associated with outsourcing include:
 
-* greater levels of opposition to the move from staff, councillors, friends groups, library users and communities
-* the risk of the council realising ‘stranded costs’ if the outsourced provider accesses their back office support from an alternative provider other than the council. (This concept assumes that the council currently delivers back office services (e.g. HR, payroll, finance, ICT, legal etc.) to the library service. Should the library service procure back-office services from the market, the council may realise a stranded cost if those employees previously delivering back office services to the library service: (i) remain employees by the council; and (ii) are not required to deliver back office support to other services).
-* risks associated with the provider not fulfilling the requirements of the contract (such as poor performance against contractual requirements)
-* the risk that the procured provider may not reinvest operating profits back into the library service
+- greater levels of opposition to the move from staff, councillors, friends groups, library users and communities
+- the risk of the council realising ‘stranded costs’ if the outsourced provider accesses their back office support from an alternative provider other than the council. (This concept assumes that the council currently delivers back office services (e.g. HR, payroll, finance, ICT, legal etc.) to the library service. Should the library service procure back-office services from the market, the council may realise a stranded cost if those employees previously delivering back office services to the library service: (i) remain employees by the council; and (ii) are not required to deliver back office support to other services).
+- risks associated with the provider not fulfilling the requirements of the contract (such as poor performance against contractual requirements)
+- the risk that the procured provider may not reinvest operating profits back into the library service
 
 ### 2.6 Joint venture
 
@@ -485,6 +494,10 @@ Incorporation is the process by which a new or existing business registers as a 
 
 Further information on incorporated companies is available [here](https://www.gov.uk/government/publications/incorporation-and-names/incorporation-and-names).
 
+> It was clear that there was a choice of models and legal forms. The key lesson is not to get too hung up on legal form, but consider what type of organisation you want to be and your local context, objectives and ethos / values and then find what best fits.
+>
+> *Inspire Culture, Learning and Libraries*
+
 [This table](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/602160/Overview_of_the_various_legal_forms_and_some_of_their_important_characteristics.pdf) provides an overview of the main types of incorporated legal form and some of their important characteristics. When you come to identify your legal form, it is really important that you understand and consider the characteristics of each legal form and how they will or will not support your delivery model to successfully deliver its function. We recommend that you seek legal advice before deciding on your legal form and registering your company.
 
 ### 4. Social enterprises and charities
@@ -501,8 +514,12 @@ Further details on the characteristics of social enterprises can be found [here]
 
 A charity is defined by the Charities Act as an institution which:
 
-* is established for [charitable purposes only](https://www.gov.uk/government/publications/charitable-purposes/charitable-purposes)
-* is subject to the control of the [High Court’s charity law jurisdiction](https://www.gov.uk/government/publications/what-makes-a-charity-cc4/what-makes-a-charity-cc4#part-5)
+- is established for [charitable purposes only](https://www.gov.uk/government/publications/charitable-purposes/charitable-purposes)
+- is subject to the control of the [High Court’s charity law jurisdiction](https://www.gov.uk/government/publications/what-makes-a-charity-cc4/what-makes-a-charity-cc4#part-5)
+
+> We set up a trading arm to deliver purely income generating services. This helped us to easily see what was core charity business and what wasn’t.
+>
+> *York Explore*
 
 Details on the types of charity structure can be found [here](https://www.gov.uk/guidance/charity-types-how-to-choose-a-structure).
 
@@ -518,15 +535,15 @@ While the benefits associated with establishing the right delivery model are con
 
 The main stages along the journey to investigation and establishment are as follows:
 
-* [stage 1: defining your function](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-1-defining-your-function)
-* [stage 2: the case for change](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-2-the-case-for-change)
-* [stage 3: the case for externalisation](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-3-the-case-for-externalisation)
-* [stage 4: portfolio analysis](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-4-portfolio-analysis)
-* [stage 5: options appraisal](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-5-options-appraisal)
-* [stage 6: business case](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-6-business-case)
-* [stage 7: business plan](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-7-business-plan)
-* [stage 8: transition](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-8-transition)
-* [stage 9: go-live and ensuring sustainability](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-9-go-live-and-ensuring-sustainability)
+- [stage 1: defining your function](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-1-defining-your-function)
+- [stage 2: the case for change](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-2-the-case-for-change)
+- [stage 3: the case for externalisation](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-3-the-case-for-externalisation)
+- [stage 4: portfolio analysis](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-4-portfolio-analysis)
+- [stage 5: options appraisal](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-5-options-appraisal)
+- [stage 6: business case](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-6-business-case)
+- [stage 7: business plan](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-7-business-plan)
+- [stage 8: transition](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-8-transition)
+- [stage 9: go-live and ensuring sustainability](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-9-go-live-and-ensuring-sustainability)
 
 If the options appraisal process identifies outsourcing as the preferred option, councils will need to follow an alternative process from stage 5 onwards. A procurement exercise will then be required to identify the preferred provider, removing the need for a business plan. It is recommended that the stages 1-9 are undertaken for all other delivery model options (including to remain in-house with re-engineering).
 
@@ -542,11 +559,19 @@ The investigation and establishment stages are resource intensive. Work undertak
 
 In line with most change programmes, a project board is often established at an early stage with clear terms of reference. The project board is normally chaired by the project sponsor, often the portfolio holder or council commissioner. The library service and council need to identify the necessary resources to progress the project and both sides will require project management capacity.
 
+> We formed a project board with representation from the key departments of the council to lead the work which helped ensure a partnership approach to the spin-out. Having the support of the council’s business services was essential through the process. It is important to ensure a whole team approach across the council to facilitate smooth decision making and also to help with ‘unpicking’ the service from the wider council support during transition.
+>
+> *Libraries Unlimited*
+
 The council should identify resources from their legal, finance, HR, property/premises and pensions teams to support each stage of the process.
 
 The library service should identify project management resources, and also ensure that the project is discussed at senior management and staff team meetings.
 
 Both parties should also consider whether external support is required at particular points along the journey. Depending on the availability and capabilities of the resources that have been identified, [external support may be required](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/introduction-to-alternative-delivery-models-toolkit#other-support-available) to provide specialist expertise in relation to options appraisals, business planning, financial modelling, legal, any technical issues, and VAT advice.
+
+> You must have a political appetite, and a strategic sign up from the corporate leadership. A recognition and willingness by the council to resource activities like independent legal advice.
+>
+> *Suffolk Libraries IPS*
 
 Please refer to [case study: the journey from investigation to establishment](https://www.gov.uk/government/case-studies/libraries-unlimited-the-journey-from-investigation-to-establishment) for further details, including details of the resources required to support the process.
 
@@ -556,13 +581,23 @@ Based on the experiences of library services that have undertaken the investigat
 
 These pre-conditions focus on 3 main areas:
 
-* developing a case for change
-* defining the scope of the investigation
-* assessing the availability of resources to support the investigation process
+- developing a case for change
+- defining the scope of the investigation
+- assessing the availability of resources to support the investigation process
 
 You should try to address as many of the identified barriers as you can before you start the investigation process.
 
 ### 5. Lessons learned and critical success factors
+
+> Our experience ‘spinning out’ from the council suggests that the following are crucial pre-conditions for success:
+>
+> - a clear vision for the future of the library service (which has the buy-in of staff and public)
+> - the support of senior officers at the council and the dedicated involvement of an influential senior officer to act as project sponsor
+> - the active engagement and support of the libraries’ portfolio holder
+> - significant energy and commitment from senior library managers for a sustained period of time to see the process through
+> - sufficient time and support to prepare robust business plans for the new organisation, including access to high quality independent legal and financial advice and high quality project management (likely to be a full-time job for at least one person)
+>
+> *Libraries Unlimited*
 
 ## 5. Important considerations before starting the investigation process
 
@@ -578,6 +613,14 @@ You will need to stress that starting the investigation process does not necessa
 
 As part of this you may need to undertake a stakeholder engagement exercise. This exercise could articulate the case for change and the risks associated with ‘doing nothing’, particularly in relation to the library service’s ability to successfully and sustainably implement the current library strategy.
 
+> It’s essential that councillors get the opportunity to fully understand what the change might mean for the library service and for the council as a whole. Each council will be different in terms of how it wants councillors to be involved.
+>
+> In Devon, we took papers to the council’s cabinet at 3 points in the overall process to ensure decisions to proceed to the next stage were given. Progress on establishing the mutual was also a standing item on one of the council’s Scrutiny committees. A briefing session a few months prior to transfer allowed councillors to ask questions and helped them to gain an understanding of the process.
+>
+> The overall lesson is to build sufficient time into the process to be able to follow due political process. The active involvement and support of the portfolio holder is critical to building member confidence in the change.
+>
+> *Libraries Unlimited*
+
 ### 3. Understanding that change costs
 
 During discussions with the council, it is important that everyone realises that, as with any type of transformational change, the investigation and (possible) establishment of an ADM will require investment.
@@ -586,11 +629,25 @@ The library service needs to allocate dedicated resources to lead the process. E
 
 If you decide to establish a new delivery model, a transition fund will probably be required to cover the costs of external support (for example business planning, financial modelling, legal, financial and marketing) and the new model’s set up costs. These costs could potentially be recouped by the council through future savings realised once the service has been established.
 
+> Nottinghamshire County Council had a track record of investing corporate legal and change resources to deliver for longer term savings and sustainability. A small amount of support was also provided by the then Cabinet Office Mutualisation Support Programme
+>
+> *Inspire Culture, Learning and Libraries*
+
 ### 4. Understanding the democratic decision making process
 
 Important decisions, such as authorising an options appraisal and the establishment of the preferred option (following the business planning stage), will probably require cabinet approval, while other decision making groups may also need to be consulted. The decision making process can take time, with decisions potentially required at each stage of the investigation/establishment process.
 
+> Our approach related to the internal and political influences within the council and the time in the political cycle. Therefore no fixed approach will be right for each situation. We started with senior councillors of the administration and presented examples of how other councils (Suffolk and York) had approached the process.
+>
+> *Inspire Culture, Learning and Libraries*
+
 It is important to understand the processes and timings involved in establishing a mandate for change, including who will need to authorise the investigation stage of the process.
+
+> It was difficult for others to understand what we were proposing and what the implications of it were. Officers are very busy and this will just be one more thing for them. The council needs to demonstrate it is a priority and give appropriate resources to help.
+>
+> There is a lot of complex information to give to people before they can know enough to fully understand - community groups especially. The ability to present enough clear information is crucial to success.
+>
+> *York Explore*
 
 ### 5. Expanding the scope of the investigation to include other services
 
@@ -618,14 +675,14 @@ The investigation and establishment process is complex and challenging. The 4 Ch
 
 Before starting the investigation process, the CEOs recommend that you consider the following lessons learned:
 
-* a clear vision and strategy are essential, this will keep you going through the difficult times and remind you why you are doing this
-* senior managers need to want to do this - it is not easy and will require a lot of determination
-* staff must be informed, onboard and involved throughout
-* don’t underestimate the emotional impact of this work
-* it is important to seek allies who can help you steer it through
-* be decisive and clear – keep the process moving
-* be prepared to drive through obstacles
-* good problem solving skills are essential
+- a clear vision and strategy are essential, this will keep you going through the difficult times and remind you why you are doing this
+- senior managers need to want to do this - it is not easy and will require a lot of determination
+- staff must be informed, onboard and involved throughout
+- don’t underestimate the emotional impact of this work
+- it is important to seek allies who can help you steer it through
+- be decisive and clear – keep the process moving
+- be prepared to drive through obstacles
+- good problem solving skills are essential
 
 ## 6. Stage 1: defining your function
 
@@ -635,15 +692,37 @@ The investigation process should always start with defining your library service
 
 By developing the service’s function (usually in consultation with the council, staff, library users, community groups, Friends Groups and other relevant stakeholders), the library service has the opportunity to demonstrate how it will deliver the library strategy.
 
+> An important lesson was that you need to be clear about what your new organisation will do before you can determine what type of organisation and legal form would be most appropriate. We did a lot of work to define the purpose and operation of the new organisation before we even started to look at structure. Many stakeholders will want early clarity on legal form but it’s important to resist taking a position too early before you’ve got a thorough understanding of what your organisation will do.
+>
+> *Libraries Unlimited*
+
 It is worth differentiating between a library strategy and the delivery plan for the library service. The library strategy will most likely be developed and shaped by the council and will define the council’s duties to be met through the library service and the value of libraries. The delivery plan should demonstrate how the service will deliver this library strategy.
 
+> The Libraries Strategy was an overarching strategy which included the option to consider alternative operating models amongst many other aspects of service development. Consultation of the alternative delivery model mainly came through the budget consultation when the alternative model was linked to hard cash savings. This enabled the process to move forward and for investment in development of the approach.
+>
+> *Inspire Culture, Learning and Libraries*
+
 By understanding the library service’s intended future function, the service and council will be well placed to identify the preferred delivery model (during the options appraisal stage) and legal form (during the business planning stage).
+
+> There are so many different forms and it can be overwhelming, so don’t think about the legal form. The important thing is clarity of purpose and vision. Knowing what you want to achieve will inform which legal form is right for you.
+>
+> *York Explore*
 
 The risk of deciding on form before function is that you select a structure which doesn’t allow you to deliver your strategic objectives effectively. This is because of the specific characteristics of each [legal form](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/alternative-delivery-models-explained#summary-legal-forms). Each legal form offers certain opportunities and restrictions, in terms of commercial flexibility, stakeholder representation and the required use of assets (not an exhaustive list). By selecting a legal form before fully defining the library service’s function, you may be storing up problems for the future. Therefore, we strongly recommend that you always consider function before legal form.
 
 ### 2. Needs analysis
 
 A library strategy is usually informed by a comprehensive needs assessment. At local level, councils need to take a strategic, long-term approach to transforming their library service to strengthen its organisational and financial resilience. Decisions should be made based on an assessment of need as defined by the community and library professionals.
+
+> Our public consultation in 2014 gave us a clear steer that we would benefit from finding a way to bring the passion and commitment of our staff and communities into the governance of our organisation. The mutual concept fitted this - and there are various legal forms that allow you to be a mutual.
+>
+> *Libraries Unlimited*
+
+> Our library strategy confirmed what the council’s legal duties were and why, and then went on to inform the specification to the new provider. The specification was informed by the consultation which preceded it in 2011 with an evidence base on what Suffolk people wanted.
+>
+> The clarity of why libraries are where they are, what the framework is for deciding on a static or a mobile library and what they do was very helpful. The new organisation could then take these on and extend them.
+>
+> *Suffolk Libraries IPS*
 
 See [planning public library services to meet local needs](https://www.gov.uk/government/publications/libraries-deliver-ambition-for-public-libraries-in-england-2016-to-2021/libraries-deliver-ambition-for-public-libraries-in-england-2016-to-2021#planning-to-meet-local-needs) for more information.
 
@@ -667,10 +746,10 @@ Each issue is examined in detail below.
 
 The service profile is informed by the needs assessment and the priorities in your library strategy. Identify which services should:
 
-* continue as they are
-* be redesigned to meet need more effectively or make better use of resources
-* be reduced in their scope and scale
-* be designed from scratch to meet emerging or anticipated needs
+- continue as they are
+- be redesigned to meet need more effectively or make better use of resources
+- be reduced in their scope and scale
+- be designed from scratch to meet emerging or anticipated needs
 
 Use the [service definition template](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/602052/Template_2_-_Service_definition.pdf) to assist you in considering your future service profile,
 
@@ -678,38 +757,47 @@ Use the [service definition template](https://www.gov.uk/government/uploads/syst
 
 The growth strategy is informed by the financial constraints faced by the library service and the answers to the above questions. Consider:
 
-* the level of new income that will need to be generated by the library service to offset reductions in funding
-* whether there is sufficient evidence to confirm that growth in existing services or the development of new services will lead to increased income generation
-* the potential level of revenue that can be generated from existing or future services
+- the level of new income that will need to be generated by the library service to offset reductions in funding
+- whether there is sufficient evidence to confirm that growth in existing services or the development of new services will lead to increased income generation
+- the potential level of revenue that can be generated from existing or future services
 
 It is also worth considering how these services will be delivered:
 
-* will they be delivered solely by the library service, or via a network of volunteers, delivery partners or sub-contractors?
-* would a joint approach to delivery involving other public bodies or voluntary and community sector organisations help to deliver against the priorities outlined within the library strategy?
+- will they be delivered solely by the library service, or via a network of volunteers, delivery partners or sub-contractors?
+- would a joint approach to delivery involving other public bodies or voluntary and community sector organisations help to deliver against the priorities outlined within the library strategy?
+
+> We have a 2020 strategy that outlines our plan to:
+>
+> - continuously strengthen our digital offer, working on new content creation, services and partnerships
+> - continue to diversify our business, seeking out ways to stretch our brand, work in partnerships on new services which have a wellbeing, literacy or business focus
+> - make the library offer even more relevant to young people
+> - develop effective succession planning mechanisms, including leadership development at every level
+>
+> *Suffolk Libraries IPS*
 
 To help you develop your growth strategy, the following templates have been developed:
 
-* [customer market overview](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/602054/Template_3_-_Customer_market_overview.pdf)
-* [competitor market overview](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/602056/Template_4_-_Competitor_market_overview.pdf)
-* [partner market overview](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/602057/Template_5_-_Partner_market_overview.pdf)
+- [customer market overview](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/602054/Template_3_-_Customer_market_overview.pdf)
+- [competitor market overview](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/602056/Template_4_-_Competitor_market_overview.pdf)
+- [partner market overview](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/602057/Template_5_-_Partner_market_overview.pdf)
 
 ### 4.3 Operating model
 
 The operating model is informed by the growth strategy - you should consider what changes need to be made to the library service’s operating model. You may find it helpful to think specifically about the following questions:
 
-* would the current staffing structure enable the service to deliver your service profile and growth strategy?
-* what changes would need to be made?
-* will these changes result in staff being moved to different service areas, new staff being employed or staff being made redundant?
-* will the service’s current premises footprint effectively support the delivery of services, or does this need to change?
-* do the library service’s current back-office arrangements need to change to enable the service to successfully deliver against the priorities in the library strategy?
+- would the current staffing structure enable the service to deliver your service profile and growth strategy?
+- what changes would need to be made?
+- will these changes result in staff being moved to different service areas, new staff being employed or staff being made redundant?
+- will the service’s current premises footprint effectively support the delivery of services, or does this need to change?
+- do the library service’s current back-office arrangements need to change to enable the service to successfully deliver against the priorities in the library strategy?
 
 ### 4.4 Branding
 
 Important branding issues to consider include:
 
-* how do you want your library service and delivery model to be perceived?
-* are there important opinion formers/stakeholders for whom organisational form will be influential in forming a view of your new delivery model?
-* could you gain a competitive advantage through your choice of legal form or status?
+- how do you want your library service and delivery model to be perceived?
+- are there important opinion formers/stakeholders for whom organisational form will be influential in forming a view of your new delivery model?
+- could you gain a competitive advantage through your choice of legal form or status?
 
 ### 5. People
 
@@ -721,27 +809,33 @@ Transferring staff from the council to a delivery model must be done in line wit
 
 Important ownership issues to consider at this stage include:
 
-* do you want the new delivery model to be autonomous or will the council continue to have a stake (either in terms of governance or ownership)?
-* who will own the new delivery model - potential owners may include library staff, the council, Friends Groups, library users, community groups
-* what are the anticipated benefits of various stakeholders assuming some level of ownership or influence?
+- do you want the new delivery model to be autonomous or will the council continue to have a stake (either in terms of governance or ownership)?
+- who will own the new delivery model - potential owners may include library staff, the council, Friends Groups, library users, community groups
+- what are the anticipated benefits of various stakeholders assuming some level of ownership or influence?
 
 ### 5.3 Stakeholder involvement
 
 Ownership of a service is only one way of stakeholders being represented within an organisation. Important issues to consider include:
 
-* do you want to involve other stakeholders (for example service users) in the governance of the new delivery model?
-* what are the potential benefits associated with stakeholders being in a position to influence the strategic direction of the delivery model, possibly via the library service’s governance model?
-* who might those stakeholders be and how will you involve them?
-* do you want a democratic one-member one-vote structure or should there be the opportunity to invest more and receive more return/more control?
+- do you want to involve other stakeholders (for example service users) in the governance of the new delivery model?
+- what are the potential benefits associated with stakeholders being in a position to influence the strategic direction of the delivery model, possibly via the library service’s governance model?
+- who might those stakeholders be and how will you involve them?
+- do you want a democratic one-member one-vote structure or should there be the opportunity to invest more and receive more return/more control?
 
 ### 5.4 Organisational culture
 
 Your case for change may have identified the need for the library service to develop a new organisational culture. Meeting the challenges facing your service will involve delivering differently on several levels. How staff and other stakeholders influence decisions and the way the service operates will be as important as deciding what type of legal form is assumed by the service. Important issues to consider include:
 
-* how would you describe the culture you would like to create within your new delivery model?
-* how will you involve the staff, Friends Groups, library users, community organisations and other stakeholders?
-* what values will underpin your new delivery model?
-* what is the intended future role of staff?
+- how would you describe the culture you would like to create within your new delivery model?
+- how will you involve the staff, Friends Groups, library users, community organisations and other stakeholders?
+- what values will underpin your new delivery model?
+- what is the intended future role of staff?
+
+> It’s important to consider organisational culture early on. Being outside a council as an independent organisation enables you to think differently about every aspect of your organisation. Early on, we did quite a lot of work with our staff and Friends Groups about what qualities we wanted to take with us from our existing service and what we wanted to leave behind. Unsurprisingly the general consensus was to take all the positive values that underpin our library service and to leave behind any necessary bureaucracy!
+>
+> Those sessions were important in helping us build a shared vision of our future but of course building a new organisational culture takes time. It will be something we work consciously at in the coming months and years as we shape our new organisation.
+>
+> *Libraries Unlimited*
 
 ### 6. Financial
 
@@ -749,19 +843,19 @@ Your case for change may have identified the need for the library service to dev
 
 In addition to the core contract held with the council, what other sources of income would you be looking to access? These sources may include:
 
-* traded income, through the selling of services and/or products to third parties
-* contract income, through successfully tendering to deliver services (for example to public bodies)
-* external grant income (this may be restricted to certain types of organisations, for example social enterprises or charities)
-* [social investment](goodfinance.org.uk/understanding-social-investment)
+- traded income, through the selling of services and/or products to third parties
+- contract income, through successfully tendering to deliver services (for example to public bodies)
+- external grant income (this may be restricted to certain types of organisations, for example social enterprises or charities)
+- [social investment](http://goodfinance.org.uk/understanding-social-investment)
 
 ### 6.2 Use of surpluses
 
 Should your library service generate surpluses or realise underspends in future years, you will need to make a decision about how these surpluses are used. If the library service has social enterprise or charity status, there will be restrictions on how surpluses can be used. Possible options for the use of surpluses include:
 
-* reinvesting surpluses as a way of promoting innovation and needs led services
-* enabling the council to claw back a proportion of the surpluses generated
-* channelling a proportion of surpluses into a reserve account, thus helping to improve the sustainability of the delivery model
-* distribution of surpluses to others, for example private individuals (to a limited extent)
+- reinvesting surpluses as a way of promoting innovation and needs led services
+- enabling the council to claw back a proportion of the surpluses generated
+- channelling a proportion of surpluses into a reserve account, thus helping to improve the sustainability of the delivery model
+- distribution of surpluses to others, for example private individuals (to a limited extent)
 
 ## 7. Stage 2: the case for change
 
@@ -779,9 +873,21 @@ This case is further strengthened should the future viability of the library ser
 
 The council could focus thinking on which current services should be continued; which should be reduced; and whether any services should be stopped altogether. This will have been initially considered during Stage 1: defining function.
 
+> The initial decision to consider alternative operating models formed part of the [Strategy for Nottinghamshire Libraries](http://www.yumpu.com/en/document/view/43088358/a-strategy-for-nottinghamshires-libraries-nottinghamshire-county-) approved by the council in 2011. This followed a range of agreed budget reductions and formed part of considering options for the future.
+>
+> *Inspire Culture, Learning and Libraries*
+
 The alternative is to consider whether library services could be delivered differently, involving a move away from the current delivery model towards innovative models that may be able to improve the long-term sustainability of the service.
 
 The process of considering the case for change is designed to help draw conclusions on whether the current in-house delivery model will be sustainable. Rather than test the suitability of a range of alternative delivery models, at this stage the process focusses on asking the fundamental question: is the in-house model the right one for the future?
+
+> Ask yourselves:
+>
+> - how sustainable is it to oversee managed decline, year on year?
+> - is there more we would be doing to realise the services full potential?
+> - what’s the political and community appetite for change?
+>
+> *Suffolk Libraries IPS*
 
 ### 3. Analysis of external factors
 
@@ -790,6 +896,12 @@ A PESTLE (Political, Economic, Social, Technological, Legal and Environmental) a
 A [PESTLE analysis template](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/602058/Template_6_-_PESTLE_analysis.docx) (this will download) is provided to support this process. Identify the main challenges facing the service, while also assessing each challenge in terms of its anticipated impact on the service and the likelihood of it materialising.
 
 A PESTLE will help identify whether the current library service is able to meet future challenges and demands as an in-house service. The findings from this exercise provide helpful information to inform the case for change.
+
+> The national picture made it easy to convince people as they could see reports in the media about libraries closing. Neighbouring authorities were closing libraries and both staff and local people were very concerned about the future of their library. We held focus groups and roadshows. But what was most important was the frontline staff talking to the public everyday about what we had planned.
+>
+> Local councillors were also very clear that doing nothing was not an option.
+>
+> *York Explore*
 
 ### 4. Analysis of strengths, weaknesses, opportunities and threats
 
@@ -821,24 +933,24 @@ A summary of the service’s main strengths and the opportunities open to it, as
 
 An analysis of the findings from recent needs assessments.
 
-* an assessment of whether statutory requirements are currently being met (or exceeded), and whether this is likely to continue in the future
-* identification of any gaps in current service provision, and risks associated with unmet need
-* consideration of whether your intended function is achievable given your service’s current delivery model, or whether significant changes are required
+- an assessment of whether statutory requirements are currently being met (or exceeded), and whether this is likely to continue in the future
+- identification of any gaps in current service provision, and risks associated with unmet need
+- consideration of whether your intended function is achievable given your service’s current delivery model, or whether significant changes are required
 
 ### 5.5 Spending objectives
 
 An analysis of whether the funding available to support the delivery of library services will allow for the needs of the population to be met. You need:
 
-* to define the spending objectives for the library service, in terms of the desired outcomes and priorities
-* an objective analysis of whether the funding available to the library services enables it to meet the expectations of communities and council commissioners
+- to define the spending objectives for the library service, in terms of the desired outcomes and priorities
+- an objective analysis of whether the funding available to the library services enables it to meet the expectations of communities and council commissioners
 
 ### 5.6 Benefits and risks associated with various levels of change
 
 Informed by the above analysis, summarise the perceived benefits and risks associated with:
 
-* Doing nothing – A review of existing arrangements and an explanation of how the library service is currently organised and delivered. Consider whether doing nothing is a viable option. Do existing arrangements enable the library service to meet (or exceed) statutory requirements and the spending objectives agreed with the council?
-* The library service remaining in-house but undertaking a degree of re-engineering. Assess whether re-engineering the in-house service or sharing library services across 2 or more councils would realise significant advantages in terms of improving outcomes and engagement. Consider whether such changes would address underlying issues, and if these steps would be effective.
-* Externalising the service (irrespective of which external delivery model option is selected).
+- Doing nothing – A review of existing arrangements and an explanation of how the library service is currently organised and delivered. Consider whether doing nothing is a viable option. Do existing arrangements enable the library service to meet (or exceed) statutory requirements and the spending objectives agreed with the council?
+- The library service remaining in-house but undertaking a degree of re-engineering. Assess whether re-engineering the in-house service or sharing library services across 2 or more councils would realise significant advantages in terms of improving outcomes and engagement. Consider whether such changes would address underlying issues, and if these steps would be effective.
+- Externalising the service (irrespective of which external delivery model option is selected).
 
 These benefits and risks should be identified from the perspectives of library staff, library users and Friends Groups, community groups, the council and other important stakeholders.
 
@@ -858,10 +970,10 @@ This section of the toolkit is designed to support you to consider the option of
 
 You need to make an objective assessment of the advantages and disadvantages associated with the library service operating within the council or any other options. It is recommended that you define a set of evaluation criteria which you apply to both the case for remaining in house and the case for externalisation, to demonstrate to stakeholders that you have been objective in your assessment. Your analysis should include an assessment at following levels:
 
-* strategic level - do current arrangements enable the library service to act with a ‘single focus’, so it can prioritise the achievement of strategic objectives and priorities?
-* service delivery level - is the library service able to take timely decisions so it can respond to emerging trends and needs and do staff, friends group and communities have the ability to shape services to reflect local need?
-* back-office level - do current back office arrangements provide the library service with value for money services that enhance the quality of service delivery?
-* stakeholder engagement level - do current arrangements encourage effective engagement with a range of stakeholders, including Friends Groups, community groups and other public bodies?
+- strategic level - do current arrangements enable the library service to act with a ‘single focus’, so it can prioritise the achievement of strategic objectives and priorities?
+- service delivery level - is the library service able to take timely decisions so it can respond to emerging trends and needs and do staff, friends group and communities have the ability to shape services to reflect local need?
+- back-office level - do current back office arrangements provide the library service with value for money services that enhance the quality of service delivery?
+- stakeholder engagement level - do current arrangements encourage effective engagement with a range of stakeholders, including Friends Groups, community groups and other public bodies?
 
 Library staff should be involved in these discussions, as they are in a strong position to understand the challenges facing the service and the steps required to address them. You should also consider how you can involve Friends Groups and community groups.
 
@@ -869,25 +981,35 @@ Library staff should be involved in these discussions, as they are in a strong p
 
 Informed by the analysis undertaken so far, the library service should consider whether the potential characteristics of an externalised service would help it to address some or most of the challenges it currently faces. For example:
 
-* would externalising the service help you to deliver your library strategy?
-* would externalising the service help you to offset reductions in funding by enabling you to generate increased levels of income?
-* would externalising the service help you to keep libraries open?
-* by externalising the service would you be in a better position to involve external stakeholders (for example Friends Groups, library users and community groups) in the design of services and decision making process?
+- would externalising the service help you to deliver your library strategy?
+- would externalising the service help you to offset reductions in funding by enabling you to generate increased levels of income?
+- would externalising the service help you to keep libraries open?
+- by externalising the service would you be in a better position to involve external stakeholders (for example Friends Groups, library users and community groups) in the design of services and decision making process?
 
 ### 4. Assessing whether externalising the library service is a practical option
 
 An early analysis of any potential barriers to externalisation should be undertaken. Questions to consider through discussion between the library service and council include:
 
-* to what extent could the library service be externalised without materially affecting the remaining council run services?
-* to what extent could the library service be externalised without being materially affected by the remaining services?
-* to what extent could the service offer be restructured in a new organisation to enable better outcomes for users, improved value for money and more freedom to innovate?
-* has the council undertaken any work to consider the various procurement routes associated with the externalisation of library services?
+- to what extent could the library service be externalised without materially affecting the remaining council run services?
+- to what extent could the library service be externalised without being materially affected by the remaining services?
+- to what extent could the service offer be restructured in a new organisation to enable better outcomes for users, improved value for money and more freedom to innovate?
+- has the council undertaken any work to consider the various procurement routes associated with the externalisation of library services?
 
 ### 5. Summarise your findings
 
 Based on the above analysis, you can draw conclusions about whether there may be a legitimate business case for externalising the library service.
 
 Many of the required changes to the library service could be achieved while the service remains within the council but you need to make an objective assessment about how likely it would be that these changes would take place and whether additional or greater benefits would be achieved externally, including securing new contracts and attracting various forms of grant funding.
+
+> Make sure you develop (and help others to develop) a strong understanding of the main reasons for staying in-house or externalising the service.
+>
+> Don’t just think of the advantages, but also consider the costs and disadvantages:
+>
+> - will externalising the library service help it to become more affordable and competitive?
+> - what are the risks to the council?
+> - will some form of externalisation be the best and most sustainable way to deliver these functions?
+>
+> *York Explore*
 
 It is important to note that (at this stage of the investigation process) establishing a strong case for externalisation doesn’t automatically mean that the preferred option is to externalise the service. At this stage of the process, it simply means that various externalisation options can be further investigated, while at the same time investigating the remain in-house with re-engineering option.
 
@@ -897,13 +1019,13 @@ To support the early investigation of whether externalisation represents a viabl
 
 The detector is a free resource that works by evaluating responses to a series of questions about a particular service. The questions cover 7 themes that are the most significant factors in determining how a service should be delivered. The 7 themes are:
 
-* ownership and co-production
-* community benefit
-* governance
-* finance
-* sustainability
-* marketing positioning
-* current/proposed business model
+- ownership and co-production
+- community benefit
+- governance
+- finance
+- sustainability
+- marketing positioning
+- current/proposed business model
 
 Several library services have undertaken this exercise during the early stages of the investigation process. The output can contribute to the process of developing the options analysis based on a service’s perceived suitability to a range of alternative delivery model options, including remaining in-house with re-engineering.
 
@@ -921,8 +1043,8 @@ The exact type of externalisation is not important at this stage. What matters i
 
 Several examples exist of library services combining with other related services to establish a new delivery model:
 
-* [York Explore](https://www.gov.uk/government/case-studies/explore-york-libraries-and-archives) – provides libraries and archive services
-* [Inspire Culture, Learning and Libraries](https://www.gov.uk/government/case-studies/inspire-culture-learning-and-libraries) - provides a range of cultural and learning services
+- [York Explore](https://www.gov.uk/government/case-studies/explore-york-libraries-and-archives) – provides libraries and archive services
+- [Inspire Culture, Learning and Libraries](https://www.gov.uk/government/case-studies/inspire-culture-learning-and-libraries) - provides a range of cultural and learning services
 
 ### 2. How to assess the suitability of other services
 
@@ -964,7 +1086,15 @@ To what extent is there scope to realise operational synergies if the library se
 
 To what extent will the new delivery model be more financially stable if the library service is grouped with other services?
 
+> We wanted to protect the library and archive services, so we put them at the core of Explore and wrapped other things around.
+>
+> *York Explore*
+
 If you identify that one or more services may be suited to joining the library service in the new delivery model, we suggest that you also consider the [case for change](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-2-the-case-for-change) and the [case for externalisation](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-3-the-case-for-externalisation) for each of these services.
+
+> Libraries represent about 50% of the turnover of Inspire, with the council providing just over 50% of the funding through a monthly contract payment. Libraries are the backbone of Inspire and are the vehicle to deliver the arts, cultural, heritage and learning offers from other Inspire services. This allows Inspire to share support and infrastructure costs and gain economies of scale, as well as an integrated cultural and learning offer to customers.
+>
+> *Inspire, Culture, Learning and Libraries*
 
 ### 3. Lessons learned
 
@@ -972,21 +1102,21 @@ If you identify that one or more services may be suited to joining the library s
 
 When assessing which services could be brought together to be delivered, decision makers from Inspire considered the following issues:
 
-* what are the synergies in terms of management structures, back office services and delivery?
-* is there a common purpose / ethos (or could there be)?
-* how have they been managed (by who)?
-* do the income and cost structures for each of the services help to ensure the sustainability of a new delivery model?
-* what liabilities are there, for example, pension deficit liabilities and redundancy liabilities that may be transferring to the new service?
-* do we have political and wider stakeholder support?
-* does it confuse or enhance the potential of success?
+- what are the synergies in terms of management structures, back office services and delivery?
+- is there a common purpose / ethos (or could there be)?
+- how have they been managed (by who)?
+- do the income and cost structures for each of the services help to ensure the sustainability of a new delivery model?
+- what liabilities are there, for example, pension deficit liabilities and redundancy liabilities that may be transferring to the new service?
+- do we have political and wider stakeholder support?
+- does it confuse or enhance the potential of success?
 
 ### 3.2 York Explore
 
 York Explore undertook a lot of work to consider the case for joining the library and archives services in a single delivery model. They:
 
-* did joint staff development work from the beginning to bring everyone together
-* spoke to the National Archives about any implications for them
-* benefitted from having a clear strategy - the council was reducing its arts department at the same time and because they had been working closely together, Explore were able to take in the inclusive arts element
+- did joint staff development work from the beginning to bring everyone together
+- spoke to the National Archives about any implications for them
+- benefitted from having a clear strategy - the council was reducing its arts department at the same time and because they had been working closely together, Explore were able to take in the inclusive arts element
 
 Overall it can be important to consider other services and having a clear strategy helps to determine which they may be.
 
@@ -998,9 +1128,9 @@ The options appraisal stage allows a number of different delivery model options 
 
 To evaluate the delivery model options, 3 main themes for investigation are used:
 
-* desirability - the degree to which each option meets the strategic objectives and priorities of stakeholders
-* viability - the degree to which each option is financially viable and sustainable
-* feasibility - the degree to which each option can be implemented
+- desirability - the degree to which each option meets the strategic objectives and priorities of stakeholders
+- viability - the degree to which each option is financially viable and sustainable
+- feasibility - the degree to which each option can be implemented
 
 These themes are mapped to specific criteria against which each option is evaluated. This leads to a final recommendation about the preferred delivery model which can then be taken forward to the business case.
 
@@ -1010,15 +1140,15 @@ An options appraisal provides the opportunity to help councils and library servi
 
 The methodology helps you to consider the relative desirability, viability and feasibility of the different options, and to answer the following questions:
 
-* are there better ways to achieve your objectives?
-* are there better ways to use the resources available?
-* is this the best way to achieve the desired outcomes?
+- are there better ways to achieve your objectives?
+- are there better ways to use the resources available?
+- is this the best way to achieve the desired outcomes?
 
 An options appraisal can be helpful in the following ways:
 
-* it provides a clear outcome by identifying a preferred model of delivery, which can then be developed in greater detail
-* the process can be used to engage with key stakeholders and identify priorities from their perspective
-* it can raise difficult and important questions at an early stage
+- it provides a clear outcome by identifying a preferred model of delivery, which can then be developed in greater detail
+- the process can be used to engage with key stakeholders and identify priorities from their perspective
+- it can raise difficult and important questions at an early stage
 
 While the options appraisal is important in helping to identify a preferred option, you will not necessarily be able to resolve all of the questions by the end of this stage – this is to be expected.
 
@@ -1030,10 +1160,10 @@ The process of undertaking the options appraisal consists of several important a
 
 The range of possible options will be informed by several different sources including:
 
-* the case for change
-* the case for externalisation
-* any requirements of the particular service functions
-* evidence and examples from across the library sector and beyond
+- the case for change
+- the case for externalisation
+- any requirements of the particular service functions
+- evidence and examples from across the library sector and beyond
 
 #### Market analysis and assumptions to underpin appraisal
 
@@ -1065,15 +1195,21 @@ At the end of the options appraisal you will have an overall score for each opti
 
 Each of these activities is described in greater detail in the sections below.
 
+> Our options were appraised by stakeholders from across the library service and the county council’s corporate team including finance. We also involved an individual from another service area, to provide an alternative perspective.
+>
+> The process was facilitated as a discussion by the project manager and each person contributed their comments and scoring against a number of criteria. The recommendation of the options appraisal panel was approved by the Project Board (including stakeholders from across the council) and ultimately signed off by the portfolio holder.
+>
+> *Libraries Unlimited*
+
 ### 4. Developing longlist of options
 
 Typical delivery model options that might be considered for library services are listed below, and outlined in greater detail in [Alternative delivery models](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/alternative-delivery-models-explained#adm-detail). The delivery model options are:
 
-* remaining in house with re-engineering (this should always be included as the status quo)
-* Local Authority Trading Company (commonly referred to as a LATC)
-* Public Service Mutual (commonly referred to as a PSM or mutual)
-* outsourcing (to an existing social enterprise or charity; or to a for-profit provider)
-* joint venture (potentially involving ownership and control by a range of stakeholders including (but not limited to) staff, the council, community agencies)
+- remaining in house with re-engineering (this should always be included as the status quo)
+- Local Authority Trading Company (commonly referred to as a LATC)
+- Public Service Mutual (commonly referred to as a PSM or mutual)
+- outsourcing (to an existing social enterprise or charity; or to a for-profit provider)
+- joint venture (potentially involving ownership and control by a range of stakeholders including (but not limited to) staff, the council, community agencies)
 
 When identifying a long-list of options for delivery of library services, the following aspects should be taken into account:
 
@@ -1081,9 +1217,9 @@ When identifying a long-list of options for delivery of library services, the fo
 
 The internal rationale for changing the method of service delivery. This could include factors such as the:
 
-* council’s strategic plan
-* desire to deliver improved value for money for council tax-payers
-* potential for library services to be delivered in collaboration with additional services
+- council’s strategic plan
+- desire to deliver improved value for money for council tax-payers
+- potential for library services to be delivered in collaboration with additional services
 
 #### The case for externalisation
 
@@ -1157,20 +1293,20 @@ Having determined the outcome for all options in the long-list, this will lead t
 
 Having clearly identified a number of shortlisted options that meet the gateway criteria, the next step is to develop propositions for each of these options. You will need to consider a number of important areas. The main characteristics of each option should be outlined, including:
 
-* the required level of council ownership / control over the service
-* the intended level of ownership and control from various stakeholder groups, including: staff, friends groups, library users, community groups and any other stakeholders
-* the governance structure through which the ownership of the service will be expressed
+- the required level of council ownership / control over the service
+- the intended level of ownership and control from various stakeholder groups, including: staff, friends groups, library users, community groups and any other stakeholders
+- the governance structure through which the ownership of the service will be expressed
 
 A high-level financial model should be developed, informed by the proposed function of the library service and market analysis information. You will have already collected some of this during the [case for change (stage 2)](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-2-the-case-for-change) and case for [externalisation (stage 3)](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-3-the-case-for-externalisation).
 
 A high-level consideration of the important technical features for each model should be undertaken. These include:
 
-* the anticipated procurement route
-* proposed contract management arrangements
-* back-office services (such as finance, HR, payroll and legal), in terms of whether the option will be required to purchase these from the council, or whether these can be procured from the open market
-* asset transfer arrangements relating to property, equipment and other relevant assets (including maintenance responsibilities)
-* staff transfer arrangements
-* pensions and redundancy liability transfer arrangements
+- the anticipated procurement route
+- proposed contract management arrangements
+- back-office services (such as finance, HR, payroll and legal), in terms of whether the option will be required to purchase these from the council, or whether these can be procured from the open market
+- asset transfer arrangements relating to property, equipment and other relevant assets (including maintenance responsibilities)
+- staff transfer arrangements
+- pensions and redundancy liability transfer arrangements
 
 ### 10. Objectively scoring each shortlisted option
 
@@ -1192,6 +1328,10 @@ At this stage, it is important not to accept the score that has been generated w
 
 Should 2 or more options still be scored very closely together, we recommend including both of them within the [business case process](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-6-business-case). This will allow you to further analyse both options, before one of them is identified as the preferred option.
 
+> The options appraisal drove the decision-making about our form. The appraisal identified a PSM as our preferred option. Taking this and our function into account, it was clear to all that a community owned cooperative was the best option for us, as we wanted a voice for the community in decision making and freedom from excessive bureaucracy.
+>
+> *Suffolk Libraries IPS*
+
 ## 11. Stage 6: business case
 
 ### 1. Overview
@@ -1206,10 +1346,14 @@ The level of detail required within a business case may vary depending on how it
 
 However, a business case being used for the decision to proceed with a new model will need to:
 
-* contain well-developed costings
-* contain clear estimates of timescales involved
-* identify the benefits that will be delivered by the new model
-* consider the most suitable procurement route
+- contain well-developed costings
+- contain clear estimates of timescales involved
+- identify the benefits that will be delivered by the new model
+- consider the most suitable procurement route
+
+> Development of a coherent and realistic business case and, subsequently, business plan was key. In particular, it gave finance colleagues in the council confidence that the organisation could survive and thrive as an independent organisation. It also demonstrated that we were serious about our future and recognised that we would need new skills, particularly financial and commercial skills.
+>
+> *Libraries Unlimited*
 
 Many councils use, or base their business case templates on, the ‘five case model’. This is a structure for a business case that was developed by central government. It contains the following core elements:
 
@@ -1233,7 +1377,7 @@ Outlines a financial case and implications for the preferred option.
 
 Describes the overall deliverability of the preferred option and considers practical aspects such as implementation timescales and pathways.
 
-These sections are described in greater detail below. [Full government guidance](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/469317/green_book_guidance_public_sector_business_cases_2015_update.pdf)on the five-case model is available.
+These sections are described in greater detail below. [Full government guidance](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/469317/green_book_guidance_public_sector_business_cases_2015_update.pdf) on the five-case model is available.
 
 We have developed a (downloadable) [business case template](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/602065/Template_10_-_Business_case.docx) with guidance for you to use. Alternatively, if your council follows a project methodology such as PRINCE2, the business case can be developed using that methodology. It may be a good idea to use a format that has precedence within your local authority.
 
@@ -1243,10 +1387,10 @@ From developing a [case for change](https://www.gov.uk/government/publications/l
 
 The aim of the strategic case is to present the overarching case for change. This is done by exploring the strategic context and drivers for the library service’s delivery model. This might include areas such as:
 
-* the council’s strategic aims and objectives
-* relevant regional and national policies, strategies and plans
-* demographic and demand trends
-* broad trends across library services
+- the council’s strategic aims and objectives
+- relevant regional and national policies, strategies and plans
+- demographic and demand trends
+- broad trends across library services
 
 The fit of the preferred option will be considered against these areas within the strategic case, and this will demonstrate any potential benefits of the preferred option when compared with the doing nothing or other options.
 
@@ -1256,15 +1400,19 @@ The economic case aims to test whether the preferred option represents a value f
 
 Typical costs that may be considered include:
 
-* contract value
-* investigation and set up costs (including staff time and establishment costs)
-* stranded costs that will be realised by the council after the new model is established
+- contract value
+- investigation and set up costs (including staff time and establishment costs)
+- stranded costs that will be realised by the council after the new model is established
 
 Typical benefits that may be considered include:
 
-* savings being realised
-* reduced dependence on council income (if desirable/required)
-* social impact and social value realised through the delivery of the library service’s new function
+- savings being realised
+- reduced dependence on council income (if desirable/required)
+- social impact and social value realised through the delivery of the library service’s new function
+
+> For senior officers their acceptance was through a business case to make savings rather than full appreciation of the mutual journey, which became an issue when considering disaggregation of central support services.
+>
+> *Inspire Culture, Learning and Libraries*
 
 ### 5. Commercial case
 
@@ -1334,13 +1482,22 @@ For the LGPS, the delivery model will be required to agree either an open or clo
 
 The way in which pension liabilities could be shared between the council and the delivery model must be considered. Some important things to consider include:
 
-* whether the pension scheme is open or closed, for example, for example whether new joiners are able to access the scheme or are offered alternative pension provision
-* the employer’s contribution rate (ECR) must be considered - an actuarial assessment is usually undertaken to determine this
-* the status of the LGPS, it may currently be in deficit, if this is the case, the council and delivery model would be required to agree a risk share agreement to demonstrate who is responsible for past and future liabilities, requiring the new delivery model to take full responsibility for this deficit risks setting the delivery model up to fail
+- whether the pension scheme is open or closed, for example, for example whether new joiners are able to access the scheme or are offered alternative pension provision
+- the employer’s contribution rate (ECR) must be considered - an actuarial assessment is usually undertaken to determine this
+- the status of the LGPS, it may currently be in deficit, if this is the case, the council and delivery model would be required to agree a risk share agreement to demonstrate who is responsible for past and future liabilities, requiring the new delivery model to take full responsibility for this deficit risks setting the delivery model up to fail
 
 For staff who are members of the Teachers’ Pension Scheme, the delivery model is required to apply for Function Provider status, while the new delivery model is also required to provide a [guarantee](http://www.local.gov.uk/documents/10180/11935/workforce+-+education+and+young+people+-+teachers+pensions+-+TPS+function+provider+status+guidelines+20160419_FP+guidance+(004)/73a37cab-b6ac-4e3d-8aa0-6ce9a5eeecd9) that is acceptable to the Department for Education.
 
 Assuming the delivery model is able to achieve Admitted Body Status and Function Provider status, the arrangements covering the delivery model’s membership of these schemes will be outlined within the Admission Agreement (LGPS) and Function Provider Agreement (Teachers’ Pensions Scheme).
+
+> The technical issues that caused us most problems included:
+>
+> - procurement (process for the council to contract with Inspire)
+> - transfer of IT infrastructure
+> - central services - costing and desegregation
+> - data ownership and transfer
+>
+> *Inspire Culture, Learning and Libraries*
 
 #### Redundancy liabilities
 
@@ -1354,9 +1511,9 @@ The council risks setting the delivery model up to fail if it expects the delive
 
 There are often assets (such as property and equipment) that may be transferred from the council to the new delivery model. At this stage some consideration should be given to what these assets are, as well as:
 
-* the way in which assets could be transferred from the council to the delivery model (for example lease or transfer of freehold)
-* upkeep and replacement of assets - how this responsibility would be shared between the council and the delivery model
-* possible arrangements regarding maintenance responsibilities
+- the way in which assets could be transferred from the council to the delivery model (for example lease or transfer of freehold)
+- upkeep and replacement of assets - how this responsibility would be shared between the council and the delivery model
+- possible arrangements regarding maintenance responsibilities
 
 #### Asset lock
 
@@ -1371,10 +1528,10 @@ Charities (including charitable community benefit societies) and Community Inter
 
 The definition of state aid is very broad because an advantage can take many forms. It is anything which an undertaking (an organisation engaged in economic activity) could not get on the open market. State aid rules can (among other things) apply to:
 
-* grants
-* loans
-* tax breaks, including enhanced capital allowances
-* the use or sale of a state asset for free or at less than market price
+- grants
+- loans
+- tax breaks, including enhanced capital allowances
+- the use or sale of a state asset for free or at less than market price
 
 The rules can apply to funding given to charities, public authorities and other non-profit making bodies where they are involved in commercial activities.
 
@@ -1391,6 +1548,10 @@ The financial case tests whether the preferred option(s) represent financially v
 The model will outline anticipated levels of income and expenditure and should calculate profit and loss and cash flow over the 5 year period. The development of this model is particularly important for nascent organisations, in order to demonstrate the viability of the proposition.
 
 The information you have developed while defining your [function](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-1-defining-your-function) and undertaking [market analysis work](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-5-options-appraisal#market-analysis) can be used to help inform the assumptions that underpin your financial model. Your growth strategy will provide particularly relevant information.
+
+> If we had stayed in house it would have led to cuts, closures and managed decline. We’ve now saved 33% but have enhanced and strengthened the service.
+>
+> *Suffolk Libraries IPS*
 
 The 5 year financial model should also consider any planned efficiencies. Where these are unknown, sensible assumptions should be made – these could be tested with the council if necessary.
 
@@ -1428,18 +1589,26 @@ The final business case document should provide a clear narrative around the rat
 
 The document may be used within a formal decision-making process to allow the council to agree an intention to further explore, or implement, the new delivery model. This could take the form of a Cabinet meeting or a group of senior leaders or management colleague.
 
+> Be very clear about the benefits to the council as well as benefits to the service. Also be clear about how the council will control the service for example through a contract. We found that councillors were very concerned about this.
+>
+> *York Explore*
+
 It is important that the key messages within the business case document are clearly communicated to the stakeholders who will be making a decision regarding the potential establishment of the new delivery model. Where possible, you should engage with these stakeholders before the meeting to ensure they have an opportunity to air any concerns or ask any questions.
+
+> Nottinghamshire has a committee structure and therefore we had good interaction with councillors. In the process we ran 2 councillor workshops on the legal form and the contracting arrangements to ensure councillors were able to have cross party involvement.
+>
+> *Inspire Culture, Learning and Libraries*
 
 ### 9. Lessons learnt and critical success factors
 
 The CEO’s of the current library service delivery models have identified the following learning points in relation to the business case process. They are:
 
-* to be clear on the benefits to the wider council as well as to the service
-* clearly identify the risks and how they will be managed so stakeholders and decision makers can be reassured
-* summarise what the options are and how they have been assessed during the options appraisal stage to come to the recommended approach
-* have a thorough/robust strategy that can evidence ability to generate income
-* support from staff and the public is really important and will require honest and open communications
-* use evidence from services that have left a council to reassure stakeholders on technical matters, for example TUPE
+- to be clear on the benefits to the wider council as well as to the service
+- clearly identify the risks and how they will be managed so stakeholders and decision makers can be reassured
+- summarise what the options are and how they have been assessed during the options appraisal stage to come to the recommended approach
+- have a thorough/robust strategy that can evidence ability to generate income
+- support from staff and the public is really important and will require honest and open communications
+- use evidence from services that have left a council to reassure stakeholders on technical matters, for example TUPE
 
 ## 12. Stage 7: business plan
 
@@ -1459,6 +1628,17 @@ The business plan is a useful document that allows stakeholders to understand wh
 
 The process of developing a business plan is relatively fluid. Although it is a written document, the content for each section should be thought through before being documented. It can be helpful to use workshop sessions for this process, which also allow for stakeholder input. In addition to workshops, a certain level of research and desk-work is required to complete elements such as the market analysis and the financial model.
 
+> We have a 5 year business plan and annually produce a service plan for the year ahead which is shared with and approved by the council. Plans for the future include:
+>
+> - expanding and developing new and attractive services for current and new users of our existing provision in Devon and potentially expanding our reach geographically by bidding to run other library services
+> - growing our technology services through expansion of our Fab Lab model into other libraries and environments, including local schools
+> - expanding our local, national and international partnerships with a wide range of complementary organisations to innovate and enhance our service offer
+> - increasing our reach and impact by developing libraries as spaces for high quality arts and culture
+> - developing new models through research into the social value of libraries and our wide range of services
+> - developing our own infrastructure as an independent organisation, we already have our own financial system and, over the medium term, will have our own payroll and HR systems and an independent IT infrastructure
+>
+> *Libraries Unlimited*
+
 ### 3. Business plan structure
 
 Typical areas covered in a business plan are outlined below. We have developed a (downloadable) [business plan template](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/602067/Template_12_-_Business_plan.doc) (including guidance notes) that can help you to develop your business plan.
@@ -1467,19 +1647,31 @@ Typical areas covered in a business plan are outlined below. We have developed a
 
 This section describes what the new delivery model wants to achieve, and how it will do this. It also helps to define the identity of the new organisation for both staff and customers.
 
+> Our business plan has also always been informed by our own ambitions and the way we align resources to deliver these. This is bigger than a business plan for divestment, and wider than the council’s vision, which was by necessity informed by its statutory duties.
+>
+> It also confirmed the need for expert commissioning - a strong client for the council when agreeing the transition, and commissioning when the service is being provided independently.
+>
+> *Suffolk Libraries IPS*
+
 #### Market
 
 This section describes the external market in which the delivery model will operate. This should be considered at a number of levels (locally, regionally and nationally) and will include aspects which you will have started to already develop during the case for change and case for externalisation. These are:
 
-* [likely demand for the service](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-1-defining-your-function#organisational-culture)
-* [analysis of typical customers](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-1-defining-your-function#organisational-culture)
-* [competitor analysis](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-1-defining-your-function#organisational-culture)
-* [PESTLE analysis](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-2-the-case-for-change#analysis-external-factors) - looking at external factors that may influence the market
-* [SWOT analysis](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-2-the-case-for-change#analysis-strengths-weaknesses) - strengths, weaknesses, opportunities and threats
+- [likely demand for the service](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-1-defining-your-function#organisational-culture)
+- [analysis of typical customers](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-1-defining-your-function#organisational-culture)
+- [competitor analysis](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-1-defining-your-function#organisational-culture)
+- [PESTLE analysis](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-2-the-case-for-change#analysis-external-factors) - looking at external factors that may influence the market
+- [SWOT analysis](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-2-the-case-for-change#analysis-strengths-weaknesses) - strengths, weaknesses, opportunities and threats
 
 #### Services
 
 A clear and concise description of the services that will be intended to be delivered by the new delivery model. This may include both the initial services (delivered at the point of go-live) alongside future services to be developed. It may be helpful to describe services in terms of the way they will be experienced by different stakeholders, including library users, Friends Groups, the council and the local community.
+
+> Developing your future service profile is an important part of the business planning process. As libraries provide a wide range of service, it’s not easy to look at each service from a commercial perspective. It’s often difficult to accurately map demand for services and understand the true cost base and benefits realised by each service. This is ongoing for us as part of our overall development of the organisation.
+>
+> We worked hard during set-up to determine a clear vision and purposes for our organisation and in our first year, we have become much more aware of the true costs of the different services we provide. Both these activities are helping us to make decisions about which services we should invest or disinvest in. However, we also weigh up the social value of our services when taking decisions so that we don’t inadvertently cause a negative impact on the difference our libraries make to individuals and local communities.
+>
+> *Libraries Unlimited*
 
 #### Organisational form
 
@@ -1487,9 +1679,22 @@ This section will consider key questions including the legal form of the new org
 
 Consider the intended membership of your board of directors, the intended role of each director, and who from your senior management team should have a position on the board by right of their position within the delivery model (for example the ex-officio director).
 
+> We opted for a conventional legal form, a company limited by guarantee and registered charity. This allows us to have staff and community members as members, be governed by a board of trustees, and ensure 100% of any surplus generated is reinvested into library services. This form facilitates a more entrepreneurial, commercial approach but within clearly defined parameters of public benefit.
+>
+> If offers transparency as a tried and tested model, well recognised by funders and partners and gives us flexibility in how we operate. It allowed us to apply for registered charity status which in turn ensures the organisation qualifies for business rates relief; and means we can access funding we may not otherwise be able to.
+>
+> *Libraries Unlimited*
+
 #### Team
 
 This section will introduce the proposed leadership team for the delivery model, and consider the staffing structure. You should also consider training needs of both the leadership team and the future workforce.
+
+> Bring in some independent commercial experience and get good HR and employment advice on all the processes your undertake. Think about:
+>
+> - which terms and conditions you might want to change - do you want to keep public sector terms on sickness and any enhanced payments?
+> - whether you want to stay with the national employer negotiations, if not you can create your own with your own methods of awards and recognition
+>
+> *Suffolk Libraries IPS*
 
 #### Stakeholders
 
@@ -1503,12 +1708,12 @@ This section should outline the delivery model’s approach to assuring high-qua
 
 This section should set out the practical resources that will be needed to deliver services. This section should include enabler and infrastructure elements, including:
 
-* premises and office space
-* equipment and resources
-* legal requirements and quality standards
-* partnerships with other agencies and/or suppliers
-* external advisors
-* supporting functions (such as IT, HR and payroll)
+- premises and office space
+- equipment and resources
+- legal requirements and quality standards
+- partnerships with other agencies and/or suppliers
+- external advisors
+- supporting functions (such as IT, HR and payroll)
 
 It should also include consideration of assets and staff.
 
@@ -1516,7 +1721,15 @@ It should also include consideration of assets and staff.
 
 This is a crucial section of the business plan which will come under close scrutiny if you decide to seek external or grant funding. It will need to demonstrate that you have considered how the financial management of the delivery model will work, and show that the organisation is forecasted to be financially sustainable over the medium term. The content of this section will include summary financial projections, based on your 5 year financial model.
 
+> There is a contradiction between the need for a strong financially robust business plan that convinces the council that there are both short and long term savings, whilst trying to reassure staff in relation to terms and conditions and not gambling on a windfall of external grants, donations and income generation. Our approach was to be realistic in the hard savings.
+>
+> *Inspire Culture, Learning and Libraries*
+
 We recommend that you access specialist VAT advice to consider any VAT implications for your new delivery model.
+
+> Understand how your services’ finances will be different from being in the council. Work with external accountants as soon as possible. Be clear about where you will generate income from and be realistic about the possibilities.
+>
+> *York Explore*
 
 #### Transition
 
@@ -1558,10 +1771,10 @@ You should plan to access specialist legal advice regardless of the model you de
 
 A delivery model’s transition plan will depend on:
 
-* its legal form and status - CIC, charities or a companies limited by shares or guarantee will all have very different implementation requirements
-* the intended relationship with the council - [Teckal](http://www.cipfa.org/policy-and-guidance/articles/teckal-the-basics-explained) implementation requirements are very different to non-Teckal
-* the development of the necessary governance structures
-* how your delivery model has been procured by the council - for example, direct award or procurement process
+- its legal form and status - CIC, charities or a companies limited by shares or guarantee will all have very different implementation requirements
+- the intended relationship with the council - [Teckal](http://www.cipfa.org/policy-and-guidance/articles/teckal-the-basics-explained) implementation requirements are very different to non-Teckal
+- the development of the necessary governance structures
+- how your delivery model has been procured by the council - for example, direct award or procurement process
 
 We have identified several important activities that most spin-outs will need to progress with. This is not intended to be a definitive list, rather high level guidance.
 
@@ -1573,18 +1786,18 @@ The transition stage is designed to turn your business plan into reality. You wi
 
 The following areas of activity will need to be undertaken, in addition to any other areas applicable to your specific situation. These are:
 
-* establishing shadow governance arrangements (optional)
-* incorporation of the new delivery model
-* finalising your governance structure
-* designing and establishing your future staffing structure
-* confirming pension arrangements
-* confirming asset and liability transfer arrangements
-* arranging enabling infrastructure
-* undertaking business development
-* confirming contract documents with council
-* undertaking staff transfer
-* making applications and registrations
-* go-live
+- establishing shadow governance arrangements (optional)
+- incorporation of the new delivery model
+- finalising your governance structure
+- designing and establishing your future staffing structure
+- confirming pension arrangements
+- confirming asset and liability transfer arrangements
+- arranging enabling infrastructure
+- undertaking business development
+- confirming contract documents with council
+- undertaking staff transfer
+- making applications and registrations
+- go-live
 
 Each of these areas are considered in detail in sections 6 to 17. We have created a (downloadable) outline [transition plan template](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/602070/Template_14_-_Transition_plan.xls) to help you plan the activities that you will need to undertake.
 
@@ -1594,11 +1807,37 @@ The process of transitioning to a new delivery model is underpinned by several i
 
 The council will play a critical role during the transition and post-establishment stages. The case study on [expert commissioning](https://www.gov.uk/government/case-studies/suffolk-county-council-expert-commissioning) provides further details, although it is based on a specific set of local circumstances (for example, the case for change and externalisation and the procurement route undertaken).
 
+> We set up a project board to govern the transition process and ensured that all council business support services were represented. The board met monthly to assess key progress and address any risks and issues. we reviewed the membership of the board after key milestones to ensure that the right people were there and that roles and responsibilities of board members were clear and relevant.
+>
+> Having this corporate buy-in made the journey much smoother than it might have been. It was essential that we maintained a partnership approach throughout because the library service, whilst still part of the council, did not have independent advice on topics such as HR, communications, IT and property.
+>
+> For the council, it’s essential that they consider the commissioning role and how it will be undertaken. For those in the council (whether councillors or senior officer), it’s essential that there is an understanding of the independence of the new organisation and their role in supporting and enabling the new entity to deliver the outcomes that both commissioner and provider are looking for.
+>
+> *Libraries Unlimited*
+
 ### 4. Staff engagement
 
 How you engage with staff throughout the investigation and establishment processes will be key to the success of your new delivery model. We have been clear throughout this toolkit that staff engagement is a critical success factor during each stage. The transition stage is about turning the business plan into a reality; staff are very well placed to support and inform this process.
 
+> We were very much staff led, with over 70% in active support at go-live. Our model allows for staff to own the organisation and elect a staff director to sit on the board.
+>
+> We began as soon as we started looking at different models. We closed the service for 4 individual days over the year to allow staff to come together, talk to each other, ask questions and work together on what we wanted the new organisation to look like, what our values and mission should be. Also, how we wanted to work - so reduced bureaucracy and democratisation of management.
+>
+> We produced a series of Q&A papers for staff to keep on top of questions and did extensive consultation with them. Staff were represented on the overall project board, in addition to Unison representation.
+>
+> This was all supported by the establishment of a staff advisory group who worked on various aspects of the work and kept other staff up to date along the way. The group is a diagonal slice of the organisation with staff from every level and department.
+>
+> The staff advisory group has redesigned our appraisal system in line with our values and objectives. They have conducted a staff wellbeing survey and drawn up a learning and development plan for the organisation. They report into the board as well as the Strategic Management Team so have a direct line to our directors and they continue to work across the organisation to embed our culture.
+>
+> *York Explore*
+
 Involving staff in progressing with the activities during transition is a very good way of ensuring that they help shape the new delivery model. It is important to set up the forums that allow staff to influence the service once it has formally established.
+
+> From the very beginning we engaged with staff on what their ambitions were, what they’d like to keep and what they’d like to leave behind. We initiated a leadership programme 2 years in to kick-start leadership for change at every level.
+>
+> We developed a listening and advice forum called the staff advisory group and gave them observer seats on the board.
+>
+> *Suffolk Libraries IPS*
 
 Please refer to the [staff engagement case study](https://www.gov.uk/government/case-studies/suffolk-libraries-staff-engagement) for further details.
 
@@ -1614,13 +1853,33 @@ Once you have received authorisation to establish your organisation, you should 
 
 A shadow board will also help the library service to project manage the transition stage, assessing progress against the transition plan and managing risks from a delivery model perspective. The shadow board should work directly with the council’s project board during the transition stage to ensure that tasks are completed and risks are managed.
 
+> We had to complete the transition process very quickly and we didn’t have sufficient resources to do it. A board member helped us with it but there were conflicts even on the shadow board on its purpose.
+>
+> So be clear on whose plan it is, what it’s for and how it is owned. And then resource it.
+>
+> *Suffolk Libraries IPS*
+
 You should undertake a skills needs analysis for staff whose positions will automatically mean they are members of the board – referred to as ex-officio (for example CEO, finance manager and operations manager). This will allow you to understand the collective strengths and weaknesses of the shadow board. You may want to extend this process to your senior management team.
 
 In most cases the senior management team of a public service spin-out are strong in terms of operational management, but do not possess the level of commercial, business development or marketing expertise and experience required by the new delivery model.
 
 The intention may be to recruit other directors to the board with a view to bringing these skills and experience into the organisation, with the findings from the skills needs analysis being used to inform the job descriptions and personal specifications for any new roles. Your recruitment of new directors and/or non-executive directors should reflect your intended board structure, as outlined within your business plan.
 
+> Securing high quality financial experience and advice at an early stage is absolutely key. We were fortunate to secure an interim Head of Finance about 3 months prior to transfer. He has become our permanent Head of Finance and Operations and brings a range of relevant experience and perspective from previous roles in the housing and not for profit sectors.
+>
+> As for managing the process itself, having excellent project management support is essential. We had one of our team who is a PRINCE2 and MSP qualified project and programme manager largely dedicated to the process for over 18 months.
+>
+> *Libraries Unlimited*
+
 This may mean that you will employ new members of the senior management team on a full time basis (for example a Commercial/Business Development Manager) or appoint non-executive directors who may assume the role on a voluntary basis.
+
+> The shadow board were appointed, and then replaced by an elected board in 2013.
+>
+> Since then a refreshment cycle has been introduced which sees 2 or 3 new directors step down and a further 2 or 3 are elected at the AGM each year.
+>
+> They are drawn from our membership and have to be nominated. The board can also co-opt additional members based on gaps and need. The Chief Executive is an ex-officio director with full voting rights. The Chair and Vice Chair are elected each year by the board at their first meeting.
+>
+> *Suffolk Libraries IPS*
 
 ### 7. Incorporation of the new delivery model
 
@@ -1631,6 +1890,20 @@ Assuming your confirmed legal model involves an [incorporated company](https://w
 Once your new delivery model is incorporated, you will be in a position to formally establish the governance structure outlined within your business plan. Directors can be appointed, while your shareholder or membership structure will be established (to reflect the ownership arrangements outlined within your business plan). We strongly recommend that you access expert legal advice at this stage of the process.
 
 Please refer to the [developing your governance structure](https://www.gov.uk/government/case-studies/suffolk-libraries-developing-your-governance-structure) case study for further details.
+
+> We recruited a Shadow Chair of the board in the summer of 2015. We felt we needed the Chair fairly early on to enable us to begin the negotiation with the council prior to transfer.
+>
+> It was important to have a Shadow Chair in place to lead the recruitment of the other directors. We were fortunate in finding an extremely experienced Chair who is a lifelong user of libraries, a passionate reader and has a background of senior leadership in the NHS. We knew we had an ideal person to lead the board.
+>
+> Subsequent to the Chair’s appointment, we sought a director with financial experience who could support the negotiations with the council during transition.
+>
+> Once these 2 directors were in place, we recruited to the rest of the board. We reviewed board recruitment materials from a variety of other organisations and create role descriptions and a skills analysis. We advertised in libraries, via social media and through our networks.
+>
+> In parallel, we sought nominations from our staff group and our Friends Groups fro the community director roles. We had 6 nominations for 2 staff places and 4 nominations for our Friends Groups so we held an election.
+>
+> All trustees were interviewed prior to appointment.
+>
+> *Libraries Unlimited*
 
 ### 9. Designing and establishing your future staffing structure
 
@@ -1644,6 +1917,14 @@ Should your new delivery model achieve [Admitted Body Status](http://www.lgpsreg
 
 A similar arrangement with the council may be put in place in relation to the Teachers’ Pension Scheme, where the new delivery model is also required to provide a [guarantee](http://www.local.gov.uk/documents/10180/11935/workforce+-+education+and+young+people+-+teachers+pensions+-+TPS+function+provider+status+guidelines+20160419_FP+guidance+(004)/73a37cab-b6ac-4e3d-8aa0-6ce9a5eeecd9) that is acceptable to the Department for Education.
 
+> The most challenging areas were around pensions property and agreeing a sum of money to enable us to develop our own independent infrastructure. As Libraries Unlimited is the first mutual the council has set up, everyone was learning during the process. The role of the project sponsor who was a senior and well regarded officer in the council was key to working steadily through all these issues.
+>
+> The council’s processes tended to be framed around traditional outsourcing projects and were not always appropriate to mutualisation, particularly as there is not an incumbent organisation with an infrastructure that can managed the technical issues for itself.
+>
+> The lesson was to allows sufficient time and resource to conclude discussions around support services.
+>
+> *Libraries Unlimited*
+
 ### 11. Confirm asset and liability transfer arrangements
 
 Your delivery model will be required to agree a risk share arrangement with the council. If your delivery model has been procured through a procurement process, the details of the risk sharing arrangements will have been detailed in the specification.
@@ -1651,6 +1932,14 @@ Your delivery model will be required to agree a risk share arrangement with the 
 If your delivery model has been directly awarded the contract, the potential exists to negotiate a risk sharing arrangement.
 
 Areas to discuss during the risk sharing negotiations include the treatment of [pension deficit liabilities](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-6-business-case#pension-arrangement), [redundancy liabilities](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-6-business-case#redundancy-liabilities) and [maintenance responsibilities](https://www.gov.uk/government/publications/libraries-alternative-delivery-models-toolkit/stage-6-business-case#asset-transfer), as well as any other liabilities outlined within the contractual documents (including leases).
+
+> Due diligence is absolutely essential, including the state of the IT, properties and any unresolved staffing issues. Make sure they are documented and get agreement in terms of their resolution. Make sure these details are included within the contract.
+>
+> *Suffolk Libraries IPS*
+
+> It’s important to reach agreement with the council on the condition of buildings at the time of transfer. We had full condition surveys done of all buildings. We’re also very clear about our maintenance responsibilities and the associated costs.
+>
+> *York Explore*
 
 We recommend that you access expert legal advice and support during these negotiations.
 
@@ -1662,7 +1951,19 @@ The functions of back-office support will vary greatly in their composition, siz
 
 Within the council, your service will most likely have received back-office services from the council, or a third party working on behalf of the council. The council may require this arrangement to continue once your new delivery model has established. However, many PSMs negotiate an arrangement with the council which allows the new delivery model to procure some or all of its back-office support from the market if the PSM has evidence that the market can provide a better value for money alternative.
 
+> The HR system and finance system we inherited didn’t meet our requirements so we replaced them in year 2. The HR system was not flexible enough, it was designed around council procedures and we needed more control so we could manage our own payroll.
+>
+> The finance package didn’t map to the charity SORP guidelines. Much of our IT estate was old and no longer fit for purpose.
+>
+> Getting control of our own back office took 18 months, but was the best way to save money and free us from bureaucratic processes which slowed down the culture change.
+>
+> *Suffolk Libraries IPS*
+
 In other cases, the council and new delivery model may agree to the delivery model procuring some or all of its back-office support from the council for a given period. Once this period has ended, the delivery model may be free to procure back-office services from the market, potentially allowing the service to procure services that offer greater value for money.
+
+> We decided to procure a new payroll provider. Making sure everyone got paid at the end of the first month was one of our top priorities.
+>
+> *York Explore*
 
 You will also be required to consider other supplier contracts that the library service access while part of the council. The council may have a preferred position on whether the new delivery model continues to access these services (they may be part of a wider agreement between the council and third party).
 
@@ -1704,6 +2005,16 @@ Having worked with the council to ensure a comprehensive, legally compliant and 
 
 The majority of new delivery models are required to continue to address some tasks that carry over from the transition stage although, in most cases, all of the critical tasks will have been completed.
 
+> The immediate issues (in the first few weeks after go-live) were around updating policies and agreeing the terms and conditions for recruitment so we could fill vacancies. A suite of council HR policies transferred to Libraries Unlimited as part of the TUPE process but we needed new policies for any new staff.
+>
+> We also committed to undertaking appraisals with all staff within the first 3 months of transfer. It was an important way of signalling the change to the new organisation and we had to work swiftly to redesign our approach to appraisals to deliver on our commitment.
+>
+> Recruiting to new posts (such as Head of IT and Digital and HR Manager) were a priority in the first few months as we needed these posts in place in order to fully establish our independence as a new organisation. Again we wanted to signal that were a new and ambitious organisation so there was an element of redesigning our approach to recruitment.
+>
+> Early on it was important to establish a new type of relationship with the council; in particular to mark the difference from being part of the council to being independent. It was important to form a more formal, professional relationship with our commissioners than we would have had in the council.
+>
+> *Libraries Unlimited*
+
 ## 14. Stage 9: go-live and ensuring sustainability
 
 ### 1. Overview
@@ -1718,9 +2029,9 @@ Going live as a new delivery model is a huge achievement which should not be ove
 
 Therefore the initial focus for the new delivery model is conventionally around 3 areas:
 
-* addressing any outstanding implementation issues as quickly as possible, it may be appropriate to develop a post-establishment implementation plan to support this process
-* focussing on the implementation of the business plan that has already been developed
-* thinking strategically about the organisation’s future growth and sustainability
+- addressing any outstanding implementation issues as quickly as possible, it may be appropriate to develop a post-establishment implementation plan to support this process
+- focussing on the implementation of the business plan that has already been developed
+- thinking strategically about the organisation’s future growth and sustainability
 
 The second 2 areas are described in greater detail below
 
@@ -1728,11 +2039,21 @@ The second 2 areas are described in greater detail below
 
 It is important that the immediate focus, post go-live, is on implementing your business plan. Progressing against your plan will benefit your organisation and will demonstrate to stakeholders (including the council and library users) your ability to deliver the service that was originally envisaged.
 
+> Make sure that your business plan shapes the transition and post-establishment stages. Post-establishment is when the real work begins.
+>
+> *Suffolk Libraries IPS*
+
 Some activities that you may need to focus on in particular include:
 
 ### 3.1 Changes to the operating model
 
 It is likely that you will have proposed changes to the way the service operates. Implementing these changes within the new organisation should be a priority.
+
+> With a property portfolio of 50 buildings, it’s perhaps no surprise that property issues (in terms of overall liability and responsibilities) were not resolved prior to transfer so we opted to have a ‘tenancy at will’ arrangement for all our buildings as an interim measure, whilst we finalised our agreement with Devon County Council property.
+>
+> IT remains an outstanding issue. There is a will on both sides for libraries to move off the council’s network but it is a major piece of work and will most likely take the next 12-18 months to complete.
+>
+> *Libraries Unlimited*
 
 ### 3.2 Establishment of governance arrangements
 
@@ -1762,14 +2083,18 @@ The contract you hold with the council will require you to report against a set 
 
 Depending on the particular model that has been chosen, you may now be operating as a library service that is entirely independent from the council, but funded by them. The strength of your relationships with the council will continue to serve you over the years to come, and so it is important to continue to maintain these relationships. Working with your commissioner to address any issues as they occur will be particularly important.
 
+> Inspire has contractual requirements and a performance specification to meet. There is a freedom outside of these to grow and reduce services based on income and funding. Our charitable objects influence what Inspire will undertake in relation to service delivery.
+>
+> *Inspire Culture, Learning and Libraries*
+
 ### 4. Strategic growth and sustainability
 
 Planning for growth and sustainability is an important skill that the new delivery model’s leadership team will need to develop. Whilst some thinking around commercial growth of the new delivery model will have been done at the business planning stage, it is normal to revisit this and develop growth plans once established.
 
 Opportunities for growth could take different forms. When thinking about potential opportunities it may be helpful to work through the [Ansoff matrix](https://en.wikipedia.org/wiki/Ansoff_Matrix) which considers growth along 2 axes. These are:
 
-* expanding your customer base - reaching new customers either in the same geographical area, or beyond
-* expanding your service offer - developing new services that could meet some of the needs of your existing customers
+- expanding your customer base - reaching new customers either in the same geographical area, or beyond
+- expanding your service offer - developing new services that could meet some of the needs of your existing customers
 
 Your ideas for growth opportunities can be further developed into a growth plan which outlines how you intend to implement the different ideas.
 
@@ -1820,20 +2145,20 @@ Although it may feel like a long way off, going-live as a new delivery model is 
 
 Explore established in May 2014 as a mutual benefit society with charitable status. The company is made up of the libraries and archives services which were previously part of City of York Council. It is owned by its community members and staff, and is managed by a Chief Executive Officer (CEO) and representative board. Explore has a contract with City of York Council for five years. Staff who were previously employed by the council have transferred across to the new independent organisation, which is committed to improving the City Archive as well as keeping all York’s 14 libraries, two reading cafes and the mobile library open, with paid staff in every one.
 
-#### Inspire Culture, Learning and Libraries (previously Nottinghamshire County Council Library & Archive Service)
+### Inspire Culture, Learning and Libraries (previously Nottinghamshire County Council Library & Archive Service)
 
 Inspire is a community benefit society with charitable status created to deliver a range of cultural and learning services across Nottinghamshire. The society has an independent board that includes community elected, staff elected and council nominated members, as well as the CEO and co-opted members. The society’s membership is over 35,000. The contracting arrangements began on 1 April 2016 following 18 months of work to establish the new organisation and agree the contractual relationship with the council and other funders.
 
 Our mission is to inspire people to read, learn and enjoy culture. We have a set of values established by our staff that underpins our commitment to public services, working as a mutual organisation and how we aim to treat staff, customers and stakeholders. The library service has 60 libraries and is the backbone to all Inspire services.
 
-#### Libraries Unlimited (previously Devon County Council Library Service)
+### Libraries Unlimited (previously Devon County Council Library Service)
 
 Libraries Unlimited is an independent staff and community owned social enterprise, established in April 2016. We are a company limited by guarantee with charitable status with a 5 year contract with Devon County Council to provide 50 libraries and 4 mobile libraries. We also run Fab Lab Devon, a Business and Intellectual Property Centre and 3 prison libraries. Our mission is to bring ideas, imagination, knowledge and creativity to people’s lives and communities.
 
-#### Suffolk Libraries IPS (previously Suffolk County Council Library Service)
+### Suffolk Libraries IPS (previously Suffolk County Council Library Service)
 
 Suffolk Libraries IPS took over the running of Suffolk’s public library services in August 2012, and is about to extend the contract with the county council for an additional five years. The IPS is community owned with a membership of 44, comprising a community group for each branch library. They elect the board of directors at the society’s AGM. All 44 libraries have stayed open, have either retained or increased opening hours, there have been a number of service wide innovations and enhancements, and every library has had some refurbishment or investment primarily funded by their local group.
 
-#### Mutual Ventures
+### Mutual Ventures
 
 We support public service commissioners, organisational leaders and front-line staff who are seeking to identify, develop and grow the right delivery model for their services. We supported both Explore York and Libraries Unlimited to establish as independent PSMs, providing support during the business planning and transition/implementation stages. We were also one of the preferred providers (by number of contracts secured) to the Cabinet Office Mutual Support Programme and regularly deliver ADM masterclasses to help develop an understanding of the various delivery models and the processes involved in investigating and establishing new models of delivery.

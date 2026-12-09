@@ -30,6 +30,7 @@ topics:
 ## Annex 2: Action plan
 
 **Libraries Taskforce**
+
 *December 2016*
 
 Taskforce members have, for many years, undertaken work to support library services. This includes Society of Chief Librarians Universal Offers (jointly with The Reading Agency for the Reading and Health offers) that underpin delivery of the Outcomes described in this document, and the British Library’s Business and IP Centre Network, developing Living Knowledge Network and administration of the Public Lending Right scheme. More details on their work can be found in Annex 4: Role and remit of Taskforce member organisations.
@@ -80,7 +81,7 @@ Taskforce members will work together to build on this activity by additionally d
 
 | Action | Action | Ambition Section | Action Lead | Deadline | Comments |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **12** | Ensure that the projects delivered through the £4 million ‘Libraries: Opportunities for Everyone’ innovation fund:<br>• support those people living in the most disadvantaged areas, providing them with opportunities they might not otherwise have access to<br>• are rigorously evaluated to build an evidence base that can be used to capture and share learning across the library sector | 6.4 | Arts Council England | December 2016 [launch fund]<br>March 2017 [announce successful projects]<br>April 2017 to March 2018 [delivery of projects]<br>Summer 2018 [evaluation published] | — |
+| **12** | Ensure that the projects delivered through the £4 million ‘Libraries: Opportunities for Everyone’ innovation fund:<br>- support those people living in the most disadvantaged areas, providing them with opportunities they might not otherwise have access to<br>- are rigorously evaluated to build an evidence base that can be used to capture and share learning across the library sector | 6.4 | Arts Council England | December 2016 [launch fund]<br>March 2017 [announce successful projects]<br>April 2017 to March 2018 [delivery of projects]<br>Summer 2018 [evaluation published] | — |
 | **13** | Encourage and support library services to identify and bid for any future national funding programmes and share learning on the potential for different funding streams and business models | 6.4 | SCL / Taskforce Team | 6 monthly review\* | — |
 | **14** | Support the roll-out of the sector-led benchmarking framework for self-assessment, planning and improvement, providing training, masterclasses, and peer reviews, and establishing a support network for participating services | 6.5 | Taskforce members | March 2017 [complete pilot testing]<br>May 2017 [finalise framework]<br>July 2017 [roll out framework]<br>6 monthly review\* | — |
 | **15** | Promote and support the introduction and take-up of a Public Library Skills Strategy to ensure the workforce (including volunteers) is equipped with the right leadership, management, digital and other skills needed for the 21st century | 6.8 | CILIP / SCL | March 2017 [publish strategy]<br>April 2017 [begin rollout]<br>6 monthly review\* | — |
