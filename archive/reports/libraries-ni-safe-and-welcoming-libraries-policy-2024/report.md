@@ -57,7 +57,7 @@ topics:
 
 ### Related Documents
 
-#### Byelaws
+- Byelaws
 - Code of Conduct for Staff
 - Customer Feedback Policy
 - Customer Service Standards
@@ -142,6 +142,7 @@ topics:
 ### 5. Related Documents
 
 #### Policies
+
 - Customer Feedback Policy
 - Data Protection Policy
 - Health and Safety Policy
@@ -153,6 +154,7 @@ topics:
 - Social Media Policy
 
 #### Procedures
+
 - Data Protection Procedures
 - Lone Working Procedures
 - Room Hire Procedures
@@ -160,6 +162,7 @@ topics:
 - Safe and Welcoming Libraries: Exclusion Procedures
 
 #### Guidelines and Other Documents
+
 - Byelaws
 - Code of Conduct for Staff
 - Customer Service Standards

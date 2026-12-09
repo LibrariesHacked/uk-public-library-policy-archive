@@ -60,17 +60,17 @@ Our vision is for an inclusive, modern, sustainable and high-quality public libr
 
 ## OUR MODEL OF CHANGE 2023-2027
 
-## VISION
+### VISION
 
 An inclusive, modern, sustainable and high-quality public library service at the heart of every community in the UK. We believe modern public libraries should be the cornerstone of the community and should deliver a diverse spectrum of local needs around information, learning, literacy, employment and digital skills, health, culture and leisure.
 
-## PURPOSE
+### PURPOSE
 
 Public library services address big societal challenges but can meet these with more impact when working together.
 
 The purpose of Libraries Connected is to innovate, empower, connect, and influence so library services can meet these and the next societal challenges.
 
-## INPUTS
+### INPUTS
 
 - **LC members**
 - **Trustees**
@@ -79,26 +79,26 @@ The purpose of Libraries Connected is to innovate, empower, connect, and influen
 - **Core team expertise**
 - **Knowledge and data**
 
-## ACTIVITIES
+### ACTIVITIES
 
 - **Drive innovation at scale**
 - **Grow and empower through skills and diversity**
 - **Connect to realise ambitions**
 - **Engage and influence others to utilise sector potential**
 
-## IMPACTS
+### IMPACTS
 
-### Enabled
+#### Enabled
 
 - Public libraries reach more people and with more impact.
 - Public libraries have the skills and diversity to inspire and support their communities.
 
-### Amplified
+#### Amplified
 
 - Collaboration enables larger ambitions, more effective action, and amplifies actions of partners.
 - Those beyond sector champion public libraries and utilise/invest in their potential.
 
-## PRINCIPLES
+### PRINCIPLES
 
 - **Support climate and sustainability**
 - **Promote equality, diversity and inclusion**
@@ -112,29 +112,29 @@ The purpose of Libraries Connected is to innovate, empower, connect, and influen
 
 Our 2023-2027 strategy has four core areas of action:
 
-## DRIVE
+### DRIVE
 
 We drive innovation by gathering evidence and testing new ideas at a national scale. We create insight and intelligence that individual library services can apply to their current needs and future plans: social, financial, and environmental. Our programmes are designed collaboratively with our members and delivered in partnership with leading organisations.
 
-Our goal is for all public library services to reach their full potential and be recognised as an essential, high impact public service.
+Our goal is for all public library services to reach more people with more impact.
 
-## GROW
+### GROW
 
 We develop and foster skills for change within our own organisation and throughout the public libraries sector. We build leadership skills and provide senior managers with the tools to lead high quality library services rooted in evidence and best practice. We support the creation of an inspired and inclusive new generation of library workers, helping build a workforce that truly reflects the communities it serves.
 
-Our goal is for the public libraries workforce to be confident and skilled, diverse and representative, with a shared vision of what a 21st century library service is.
+Our goal is for public library services to have the skills and diversity to be vital and enduring community institutions.
 
-## CONNECT
+### CONNECT
 
-We connect our members with each other and with leaders and innovators from other sectors, in the UK and internationally. We are a platform for debate and a bridge to new ideas, opportunities, and partnerships. We use our networks to share best practice and celebrate the successes of our sector.
+By connecting individual public library services we amplify the efforts of our members and the sector as a whole. This allows us and our sector to promote a shared understanding of the value of libraries and their role in tackling society’s biggest challenges, including inequality and climate change. Our events, online networks, and regional capacity-building programmes create powerful professional communities and decentralised leadership, which helps create a resilient libraries sector.
 
-Our goal is for libraries to deliver maximum impact in their places by drawing on the expertise and experiences of their peers across the country.
+Our goal is to enable collaboration which creates greater ambition and more effective action, amplifying the work of our members and partners.
 
-## ENGAGE
+### ENGAGE
 
-We engage with decision makers to make the case for public libraries and influence public policy. We work to raise the profile of library services, communicate their impact and articulate their value with national and local politicians, policy makers and the media. We promote public libraries as vital social and cultural infrastructure and as dynamic partners for achieving policy goals.
+We represent our sector and our members. We influence local and national decision-makers with evidence, insight and policy proposals that realise the unique potential of public libraries. We provide clear value to our members, while serving the public library sector as a whole.
 
-Our goal is to build strong, sustainable public libraries that have the political and public support they need to thrive.
+Our goal is for those within and beyond our sector to champion public libraries and invest in their potential, which in turn strengthens the benefits libraries provide to society.
 
 <!-- PAGE: 6 -->
 
@@ -148,7 +148,7 @@ Through everything we do we seek to:
 - Support sustainable financial models.
 - Operate at national and regional scale.
 
-## SUPPORT CLIMATE RESPONSIBILITY AND SUSTAINABILITY
+### SUPPORT CLIMATE RESPONSIBILITY AND SUSTAINABILITY
 
 Having established an environmental policy for Libraries Connected our focus is now on supporting libraries to develop their own environmental strategies. Our two main areas of work will be:
 
@@ -157,7 +157,7 @@ Having established an environmental policy for Libraries Connected our focus is 
 
 This work will be informed both by the Green Libraries programme and our new Futures Hub, which will generate evidence and insight that library services can use to meet the challenges of the coming decade. It will also be supported by national programmes of themed activity based on the Universal Library Offers which include community and place-based challenges including climate change.
 
-## PROMOTE EQUALITY, DIVERSITY AND INCLUSION
+### PROMOTE EQUALITY, DIVERSITY AND INCLUSION
 
 Our focus here is two-fold: developing our own approach to equality, diversity and inclusion as an organisation, and supporting inclusive practice across the public library sector. Our aim is for public libraries to be exemplars of inclusive, diverse and accessible public services. Our three main areas of work will be:
 
@@ -173,26 +173,27 @@ Our focus here is two-fold: developing our own approach to equality, diversity a
 
 <!-- PAGE: 8 -->
 
-## HARNESS CONNECTION AND COLLABORATION
+### HARNESS CONNECTION AND COLLABORATION
 
 We want to inspire our members to deliver the very best service for the communities they serve. Central to this has been our development of the new accreditation scheme for English public libraries. Over the next four years we will support the roll-out of the scheme as a driver and measure of ambition and quality. We will also deliver a strategic Universal Library Offers programme of themed annual projects to build on the work of the successful Offers review. Our newly created Libraries Connected Awards is also structured around the Offers and is proving a simple but effective way to support a culture of ambition and pride in our sector. Our peer-to-peer networks, online forums, regional meetings and seminars are also important drivers of improvement. This will be underpinned by evidence-based advocacy, with a focus on developing influencing tools for use by heads of library services.
 
-## SUPPORT SUSTAINABLE FINANCIAL MODELS
+### SUPPORT SUSTAINABLE FINANCIAL MODELS
 
 There are two distinct dimensions to the challenges public libraries face over the coming decade. First is the significant challenge of operating within a tightly cash-constrained local government environment, in which social care spending will increasingly overshadow all other budgets. Second are the changing needs of the communities libraries serve - from climate change and its impact on daily lives and local economies, to technology and automation and their impact on jobs, skills, and patterns of inequality.
 
-To help services navigate these challenges our focus will be on building commercial awareness and expertise, and to support them to unlock additional sources of income. Our three main areas of work will be:
+To help libraries tackle both sets of challenges we are creating a new Data Observatory and Futures Hub, providing ‘now’ and ‘next’ insight and evidence which library services can draw on as they plan for the years ahead. These represent major innovations for Libraries Connected and will open up new partnerships, insights, and understandings. We will also support dynamism by developing sustainable financial models. One of our core goals during the period of this strategy is to grow and diversify our own income base further so that our Arts Council England funding and our membership subscriptions become a smaller proportion of our overall turnover.
 
-- We will support library services to identify and bid for new funding opportunities, including from charitable and statutory sources.
-- We will develop new commercial partnerships, building on the success of the contract we negotiated for library services to support UK visa applicants, which generates £2.5m annually.
-- We will also undertake a much-needed project to set out a series of standardised structures for individual services based on proven approaches. This is key to financial sustainability at the local level.
+This approach will be mirrored as we build on our Future Funding programme to support library services to grow and diversify their income, given them a stronger financial base within the fragile landscape of local public service spending.
 
-## OPERATE AT NATIONAL AND REGIONAL SCALE
+We will develop new commercial partnerships, building on the success of the contract we negotiated for library services to support UK visa applicants, which generates £2.5m annually. We will also undertake a much-needed project to set out a series of standardised structures for individual services based on proven approaches. This is key to financial sustainability at the local level.
 
-A key focus for our work in England will be development of our regional networks into strategic partnerships that can deliver projects at scale – building on our pilot projects in the North East and South East. Our two main areas of work will be:
+### OPERATE AT NATIONAL AND REGIONAL SCALE
 
-- Working with regional library networks to develop regional business cases, partnership strategies, and funding proposals.
-- Developing our regional support offer, including intensive support to two regions each year, to build delivery capacity and enable regions to pilot new approaches.
+A key focus for our work in England will be development of our regional networks into strategic partnerships that can deliver projects at scale – potentially to millions of users from hundreds of library buildings – and that can secure significant investment from regional sources. This will be designed to support Levelling Up for Culture Places, using the power of the strongest library services to drive capacity across their regions.
+
+We have already made a start on this work, with a focus on regional governance development, and a series of briefings on the significance of Levelling Up for libraries, and by starting to grow our network of Levelling Up influencers.
+
+Our membership spans Wales, Northern Ireland, the Crown Dependencies as well as England. This allows libraries to access good practice and peer support from a wide pool, and we are also looking at how this geographical reach can also afford us new funding and income opportunities.
 
 ![Library consultation and engagement](assets/page-8-img-1.jpg)
 
@@ -210,28 +211,24 @@ It is four years since Libraries Connected was established as an independent cha
 
 Our start-up phase has been one of rapid development in a volatile environment, proving our ability to adapt rapidly while remaining focused on core mission.
 
-The basics of our new organisation were just established when the pandemic began and we have benefited from stable executive and board level leadership throughout this phase. This has enabled us to achieve our goals for the first four years:
+The basics of our new organisation were just established when the pandemic began and we have benefited from stable executive and board level leadership throughout this phase. This has given us the resilience to evolve our working model and refocus work to provide essential support to our sector and serve as a bridge between the library services and Government on critical pandemic issues.
 
-- We have established a solid reputation as a respected and effective national body for public libraries, which has created a powerful platform for our next phase.
-- We have grown membership, with 100% of English, Welsh and Northern Irish library services in membership, alongside the Crown Dependencies.
-- We have developed trusted relationships with key national bodies: Arts Council England, Department for Digital, Culture, Media and Sport, Local Government Association, The Reading Agency, CILIP, the British Library and BookTrust.
-- We have created a strong and valued service for our members, expanding our support to library staff at all levels and diversifying our events programme, including our flagship annual sector seminar.
-- We have delivered several major projects including Leading Libraries, Future Funding, library service accreditation, Novels That Shaped Our World, and a programme of regional support. Through our sector support programmes we have enabled individual library services to work collaboratively and innovate at scale, to maximise their potential for enabling greater participation in culture and creativity in ways which are relevant to their own communities.
-- We have developed additional income-generation opportunities including a major contract to support UK visa applicants which generates £2.5 million annual income for the participating library services and supports our commercial team.
-- In our first four years as an SSO we have begun to take action on accessibility and representation. In our workforce-focused activities we have broadened the scope of networking and support beyond our core audience of senior library managers. Our MOOC courses, accessed by around 16,500 sector workers so far, have extended our reach far beyond heads of library services, as has our work to open up our annual seminar to ‘next generation’ sector leaders.
+Alongside this we have delivered our planned programme of work as an SSO, building valued networks for library service leaders and frontline innovators, reshaping the Universal Library Offers, and running our flagship annual sector seminar.
 
-<!-- PAGE: 11 -->
+We have delivered several major projects including Leading Libraries, Future Funding, library service accreditation, Novels That Shaped Our World, and a programme of regional support. Through our sector support programmes we have enabled individual library services to work collaboratively and innovate at scale, to maximise their potential for enabling greater participation in culture and creativity in ways which are relevant to their own communities.
+
+We have developed additional income-generation opportunities including a major contract to support UK visa applicants which generates £2.5 million annual income for the participating library services and supports our commercial team.
+
+In our first four years as an SSO we have begun to take action on accessibility and representation. In our workforce-focused activities we have broadened the scope of networking and support beyond our core audience of senior library managers. Our MOOC courses, accessed by around 16,500 sector workers so far, have extended our reach far <!-- PAGE: 11 --> beyond heads of library services, as has our work to open up our annual seminar to ‘next generation’ sector leaders. Our programme to reshape the Universal Library Offers was co-produced; the process enabled mid-level and frontline staff to engage in national projects and work with peers from other places. Through the development of the library accreditation scheme we have focused on accessibility and representation in the public-facing role of library services. The scheme is centred around the unique reach of public libraries as the only part of the cultural sector with an audience not skewed by education, socioeconomic status, or disability. To gain accreditation library services must show they meet the needs of the most disadvantaged in their communities.
 
 ![Library user reading at book shelves](assets/page-11-img-1.jpg)
-
-Our programme to reshape the Universal Library Offers was co-produced; the process enabled mid-level and frontline staff to engage in national projects and work with peers from other places. Through the development of the library accreditation scheme we have focused on accessibility and representation in the public-facing role of library services. The scheme is centred around the unique reach of public libraries as the only part of the cultural sector with an audience not skewed by education, socioeconomic status, or disability. To gain accreditation library services must show they meet the needs of the most disadvantaged in their communities.
 
 The next stage of our development will be to ensure our staff and trustees represent the communities our libraries serve, and that this is also reflected in the library workforce as a whole.
 
 As a membership body during the pandemic we created a role for ourselves we had not foreseen. We provided essential support to public libraries to support their service delivery during lockdown with the #LibrariesFromHome programme, working with government to produce the official COVID secure guidance for public libraries, and supporting service recovery through a series of webinars, data collection, advocacy publications and skills toolkits.
 
 > ‘Thank you so much to you and Libraries Connected for unbelievable support, resources, materials, guidance and contacts. It would not have been possible to get to this position without Libraries Connected.’
-> — Head of library service, and member of Libraries Connected.
+> — Head of library service, and member of Libraries Connected
 
 Our ability to add value during the upheaval of the past two years, while maturing as a new organisation, leaves us in an extremely strong position - in some ways stronger than we imagined back in 2018 – to deliver our core mission as a connecter and catalyst for public library services.
 
@@ -259,19 +256,19 @@ We will diversify our financial base by developing new commercial offers in part
 
 ## STRATEGY ACTION PLAN
 
-## DRIVE
+### DRIVE
 
 | What we will do | Our goal |
 | :--- | :--- |
 | Establish a Futures Hub for the libraries sector, a programme of collaborative research on the challenges and opportunities of the next decade including inequality, climate, technology and skills. | The libraries sector has the skills, knowledge and resilience to meet the challenges of the next decade. |
 | Establish a public libraries data and evidence observatory. | Robust data and evidence play a greater role in service design, decision making and learning by public libraries. |
 | Support and promote a Public Library Service Accreditation Scheme. | More library services demonstrate the highest standards in governance, service design, audience engagement and workforce development. |
-| Expand national programme of activity based on the Universal Library Offers, including the Children and Young People’s Promise. | Libraries leverage more funding from statutory, corporate and voluntary sources. Library workers have access to more practical tools and guidance to help deliver high quality events and activities. |
+| Continue to deliver innovative practical and research projects based on the Universal Library Offers (Health and Wellbeing, Culture and Creativity, Information and Digital, and Reading), underpinned by the Vision and Print Impaired People’s Promise and The Children and Young People’s Promise. | Library leaders have stronger evidence to demonstrate the core impacts libraries make. Libraries form new partnerships with other organisations. Libraries leverage more funding from statutory, corporate and voluntary sources. Library workers have access to more practical tools and guidance to help deliver high quality events and activities. |
 | Launch an environmental sustainability strategy for the libraries sector through the Green Libraries Partnership. | The role of libraries in achieving net zero is established, understood and embedded throughout the libraries sector. Library leaders can access practical tools, resources and advice to reduce emissions and increase sustainability. |
 | Launch supply chain engagement programme, including series of nationally negotiated deals for all library services to use. | Library services and their users benefit from greater value for money, efficiency and effectiveness in procurement of books, content, digital systems and equipment. |
 | Develop new commercial offers and business case models. | Library services become more financially sustainable by diversifying their income streams. |
 
-## GROW
+### GROW
 
 | What we will do | Our goal |
 | :--- | :--- |
@@ -283,7 +280,7 @@ We will diversify our financial base by developing new commercial offers in part
 
 <!-- PAGE: 15 -->
 
-## CONNECT
+### CONNECT
 
 | What we will do | Our goal |
 | :--- | :--- |
@@ -292,7 +289,7 @@ We will diversify our financial base by developing new commercial offers in part
 | Establish a support and collaboration network for library services serving ACE Priority Places and Levelling Up for Culture Places. | Library leaders and policy makers have robust evidence on how libraries can help tackle geographical inequalities. Library services in levelling up areas have greater access to funding and partnership opportunities. |
 | Continue to support and develop Libraries Connected online networks. | Library workers have stronger peer-to-peer relationships within the sector, which builds resilience and innovation. |
 
-## ENGAGE
+### ENGAGE
 
 | What we will do | Our goal |
 | :--- | :--- |
@@ -307,10 +304,13 @@ We will diversify our financial base by developing new commercial offers in part
 Libraries Connected,
 3rd Floor, Islington Central Library,
 2 Fieldway Crescent, Highbury East,
-London N5 1PF.
-Email: info@librariesconnected.org.uk.
-Twitter: @libsconnected.
-Or join our mailing list at: [librariesconnected.org.uk/signup](https://www.librariesconnected.org.uk/signup).
+London N5 1PF
 
-© Libraries Connected, 2022.
-Registered Charity Number: 1176482.
+Email: info@librariesconnected.org.uk
+
+Twitter: @libsconnected
+
+Or join our mailing list at: [librariesconnected.org.uk/signup](https://www.librariesconnected.org.uk/signup)
+
+© Libraries Connected, 2022
+Registered Charity Number: 1176482

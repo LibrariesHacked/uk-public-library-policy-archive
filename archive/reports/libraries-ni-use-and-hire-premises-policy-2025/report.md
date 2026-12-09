@@ -30,6 +30,7 @@ document_type: policy-paper
 # Use and Hire of Library Premises Policy
 
 **Date:** October 2025
+
 **Review Date:** October 2028
 
 <!-- PAGE: 2 -->
@@ -50,6 +51,7 @@ document_type: policy-paper
 | **Date Set For Review** | November 2028 |
 
 ### Related Policies
+
 - Customer Feedback Policy
 - Data Protection Policy and Legislation
 - Filming Policy
@@ -87,6 +89,7 @@ document_type: policy-paper
 **3.1** Library buildings should be accessible to all, used in a fashion which is inclusive, within the legal framework and does not adversely affect the service to others.
 
 **3.2** The use/hire of library premises will be subject to a number of considerations including but not limited to:
+
 - Meetings and events which might compromise the perception of the Library Service as a welcoming and inclusive space to all will not be permitted;
 - Meetings which might breach Libraries NI’s Health and Safety Policies will not be permitted;
 - All bookings will be subject to relevant legislative and library policy constraints;
@@ -110,6 +113,7 @@ document_type: policy-paper
 ## **5.** Related Documents
 
 ### Policies
+
 - Customer Feedback Policy
 - Data Protection Policy and Legislation
 - Filming Policy
@@ -125,5 +129,6 @@ document_type: policy-paper
 - Social Media Policy
 
 ### Procedures
+
 - Room Hire Terms and Conditions
 - Room Hire Charges

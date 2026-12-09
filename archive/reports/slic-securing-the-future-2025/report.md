@@ -63,7 +63,7 @@ Libraries help make Scotland a fairer country and so they deserve investment and
 
 Libraries must be properly equipped for the future as digital access becomes increasingly essential. Libraries are central to building a more connected, forward-thinking country as we drive towards the net zero goal and support Scotland’s ambition to be an innovation nation.
 
-That’s why, ahead of the 2026 Holyrood Election, we’re setting out our vision statement to Secure the Future of Scotland’s Libraries.
+That’s why, ahead of the 2026 Holyrood Election, we’re setting out our vision statement to *Secure the Future of Scotland’s Libraries.*
 
 We need your support to make this happen. As cultural institutions that depend on public funding, your support will be vital as we continue our work to secure the future of our libraries.
 
@@ -105,9 +105,13 @@ We recognise that capital investment in modern, progressive libraries reverses a
 #### Libraries Are Supported to Be Successful
 We establish a national policy framework that positions public libraries as essential, universally accessible community infrastructure capable of addressing key societal challenges, by implementing a coordinated financial strategy that ensures a consistent minimum level of investment across all of Scotland’s library services.
 
-> "Libraries are engines of empathy. They are free, safe, and warm. They are places of community and connection. In libraries, we find ourselves, and each other. We must protect them for ourselves and for future generations."
+> "It is no overstatement to say I wouldn’t be alive today without having access to libraries.
 >
-> — **Damian Barr**, FRSL, Author and Broadcaster[^7]
+> As a child and young woman who grew up in extreme poverty, mine is only one of thousands of similar stories of the vital importance of well-funded, well-facilitated libraries.
+>
+> Decades later they remain a safe, warm, nourishing, completely free space for our most vulnerable, as well as avenues of true social mobility and community gathering. Their value in a society that cares about its citizens cannot be overestimated."
+>
+> — **Kerry Hudson**, author and library member[^7]
 
 <!-- PAGE: 7 -->
 
@@ -121,11 +125,21 @@ Regardless of age, education level, income, ethnicity or ability, libraries are 
 
 Building early literacy and language skills has been shown to be instrumental in closing the attainment gap. Libraries play a key role in fostering an early love of reading through free and low-cost activities like Bookbug, offering whole family support for learning.
 
-Around 1 in 8 children across Scotland don't have a book of their own at home.[^8] Research shows that children who read for pleasure daily have higher reading scores, wider vocabularies, and a greater general knowledge than those who don't.[^9] Regular readers are also more empathetic and have better mental health.
+Nationally, SLIC’s Every Child a Library Member (ECALM) programme has established a simplified process for children to join their local library at birth registration, nursery and primary school enrolment, helping to ensure that the 1 in 10 young people and children in Scotland who do not have a book of their own at home, are able to access the wide variety of books and resources provided free of charge in the library.[^8]
 
-As the population ages, public libraries can help address the public health challenge of chronic loneliness, with 100,000 older people in Scotland reporting that they feel lonely all or most of the time.[^10]
+The Book Trust has shown that reading for pleasure is a much more powerful indicator of progress in language and mathematics at age 16 than parental socioeconomic status.[^9]
 
-Public libraries provide an open and inclusive community space where everyone is welcome. When surveyed, 88% of users said their library helped them to feel part of a community,[^11] with 86% saying they would be sad if their library closed.[^12]
+### The Scope of Resources Goes Well Beyond Supporting Literacy Development
+
+As a universal public service, libraries are in a unique position to offer opportunities to socialise to the 58% of people over fifty who experience loneliness.[^10]
+
+Research has shown that 93% of the public agree that using the library has improved their quality of life.[^11]
+
+Responses to the Public Library Survey 2023 illustrate the role libraries play in encouraging socialisation, showing that for some people – especially in rural communities, their library visit is their only social interaction of the week:
+
+> “It’s always a pleasure to see our local library van driver. My partner and I have disabilities, and we are geographically remote. It helps us to feel less isolated.”
+>
+> — Mobile library member[^12]
 
 <!-- PAGE: 9 -->
 
@@ -137,6 +151,10 @@ SLIC’s research has shown that library engagement saves NHS Scotland £3.2 mil
 
 In partnership with the Alliance and the Digital Health and Care Innovation Centre, Scotland’s libraries deliver on *A Collective Force for Health and Wellbeing*, clearly demonstrating how collaboration can transform local health and care delivery. Libraries offer trusted health information and support for health literacy, delivering Near Me appointments and digital support for Realistic Medicine with the roll out of NHS apps.
 
+Despite their crucial community impact, library closures, reduced hours, and funding cuts threaten services.
+
+Our libraries are among Scotland’s most vulnerable public services, facing significant challenges in securing consistent and fair funding.
+
 <!-- PAGE: 10 -->
 
 ### We Envision a Scotland Where:
@@ -147,9 +165,9 @@ Establish a minimum universal standard for community library provision, as outli
 #### Libraries Are Recognised for the Range of Public Services They Support
 Foster cross-sectoral collaboration with the educational, health, and social sectors by embedding the multiple roles of public libraries in overarching policy goals and legislation.
 
-> "The first page that you turn of a book that grabs you is like a portal to the rest of the world. The doors of a library are the doorway to your imagination, to knowledge, to history, to the future. Everything’s in there."
+> "People often say that football and boxing are the ways out of the working class and they are your ticket out of that kind of life, if you happen to want to leave it. But, for me, the library is the key. That is where the escape tunnel is. All of the knowledge in the world is there. The great brains of the world are at your fingertips."
 >
-> — **Sir Billy Connolly**, CBE[^14]
+> — **Sir Billy Connolly**, comedian and library member[^14]
 
 <!-- PAGE: 11 -->
 
@@ -161,7 +179,17 @@ Foster cross-sectoral collaboration with the educational, health, and social sec
 
 We are often the first point of contact for the 15% of adults living in Scotland who lack basic digital skills, playing an important role in helping to ensure that everyone has the equipment, skills, and confidence that they need to navigate the digital world.[^15]
 
-Access to reliable digital devices and Wi-Fi underpins much of what a modern library can do. This is as true for those seeking to learn how to use digital equipment, as it is for more advanced users who make use of the cutting-edge technology available including 3D printers, VR <!-- PAGE: 13 --> and maker space have become well-loved community assets, however, many services are falling behind which only serves to exacerbate the digital divide.
+Access to reliable digital devices and Wi-Fi underpins much of what a modern library can do. This is as true for those seeking to learn how to use digital equipment, as it is for more advanced users who make use of the cutting-edge technology available including 3D printers, VR headsets, and artificial intelligence. A well-resourced library can provide access to technology that would normally be out of reach for many, and deliver vital skills training through their network of Digital Champions that supports Scotland’s ambition to be an innovation nation.
+
+However, for the latest technological innovations to be harnessed effectively, we need to have the right infrastructure in place.
+
+The last major upgrade to our digital infrastructure came with the rollout of the People’s Network, a UK government-funded initiative that equipped thousands of public libraries with PCs and internet access, encouraging communities to develop their digital skills, free of charge. This technology has largely remained in place since the People’s Network was rolled out 24 years ago. However, the part we play in digital education has expanded considerably.
+
+### Despite Public Wi-Fi Provision Being Upgraded in 2016 the Digital Gap Has Widened
+
+Now, many communities can only access outdated technological equipment in their library.
+
+Success stories like Motherwell Library help us to see the possibilities of a library equipped for the modern day. Their innovative immersive room <!-- PAGE: 13 --> and maker space have become well-loved community assets, however, many services are falling behind which only serves to exacerbate the digital divide.
 
 ![Makerspace digital](assets/makerspace-digital.jpg)
 
@@ -207,9 +235,9 @@ Tap into their potential to lay the groundwork for a more sustainable Scotland. 
 
 ### Scottish Library & Information Council
 
-- **Address:** 4.3 Turnberry House, 175 West George Street, Glasgow, G2 2LB
-- **Telephone:** 0141 611 3160
-- **Website:** <https://scottishlibraries.org>
+4.3 Turnberry House, Turnberry House, 175 West George Street, Glasgow, G2 2LB
+
+T: 0141 611 3160
 
 ## Footnotes
 

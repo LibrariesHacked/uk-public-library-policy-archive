@@ -70,10 +70,12 @@ The growing number of older people across Wales is bringing new challenges and o
 The evidence in this report demonstrates the wide range of services public libraries deliver for older people in Wales and the real difference these services make to people's lives. We hope it will be of interest and value to policy makers, service planners, and anyone interested in the wellbeing of older people in Wales.
 
 ![Ann Jones, Chair of SCL Wales](assets/ann-jones.jpg)
+
 **Ann Jones**
 Chair of SCL Wales
 
 ![Jane Sellwood, Vice-Chair of SCL Wales](assets/jane-sellwood.jpg)
+
 **Jane Sellwood**
 Vice-Chair of SCL Wales.
 
@@ -124,6 +126,7 @@ SCL Wales believe the potential of library and information services in relation 
 The benefits are substantial:
 
 Libraries help:
+
 - Reduce isolation amongst the elderly
 - Support older people to live independent lives
 
@@ -155,12 +158,7 @@ Key services libraries provide:
 - **Mobile libraries:** Essential mobile library stops reaching rural and isolated communities across Wales.
 - **Information services:** Access to reliable public information, local authority services, welfare benefits, health advice, and consumer guidance.
 - **Reminiscence collections and activities:** Multi-sensory packs, memory boxes, and photograph archives used to stimulate memory and communication for people with dementia.
-- **Learning activities:** Courses delivered by library staff (Local Studies and ICT are good examples) or through partner organisations such as U3A, the University of the Third Age. Many of these
-
-<!-- PAGE: 8 -->
-
-courses are free. One of the library services' greatest treasures is the range of stock it holds or can access from other library partners.
-
+- **Learning activities:** Courses delivered by library staff (Local Studies and ICT are good examples) or through partner organisations such as U3A, the University of the Third Age. Many of these <!-- PAGE: 8 --> courses are free. One of the library services' greatest treasures is the range of stock it holds or can access from other library partners.
 - **Group social activities:** Social groups, knitting and craft clubs, coffee mornings, genealogy circles, yoga classes, and shared reading groups.
 - **Volunteering opportunities:** Opportunities for older people to volunteer in libraries, sharing their skills, mentoring others, and remaining socially active.
 
@@ -218,6 +216,7 @@ Public libraries are the primary public network delivering digital inclusion for
 <!-- PAGE: 11 -->
 
 ![Lifelong learning in Welsh libraries](assets/lifelong-learning.jpg)
+
 *Above: Lifelong learning and digital access in Welsh public libraries*
 
 > "I have been coming to the library for taster sessions on the computer. I was terrified of technology, but the staff were so kind and patient. Now I can do my own grocery shopping online and send emails to my grandchildren."
@@ -242,6 +241,7 @@ Without the free computers and staff support provided by public libraries, thous
 <!-- PAGE: 13 -->
 
 ![Digital inclusion in Welsh libraries](assets/digital-inclusion.jpg)
+
 *Above: Digital support sessions helping older adults get online*
 
 > "My library is a great meeting place. The staff are always friendly and helpful, and there is always someone to talk to. Coming here gets me out of the house."
@@ -306,6 +306,7 @@ Mobile libraries and home delivery services ensure that frail, isolated, or hous
 <!-- PAGE: 18 -->
 
 ![Health and wellbeing in Welsh libraries](assets/health-wellbeing.jpg)
+
 *Above: Community engagement and reading activities for older adults*
 
 The Booklink library service in Bridgend and home library services across Welsh authorities deliver books directly to housebound residents, care homes, and sheltered housing.
@@ -462,7 +463,9 @@ Direct feedback from older library users across Welsh local authorities illustra
 **Society of Chief Librarians (Wales)**
 
 Karen Eynon, Development Officer for SCL Wales
+
 Ann Jones, Chair of SCL Wales
+
 Jane Sellwood, Vice-Chair of SCL Wales.
 
 Thanks to all 22 Welsh public library authorities, CyMAL (Welsh Government), and the older library users of Wales who contributed their thoughts and experiences.

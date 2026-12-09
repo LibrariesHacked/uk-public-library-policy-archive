@@ -125,7 +125,7 @@ We will support libraries to develop services that reflect and celebrate the div
 
 ![Community collaboration in library](assets/figure-p08-1.jpeg)
 
-## Harness Connection and Collaboration
+### Harness Connection and Collaboration
 
 We want to inspire our members to deliver the very best service for the communities they serve. Central to this has been our development of the new accreditation scheme for English public libraries. Over the next four years we will work with Arts Council England to roll out the scheme across the country.
 

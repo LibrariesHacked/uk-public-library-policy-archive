@@ -32,6 +32,7 @@ topics:
 ![Cover](assets/cover.jpg)
 
 **Date:** March 2023
+
 **Review Date:** March 2026
 
 <!-- PAGE: 2 -->
@@ -83,6 +84,7 @@ topics:
 <!-- PAGE: 3 -->
 
 ## Libraries NI
+
 ## Collections Development Policy
 
 ### 1. Introduction
@@ -96,6 +98,7 @@ topics:
 **1.4** Libraries NI Collections underpin all of Libraries NI’s customer-facing corporate goals and are at the heart of how Libraries NI supports local needs and contributes to Departmental and Community Planning objectives. Libraries NI collections are also core to how Libraries NI delivers against national outcomes and strategies.
 
 **1.5** Libraries NI Collections contribute to:
+
 - fostering a more equal society
 - supporting the health and wellbeing of individuals
 - ensuring we give our children and young people the best start in life
@@ -104,6 +107,7 @@ topics:
 - preserving and understanding our shared history.
 
 **1.6** In the context of the Libraries Act (Northern Ireland) 2008, Libraries NI Collections:
+
 - provide an opportunity for individuals to encounter, experience and celebrate culture (local, international and multi-cultural)
 - promote literacy and lifelong learning
 - provide an opportunity for individuals to access a collection of library resources relevant to the cultural heritage of Northern Ireland.
@@ -118,29 +122,33 @@ topics:
 
 ### 3. Policy
 
-**3.1** The Libraries NI Collections Development Policy is to provide, within the resources available, a collection of library materials that meets the requirements of the adult and child population of Northern Ireland for informational, educational, cultural and recreational purposes.
+**3.1** The Libraries NI Collections Development Policy comprises the following processes and principles.
 
-**3.2** The collection should be of a quality, range and depth to support the core purposes of the service.
+### 4. Selection, Procurement and Development
 
-### 4. Principles of Selection and Maintenance of the Collections
+**4.1** The aim of Libraries NI is to provide resources which meet the needs of the diverse communities and individuals within Northern Ireland.
 
-**4.1** Libraries NI aims to select materials which support its core functions and customer needs.
+**4.2** The following criteria will be used when deciding which resources and titles are added to Libraries NI Collections:
 
-**4.2** Factors to be considered in the selection of materials will include:
-- popular demand and anticipated interest
-- literary, artistic or social value
-- authoritativeness and accuracy of content
-- value for money and price
-- suitability of format and durability
-- relation to the existing collection
-- representation of diverse viewpoints
-- availability of the material elsewhere.
+- accuracy
+- availability of material from other sources
+- compatibility with household devices e.g. phones and tablets for online resources
+- cost
+- currency for information
+- demand (known and anticipated)
+- ease of use for online resources
+- existing stock holdings
+- format
+- items which assist in the understanding of and/or recording of the history of communities, events, people and places within Northern Ireland
+- Libraries NI programming
+- presentation and physical qualities
+- service priorities.
 
-**4.3** Selection of material for the collection will be undertaken by designated professional staff.
+**4.3** Material that is defined by current legislation, relevant to Northern Ireland, as obscene or blasphemous or which may incite religious or political hatred will be not purchased or retained as part of the Collections.
 
-**4.4** Stock selection will be conducted in an objective manner, independent of the personal views and biases of staff.
+**4.4** The procurement of resources will be carried out in accordance with the authority’s procedures and legislative requirements.
 
-**4.5** Libraries NI recognises that censorship is not an appropriate method for managing library collections. No title will be excluded solely on the basis of controversial content, provided that it does not infringe the law.
+**4.5** The addition of material to Libraries NI Collections will not be restricted to the purchase of items. Libraries NI will proactively seek to create or obtain unpublished material which will meet the needs of current or future library customers.
 
 <!-- PAGE: 5 -->
 
@@ -153,6 +161,7 @@ topics:
 ### 5. Reservations
 
 **5.1** Suggestions for the purchase of titles by library customers will be considered in line with the following criteria:
+
 - criteria as set out in 4.2
 - available stock fund.
 
@@ -187,6 +196,7 @@ topics:
 ### 8. Environmental Impact
 
 **8.1** Libraries NI will endeavour to minimise the environmental impact of additions to and management of Libraries NI Collections. To this end, Libraries NI:
+
 - will include measures within its book procurement contracts to minimise the environmental impact of purchases
 - will dispose of unwanted material in an environmentally friendly way
 - may utilise up to 1% of the physical book stock expenditure on carbon offsetting measures.
@@ -200,6 +210,7 @@ topics:
 ### 10. Related Documents
 
 #### Policies and Guidelines
+
 - Children and Young People’s Services Policy
 - Community Information Policy
 - Customer Feedback Policy
@@ -219,6 +230,7 @@ topics:
 - Social Media Policy
 
 #### Procedures
+
 - Community Information Guidelines for Staff
 - Customer Feedback Procedures
 - Loan and Use of Heritage and other Assets Guidelines

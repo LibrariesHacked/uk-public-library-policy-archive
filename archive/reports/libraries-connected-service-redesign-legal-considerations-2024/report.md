@@ -65,13 +65,13 @@ The local authority’s corporate priorities should be considered throughout the
 
 Mitigations are measures designed to avoid or minimise the possible negative impacts of a proposed service redesign. These may have been identified through a needs analysis, EIA or public consultation. It is crucial to consider mitigations as they can enable you to address customer concerns, remove barriers to access and demonstrate that changes have been properly considered.
 
-If a service has already been through a consultation exercise and service redesign, and has already made mitigations, it is important to be mindful of those past mitigations when going into the next round of savings. Mitigations can be temporary or permanent.
-
-The corporate priorities of the local authority should also be considered when planning for mitigations. For example, if the local authority is providing a digital inclusion service and cites libraries, then mitigations regarding digital may go against its own policy.
-
 | Proposed change | Potential impacts | Mitigations |
 | :--- | :--- | :--- |
 | Remove hard copy newspapers | Could restrict access for elderly, digitally excluded and low-income residents | Provide digital newspapers and magazines on Hublets, with staff to support transition. |
+
+If a service has already been through a consultation exercise and service redesign, and has already made mitigations, it is important to be mindful of those past mitigations when going into the next round of savings. Mitigations can be temporary or permanent.
+
+The corporate priorities of the local authority should also be considered when planning for mitigations. For example, if the local authority is providing a digital inclusion service and cites libraries, then mitigations regarding digital may go against its own policy.
 
 <!-- PAGE: 3 -->
 
@@ -101,59 +101,47 @@ See indicative timeline below for more detail.
 - **Strategic planning: longer-term, evidence-based sustainable planning toolkit produced by the Libraries Taskforce**
 - **Creating a Comprehensive Library Service - Getting the Equality Duty Right (slide presentation by Sue Charteris)**
 - **Inquiry into the public library service provided by Wirral Metropolitan Borough Council (the Charteris review), 2009**
+
   Sue Charteris’s examination of Wirral Council’s plans to close 11 of its 24 libraries concluded that the authority was in breach of the PLMA, primarily because it had failed to make an assessment of local need. DCMS encourages library authorities to consider the review’s findings when developing their library strategy and particularly when considering significant changes to library provision.
+
 - **Gloucestershire and Somerset judicial review judgment, 2011**
+
   This case focused on both counties’ plans to cut funding for several libraries, claiming that the authorities failed to comply with the public sector equality duty. The court found in favour of the claimants and quashed the decisions.
+
 - **Brent judicial review judgment, 2011**
+
   The case challenged Brent Council’s decision to close six libraries, arguing the local authority failed to meet its legal duty to provide a comprehensive library service. The High Court ruled in favour of the authority, concluding that Brent met its statutory obligations.
+
 - **Lincolnshire judicial review judgment, 2014**
+
   The High Court ruled against Lincolnshire County Council’s library cuts, stating that the consultation process was flawed, and the local authority did not properly consider alternative options.
 
 <!-- PAGE: 5 -->
 
 ## Indicative Steps
 
-**1.** Changes proposed
-
-**2.** Develop needs assessment, statutory building network map and EIA (with input from legal and data teams)
-
-**3.** Potentially develop library plan or strategy (5 year)
-
-**4.** Develop public consultation plan – how long will the consultation run for (recommendation 12 weeks)? Design consultation document and questionnaire, website pages. Organise face to face sessions / drop-ins. Begin procurement process for processing and analysing responses, if necessary
-
-**5.** Legal review of proposal and consultation material/EIA
-
-**6.** Develop overall timeline
-
-**7.** Get officer/senior management agreement to proposals
-
-**8.** Get member agreement to proposals
-
-**9.** Cabinet or cabinet committee paper outlining consultation exercise. Time needed to draft, agree and then post
-
-**10.** Staff briefings on proposals going to cabinet committee before being made public
-
-**11.** Initial press statement and briefings on proposals
-
-**12.** Further staff briefing on proposals and the public consultation period
-
-**13.** Distribution of all consultation material to all service points
-
-**14.** Consultation on library changes (12 weeks).
-- a) Break period to consider consultation responses
-
-**15.** Analyse results
-- a) Update needs assessment, equality impact assessment if needed
-
-**16.** Confirm actions
-
-**17.** Confirm mitigations
-
-**18.** Second cabinet/committee paper confirming decision to be taken
-
-**19.** Staff briefings and press statements on decision taken and next steps
-
-**20.** Post-decision: allow for time for decision to be called into scrutiny
+1. Changes proposed
+2. Develop needs assessment, statutory building network map and EIA (with input from legal and data teams)
+3. Potentially develop library plan or strategy (5 year)
+4. Develop public consultation plan – how long will the consultation run for (recommendation 12 weeks)? Design consultation document and questionnaire, website pages. Organise face to face sessions / drop-ins. Begin procurement process for processing and analysing responses, if necessary
+5. Legal review of proposal and consultation material/EIA
+6. Develop overall timeline
+7. Get officer/senior management agreement to proposals
+8. Get member agreement to proposals
+9. Cabinet or cabinet committee paper outlining consultation exercise. Time needed to draft, agree and then post
+10. Staff briefings on proposals going to cabinet committee before being made public
+11. Initial press statement and briefings on proposals
+12. Further staff briefing on proposals and the public consultation period
+13. Distribution of all consultation material to all service points
+14. Consultation on library changes (12 weeks).
+    - a) Break period to consider consultation responses
+15. Analyse results
+    - a) Update needs assessment, equality impact assessment if needed
+16. Confirm actions
+17. Confirm mitigations
+18. Second cabinet/committee paper confirming decision to be taken
+19. Staff briefings and press statements on decision taken and next steps
+20. Post-decision: allow for time for decision to be called into scrutiny
 
 ---
 

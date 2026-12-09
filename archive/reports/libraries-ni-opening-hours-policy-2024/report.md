@@ -32,6 +32,7 @@ topics:
 ![Cover](assets/cover.jpg)
 
 **Date:** September 2024
+
 **Review Date:** September 2027
 
 <!-- PAGE: 2 -->
@@ -64,6 +65,7 @@ topics:
 <!-- PAGE: 3 -->
 
 ## Libraries NI
+
 ## Opening Hours Policy
 
 ### 1. Introduction
@@ -87,6 +89,7 @@ topics:
 ### 3. Policy
 
 **3.1** Libraries NI will ensure that within the constraints imposed by available resources:
+
 - a consistent, inclusive approach to determining opening hours is applied using a range of criteria and factors including a minimum number of sustainable hours per library band/category, the community in which the library is located, historic, known and anticipated usage and the availability of the Out of Hours Service
 - account will be taken of libraries serving areas of substantial social need, designated rural libraries and/or libraries serving a specific demographic i.e. specialist, students/study, children, new communities
 - opening hours relate to the historic level of use of a library
@@ -115,6 +118,7 @@ topics:
 ### 5. Related Documents
 
 #### Policies
+
 - Byelaws
 - Customer Feedback Policy
 - Equality Scheme

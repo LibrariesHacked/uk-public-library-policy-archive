@@ -33,6 +33,7 @@ topics:
 ![Cover](assets/cover.jpg)
 
 **Date:** May 2022
+
 **Review Date:** May 2025
 
 <!-- PAGE: 2 -->
@@ -64,6 +65,7 @@ topics:
 <!-- PAGE: 3 -->
 
 ## Libraries NI
+
 ## Digital Inclusion Policy
 
 ### 1. Introduction
@@ -111,6 +113,7 @@ topics:
 ### 5. Related Documents
 
 #### Policies
+
 - Children’s and Young People’s Service Policy
 - Heritage Policy
 - Information and Learning Services Policy

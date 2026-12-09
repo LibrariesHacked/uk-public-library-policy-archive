@@ -31,6 +31,7 @@ topics:
 ---
 
 <!-- PAGE: 1 -->
+
 ![Public Libraries in Wales: Workforce Cover](assets/cover.jpg)
 
 # Society of Chief Librarians (Wales)
@@ -47,22 +48,20 @@ Prepared by Karen Eynon on behalf of the Society of Chief Librarians (Wales)
 
 ## Contents
 
-| Section | Pages |
-| :--- | :--- |
-| **Foreword** by Ann Jones, Chair of SCL Wales | 2 |
-| **Executive Summary** | 3 – 6 |
-| **FULL REPORT** | — |
-| 1. Introduction | 7 |
-| 2. A Vision for the Workforce | 7 |
-| 3. Barriers and Issues Facing Library Services | 8 – 9 |
-| 4. Context | 10 – 14 |
-| 5. Core Skills | 14 – 17 |
-| 6. Why These Skills Are Important | 18 – 29 |
-| 7. Training and Development | 30 |
-| 8. Conclusions and Recommendations | 31 – 32 |
-| **SCL Wales Action Plan** | 33 |
-| **Appendix 1: Training and Development Framework** | 34 – 36 |
-| **Appendix 2: Public Library User Comments** | 37 – 44 |
+- **Foreword** by Ann Jones, Chair of SCL Wales (p. 2)
+- **Executive Summary** (p. 3 – 6)
+- **FULL REPORT**
+  - 1. Introduction (p. 7)
+  - 2. A Vision for the Workforce (p. 7)
+  - 3. Barriers and Issues Facing Library Services (p. 8 – 9)
+  - 4. Context (p. 10 – 14)
+  - 5. Core Skills (p. 14 – 17)
+  - 6. Why These Skills Are Important (p. 18 – 29)
+  - 7. Training and Development (p. 30)
+  - 8. Conclusions and Recommendations (p. 31 – 32)
+- **SCL Wales Action Plan** (p. 33)
+- **Appendix 1: Training and Development Framework** (p. 34 – 36)
+- **Appendix 2: Public Library User Comments** (p. 37 – 44)
 
 *Front cover and internal photographs © Welsh Government / Local Authorities.*
 
@@ -85,6 +84,7 @@ It is our intention, therefore, to demonstrate to partners, groups and organizat
 Recognising the leadership role to play in relation to sustaining and improving workforce issues and staff development, SCL (Wales) has an action plan prepared to take this forward. Partnership working with, for example, Welsh Government/CyMAL, Welsh Local Government Association, CILIP Cymru and colleagues in other library sectors will be fundamental to ensuring that the service is fit for the future.
 
 **Ann Jones**
+
 *Chair of SCL Wales*
 
 ---
@@ -108,50 +108,55 @@ SCL Wales believes that a skilled and customer-focused staff is the library serv
 
 The purpose of this report is:
 
-* To demonstrate the importance of our library workforce;
-* To highlight key workforce issues currently facing the public library sector in Wales;
-* To emphasise the need for ongoing training and development for future service delivery and succession planning;
-* To make key recommendations regarding our workforce in the future;
-* To feed into the next Welsh Public Library Standards framework and future funding discussions.
+- To demonstrate the importance of our library workforce;
+- To highlight key workforce issues currently facing the public library sector in Wales;
+- To emphasise the need for ongoing training and development for future service delivery and succession planning;
+- To make key recommendations regarding our workforce in the future;
+- To feed into the next Welsh Public Library Standards framework and future funding discussions.
 
 ### Summary
 
 The following are the main points within the body of the report:
 
 #### 1. We Can’t Operate Without a Good, Skilled Workforce
+
 The public library service aims to meet new wider social goals and public library staff need to be equipped with the correct skills to meet these needs. Changing demands and expectations placed on public libraries is huge, and responding to such changes and complexity requires high-quality leadership and management. Library services also require a strong, flexible and motivated workforce. Staff at all levels need to maintain and develop their existing skills and some will need to acquire new skills to deliver what is expected of them.
 
 #### 2. We Can’t Operate Without Sufficient Levels of Staff
+
 Capacity is at its lowest as public libraries find themselves overstretched:
 
-* Only **0.85%** (Welsh average based on 18/22 local authorities) of local authority staffing budgets is spent on library staff; <!-- PAGE: 5 -->
-* Over half the library authorities in Wales have below the minimum staffing requirements as defined by the Welsh Government’s Public Library Standards;
-* There are lower library staff expenditure levels in Wales than the rest of the UK;
-* **12 heads of library services** or chief officers with responsibility for libraries in Wales have left prematurely (some have now been replaced) since 2010 impacting on strategic leadership and succession planning.
+- Only **0.85%** (Welsh average based on 18/22 local authorities) of local authority staffing budgets is spent on library staff; <!-- PAGE: 5 -->
+- Over half the library authorities in Wales have below the minimum staffing requirements as defined by the Welsh Government’s Public Library Standards;
+- There are lower library staff expenditure levels in Wales than the rest of the UK;
+- **12 heads of library services** or chief officers with responsibility for libraries in Wales have left prematurely (some have now been replaced) since 2010 impacting on strategic leadership and succession planning.
 
 Despite all this, public libraries in Wales are striving to meet increased demands and expectations.
 
 #### 3. Users Value the Staff
+
 The relationship between library user and staff cannot be compromised due to new pressures. The public value the library staff. Public library staff regularly receive comments and thanks from library users. The comments included in this report are just a small selection of those received from people who tell us every day how much they value the public library staff and the difference their library makes to them.
 
 Despite this, stakeholders and decision makers often overlook this fact. The relationship between user and staff is very important and cannot be compromised due to new pressures.
 
 #### 4. Backdrop of Budgetary Pressures
+
 Public libraries in Wales are currently working against a backdrop of other pressures and changes including:
 
-* Staff cuts;
-* Not being able to replace staff once they’ve left;
-* Reduction in opening hours and/or branch closures;
-* Other financial cuts;
-* Increase in demand and expectation despite having less money and fewer staff.
+- Staff cuts;
+- Not being able to replace staff once they’ve left;
+- Reduction in opening hours and/or branch closures;
+- Other financial cuts;
+- Increase in demand and expectation despite having less money and fewer staff.
 
 #### 5. Efficiency Savings and New Models
+
 Public libraries in Wales have already made efficiency savings. Public libraries are also exploring different ways of working in order to provide best value. For example:
 
-* Partnership working with other library sectors in all regions and locally;
-* Working closely together to roll out national and regional strategies, for example a Library Management System for Wales, an e-books scheme for Wales, Book Prescription Wales, etc.;
-* Public libraries have always had a good track record of working with others nationally (CyMAL, CILIP, BBC, WLGA), regionally through partnership groups, and locally with other departments and agencies;
-* Shared regional training groups and opportunities for staff job swaps, networking, and peer support.
+- Partnership working with other library sectors in all regions and locally;
+- Working closely together to roll out national and regional strategies, for example a Library Management System for Wales, an e-books scheme for Wales, Book Prescription Wales, etc.;
+- Public libraries have always had a good track record of working with others nationally (CyMAL, CILIP, BBC, WLGA), regionally through partnership groups, and locally with other departments and agencies;
+- Shared regional training groups and opportunities for staff job swaps, networking, and peer support.
 
 ---
 
@@ -204,19 +209,19 @@ SCL Wales believes that a skilled and customer-focused staff is the library serv
 
 The purpose of this report is:
 
-* To demonstrate the importance of our library workforce;
-* To highlight key workforce issues currently facing the public library sector in Wales;
-* To emphasise the need for ongoing training and development for future service delivery and succession planning;
-* To make key recommendations regarding our workforce in the future;
-* To feed into the next Welsh Public Library Standards framework and future funding discussions.
+- To demonstrate the importance of our library workforce;
+- To highlight key workforce issues currently facing the public library sector in Wales;
+- To emphasise the need for ongoing training and development for future service delivery and succession planning;
+- To make key recommendations regarding our workforce in the future;
+- To feed into the next Welsh Public Library Standards framework and future funding discussions.
 
 ## 2. A Vision for the Workforce
 
 By 2015 we will:
 
-* **Have a library workforce** who have recognized levels of skills and knowledge to enable them to offer an enhanced customer experience to inspire a community of readers and learners;
-* **Have a national development framework**, affording opportunities for career development at all levels, and prioritising areas identified (for example, addressing the digital divide);
-* **Ensure succession planning**, role development and embrace different models of library provision.
+- **Have a library workforce** who have recognized levels of skills and knowledge to enable them to offer an enhanced customer experience to inspire a community of readers and learners;
+- **Have a national development framework**, affording opportunities for career development at all levels, and prioritising areas identified (for example, addressing the digital divide);
+- **Ensure succession planning**, role development and embrace different models of library provision.
 
 ---
 
@@ -246,24 +251,20 @@ However, library practitioners continue to work within this difficult backdrop, 
 
 ### Summary of Barriers and Issues Facing Library Services
 
-```
-┌────────────────────────────────────────────────────────────────────────┐
-│               BARRIERS AND ISSUES FACING LIBRARY SERVICES              │
-├────────────────────────────────────────────────────────────────────────┤
-│ • Increase in service expectation                                      │
-│ • Increase in skills levels and training needs to meet expectations    │
-│ • Reduction in financial and human resources                           │
-│ • Overall decline in Wales for each staffing indicator in WPLS        │
-│ • Lower staffing and expenditure levels in Wales than rest of the UK   │
-│ • Frozen and vacant posts on the increase                              │
-│ • Downgrading or loss of many senior posts                             │
-│ • Current structures make succession planning and progression hard    │
-│ • Only 0.85% of local authority staffing budget spent on library staff │
-│ • Uncertainty about the future of National Occupational Standards (NOS)│
-│ • Frontline staff required to deliver digital advice & learning support│
-│ • Frontline posts remain among the lowest paid in local government     │
-└────────────────────────────────────────────────────────────────────────┘
-```
+> ### BARRIERS AND ISSUES FACING LIBRARY SERVICES
+>
+> - Increase in service expectation
+> - Increase in skills levels and training needs to meet expectations
+> - Reduction in financial and human resources
+> - Overall decline in Wales for each staffing indicator in WPLS
+> - Lower staffing and expenditure levels in Wales than rest of the UK
+> - Frozen and vacant posts on the increase
+> - Downgrading or loss of many senior posts
+> - Current structures make succession planning and progression hard
+> - Only 0.85% of local authority staffing budget spent on library staff
+> - Uncertainty about the future of National Occupational Standards (NOS)
+> - Frontline staff required to deliver digital advice & learning support
+> - Frontline posts remain among the lowest paid in local government
 
 ---
 
@@ -273,15 +274,15 @@ However, library practitioners continue to work within this difficult backdrop, 
 
 Based on the Welsh Public Library Standards 2011/12 (as defined by CyMAL, the cultural branch of the Welsh Government), at the very minimum library authorities in Wales shall ensure that:
 
-* Total establishment staffing levels for the library service per 1,000 resident population shall not fall below **0.37 FTE**;
-* At least **23%** of the total staff (full-time equivalent) of the library service will be formally qualified library and information professionals;
-* Staff receive appropriate training and continuous professional development.
+- Total establishment staffing levels for the library service per 1,000 resident population shall not fall below **0.37 FTE**;
+- At least **23%** of the total staff (full-time equivalent) of the library service will be formally qualified library and information professionals;
+- Staff receive appropriate training and continuous professional development.
 
 However, the latest assessment shows a worrying decline in compliance:
 
-* In 2011/12, **12 out of 22 authorities** failed to meet the minimum staffing standard of 0.37 FTE per 1,000 population;
-* Staff expenditure per capita in Wales remains significantly lower than the English and Scottish averages;
-* Staff reductions have directly caused restricted opening hours, mobile library service reductions, and reduced capacity for outreach.
+- In 2011/12, **12 out of 22 authorities** failed to meet the minimum staffing standard of 0.37 FTE per 1,000 population;
+- Staff expenditure per capita in Wales remains significantly lower than the English and Scottish averages;
+- Staff reductions have directly caused restricted opening hours, mobile library service reductions, and reduced capacity for outreach.
 
 ---
 
@@ -289,10 +290,10 @@ However, the latest assessment shows a worrying decline in compliance:
 
 The economic downturn and local government austerity measures have led to:
 
-* Reductions in training budgets across almost all local authorities;
-* Hiring freezes leaving key frontline and specialist posts vacant for extended periods;
-* Loss of specialist children's, reference, and local studies librarians;
-* Increased reliance on single-staffed branch libraries, raising health, safety, and lone-working concerns.
+- Reductions in training budgets across almost all local authorities;
+- Hiring freezes leaving key frontline and specialist posts vacant for extended periods;
+- Loss of specialist children's, reference, and local studies librarians;
+- Increased reliance on single-staffed branch libraries, raising health, safety, and lone-working concerns.
 
 Despite these constraints, public libraries have consistently achieved high customer satisfaction ratings, demonstrating the resilience and commitment of the workforce.
 
@@ -302,11 +303,11 @@ Despite these constraints, public libraries have consistently achieved high cust
 
 ### Did You Know?
 
-> * **Only 0.85%** (Welsh average based on 18/22 local authorities) of local authority staffing budgets is spent on library staff.
-> * **Over half** of the library authorities in Wales fail to meet the minimum staffing requirements stipulated by the Welsh Public Library Standards.
-> * **Wales has lower library staff expenditure** per capita than the rest of the UK.
-> * **12 heads of library services** or chief officers with responsibility for libraries in Wales have left prematurely since 2010, impacting strategic leadership and succession planning.
-> * **Frontline public library posts** are still among the lowest paid posts within the local government sector.
+> - **Only 0.85%** (Welsh average based on 18/22 local authorities) of local authority staffing budgets is spent on library staff.
+> - **Over half** of the library authorities in Wales fail to meet the minimum staffing requirements stipulated by the Welsh Public Library Standards.
+> - **Wales has lower library staff expenditure** per capita than the rest of the UK.
+> - **12 heads of library services** or chief officers with responsibility for libraries in Wales have left prematurely since 2010, impacting strategic leadership and succession planning.
+> - **Frontline public library posts** are still among the lowest paid posts within the local government sector.
 
 ---
 
@@ -316,11 +317,11 @@ Despite these constraints, public libraries have consistently achieved high cust
 
 In response to financial constraints, Welsh public libraries have embraced unprecedented levels of partnership working and resource sharing:
 
-* **All-Wales Library Management System (LMS)**: Developing a shared system to rationalise procurement and improve user access across authorities;
-* **Welsh Public Library Consortia**: Collaborative procurement of books and digital media (audiobooks and e-books), securing substantial volume discounts;
-* **All-Wales E-Books Service**: 21 authorities collaborating to offer a national downloadable collection;
-* **Information Literacy Framework for Wales**: Collaborative development with higher and further education libraries;
-* **Regional Training Cooperatives**: Shared training delivery through regional groups (South East, South West, and North Wales).
+- **All-Wales Library Management System (LMS)**: Developing a shared system to rationalise procurement and improve user access across authorities;
+- **Welsh Public Library Consortia**: Collaborative procurement of books and digital media (audiobooks and e-books), securing substantial volume discounts;
+- **All-Wales E-Books Service**: 21 authorities collaborating to offer a national downloadable collection;
+- **Information Literacy Framework for Wales**: Collaborative development with higher and further education libraries;
+- **Regional Training Cooperatives**: Shared training delivery through regional groups (South East, South West, and North Wales).
 
 ---
 
@@ -346,15 +347,15 @@ SCL Wales updated its formal position statement on volunteers in February 2013, 
 
 Frontline library staff are the direct interface between the service and the citizen. The core skills required include:
 
-* **Customer Engagement**: Welcoming diverse users, active listening, and conflict resolution;
-* **Reader Development**: Guiding readers, recommending literature, and facilitating reading groups;
-* **Stock Knowledge and Enquiry Skills**: Navigating print and electronic catalogues, databases, and reference tools;
-* **Information Literacy** [^1]: Assisting users to identify, locate, evaluate, and use authoritative information;
-* **Digital Literacy**: Supporting beginners with ICT, broadband access, online forms, and adaptive technology;
-* **Working with Children and Young People**: Storytimes, Baby Rhymetime, Summer Reading Challenge, and homework clubs;
-* **Empathy with Varying Needs**: Supporting older people, housebound readers, and people with disabilities;
-* **Marketing and Promotion**: Creating engaging displays, social media promotion, and community outreach;
-* **Bilingual Capability**: Communicating and delivering services effectively through the medium of Welsh.
+- **Customer Engagement**: Welcoming diverse users, active listening, and conflict resolution;
+- **Reader Development**: Guiding readers, recommending literature, and facilitating reading groups;
+- **Stock Knowledge and Enquiry Skills**: Navigating print and electronic catalogues, databases, and reference tools;
+- **Information Literacy**[^1]: Assisting users to identify, locate, evaluate, and use authoritative information;
+- **Digital Literacy**: Supporting beginners with ICT, broadband access, online forms, and adaptive technology;
+- **Working with Children and Young People**: Storytimes, Baby Rhymetime, Summer Reading Challenge, and homework clubs;
+- **Empathy with Varying Needs**: Supporting older people, housebound readers, and people with disabilities;
+- **Marketing and Promotion**: Creating engaging displays, social media promotion, and community outreach;
+- **Bilingual Capability**: Communicating and delivering services effectively through the medium of Welsh.
 
 ---
 
@@ -364,14 +365,14 @@ Frontline library staff are the direct interface between the service and the cit
 
 Senior and specialist library personnel require advanced leadership and technical competencies:
 
-* **Strategic Thinking and Innovation**: Horizon scanning, service redesign, and policy alignment;
-* **Leadership and People Management**: Motivating teams, performance coaching, and change management;
-* **Advocacy and Political Acuity**: Articulating the library's value to councillors, funding bodies, and community partners;
-* **Partnership and Collaboration**: Building cross-sector alliances with education, health, and voluntary sectors;
-* **Project Management**: Delivering complex initiatives on time and within budget;
-* **Finance and Budgetary Control**: Commissioning, procurement, and commercial awareness;
-* **Facilities Management**: Overseeing modern, safe, accessible physical and digital environments;
-* **Volunteer Coordination**: Managing and supporting volunteer programmes safely and effectively.
+- **Strategic Thinking and Innovation**: Horizon scanning, service redesign, and policy alignment;
+- **Leadership and People Management**: Motivating teams, performance coaching, and change management;
+- **Advocacy and Political Acuity**: Articulating the library's value to councillors, funding bodies, and community partners;
+- **Partnership and Collaboration**: Building cross-sector alliances with education, health, and voluntary sectors;
+- **Project Management**: Delivering complex initiatives on time and within budget;
+- **Finance and Budgetary Control**: Commissioning, procurement, and commercial awareness;
+- **Facilities Management**: Overseeing modern, safe, accessible physical and digital environments;
+- **Volunteer Coordination**: Managing and supporting volunteer programmes safely and effectively.
 
 ---
 
@@ -433,9 +434,9 @@ Staff enquiry skills save citizens hours of frustration by guiding them to autho
 
 In an increasingly digital world, library staff provide the patient, one-to-one coaching that turns non-users into confident digital citizens:
 
-* Assisting job seekers to create CVs, search employment portals, and apply online;
-* Helping older citizens register for online bus passes, council services, and NHS services;
-* Guiding students to evaluate online sources critically and avoid plagiarism.
+- Assisting job seekers to create CVs, search employment portals, and apply online;
+- Helping older citizens register for online bus passes, council services, and NHS services;
+- Guiding students to evaluate online sources critically and avoid plagiarism.
 
 > “Without the help of the library staff, I would never have been able to apply for Universal Credit. They were so patient with me when I didn't even know how to use the mouse.”
 > — *(Customer, Caerphilly)*
@@ -452,6 +453,10 @@ Library staff introduce children to literacy from the earliest months through Ba
 
 *Actress and writer Ruth Jones supporting library reading initiatives in South Wales.*
 
+![Older library user at a public computer](assets/fig-page-23-Im502.jpg)
+
+![Young child using a public library computer](assets/fig-page-23-Im503.jpg)
+
 The annual Summer Reading Challenge engages tens of thousands of Welsh schoolchildren, preventing the summer reading "dip" and encouraging lifelong library habits.
 
 ---
@@ -463,6 +468,8 @@ The annual Summer Reading Challenge engages tens of thousands of Welsh schoolchi
 Public libraries provide a vital social lifeline for isolated and housebound citizens:
 
 ![Older people community group in library](assets/fig-page-24-Im506.jpg)
+
+![Library users at public access computers](assets/fig-page-24-Im505.jpg)
 
 Mobile library drivers and home delivery staff do far more than deliver books—they provide crucial welfare checks, human connection, and combat loneliness:
 
@@ -477,9 +484,9 @@ Mobile library drivers and home delivery staff do far more than deliver books—
 
 Through Book Prescription Wales, dementia support collections, and shared reading circles (such as "Get Into Reading"), staff actively support community mental health and wellbeing:
 
-* Delivering bibliotherapy sessions in partnership with local health boards;
-* Creating welcoming "dementia-friendly" library spaces and reminiscence boxes;
-* Offering free, warm, safe community spaces that reduce social isolation.
+- Delivering bibliotherapy sessions in partnership with local health boards;
+- Creating welcoming "dementia-friendly" library spaces and reminiscence boxes;
+- Offering free, warm, safe community spaces that reduce social isolation.
 
 > “In short, libraries change lives.”
 > — *(Library Service Feedback, Torfaen)*
@@ -492,9 +499,9 @@ Through Book Prescription Wales, dementia support collections, and shared readin
 
 Modern library professionals must be skilled communicators and advocates:
 
-* Promoting diverse services via social media, websites, and local press;
-* Designing eye-catching displays and themed reading promotions;
-* Advocating the socio-economic value of libraries to community leaders and corporate managers.
+- Promoting diverse services via social media, websites, and local press;
+- Designing eye-catching displays and themed reading promotions;
+- Advocating the socio-economic value of libraries to community leaders and corporate managers.
 
 Case studies from Monmouthshire demonstrate that active marketing directly boosts circulation, footfall, and event attendance.
 
@@ -508,9 +515,9 @@ Libraries act as neutral community anchors, co-locating with partner organisatio
 
 ![Community engagement workshop](assets/fig-page-27-Im620.jpg)
 
-* Collaborative partnerships with Citizens Advice, credit unions, and housing associations;
-* Hosting adult education courses, language clubs, and local history societies;
-* Serving as polling stations, community consultation hubs, and local resource centres.
+- Collaborative partnerships with Citizens Advice, credit unions, and housing associations;
+- Hosting adult education courses, language clubs, and local history societies;
+- Serving as polling stations, community consultation hubs, and local resource centres.
 
 ---
 
@@ -522,9 +529,11 @@ As local authorities implement the Welsh Government’s Child Poverty Strategy, 
 
 ![Digital taster session](assets/fig-page-28-Im691.jpg)
 
-* Providing completely free computer, broadband, and Wi-Fi access for families without home connectivity;
-* Offering free children's holiday activities and homework clubs;
-* Supporting financial literacy, fuel poverty advice sessions, and benefit mediation.
+![Young child holding library media and books](assets/fig-page-28-Im621.jpg)
+
+- Providing completely free computer, broadband, and Wi-Fi access for families without home connectivity;
+- Offering free children's holiday activities and homework clubs;
+- Supporting financial literacy, fuel poverty advice sessions, and benefit mediation.
 
 ---
 
@@ -534,9 +543,9 @@ As local authorities implement the Welsh Government’s Child Poverty Strategy, 
 
 School library services and public library children's teams collaborate closely with primary and secondary schools:
 
-* Providing block loans, curated topic boxes, and curriculum support collections;
-* Hosting class visits to teach library navigation and research skills;
-* Running reading hack events and author visits that inspire reluctant readers.
+- Providing block loans, curated topic boxes, and curriculum support collections;
+- Hosting class visits to teach library navigation and research skills;
+- Running reading hack events and author visits that inspire reluctant readers.
 
 > “The support we receive from our local library service is invaluable. Our pupils have developed a genuine passion for books thanks to the librarians' visits.”
 > — *(Headteacher, Flintshire)*
@@ -549,9 +558,9 @@ School library services and public library children's teams collaborate closely 
 
 To meet rising expectations with declining budgets, library leaders require advanced strategic, commercial, and change management skills:
 
-* Redesigning service models to maximise shared services and community co-location;
-* Managing workforce restructuring with empathy and professional integrity;
-* Securing external grant funding (CyMAL, Arts Council, Heritage Lottery) to enhance capital facilities.
+- Redesigning service models to maximise shared services and community co-location;
+- Managing workforce restructuring with empathy and professional integrity;
+- Securing external grant funding (CyMAL, Arts Council, Heritage Lottery) to enhance capital facilities.
 
 ---
 
@@ -580,12 +589,12 @@ SCL Wales reinforces these priorities and has developed a comprehensive Action P
 
 We strongly believe the following must be recognised:
 
-* **The indispensable value** of retaining a skilled, experienced, and motivated public library workforce;
-* **The profound personal and community impact** that library staff achieve every day;
-* **The dedication of frontline staff**, who frequently perform duties far beyond their remuneration level;
-* **The success of regional training cooperatives**, which deliver cost-effective, collaborative professional development;
-* **The imperative of bilingual capacity**, ensuring services are delivered seamlessly in Welsh and English;
-* **The critical necessity of adequate staffing levels**, without which statutory standards and community needs cannot be met.
+- **The indispensable value** of retaining a skilled, experienced, and motivated public library workforce;
+- **The profound personal and community impact** that library staff achieve every day;
+- **The dedication of frontline staff**, who frequently perform duties far beyond their remuneration level;
+- **The success of regional training cooperatives**, which deliver cost-effective, collaborative professional development;
+- **The imperative of bilingual capacity**, ensuring services are delivered seamlessly in Welsh and English;
+- **The critical necessity of adequate staffing levels**, without which statutory standards and community needs cannot be met.
 
 ### Detailed Recommendations
 
@@ -670,7 +679,7 @@ We strongly believe the following must be recognised:
 | **Strategic Leadership** | Vision setting, corporate leadership, political advocacy, service redesign | • Degree / Postgraduate / Masters in Information and Library Studies (inc. distance learning)<br>• MCLIP / FCLIP Fellowship |
 | **Executive Management** | Financial modelling, commissioning, change management, HR management | • ILM levels 5 – 7<br>• CyMAL Leadership Bursaries |
 | **Complex Project Delivery** | Capital refurbishment, major procurement (LMS, consortia) | • Prince2 Project Management training |
-| **Mentoring & Sector Development**| Mentoring emerging leaders, peer review, national policy contribution | • CILIP / CyMAL Mentoring courses<br>• Public Sector Management Wales Executive Programmes |
+| **Mentoring & Sector Development** | Mentoring emerging leaders, peer review, national policy contribution | • CILIP / CyMAL Mentoring courses<br>• Public Sector Management Wales Executive Programmes |
 
 ---
 

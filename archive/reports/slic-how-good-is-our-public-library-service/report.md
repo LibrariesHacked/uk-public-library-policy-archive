@@ -34,7 +34,9 @@ topics:
 ![Scottish Government and SLIC](assets/figure-p02-1.jpeg)
 
 Scottish Library and Information Council
+
 Suite 5.5, 5th Floor, 180 West Regent Street, Glasgow G2 4RW
+
 [www.scottishlibraries.org](https://scottishlibraries.org)
 
 <!-- PAGE: 3 -->
@@ -215,6 +217,7 @@ Photographs, audio and video clips of library activities are also useful to demo
 Demonstrating impact requires moving beyond counting outputs (e.g. number of books loaned) to evaluating outcomes (e.g. improved reading confidence in children, reduced social isolation in older people).
 
 The 'So What?' test should be applied to every piece of evidence:
+
 - *We held 200 digital skills classes — So what?* Users gained the confidence to book doctor appointments online, apply for welfare benefits, and stay in touch with families.
 - *We introduced a sensory garden at the branch library — So what?* It created a calming, dementia-friendly space that increased visits by carers and local care homes.
 
@@ -244,18 +247,23 @@ An essential outcome of the evaluation process is identifying high-impact innova
 The peer review process provides external validation and professional dialogue.
 
 #### Peer Review Panel
+
 The peer review panel consists of three members with one acting as convener:
+
 - Two senior library practitioners from other Scottish local authorities;
 - One external reviewer (e.g. from SLIC, Education Scotland, or academia).
 
 #### The Peer Review Visit
+
 The visit takes place over one or two days and includes:
+
 - Meeting with the library leadership team to discuss the Self-Evaluation Report;
 - Meeting with frontline library staff, partners, and community stakeholders;
 - Visiting service points to observe activities and talk with library users;
 - Reviewing documentary evidence and performance data.
 
 #### Feedback and Report
+
 At the conclusion of the visit, the panel provides verbal feedback to the head of service and prepares a concise written report confirming or adjusting the grades and highlighting key strengths and recommendations for development.
 
 <!-- PAGE: 15 -->
@@ -297,17 +305,20 @@ It comprises:
 The following questions apply to all of the quality indicators and should be addressed across the evaluation:
 
 #### 1. How do we plan and manage high-quality people-centred services?
+
 - How effectively do service plans reflect local community priorities and the Scottish Government's National Performance Framework?
 - How are user needs identified and consulted upon, particularly those of under-represented or disadvantaged groups?
 - How are staff deployed, supported, and trained to deliver responsive, high-quality services?
 - How are physical buildings, mobile libraries, and digital services managed and maintained?
 
 #### 2. How do we work in partnership to create more resilient, fairer and healthier communities?
+
 - How actively does the library service participate in Community Planning Partnerships (CPPs) and Health and Social Care Partnerships (HSCPs)?
 - How effectively does the service collaborate with third sector organisations, educational institutions, cultural bodies, and businesses?
 - How do partnerships enhance service delivery, extend reach, and avoid duplication?
 
 #### 3. How do we use qualitative and quantitative evidence to support continuous improvement?
+
 - What performance indicators, data streams, and benchmark metrics are routinely collected and analysed?
 - How is qualitative feedback from users and non-users gathered and acted upon?
 - How is self-evaluation embedded into regular service planning cycles?
@@ -319,12 +330,14 @@ The following questions apply to all of the quality indicators and should be add
 ### Quality Indicator 1: Supporting Reading
 
 #### Key Themes
+
 1. **The library has high quality physical and digital spaces and services** that respond to evolving needs.
 2. **The library caters for people with diverse needs** in terms of sufficiency, range, and suitability of resources, services and programming.
 3. **The library encourages active citizenship** through access to trusted, accurate information that empowers people to make informed decisions.
 4. **The library has an embedded culture as a principal contributor** to developing reading, literacy, numeracy through local and national initiatives.
 
 #### Key Things to Think About
+
 - Identification of diverse user needs; evidence-based stock selection, acquisition, and circulation management;
 - Strategies for reader development, reading groups, author visits, and book festivals;
 - Range and suitability of print and digital formats (eBooks, audiobooks, large print, dyslexia-friendly, community languages);
@@ -338,12 +351,14 @@ The following questions apply to all of the quality indicators and should be add
 ### Quality Indicator 2: Supporting Learning
 
 #### Key Themes
+
 1. **The library provides a stimulating and motivating learning environment** that supports lifelong learning for all.
 2. **The library supports learning and learning opportunities** through its own staff expertise and in partnership with other agencies.
 3. **The library, through its learning provision, gives individuals opportunities** to improve their lives.
 4. **The library uses physical and digital spaces** to encourage, support and deliver learning opportunities.
 
 #### Key Things to Think About
+
 - Profiling learning needs across the community (early years, school pupils, jobseekers, adult learners, senior citizens);
 - Formal and informal learning provision (digital skills classes, language learning, family history research, study space);
 - Staff expertise in digital mentoring and learner support;
@@ -357,12 +372,14 @@ The following questions apply to all of the quality indicators and should be add
 ### Quality Indicator 3: Engaging Communities
 
 #### Key Themes
+
 1. **Library services are designed to reach the heart of communities** and engage with new audiences.
 2. **Services and programming reflect the rich and diverse cultures and communities** of Scotland and provide an offer celebrating local and national heritage.
 3. **Services encourage economic and cultural growth** within communities through stimulating new ideas and co-creation.
 4. **Services work collaboratively** to support the wellbeing and resilience of communities.
 
 #### Key Things to Think About
+
 - Co-creation with community groups, active consultation, and participatory budgeting;
 - Cultural programming, author residencies, local history archives, and Gaelic / Scots language initiatives;
 - Support for local businesses, maker spaces, enterprise hubs, and creative industries;
@@ -375,16 +392,19 @@ The following questions apply to all of the quality indicators and should be add
 Having considered the evidence in respect of both the overarching questions and the specific Quality Indicators, services evaluate their overall impact:
 
 #### 1. How do we communicate to ensure the voice of the library is heard by key stakeholders?
+
 - How effectively does the service advocate its value and impact to elected members, council directors, and community planning partners?
 - How does the service use media, social channels, and public reporting to highlight achievements?
 - Are performance reports clear, compelling, and outcome-focused?
 
 #### 2. What difference does this make to individuals, communities and society?
+
 - What evidence exists of improved health and wellbeing, higher educational attainment, or increased employability among users?
 - How has library provision strengthened community cohesion and social capital?
 - How do services measure social and economic return on investment (SROI)?
 
 #### 3. How do we ensure that our service provision is sustainable?
+
 - How are resources managed to ensure environmental, financial, and operational sustainability?
 - How does the service adapt to demographic shifts and emerging community needs?
 - What strategies are in place for workforce succession planning and continuous development?
@@ -396,6 +416,7 @@ Having considered the evidence in respect of both the overarching questions and 
 ### Sources of Evidence
 
 #### Your Vision
+
 - Vision, mission, and strategic service objectives
 - Strategic / Corporate / Community Plans
 - Budget allocations and financial plans
@@ -404,6 +425,7 @@ Having considered the evidence in respect of both the overarching questions and 
 - CIPFA public library statistics and benchmarking data
 
 #### Your Activities
+
 - Adult learning guides and course programmes
 - Assistive technologies and accessible equipment
 - Bookbug schemes, events, and gift bags
@@ -418,6 +440,7 @@ Having considered the evidence in respect of both the overarching questions and 
 - Stock distribution, format diversity, and language coverage
 
 #### Your Policies
+
 - Acceptable Use policies (computers and Wi-Fi)
 - Collection (or Service) Development and Stock Management policies
 - Communication, marketing, and social media policies
@@ -509,26 +532,32 @@ Self-evaluation is an important diagnostic tool for any public service and it fo
 ### Self-Evaluation Report Structure
 
 #### 1. Context and Background
+
 - Brief summary of the local authority area, population demographics, deprivation indices, and library service structure;
 - Strategic priorities of the council / trust and the library service.
 
 #### 2. Overarching Questions
+
 - How the service plans, manages, and delivers people-centred provision;
 - Key partnership arrangements and community planning integration;
 - Mechanisms for gathering and evaluating performance evidence.
 
 #### 3. Evaluation of Quality Indicators
+
 For each Quality Indicator evaluated:
+
 - **Key Strengths:** Specific achievements, innovations, and high-performing areas supported by evidence;
 - **Areas for Development:** Candid assessment of challenges, service gaps, or improvement priorities;
 - **Evaluative Level Awarded:** Grade on the six-point scale with clear rationale.
 
 #### 4. Outcomes and Impacts
+
 - Evidence of difference made to individuals, communities, and society;
 - Stakeholder communication and advocacy;
 - Sustainability and future planning.
 
 #### 5. Action Plan
+
 - Specific, measurable actions to address identified areas for development;
 - Designated lead officers, target milestones, and review dates.
 
@@ -549,5 +578,7 @@ When submitting the Self-Evaluation Report to the Peer Review Panel, services sh
 ---
 
 Published by the Scottish Library and Information Council (SLIC), 2022.
+
 Third Edition.
+
 [www.scottishlibraries.org](https://scottishlibraries.org)

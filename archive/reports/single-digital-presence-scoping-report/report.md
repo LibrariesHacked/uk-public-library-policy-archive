@@ -69,6 +69,7 @@ Technologies and indeed user expectations are evolving constantly, even during t
 This report is an independent study by a small team within the British Library and reflects our provisional evaluation of these options for transformation, which vary in degrees of cost, complexity and feasibility. We are very grateful to all those who have offered their advice and expertise.
 
 **Roly Keating**
+
 Chief Executive, British Library.
 
 <!-- PAGE: 4 -->
@@ -769,7 +770,11 @@ According to the annual CIPFA statistics on public library use, net expenditure 
 
 ### III.2 United Kingdom Public Library Use
 
-Usage of public libraries has declined over the last 6 years, these figures are part of a more complex set of causative factors than the resource reductions triggered by austerity measures. Since 2012 there has been a 26.7% decrease in physical borrowing with a 16.6% reduction in audio visual material (including digital loans). Visits to library premises have also reduced by 18.2%, with libraries seeing 55 million fewer visits in 2017 compared to 2012. As DCMS’ Taking Part Survey confirms, the majority of the UK population are now non-library users. It is important to stress here however that while numbers are decreasing quite dramatically, visits to public libraries still stood at over 250 million in 2016–17. By comparison, this is almost eight times the total number of spectators at professional football matches in England and Scotland over the same period.[^a26] <!-- PAGE: 35 --> The most striking trend in the Taking Part figures is that taken by age group, the largest decrease in attendance has come from those aged 16-25. Since 2005/6, the number of young people who have attended the library at least once a year has halved, with only 29% of respondents visiting in 2017/18.
+Usage of public libraries has declined over the last 6 years, these figures are part of a more complex set of causative factors than the resource reductions triggered by austerity measures. Since 2012 there has been a 26.7% decrease in physical borrowing with a 16.6% reduction in audio visual material (including digital loans). Visits to library premises have also reduced by 18.2%, with libraries seeing 55 million fewer visits in 2017 compared to 2012. As DCMS’ Taking Part Survey confirms, the majority of the UK population are now non-library users. It is important to stress here however that while numbers are decreasing quite dramatically, visits to public libraries still stood at over 250 million in 2016–17. By comparison, this is almost eight times the total number of spectators at professional football matches in England and Scotland over the same period.[^a26]
+
+<!-- PAGE: 35 -->
+
+The most striking trend in the Taking Part figures is that taken by age group, the largest decrease in attendance has come from those aged 16-25. Since 2005/6, the number of young people who have attended the library at least once a year has halved, with only 29% of respondents visiting in 2017/18.
 
 Taking Part has also included more specific research on the use of resources, finding that 48% of visitors to libraries do not borrow books, but use the space for study, computing, Wi-Fi or community activities.
 
@@ -896,6 +901,7 @@ Libraries NI operates all 96 branch libraries, heritage libraries and mobile lib
 ### Report Credits
 
 Report compiled by:
+
 - **Edmund Connolly**, Programme Manager, British Library
 - **Jacob Fredrickson**, Research Officer, British Library
 - **Jake Millar**, Project Officer, British Library
