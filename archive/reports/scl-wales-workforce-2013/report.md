@@ -350,7 +350,7 @@ Frontline library staff are the direct interface between the service and the cit
 - **Customer Engagement**: Welcoming diverse users, active listening, and conflict resolution;
 - **Reader Development**: Guiding readers, recommending literature, and facilitating reading groups;
 - **Stock Knowledge and Enquiry Skills**: Navigating print and electronic catalogues, databases, and reference tools;
-- **Information Literacy**[^1]: Assisting users to identify, locate, evaluate, and use authoritative information;
+- **Information Literacy**:[^1] Assisting users to identify, locate, evaluate, and use authoritative information;
 - **Digital Literacy**: Supporting beginners with ICT, broadband access, online forms, and adaptive technology;
 - **Working with Children and Young People**: Storytimes, Baby Rhymetime, Summer Reading Challenge, and homework clubs;
 - **Empathy with Varying Needs**: Supporting older people, housebound readers, and people with disabilities;

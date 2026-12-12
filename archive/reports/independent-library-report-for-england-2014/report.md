@@ -146,11 +146,11 @@ We are extremely grateful to all those involved for their useful insights and co
 
 > ### ACTIONS
 >
-> <u>Central government</u>
+> **Central government**
 >
 > - To make available funding to enable local authorities to extend WiFi access, computer facilities and workforce training for all public libraries in England
 >
-> <u>Taskforce</u>
+> **Taskforce**
 >
 > - To support the creation of a national digital library network
 
@@ -190,7 +190,7 @@ It is important that this national library network should be able to link up wit
 
 > ### ACTION
 >
-> <u>Central and local government</u>
+> **Central and local government**
 >
 > - Jointly establish a library taskforce, led by councils, in partnership with others interested in the sector: to provide leadership; to implement the recommendations and to help reinvigorate the public library service in England
 
@@ -238,7 +238,7 @@ The BBC welcomes and endorses the ambition in this report to ensure libraries re
 
 > ### ACTION
 >
-> <u>Central government</u>
+> **Central government**
 >
 > - There should be greater cross government recognition and support for libraries
 
@@ -266,11 +266,11 @@ There should be a greater transparency and awareness of any funding or other sup
 
 > ### ACTIONS
 >
-> <u>Central government</u>
+> **Central government**
 >
 > - To seek to secure changes in European and UK copyright law to enable the Public Lending Right to include remote e-loans in its next legislative term
 >
-> <u>Taskforce</u>
+> **Taskforce**
 >
 > - To respond to the outcomes of the current e-lending pilots and continue to work with publishers, libraries and others to secure the adoption of the models supported by the pilots
 
@@ -290,7 +290,7 @@ There is a role for the library taskforce to help develop an e-lending solution 
 
 > ### ACTION
 >
-> <u>Taskforce</u>
+> **Taskforce**
 >
 > - To encourage and develop the library workforce and especially new recruits and graduates
 
@@ -306,7 +306,7 @@ The creation of programmes to recruit, encourage and develop library workforce a
 
 > ### ACTION
 >
-> <u>Taskforce</u>
+> **Taskforce**
 >
 > - To develop sector-led best practice guidelines to help local authorities when working with volunteers and community-led libraries
 
@@ -340,7 +340,7 @@ There is plainly not one library model that fits all situations and it is right 
 
 > ### ACTION
 >
-> <u>Local government</u>
+> **Local government**
 >
 > - Through the taskforce, to develop a culture of vigorous mutual support among local authorities through the sharing of good practice/resources and to seize the opportunities for even greater collaboration
 > - Through the taskforce, to consider all available options for the delivery of their library service

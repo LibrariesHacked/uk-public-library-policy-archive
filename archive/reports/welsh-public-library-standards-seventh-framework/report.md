@@ -108,6 +108,8 @@ Using public libraries benefits both individuals and communities. They contribut
 
 Research has shown that public libraries deliver substantial social and economic value, generating returns many times greater than their operating costs. By supporting early literacy, educational attainment, health and wellbeing, digital skills, and community resilience, public libraries play an essential role in creating a fairer, more prosperous, and sustainable Wales for future generations.[^1]
 
+Participation in library-led reading programmes such as the Summer Reading Challenge can assist with improving children’s literacy levels, confidence and foster an ongoing love of reading. Research has shown that children who read regularly score higher in maths, vocabulary, and spelling tests.[^2]
+
 <!-- PAGE: 8 -->
 
 Increasingly public libraries are co-locating with other local authority services and using a community hub model. This allows their users to access or be directed to other services to support job seeking, accessing benefits, referrals to social services and health professionals at the same time as a visit to the library. Co-location can bring benefits in terms of footfall, shared costs, and convenient access to multiple services under one roof.
@@ -131,6 +133,8 @@ The Seventh Quality Framework consists of:
   - WPLSQI B5: Support for learning and skills
   - WPLSQI B6: Use of the service
   - WPLSQI B7: Efficient management and resource allocation
+
+The indicators in this framework relate directly to key benefits of using public libraries, as identified by Libraries Connected’s Universal Library Offer framework.[^3]
 
 Related Quality Indicators: A2, A3, B1, B4.
 
@@ -163,6 +167,8 @@ Section 4 describes the 11 Quality Indicators, which are of three broad types:
 - **Outcome and impact indicators:** Concerned with the difference that the library service makes to the lives of individuals and communities (health and wellbeing, learning, literacy, digital inclusion, cultural engagement).
 
 Further guidance on definitions and methodology is provided in the supplementary guidance document to help local authorities.[^5]
+
+The Well-being of Future Generations (Wales) Act 2015[^6] lists seven broad areas of priority, and Section 6 of this framework identifies this and the other relevant strategies that the framework aligns with.
 
 <!-- PAGE: 12 -->
 
@@ -382,6 +388,8 @@ An annual all-Wales summary report is published by the Welsh Government, highlig
 
 A concise description of the authority’s future direction and plans for the library service over the following year will be included in their submission. Authorities will also be required to confirm that feedback, in the form of opinion on the year’s performances achieved, has been presented to the relevant Cabinet Member or Council Committee.
 
+At the end of the framework period a summary report detailing trends over the three years will be published via the Welsh Government website.[^7]
+
 Where an authority fails to meet core entitlements or shows persistent underperformance against key targets, the Welsh Government will engage directly with council leadership. In cases of serious or persistent failure, the Welsh Ministers may exercise their statutory default powers under Section 10 of the Public Libraries and Museums Act 1964.
 
 <!-- PAGE: 22 -->
@@ -390,7 +398,7 @@ Where an authority fails to meet core entitlements or shows persistent underperf
 
 Public library services contribute to the delivery of a wide range of Welsh Government priorities. The list of strategies below is illustrative not exhaustive. Other strategies and policies may come into effect during the lifetime of this framework:
 
-- **Well-being of Future Generations (Wales) Act 2015:** Contributing across all seven national well-being goals: a prosperous Wales, a resilient Wales, a healthier Wales, a more equal Wales, a Wales of cohesive communities, a Wales of vibrant culture and thriving Welsh language, and a globally responsible Wales.[^6]
+- **Well-being of Future Generations (Wales) Act 2015:** Contributing across all seven national well-being goals: a prosperous Wales, a resilient Wales, a healthier Wales, a more equal Wales, a Wales of cohesive communities, a Wales of vibrant culture and thriving Welsh language, and a globally responsible Wales.[^8]
 - **Digital Strategy for Wales:** Promoting digital inclusion, essential digital skills, and access to devices and high-speed connectivity.[^9]
 - **Anti-racist Wales Action Plan:** Ensuring libraries provide inclusive, culturally diverse, and representative collections and spaces.[^10]
 - **LGBTQ+ Action Plan for Wales:** Providing welcoming, safe spaces, relevant resources, and diverse community events.[^11]

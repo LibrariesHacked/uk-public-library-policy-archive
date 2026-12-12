@@ -363,7 +363,7 @@ This change in support infrastructure has coincided with widespread changes asso
 
 A number of high-profile campaigns to keep local libraries open have commenced in England, currently totalling 48 individual campaigns[^37]. Some campaigns have involved, and continue in some cases to involve, legal challenges. A degree of precedent for such challenges was set by the Wirral Inquiry, where the then Secretary of State for Culture chose to exercise his power under section 10(1) of the Public Libraries and Museums Act 1964, examining the duty of Wirral Metropolitan Borough Council to ‘provide a comprehensive and efficient library service for all persons desiring to make use thereof’[^38].
 
-The Inquiry, which was conducted by Sue Charteris, found that the local council’s decision to close 11 of its 24 libraries to be in breach of its statutory duties and the Inquiry report made a number of influential recommendations about how such decisions should be made in the future. For example, the Inquiry concluded that there would be strong case for retaining a library service in the following circumstances[^39]:
+The Inquiry, which was conducted by Sue Charteris, found that the local council’s decision to close 11 of its 24 libraries to be in breach of its statutory duties and the Inquiry report made a number of influential recommendations about how such decisions should be made in the future. For example, the Inquiry concluded that there would be strong case for retaining a library service in the following circumstances:[^39]
 
 Where libraries:
 

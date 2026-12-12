@@ -218,6 +218,10 @@ The *Book Prescription Wales* scheme, operated by public libraries in partnershi
 
 Wales has led the UK in cross-sector library collaboration. The Wales Higher Education Libraries Forum (WHELF), the Society of Chief Librarians Wales (SCL Wales), the Welsh Government (CyMAL) and the National Library of Wales have established collaborative procurement for online reference resources, joint LMS initiatives and cross-sector reciprocal access schemes.
 
+The library sector will work in partnerships with others to review models of library service delivery in order to create a more sustainable service in line with Recommendation 18 of the Simpson Report that states:
+
+> “We recommend that there be collaboration in library services leading to the procurement of shared information systems which support shared procurement, shared borrowing, and information services.”[^8]
+
 <!-- PAGE: 16 -->
 
 ![Library collaborative working space](assets/figure-p16-1.jpeg)

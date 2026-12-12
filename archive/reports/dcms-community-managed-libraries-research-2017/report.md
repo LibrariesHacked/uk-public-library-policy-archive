@@ -307,7 +307,7 @@ Over half of CMLs (56%, 18 libraries) reported that they were part of their coun
 
 #### Core library services
 
-The online baseline survey listed 9 core services that CLs may be expected to deliver as part of the statutory network membership - a list of core services can be found in [Annex 1](#annex-1). Of the libraries who were part of their council’s statutory library network, 86% (16 CSLs and 14 CMLs) reported that some of their services are provided as a result of their statutory network membership; the most commonly offered services included[^3]:
+The online baseline survey listed 9 core services that CLs may be expected to deliver as part of the statutory network membership - a list of core services can be found in [Annex 1](#annex-1). Of the libraries who were part of their council’s statutory library network, 86% (16 CSLs and 14 CMLs) reported that some of their services are provided as a result of their statutory network membership; the most commonly offered services included:[^3]
 
 - book loans / reservations (63%, 8 CSLs and 11 CMLs)
 - wifi (40%, 4 CSLs and 8 CMLs)
@@ -599,7 +599,7 @@ Of the 13 libraries with paid staff who responded, 62% (2 CSLs, 5 CMLs and 1 IL)
 
 Except for ILs, most libraries surveyed reported that they receive some form of financial and/ or in-kind support from their local authority. Unsurprisingly, CSLs were most likely to report that they receive core/ majority funding from their local authority (24 libraries; 96% of CSLs in total sample); most CMLs reported that they receive in-kind support (19 libraries; 61% of CMLs). As expected, all 3 responding ILs confirmed that they do not receive any funding or in-kind support from their local authority.
 
-The most common forms of in-kind support provided by the local authority included[^7]:
+The most common forms of in-kind support provided by the local authority included:[^7]
 
 - connection to the library management system (1 CSL and 8 CMLs)
 - provision of new books (8 CMLs)

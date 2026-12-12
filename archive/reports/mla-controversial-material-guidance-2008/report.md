@@ -182,7 +182,7 @@ Donated material should be subject to the same Collection Development Policy, wi
 
 The prime focus of these guidelines is on the selection and management of printed materials in public libraries, rather than on Internet provision. Nevertheless, the Internet is now both integral and essential to the purpose of libraries in providing access to e-government, information, learning and community cohesion, and the particular challenges it presents cannot be totally ignored here.
 
-Many of the same principles will apply in considering policies for the Internet; however it is global and, essentially, self-regulating. The library provider’s responsibility is to enable access. The responsibility for the interpretation and use of the information accessed through the Internet rests with the user.
+Many of the same principles will apply in considering policies for the Internet; however it is global and, essentially, self-regulating. The library provider’s responsibility is to enable access. The responsibility for the interpretation and use of the information accessed through the Internet rests with the user.[^8]
 
 <!-- PAGE: 14 -->
 

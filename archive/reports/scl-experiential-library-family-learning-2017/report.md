@@ -682,7 +682,6 @@ Special thanks to Julie Griffiths and the Society of Chief Librarians. We’d al
 [^1]: John Elvidge (2012), *The Enabling State: A discussion paper*, Carnegie UK Trust <http://www.carnegieuktrust.org.uk/project/enabling-state/>
 [^2]: NIACE (2011), *Family learning and museums, libraries, archives and the cultural sector: Embedding a strategic approach to working together*, <http://shop.niace.org.uk/media/catalog/product/m/l/mla_fl_final_active.pdf>
 [^3]: Rachel Spacey (2006), *We are family: family learning and public libraries*, Public Library Journal
-[^4]: Titus Alexander and Peter Clyne (1995) *Riches Beyond Price*
 [^5]: Titus Alexander (1997) *Family Learning: The Foundation of Effective Education*, Demos
 [^6]: J. Buffton (1999) *Family Learning: Taking the Work Forward*. Working paper. Second Report of the National Advisory Group for Continuing Education and Lifelong Learning.
 [^7]: Campaign for Learning (2000) *A Manifesto for Family Learning*, NIACE and Scottish Council Foundation

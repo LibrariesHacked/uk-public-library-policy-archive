@@ -104,7 +104,7 @@ I want all national and local government departments to recognise the key role t
 
 I believe that the vision for public libraries set out in *Framework for the Future*[^6] still holds true today and their role continues to be to provide books, learning, information and entertainment to customers, to provide a centre for communities and to provide an education resource[^7].
 
-However, the context in which libraries operate is changing starkly and at speed. In our December consultation document we set out five challenges for Public Libraries[^8]:
+However, the context in which libraries operate is changing starkly and at speed. In our December consultation document we set out five challenges for Public Libraries:[^8]
 
 - How can we reverse the current trend of decline in library usage and grow the numbers using the library service?
 - How can the library service respond to limited public resource and economic pressures?
@@ -617,7 +617,7 @@ In December 2009, DCMS commissioned Ipsos MORI to carry out research into public
 - To find out what people visit public libraries to do.
 - To investigate the level of latent demand – that is, how many people are doing activities elsewhere that could potentially be done in a library?
 
-Library users: 41% of our sample had been to a public library in the past 12 months[^22]. The activities done by these library users is summarised on the following page[^23]:
+Library users: 41% of our sample had been to a public library in the past 12 months[^22]. The activities done by these library users is summarised on the following page:[^23]
 
 <!-- PAGE: 27 -->
 

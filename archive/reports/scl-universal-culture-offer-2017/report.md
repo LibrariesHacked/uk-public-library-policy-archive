@@ -238,7 +238,7 @@ The Society of Chief Librarians (SCL) would like to thank all those who worked w
 
 ### Audiences
 
-**19.** There is an opportunity for public libraries to collaborate with the arts sector to attract new library customers through arts and culture, and for the arts sector to realise benefits by bringing their audiences to libraries. Analysis reveals four broad audience profiles for public libraries[^11]:
+**19.** There is an opportunity for public libraries to collaborate with the arts sector to attract new library customers through arts and culture, and for the arts sector to realise benefits by bringing their audiences to libraries. Analysis reveals four broad audience profiles for public libraries:[^11]
 
 - **a.** People who participate in libraries only. Slightly more likely to be 75+, non-white and in the lower socio-economic group.
 - **b.** People who participate in both libraries and the arts sector. Slightly more likely to be female, and in the upper socio economic group.
