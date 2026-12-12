@@ -125,7 +125,11 @@ The previous editions of *How good is our public library service* featured five 
 
 <!-- PAGE: 7 -->
 
-![Quality Indicators](assets/figure-p07-1.png)
+![Quality Indicator 1: Supporting Reading](assets/figure-p07-1.png)
+
+![Quality Indicator 2: Supporting Learning](assets/figure-p07-2.png)
+
+![Quality Indicator 3: Engaging Communities](assets/figure-p07-3.png)
 
 ### The Three Quality Indicators
 

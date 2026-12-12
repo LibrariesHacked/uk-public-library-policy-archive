@@ -108,6 +108,8 @@ Libraries have well established partnerships with local schools, universities, b
 > In 2023 summer s’cool was delivered in a range of community hubs including two libraries, with young people learning how to make their own podcasts. Building on this successful pilot, summer s’cool 2024 has been extended and will reach even more community hubs including three libraries where young people will learn about video game design.
 >
 > summer s’cool unlocks creative opportunity for young people living in some of the most deprived areas of Wakefield. There were more than 500 creative engagements in summer s’cool 2023 and around 1,000 are expected this year. The programme is produced by a small team at Wakefield Council working in partnership with local community venues. summer s’cool is enabled by funding by the DCMS Cultural Development Fund, which is administered by Arts Council England, and by Wakefield Council. The 2024 programme is presented as part of Our Year, a yearlong celebration of culture and creativity for everyone, everywhere in Wakefield district.
+>
+> ![Camera operator filming an interview with a young participant in front of shelves of records during a creative media workshop](assets/page-5-img-1.jpg)
 
 > ### Case Study: MERTON ARTS SPACE
 >
@@ -118,6 +120,8 @@ Libraries have well established partnerships with local schools, universities, b
 > Recent events have included music evenings with Jah Wobble, author talks and performances from Miki Berenyi and David Gedge, an evening of British hip hop with Normski and Carousel, an exhibition and film screening exploring rave culture. The Space’s flagship music project, Tuned In, uses jam sessions and music production workshops to address loneliness and isolation in the borough, with over 1,400 people taking part so far.
 >
 > The experience of launching and running the Arts Space led to a successful bid to become an Arts Council National Portfolio Organisation, through which a further £360,000 of investment will transform cultural programming across libraries in Merton over a period of three years.
+>
+> ![Merton Arts Space inside Wimbledon Library lit in purple with a central flexible stage, surrounding seating, and library bookshelves](assets/page-5-img-3.jpg)
 
 <!-- PAGE: 6 -->
 
@@ -146,6 +150,8 @@ Libraries have well established partnerships with local schools, universities, b
 > The programme taps into the BIPC network, consisting of 22 BIPCs in central libraries and a further 86 satellite services delivered through branch libraries. The programme, which is delivered across three months to cohorts of around 25 creative business leaders, consists of eight workshops and eight one-to-one bespoke sessions, covering strategy development, fundraising, testing and launching new products, protecting IP, researching competitors and many more.
 >
 > Each participant is paired with a relationship manager who oversees their engagement, acts as a counsellor and refers them to relevant support. Additionally, they receive a personalised research report drawing on the British Library’s world-leading collections and are trained in the use of the BIPC’s extensive market research resources. So far, Get Ready for Business Growth has helped over 200 creative scaling businesses, creating 100 new jobs. Participants have created and implemented almost 250 new products, processes and services in the first three quarters and over 90 graduate mentors were trained with accreditation from the Institute of Leadership & Management (ILM).
+>
+> ![Creative business entrepreneur holding up a patterned silk scarf against a pink backdrop](assets/page-7-img-1.jpg)
 
 <!-- PAGE: 8 -->
 
@@ -162,6 +168,8 @@ Libraries have well established partnerships with local schools, universities, b
 > Designed to bring communities and creative practitioners together throughout the year, Digital Spaces provided an opportunity for Coventry’s diverse communities to explore the creative possibilities of technology, art and culture. At its heart was a programme of high-quality VR content and immersive audio aimed at audiences who might never otherwise have a chance to experience it. Alongside the VR content, the BBC’s Research and Development team curated a selection of immersive audio experiences, including binaural audio dramas, slow radio and documentaries designed to immerse listeners in an expanded sonic field.
 >
 > In addition, three community co-creation projects saw commissioned artists work with communities around three branch libraries in a broader digital cultural programme. Using archive material relating to Coventry from the British Film Institute and BBC, the artists and communities created new craft, photography and audio projects exploring local heritage. Digital Spaces demonstrated that public libraries can reach a broader demographic that other arts venues, allowing users easy access to new cultural experiences in a safe and trusted environment.
+>
+> ![Library visitor wearing a VR headset and holding controllers beside Coventry Digital Spaces display columns including VR Library, Bell Green Library, and Tile Hill Pride of Place Project](assets/page-8-img-1.jpg)
 
 <!-- PAGE: 9 -->
 

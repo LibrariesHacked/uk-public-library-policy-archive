@@ -95,6 +95,8 @@ Chief Executive, Libraries NI.
 
 > Connecting people with information, ideas and experiences to foster lifelong learning, inspire curiosity, provide enjoyment and strengthen communities.
 
+![Adult and two children playing board games at a library table](assets/figure-p07-3.jpeg)
+
 ### 1.5 Our Values
 
 - **Caring** – we care about our library users, the community, each other and what we do. We will provide a safe and welcoming environment where people can connect and explore. We will show respect for users of our service and for each other, will build trust and will strive to provide positive experiences for both external and internal customers.
@@ -144,6 +146,8 @@ The library network is crucial to the delivery of both an effective and comprehe
 
 **2.3** Across the four years of the previous plan, service delivery was guided by key strategic themes including: Children and Young People's Services; Health and Wellbeing; Digital Inclusion; Information and Learning; Heritage; and Reading and Reader Development.
 
+![Library member scanning a Libraries NI membership card at an Out of Hours access keypad](assets/figure-p10-2.jpeg)
+
 <!-- PAGE: 11 -->
 
 **2.4** Our work in support of these corporate goals and service priorities included:
@@ -155,6 +159,8 @@ The library network is crucial to the delivery of both an effective and comprehe
 - Delivering digital inclusion initiatives, including the *Go ON NI* digital skills training program, coding clubs and Maker Space activities across regional hubs;
 - Enhancing access to local history and heritage through digitisation and community outreach;
 
+![Library self-service Print Credit Station and Free Wi-Fi signage](assets/figure-p11-1.jpeg)
+
 <!-- PAGE: 12 -->
 
 - Providing access to health information and working with partners to deliver a range of health events and activities including Mindfulness and Healthy Eating sessions, adult health and teenage health fairs and the use of music as a tool to promote better mental health. *Take 5 Steps to Wellbeing* is an example of one successful initiative;
@@ -162,12 +168,16 @@ The library network is crucial to the delivery of both an effective and comprehe
 - Maintaining capital investment where possible, completing major library refurbishments and upgrades across Northern Ireland, including projects at Coleraine, Kilkeel and Lisburn Road;
 - Expanding digital collections, providing 24/7 remote access to eBooks, eAudiobooks, digital magazines and online databases;
 
+![Young boy building with LEGO bricks beside a tablet computer during a library digital activity](assets/figure-p12-1.jpeg)
+
 <!-- PAGE: 13 -->
 
 - Continuing to promote free downloadable eBooks and audiobooks, eMagazines and other online resources, many of which can be accessed by library users from their own homes;
 - Celebrating the 130th Anniversary of Belfast Central Library and the tenth anniversary of the formation of Libraries NI;
 - Launch of the Libraries NI Storytelling and Cultural Program, showcasing local writers and performers;
 - Responding flexibly and creatively to customer feedback to improve services and remove barriers to use across all communities in Northern Ireland.
+
+![Storyteller reading aloud to a group of primary school children seated on the library floor](assets/figure-p13-2.jpeg)
 
 <!-- PAGE: 14 -->
 
@@ -183,6 +193,10 @@ The library network is crucial to the delivery of both an effective and comprehe
 - Use of public access computers and Wi-Fi connections;
 - Customer satisfaction levels derived from the Continuous Household Survey and internal customer surveys;
 - Delivery against statutory Key Performance Indicators, agreed with DfC.
+
+![Adult and young child reading a picture book together on a library floor mat](assets/figure-p14-2.jpeg)
+
+![Children and library staff holding Big Summer Read certificates in a library](assets/figure-p14-3.jpeg)
 
 <!-- PAGE: 15 -->
 
@@ -200,6 +214,10 @@ The library network is crucial to the delivery of both an effective and comprehe
 
 **4.5** Community Planning provides an established vehicle for joined-up public service delivery. Libraries NI is a statutory partner on all 11 Community Planning Partnerships across Northern Ireland, working with district councils and local partners to align library services with community needs.
 
+![Two men using a desktop computer in a library e-hub digital access area](assets/figure-p16-1.jpeg)
+
+![Two representatives signing a partnership agreement at a library table](assets/figure-p16-2.jpeg)
+
 **4.6** The financial context within which Libraries NI operates continues to be constrained. A prolonged period of austerity and single-year budget settlements has created substantial planning uncertainty. Over the decade since Libraries NI was established, the organisation has delivered significant levels of <!-- PAGE: 17 --> savings while continuing to deliver effective services. This has included reductions in library opening hours, reductions in staffing levels, reductions in the stock budget and cuts to maintenance and other budgets. The current situation is not sustainable and a solution is required to create greater financial stability and to provide an adequate level of resourcing to enable the organisation to plan with confidence, maintain stock quality, protect opening hours and invest in capital infrastructure.
 
 **4.7** Demographic change presents both opportunities and challenges for public libraries. Northern Ireland's population is ageing, with an increasing proportion of citizens aged 65 and over. At the same time, communities are becoming more ethnically and culturally diverse.
@@ -214,6 +232,10 @@ The library network is crucial to the delivery of both an effective and comprehe
 
 **4.11** The rapid development of digital technologies, mobile communications and online public services has fundamentally transformed how citizens access information. While digital offers tremendous convenience, digital exclusion remains a major societal challenge in Northern Ireland, particularly among older people, those on low incomes, and rural communities without high-speed broadband.
 
+![Two people holding a carved wooden clock at a library cultural exhibition](assets/figure-p18-1.jpeg)
+
+![Adults and young children taking part in an arts and crafts session at a library table](assets/figure-p18-2.jpeg)
+
 **4.12** Libraries provide free digital access, high-speed Wi-Fi and one-to-one digital coaching, acting as an indispensable public safety net ensuring no citizen is left behind in a digital-by-default society. However, declining budgets create serious challenges in funding the ongoing technological refresh and savings required to meet financial <!-- PAGE: 19 --> objectives. We continue to use customer feedback and information from customer surveys and the Continuous Household Survey to gauge customer expectations and requirements about services that we provide and to inform how we develop and deliver future services.
 
 **4.13** Our customers have told us that:
@@ -223,6 +245,8 @@ The library network is crucial to the delivery of both an effective and comprehe
 - Friendly and helpful staff are considered our greatest asset;
 - Access to free books, computers and internet remains essential;
 - Customers want modern, well-maintained buildings with extended opening hours and relevant book stock.
+
+![Student browsing the Study Guides shelf and selecting a GCSE French revision book in a library](assets/figure-p19-1.jpeg)
 
 <!-- PAGE: 20 -->
 
@@ -235,6 +259,10 @@ The library network is crucial to the delivery of both an effective and comprehe
 **4.16** Investing in staff development, leadership training, mental health and wellbeing, and equipping staff with modern digital skills is a core priority of this Corporate Plan.
 
 **4.17** We will ensure our workforce is supported, valued and empowered to deliver vibrant, modern and citizen-focused services.
+
+![Toddler selecting a picture book from children's book bins in a library](assets/figure-p20-1.jpeg)
+
+![Young boy smiling while reading a picture book in front of library shelves](assets/figure-p20-2.jpeg)
 
 <!-- PAGE: 21 -->
 
@@ -363,6 +391,10 @@ The library network is crucial to the delivery of both an effective and comprehe
 - The Risk Management and associated assurance processes which are embedded in the routines and activities of the organisation and provide a structured and coherent framework for identifying, assessing and mitigating operational and strategic risks;
 - Regular reporting to the Board of Libraries NI and the Department for Communities through formal accountability meetings and the Annual Report and Accounts;
 - Ongoing user engagement, customer surveys and public consultation to assess customer satisfaction and outcome delivery throughout the year.
+
+![Figure 2: The Growth of Rhythm and Rhyme 2012 - 2018](assets/figure-p34-1.png)
+
+*Figure 2. The Growth of Rhythm and Rhyme 2012 - 2018*
 
 <!-- PAGE: 35 -->
 

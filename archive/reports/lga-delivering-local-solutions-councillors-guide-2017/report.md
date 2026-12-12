@@ -116,7 +116,7 @@ As a councillor, you are best placed to work with your colleagues to ensure that
 
 Public libraries are funded to provide a unique ‘cradle-to-grave’ service. Through their buildings, outreach activities and online digital services, they offer significant reach into communities and a cost-effective way of ensuring that local people are connected to the services they need, when they need them.
 
-Libraries reach and support the whole community regardless of age, gender, socio-economic status or educational attainment, and they – and the people who work in them – can also support other public services to achieve the outcomes needed for individuals and communities to flourish. The Libraries Taskforce has specifically identified seven outcomes that libraries contribute to in their ‘Libraries Deliver: Ambition for Public Libraries in England’ document[^1]:
+Libraries reach and support the whole community regardless of age, gender, socio-economic status or educational attainment, and they – and the people who work in them – can also support other public services to achieve the outcomes needed for individuals and communities to flourish. The Libraries Taskforce has specifically identified seven outcomes that libraries contribute to in their ‘Libraries Deliver: Ambition for Public Libraries in England’ document:[^1]
 
 - cultural and creative enrichment
 - increased reading and literacy
@@ -229,7 +229,7 @@ You can do this by talking openly within the council and with partner organisati
 
 ### Creating wider public awareness of what libraries have to offer
 
-As a high-profile library champion you can help to raise public awareness of what libraries can do for them across the seven outcomes of ‘Libraries Deliver: Ambition’[^2]:
+As a high-profile library champion you can help to raise public awareness of what libraries can do for them across the seven outcomes of ‘Libraries Deliver: Ambition’:[^2]
 
 This could include:
 

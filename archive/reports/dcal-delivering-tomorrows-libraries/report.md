@@ -62,6 +62,8 @@ I look forward to working with library staff, Education and Library Boards, loca
 - **6. Taking Things Forward** (Pg 21)
 - **Annex: Standards** (Pgs 22–23)
 
+![Two schoolgirls working together at a library computer terminal](assets/page-4-img-1.jpeg)
+
 <!-- PAGE: 5 -->
 
 > “A flexible and responsive library service which provides a dynamic focal point in the community and assists people to fulfill their potential.”
@@ -84,6 +86,8 @@ I look forward to working with library staff, Education and Library Boards, loca
 
 <!-- PAGE: 7 -->
 
+![Storyteller playing acoustic guitar and singing to a group of children seated on the library floor](assets/page-7-img-2.jpeg)
+
 ## 2. Libraries’ Role and Vision
 
 > “The public library, the local gateway to knowledge, provides a basic condition for lifelong learning, independent decision-making and cultural development of the individual and social groups.”
@@ -102,6 +106,8 @@ I look forward to working with library staff, Education and Library Boards, loca
 
 <!-- PAGE: 8 -->
 
+![Schoolchildren in green uniforms working together on large sheets of paper on the library floor](assets/page-8-img-1.jpeg)
+
 **2.4** Libraries have a key contribution to make toward tackling social exclusion and what has been termed “the poverty of aspiration”[^2]. Their ability to facilitate informal learning is especially valuable for people who may have had negative experiences with formal education.
 
 **2.5** The government’s vision for public libraries in Northern Ireland is:
@@ -111,6 +117,8 @@ I look forward to working with library staff, Education and Library Boards, loca
 **2.6** To achieve this vision, libraries must modernise their operations, adapt to changing patterns of user demand, and provide services that are genuinely customer-centred.
 
 <!-- PAGE: 9 -->
+
+![Storyteller seated in an armchair telling stories to young schoolchildren in a library](assets/page-9-img-1.jpeg)
 
 **2.7** We are looking for a library service which, within available resources, is:
 - **Centred on people and relevant to their current needs**;
@@ -130,6 +138,8 @@ I look forward to working with library staff, Education and Library Boards, loca
 
 <!-- PAGE: 11 -->
 
+![Woman using a public library computer workstation while an older man looks on](assets/page-11-img-2.jpeg)
+
 ## 3. Achieving Change
 
 **3.1** Achieving the vision requires comprehensive change across governance, customer service, opening hours, stock management, and physical library buildings.
@@ -139,6 +149,8 @@ I look forward to working with library staff, Education and Library Boards, loca
 **3.2** Libraries need to be attractive to visit, welcoming, responsive to their communities, and imaginative in meeting need. Focusing the service toward the customer calls for staff development and action in the areas of access, stock, and buildings.
 
 **3.3** Frontline library staff are the service's greatest asset. Customer service training, proactive engagement, and staff empowerment will be prioritised. We must ensure that the balance between administrative management on the one hand and frontline services on the other <!-- PAGE: 12 --> is re-aligned to ensure the service is provided on a cost-effective basis. New initiatives and support strategies which develop the service in particular directions require leadership, and staff will be required to develop such programmes. Nevertheless, where possible, frontline functions should be prioritised, enabling the concentration of staff in roles which provide direct support to library users.
+
+![Bright modern library interior with a children's alphabet rug, seating, bookshelves, and computer desks](assets/page-12-img-2.jpeg)
 
 ### Opening Hours and Access
 
@@ -164,6 +176,8 @@ I look forward to working with library staff, Education and Library Boards, loca
 
 <!-- PAGE: 14 -->
 
+![Bright library reading and exhibition lounge with display stand, newspaper rack, and red armchairs](assets/page-14-img-2.jpeg)
+
 **3.10** Under the government's policy on *Architecture and the Built Environment for Northern Ireland* (2006)[^3], publicly funded buildings should set the standard for design excellence and sustainability. Libraries should be located in accessible town centres, shopping areas, or integrated community hubs where footfall is highest.
 
 ### ICT and Digital Services
@@ -171,6 +185,8 @@ I look forward to working with library staff, Education and Library Boards, loca
 **3.11** Building on the success of the ELFNI network, libraries must continue to expand digital services, offering high-speed public internet access, digital literacy training, electronic reference resources, and online catalogue services.
 
 <!-- PAGE: 15 -->
+
+![Children participating in a hand-drumming music workshop in a library](assets/page-15-img-2.jpeg)
 
 **3.12** Stock selection must pay close attention to diverse community requirements, including ethnic minority languages, local studies, and accessible formats for visually impaired users.
 
@@ -183,11 +199,15 @@ I look forward to working with library staff, Education and Library Boards, loca
 - **Unemployed people and jobseekers**;
 - **Older citizens and people living in isolated rural areas**.
 
+![Smiling mother holding a toddler at a library issue counter with a librarian](assets/page-16-img-1.jpeg)
+
 ### Partnership Working
 
 **3.14** Libraries cannot achieve these goals in isolation. They must collaborate closely with schools, early years providers, further education colleges, arts venues, museums, and community development groups.
 
 <!-- PAGE: 17 -->
+
+![Older bearded man seated at a row of public computer terminals in a library](assets/page-17-img-2.jpeg)
 
 ### Regional Level Activity and Single Library Authority
 
@@ -201,6 +221,8 @@ I look forward to working with library staff, Education and Library Boards, loca
 - Enhance the career structure, professional training, and mobility of library staff.
 
 <!-- PAGE: 18 -->
+
+![Three women examining a large open reference volume together in front of library shelves](assets/page-18-img-1.jpeg)
 
 ## 4. Performance Monitoring
 
@@ -227,6 +249,8 @@ I look forward to working with library staff, Education and Library Boards, loca
 **4.4** Regular quarterly monitoring and independent customer satisfaction surveys will be established to track progress against these targets.
 
 <!-- PAGE: 20 -->
+
+![Young girl reclining on beanbags reading a picture book in a children's library](assets/page-20-img-2.jpeg)
 
 ## 5. Funding and Resources
 
@@ -300,6 +324,8 @@ The following standards and targets constitute the baseline quality framework fo
 - **Target**: **70%**.
 
 <!-- PAGE: 24 -->
+
+![Hands holding a hardback book beside library bookshelves](assets/page-24-img-1.jpeg)
 
 ## Contact Details and Publication Information
 

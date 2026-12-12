@@ -646,6 +646,10 @@ Staffordshire Libraries noticed significant growth in library visits and loans a
 
 Staffordshire achieved high borrower retention and bucked national trends in children's and family reading participation.
 
+![History Hunters local history group examining archival photographs around a table at Cannock Library](assets/southwark-gateway-to-reading.jpg)
+
+*History Hunters at Cannock library*
+
 <!-- PAGE: 44 -->
 
 ### Case Study 5: St Helens Libraries
@@ -668,6 +672,10 @@ St Helens Libraries reframed its operations to focus on outreach and community e
 
 St Helens saw a marked resurgence in children's and young adult book lending, demonstrating the efficacy of proactive outreach over passive delivery.
 
+![Young child reaching for bubbles during a library staff-led family outreach activity session](assets/north-yorkshire-outreach.jpg)
+
+*Family activity delivered by library staff*
+
 <!-- PAGE: 45 -->
 
 ### Case Study 6: Lewisham Libraries
@@ -689,6 +697,10 @@ Lewisham Libraries operates a network of 12 libraries across South East London, 
 #### Outcomes
 
 Lewisham achieved one of the highest recovery rates in inner London, demonstrating the power of evidence-based collection management.
+
+![Audience seated at a literary panel and presentation event inside Deptford Library](assets/kent-data-driven-intervention.jpg)
+
+*Event at Deptford Library*
 
 <!-- PAGE: 46 -->
 
